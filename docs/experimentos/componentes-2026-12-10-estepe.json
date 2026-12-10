@@ -1,0 +1,846 @@
+{
+  "job": "58e682a2-907f-4925-98d4-373c755b190e",
+  "case": "capy",
+  "applied": true,
+  "geometry_changed": false,
+  "components": {
+    "accepted": true,
+    "vehicle_context_roles": [
+      "front",
+      "back_left",
+      "back_right"
+    ],
+    "views": {
+      "back": [
+        {
+          "box": [
+            196.26446533203125,
+            280.6886291503906,
+            318.06103515625,
+            401.0132141113281
+          ],
+          "score": 0.732171356678009,
+          "label": "a spare tire",
+          "kind": "spare",
+          "accepted": true,
+          "area_fraction": 0.15213455531781342,
+          "reason": "Confidence and extent gates passed."
+        }
+      ],
+      "back_left": [
+        {
+          "box": [
+            295.2367858886719,
+            275.899169921875,
+            402.6344909667969,
+            387.412353515625
+          ],
+          "score": 0.6829840540885925,
+          "label": "a spare tire",
+          "kind": "spare",
+          "accepted": true,
+          "area_fraction": 0.09159243173486777,
+          "reason": "Confidence and extent gates passed."
+        }
+      ],
+      "back_right": [
+        {
+          "box": [
+            116.58587646484375,
+            279.7386169433594,
+            223.90390014648438,
+            390.6879577636719
+          ],
+          "score": 0.6670354604721069,
+          "label": "a spare tire",
+          "kind": "spare",
+          "accepted": true,
+          "area_fraction": 0.09275425711316285,
+          "reason": "Confidence and extent gates passed."
+        }
+      ]
+    },
+    "limitation": "Three-view component boxes remain hypotheses; mask and geometric cross-validation are separate gates.",
+    "reason": "Three rear component observations and repeated vehicle context passed."
+  },
+  "reference_sha256": {
+    "back": "f08b5644aa9a3105f9cad30f1e525f1202ab0ee3e0c6f4df9343f86f5cb2c690",
+    "back_left": "e61f920341d0ceb4d8d26af4451e29e6acbc38bb23bf7f9b971e9c9302ba61ae",
+    "back_right": "72a156d961017a4ee2f567d580cfdf153d97c79882f31e7e278d402f82671f18"
+  },
+  "limitation": "Paint-only experiment on the existing neural mesh. Component masks, circular volume and hidden colors are hypotheses; no animation-ready separation.",
+  "masks_reused_from": "capy",
+  "segmentation": {
+    "model": "facebook/sam-vit-base",
+    "revision": "70c1a07f894ebb5b307fd9eaaee97b9dfc16068f",
+    "views": {
+      "back": {
+        "candidates": [
+          {
+            "accepted": true,
+            "score": 0.9872806072235107,
+            "area_ratio": 0.7343507758036351,
+            "outside_fraction": 0.0,
+            "prompt_consistent": true,
+            "reason": "passed size/containment/prompt gates",
+            "span_fraction": [
+              0.9524077744341686,
+              0.9557481543554371
+            ]
+          },
+          {
+            "accepted": true,
+            "score": 0.9779769778251648,
+            "area_ratio": 0.7337366560320097,
+            "outside_fraction": 0.0,
+            "prompt_consistent": true,
+            "reason": "passed size/containment/prompt gates",
+            "span_fraction": [
+              0.9524077744341686,
+              0.9557481543554371
+            ]
+          },
+          {
+            "accepted": true,
+            "score": 0.9913643598556519,
+            "area_ratio": 0.7337366560320097,
+            "outside_fraction": 0.0,
+            "prompt_consistent": true,
+            "reason": "passed size/containment/prompt gates",
+            "span_fraction": [
+              0.9524077744341686,
+              0.9557481543554371
+            ]
+          }
+        ],
+        "accepted": true,
+        "selected": {
+          "accepted": true,
+          "score": 0.9913643598556519,
+          "area_ratio": 0.7337366560320097,
+          "outside_fraction": 0.0,
+          "prompt_consistent": true,
+          "reason": "passed size/containment/prompt gates",
+          "span_fraction": [
+            0.9524077744341686,
+            0.9557481543554371
+          ]
+        }
+      },
+      "back_left": {
+        "candidates": [
+          {
+            "accepted": true,
+            "score": 0.9745469093322754,
+            "area_ratio": 0.7401308920393723,
+            "outside_fraction": 0.0,
+            "prompt_consistent": true,
+            "reason": "passed size/containment/prompt gates",
+            "span_fraction": [
+              0.9497409644442727,
+              0.950560252912921
+            ]
+          },
+          {
+            "accepted": true,
+            "score": 0.9793125987052917,
+            "area_ratio": 0.7410493757727243,
+            "outside_fraction": 0.0,
+            "prompt_consistent": true,
+            "reason": "passed size/containment/prompt gates",
+            "span_fraction": [
+              0.9497409644442727,
+              0.950560252912921
+            ]
+          },
+          {
+            "accepted": true,
+            "score": 0.9821720123291016,
+            "area_ratio": 0.739796897954517,
+            "outside_fraction": 0.0,
+            "prompt_consistent": true,
+            "reason": "passed size/containment/prompt gates",
+            "span_fraction": [
+              0.9497409644442727,
+              0.950560252912921
+            ]
+          }
+        ],
+        "accepted": true,
+        "selected": {
+          "accepted": true,
+          "score": 0.9821720123291016,
+          "area_ratio": 0.739796897954517,
+          "outside_fraction": 0.0,
+          "prompt_consistent": true,
+          "reason": "passed size/containment/prompt gates",
+          "span_fraction": [
+            0.9497409644442727,
+            0.950560252912921
+          ]
+        }
+      },
+      "back_right": {
+        "candidates": [
+          {
+            "accepted": true,
+            "score": 0.9792241454124451,
+            "area_ratio": 0.7478879418423765,
+            "outside_fraction": 0.0,
+            "prompt_consistent": true,
+            "reason": "passed size/containment/prompt gates",
+            "span_fraction": [
+              0.9504461273213849,
+              0.9553909848970785
+            ]
+          },
+          {
+            "accepted": true,
+            "score": 0.9855327010154724,
+            "area_ratio": 0.7471320753093522,
+            "outside_fraction": 0.0,
+            "prompt_consistent": true,
+            "reason": "passed size/containment/prompt gates",
+            "span_fraction": [
+              0.9504461273213849,
+              0.9553909848970785
+            ]
+          },
+          {
+            "accepted": true,
+            "score": 0.9919371604919434,
+            "area_ratio": 0.7462922236059919,
+            "outside_fraction": 0.0,
+            "prompt_consistent": true,
+            "reason": "passed size/containment/prompt gates",
+            "span_fraction": [
+              0.9504461273213849,
+              0.9553909848970785
+            ]
+          }
+        ],
+        "accepted": true,
+        "selected": {
+          "accepted": true,
+          "score": 0.9919371604919434,
+          "area_ratio": 0.7462922236059919,
+          "outside_fraction": 0.0,
+          "prompt_consistent": true,
+          "reason": "passed size/containment/prompt gates",
+          "span_fraction": [
+            0.9504461273213849,
+            0.9553909848970785
+          ]
+        }
+      }
+    },
+    "accepted": true,
+    "limitation": "SAM masks and confidence are hypotheses. Filling mask holes preserves intentional marks such as the paw."
+  },
+  "fit": {
+    "accepted": true,
+    "automatic_application": false,
+    "training_roles": [
+      "back",
+      "back_left"
+    ],
+    "assumptions": [
+      "Circular rigid spare",
+      "Axis parallel to vehicle rear",
+      "Box detections and camera fits are approximate",
+      "Hidden depth is inferred"
+    ],
+    "reason": "Cross-view spare bounds passed.",
+    "parameters": [
+      -0.02624152061229124,
+      0.589983138027065,
+      -0.8204984280686064,
+      0.2653711906087468,
+      0.1918294517576018
+    ],
+    "observations": {
+      "back": {
+        "observed": [
+          196.26446533203125,
+          280.6886291503906,
+          318.06103515625,
+          401.0132141113281
+        ],
+        "predicted": [
+          197.83608473151358,
+          283.1213860873126,
+          316.964918245694,
+          404.661369514289
+        ],
+        "rms_pixels": 2.392634738981832,
+        "held_out": false
+      },
+      "back_left": {
+        "observed": [
+          295.2367858886719,
+          275.899169921875,
+          402.6344909667969,
+          387.412353515625
+        ],
+        "predicted": [
+          294.9965874660126,
+          271.90999058175606,
+          401.9278437520376,
+          385.16736376975564
+        ],
+        "rms_pixels": 2.3189747915331798,
+        "held_out": false
+      },
+      "back_right": {
+        "observed": [
+          116.58587646484375,
+          279.7386169433594,
+          223.90390014648438,
+          390.6879577636719
+        ],
+        "predicted": [
+          114.93342888874501,
+          270.8254592122616,
+          227.2760916982704,
+          387.33026055069325
+        ],
+        "rms_pixels": 5.119100755190411,
+        "held_out": true
+      }
+    },
+    "interior_solution": true,
+    "optimizer_success": true
+  },
+  "reverse_fit": {
+    "accepted": true,
+    "automatic_application": false,
+    "training_roles": [
+      "back",
+      "back_right"
+    ],
+    "assumptions": [
+      "Circular rigid spare",
+      "Axis parallel to vehicle rear",
+      "Box detections and camera fits are approximate",
+      "Hidden depth is inferred"
+    ],
+    "reason": "Cross-view spare bounds passed.",
+    "parameters": [
+      -0.02280029776889526,
+      0.5814435719857194,
+      -0.8187466409939783,
+      0.2643001001555457,
+      0.15717210947152466
+    ],
+    "observations": {
+      "back": {
+        "observed": [
+          196.26446533203125,
+          280.6886291503906,
+          318.06103515625,
+          401.0132141113281
+        ],
+        "predicted": [
+          197.7366637363795,
+          285.3829901198624,
+          315.6526151216007,
+          405.2954998621036
+        ],
+        "rms_pixels": 3.476451185047067,
+        "held_out": false
+      },
+      "back_left": {
+        "observed": [
+          295.2367858886719,
+          275.899169921875,
+          402.6344909667969,
+          387.412353515625
+        ],
+        "predicted": [
+          296.78954703468946,
+          274.00776039857215,
+          398.3628294044524,
+          386.39686687251475
+        ],
+        "rms_pixels": 2.513304736147673,
+        "held_out": true
+      },
+      "back_right": {
+        "observed": [
+          116.58587646484375,
+          279.7386169433594,
+          223.90390014648438,
+          390.6879577636719
+        ],
+        "predicted": [
+          117.48583874551903,
+          273.0184914377784,
+          224.42165104653566,
+          388.4555196838769
+        ],
+        "rms_pixels": 3.578472603361002,
+        "held_out": false
+      }
+    },
+    "interior_solution": true,
+    "optimizer_success": true
+  },
+  "cameras": {
+    "back": {
+      "fit_version": "canonical-view-v1",
+      "azimuth_hint": 90,
+      "parameters": [
+        91.00545930372202,
+        1.5262383831322726,
+        4.0067762606534485,
+        0.0012134425401998596,
+        -0.03544212900451541
+      ],
+      "center": [
+        -0.005960610122157151,
+        0.01145031081399811,
+        -0.0024635949846942284
+      ],
+      "position": [
+        -0.07283862423333864,
+        1.0738285127006415,
+        -4.031421314429951
+      ],
+      "target": [
+        -0.0020928591259614677,
+        0.9664089570789789,
+        -0.0004101664085611924
+      ],
+      "fov": 40,
+      "silhouette_iou": 0.934,
+      "coarse_color_error": 0.2258,
+      "fit_cost": 0.066,
+      "projection_enabled": true
+    },
+    "back_left": {
+      "fit_version": "canonical-view-v1",
+      "azimuth_hint": 45,
+      "parameters": [
+        52.55384667837139,
+        -2.8872650995547944,
+        4.037077828668163,
+        0.06339980241375176,
+        -0.033940680609887766
+      ],
+      "center": [
+        -0.0009861290454864502,
+        0.001507788896560669,
+        1.002893328666687
+      ],
+      "position": [
+        2.4001694025375557,
+        0.7656011722059066,
+        -3.241124621191327
+      ],
+      "target": [
+        -0.051320823830989876,
+        0.9689526480567993,
+        -0.04005585560493106
+      ],
+      "fov": 40,
+      "silhouette_iou": 0.9145,
+      "coarse_color_error": 0.1541,
+      "fit_cost": 0.0855,
+      "projection_enabled": true
+    },
+    "back_right": {
+      "fit_version": "canonical-view-v1",
+      "azimuth_hint": 135,
+      "parameters": [
+        124.97719782708297,
+        -2.9885503453769457,
+        3.9983821367474275,
+        -0.04687633447692238,
+        -0.037043358478776815
+      ],
+      "center": [
+        -0.0009861290454864502,
+        0.001507788896560669,
+        1.002893328666687
+      ],
+      "position": [
+        -2.2515334260083977,
+        0.7573887401705857,
+        -3.3001192970780733
+      ],
+      "target": [
+        0.03742341349283928,
+        0.9658499701879102,
+        -0.028379665942811924
+      ],
+      "fov": 40,
+      "silhouette_iou": 0.9221,
+      "coarse_color_error": 0.1582,
+      "fit_cost": 0.0779,
+      "projection_enabled": true
+    }
+  },
+  "matrices": {
+    "back": [
+      [
+        -2.7470543840456454,
+        0.0,
+        0.04821183992167234,
+        -0.005729422959931588
+      ],
+      [
+        0.0012841095703586805,
+        2.7465027038174123,
+        0.07316706499025527,
+        -2.654212115478076
+      ],
+      [
+        0.017558999550832295,
+        -0.026661382855193587,
+        1.000491306159141,
+        4.043300698017452
+      ],
+      [
+        0.01754144932639368,
+        -0.026634734796367802,
+        0.9994913148486368,
+        4.059249422956965
+      ]
+    ],
+    "back_left": [
+      [
+        -2.181291298603707,
+        1.0228917722520077e-16,
+        -1.6705090365061743,
+        -0.17885933521273542
+      ],
+      [
+        0.08414513973040032,
+        2.7439897100808395,
+        -0.10987373136130686,
+        -2.658878784249284
+      ],
+      [
+        -0.6078512842946021,
+        0.05042135368504844,
+        0.793710592580804,
+        3.9728483450830803
+      ],
+      [
+        -0.6072437367840627,
+        0.050370957529441186,
+        0.7929172786451909,
+        3.9888674871669547
+      ]
+    ],
+    "back_right": [
+      [
+        -2.2512287275274208,
+        -9.644047641797418e-17,
+        1.57499250371813,
+        0.128946424655171
+      ],
+      [
+        -0.08211443112844398,
+        2.7437407768819897,
+        -0.11737094993438016,
+        -2.6502998935955024
+      ],
+      [
+        0.5730435118579109,
+        0.05218855736981793,
+        0.8190845435595829,
+        3.9337662989245437
+      ],
+      [
+        0.5724707547246196,
+        0.05213639489368617,
+        0.8182658683536262,
+        3.949824503523319
+      ]
+    ]
+  },
+  "registrations": {
+    "back": {
+      "accepted": true,
+      "scale": [
+        1.0223937079827177,
+        0.9900000112574548
+      ],
+      "center_shift_pixels": [
+        -0.23775124446314067,
+        -3.0404561699414216
+      ],
+      "limitation": "Component-only image-plane registration from boxes; global cameras and physical depth are unchanged."
+    },
+    "back_left": {
+      "accepted": true,
+      "scale": [
+        1.0043621370242988,
+        0.9845997700180249
+      ],
+      "center_shift_pixels": [
+        0.47342281870930947,
+        3.117084542994121
+      ],
+      "limitation": "Component-only image-plane registration from boxes; global cameras and physical depth are unchanged."
+    },
+    "back_right": {
+      "accepted": true,
+      "scale": [
+        0.9552739893979197,
+        0.9523156088479027
+      ],
+      "center_shift_pixels": [
+        -0.8598719878436327,
+        6.135427472038202
+      ],
+      "limitation": "Component-only image-plane registration from boxes; global cameras and physical depth are unchanged."
+    }
+  },
+  "template_mask_iou": {
+    "back": 0.9219827586206897,
+    "back_left": 0.8647617183677464,
+    "back_right": 0.801035704551649
+  },
+  "priors": {
+    "9": [
+      0.3411764705882353,
+      0.19215686274509805,
+      0.1450980392156863
+    ],
+    "10": [
+      0.8862745098039215,
+      0.5058823529411764,
+      0.09803921568627451
+    ]
+  },
+  "lods": [
+    {
+      "file": "model.glb",
+      "triangles": 7996,
+      "modes": {
+        "masked": {
+          "spare_texels": 21762,
+          "editable_band_texels": 21184,
+          "preserved_front_texels": 578,
+          "observed_fraction": 0.36527567975830816,
+          "estimated_fraction": 0.6347243202416919,
+          "body_unchanged": true,
+          "uncertain_unchanged": true,
+          "frontal_artwork_unchanged": true,
+          "changed_spare_fraction": 0.7519988971601875,
+          "source_subregions": "tire r>.70 from three masks; original hub and frontal artwork preserved",
+          "limitation": "Existing neural shape is labelled by an approximate fitted cylinder, not separated into animation-ready parts. Hidden tire areas use a measured flat prior.",
+          "existing_parts_protected_texels": 433559,
+          "body_unchanged_after_all_layers": true,
+          "uncertain_unchanged_after_all_layers": true
+        },
+        "registered": {
+          "spare_texels": 21762,
+          "editable_band_texels": 21184,
+          "preserved_front_texels": 578,
+          "observed_fraction": 0.42135574018126887,
+          "estimated_fraction": 0.5786442598187311,
+          "body_unchanged": true,
+          "uncertain_unchanged": true,
+          "frontal_artwork_unchanged": true,
+          "changed_spare_fraction": 0.9732561345464571,
+          "source_subregions": "tire r>.70 from three masks; original hub and frontal artwork preserved",
+          "limitation": "Existing neural shape is labelled by an approximate fitted cylinder, not separated into animation-ready parts. Hidden tire areas use a measured flat prior.",
+          "existing_parts_protected_texels": 433559,
+          "body_unchanged_after_all_layers": true,
+          "uncertain_unchanged_after_all_layers": true
+        },
+        "component": {
+          "spare_texels": 46086,
+          "editable_band_texels": 19310,
+          "preserved_front_texels": 26776,
+          "observed_fraction": 0.8058001035732781,
+          "estimated_fraction": 0.19419989642672192,
+          "body_unchanged": true,
+          "uncertain_unchanged": true,
+          "frontal_artwork_unchanged": true,
+          "changed_spare_fraction": 0.41856529097773726,
+          "source_subregions": "tire r>.70 from three masks; original hub and frontal artwork preserved",
+          "limitation": "Existing neural shape is labelled by an approximate fitted cylinder, not separated into animation-ready parts. Hidden tire areas use a measured flat prior.",
+          "existing_parts_protected_texels": 433559,
+          "surface_votes": {
+            "positive_visible_texels": 75912,
+            "contradicted_texels": 52866,
+            "accepted_texels": 46086,
+            "confirmed_body_texels": 9537,
+            "uncertain_texels": 62452,
+            "limitation": "Unseen or contradictory surfaces are explicitly unknown (-1). Body needs two visible observations outside expanded spare masks; geometric neighborhood is still a prior."
+          },
+          "body_repair": {
+            "estimated_body_texels": 8463,
+            "outside_scope_unchanged": true,
+            "limitation": "Hidden body colors are estimated from source-image row neighbors. This removes spare graphics from a local body source; it does not reconstruct hidden geometry or texture."
+          },
+          "body_unchanged_after_all_layers": false,
+          "uncertain_unchanged_after_all_layers": true
+        }
+      }
+    },
+    {
+      "file": "model-lod1.glb",
+      "triangles": 3998,
+      "modes": {
+        "masked": {
+          "spare_texels": 5051,
+          "editable_band_texels": 4587,
+          "preserved_front_texels": 464,
+          "observed_fraction": 0.4122520165685633,
+          "estimated_fraction": 0.5877479834314366,
+          "body_unchanged": true,
+          "uncertain_unchanged": true,
+          "frontal_artwork_unchanged": true,
+          "changed_spare_fraction": 0.6517521282914275,
+          "source_subregions": "tire r>.70 from three masks; original hub and frontal artwork preserved",
+          "limitation": "Existing neural shape is labelled by an approximate fitted cylinder, not separated into animation-ready parts. Hidden tire areas use a measured flat prior.",
+          "existing_parts_protected_texels": 95397,
+          "body_unchanged_after_all_layers": true,
+          "uncertain_unchanged_after_all_layers": true
+        },
+        "registered": {
+          "spare_texels": 5051,
+          "editable_band_texels": 4587,
+          "preserved_front_texels": 464,
+          "observed_fraction": 0.45890560279049486,
+          "estimated_fraction": 0.5410943972095051,
+          "body_unchanged": true,
+          "uncertain_unchanged": true,
+          "frontal_artwork_unchanged": true,
+          "changed_spare_fraction": 0.9067511383884379,
+          "source_subregions": "tire r>.70 from three masks; original hub and frontal artwork preserved",
+          "limitation": "Existing neural shape is labelled by an approximate fitted cylinder, not separated into animation-ready parts. Hidden tire areas use a measured flat prior.",
+          "existing_parts_protected_texels": 95397,
+          "body_unchanged_after_all_layers": true,
+          "uncertain_unchanged_after_all_layers": true
+        },
+        "component": {
+          "spare_texels": 10401,
+          "editable_band_texels": 3804,
+          "preserved_front_texels": 6597,
+          "observed_fraction": 0.8309674027339643,
+          "estimated_fraction": 0.16903259726603576,
+          "body_unchanged": true,
+          "uncertain_unchanged": true,
+          "frontal_artwork_unchanged": true,
+          "changed_spare_fraction": 0.36496490722045954,
+          "source_subregions": "tire r>.70 from three masks; original hub and frontal artwork preserved",
+          "limitation": "Existing neural shape is labelled by an approximate fitted cylinder, not separated into animation-ready parts. Hidden tire areas use a measured flat prior.",
+          "existing_parts_protected_texels": 95397,
+          "surface_votes": {
+            "positive_visible_texels": 16737,
+            "contradicted_texels": 11195,
+            "accepted_texels": 10401,
+            "confirmed_body_texels": 2027,
+            "uncertain_texels": 13124,
+            "limitation": "Unseen or contradictory surfaces are explicitly unknown (-1). Body needs two visible observations outside expanded spare masks; geometric neighborhood is still a prior."
+          },
+          "body_repair": {
+            "estimated_body_texels": 1799,
+            "outside_scope_unchanged": true,
+            "limitation": "Hidden body colors are estimated from source-image row neighbors. This removes spare graphics from a local body source; it does not reconstruct hidden geometry or texture."
+          },
+          "body_unchanged_after_all_layers": false,
+          "uncertain_unchanged_after_all_layers": true
+        }
+      }
+    },
+    {
+      "file": "model-lod2.glb",
+      "triangles": 1988,
+      "modes": {
+        "masked": {
+          "spare_texels": 1300,
+          "editable_band_texels": 913,
+          "preserved_front_texels": 387,
+          "observed_fraction": 0.6133625410733844,
+          "estimated_fraction": 0.38663745892661555,
+          "body_unchanged": true,
+          "uncertain_unchanged": true,
+          "frontal_artwork_unchanged": true,
+          "changed_spare_fraction": 0.34615384615384615,
+          "source_subregions": "tire r>.70 from three masks; original hub and frontal artwork preserved",
+          "limitation": "Existing neural shape is labelled by an approximate fitted cylinder, not separated into animation-ready parts. Hidden tire areas use a measured flat prior.",
+          "existing_parts_protected_texels": 20446,
+          "body_unchanged_after_all_layers": true,
+          "uncertain_unchanged_after_all_layers": true
+        },
+        "registered": {
+          "spare_texels": 1300,
+          "editable_band_texels": 913,
+          "preserved_front_texels": 387,
+          "observed_fraction": 0.7272727272727273,
+          "estimated_fraction": 0.2727272727272727,
+          "body_unchanged": true,
+          "uncertain_unchanged": true,
+          "frontal_artwork_unchanged": true,
+          "changed_spare_fraction": 0.7023076923076923,
+          "source_subregions": "tire r>.70 from three masks; original hub and frontal artwork preserved",
+          "limitation": "Existing neural shape is labelled by an approximate fitted cylinder, not separated into animation-ready parts. Hidden tire areas use a measured flat prior.",
+          "existing_parts_protected_texels": 20446,
+          "body_unchanged_after_all_layers": true,
+          "uncertain_unchanged_after_all_layers": true
+        },
+        "component": {
+          "spare_texels": 2587,
+          "editable_band_texels": 764,
+          "preserved_front_texels": 1823,
+          "observed_fraction": 0.9947643979057592,
+          "estimated_fraction": 0.005235602094240838,
+          "body_unchanged": true,
+          "uncertain_unchanged": true,
+          "frontal_artwork_unchanged": true,
+          "changed_spare_fraction": 0.2953227676845767,
+          "source_subregions": "tire r>.70 from three masks; original hub and frontal artwork preserved",
+          "limitation": "Existing neural shape is labelled by an approximate fitted cylinder, not separated into animation-ready parts. Hidden tire areas use a measured flat prior.",
+          "existing_parts_protected_texels": 20446,
+          "surface_votes": {
+            "positive_visible_texels": 3910,
+            "contradicted_texels": 2255,
+            "accepted_texels": 2587,
+            "confirmed_body_texels": 408,
+            "uncertain_texels": 2650,
+            "limitation": "Unseen or contradictory surfaces are explicitly unknown (-1). Body needs two visible observations outside expanded spare masks; geometric neighborhood is still a prior."
+          },
+          "body_repair": {
+            "estimated_body_texels": 363,
+            "outside_scope_unchanged": true,
+            "limitation": "Hidden body colors are estimated from source-image row neighbors. This removes spare graphics from a local body source; it does not reconstruct hidden geometry or texture."
+          },
+          "body_unchanged_after_all_layers": false,
+          "uncertain_unchanged_after_all_layers": true
+        }
+      }
+    }
+  ],
+  "texture_only_export": "Append-only PNG replacement; original attribute buffers retained",
+  "paint_reused_from": "data\\experiments\\spare-component-v7\\capy",
+  "attribute_validation": [
+    {
+      "file": "model.glb",
+      "source_sha256": "75e59f6a1aa22f1c5f03b64ffca81675d2e78819dc8b17e3a082afdde56b0d2d",
+      "geometry_uv_normals_part_ids_tangents_identical": true,
+      "control_bytes": 5929860,
+      "candidate_bytes": 8284144
+    },
+    {
+      "file": "model-lod1.glb",
+      "source_sha256": "171534253cd43619e59ad4a574f66087d8ef4f9d2038754def2aeb1fb8c621e5",
+      "geometry_uv_normals_part_ids_tangents_identical": true,
+      "control_bytes": 2222272,
+      "candidate_bytes": 3020100
+    },
+    {
+      "file": "model-lod2.glb",
+      "source_sha256": "76db3454b8619b0ebf2a9c6500f89dfb89a26ff00a6a775f9eb0584e0aaee7c2",
+      "geometry_uv_normals_part_ids_tangents_identical": true,
+      "control_bytes": 797196,
+      "candidate_bytes": 1035848
+    }
+  ]
+}

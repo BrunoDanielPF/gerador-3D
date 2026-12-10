@@ -8,6 +8,10 @@ const cameraReady=c=>vector(c?.position)&&vector(c?.target)&&c.position.some((n,
   &&Number.isFinite(c?.fov)&&c.fov>0&&c.fov<180;
 export function comparableViews(meta){
   return ROLES.flatMap(([role,label])=>{
+    const preview=meta?.comparison_views?.[role];
+    // These reviewed cameras are for the comparison, never texture projection.
+    if(role.includes('_')&&preview?.file===`references/${role}.png`&&cameraReady(preview.camera))
+      return [{role,label,file:preview.file,camera:preview.camera,previewOnly:true}];
     const file=meta?.reference_images?.[role],camera=meta?.reference_cameras?.[role];
     if(!cameraReady(camera)||typeof file!=='string'||!/^reference-[a-z0-9_-]+\.png$/i.test(file))return [];
     return [{role,label,file,camera}];
@@ -40,6 +44,11 @@ export function comparableModels(meta){
   if(meta?.hat_paint?.experimental===true&&hat?.applied_to_final_model===false&&typeof hat.baseline==='string'&&/^diagnostics\/[a-z0-9_/-]+\.glb$/i.test(hat.baseline)){
     models[0]={file:'model.glb',label:'Chapéu · pintura por peça',note:'Experimento com a forma preservada. Confira a pintura junto à aba e ao rosto; ainda não é uma versão aprovada.'};
     models.push({file:hat.baseline,label:'Chapéu · pintura anterior',note:'Controle na mesma geometria, com a projeção global da pintura.'});
+  }
+  const component=meta?.spare_component_paint;
+  if(component?.experimental===true&&component.geometry_changed===false&&typeof component.control==='string'&&/^diagnostics\/[a-z0-9_/-]+\.glb$/i.test(component.control)){
+    models[0]={file:'model.glb',label:'Estepe · candidato parcial',note:'Mesma geometria e UVs; fontes segmentadas do estepe. Desenho frontal preservado, cores ocultas estimadas e emendas amplas ainda pendentes.'};
+    models.push({file:component.control,label:'Estepe · controle preservado',note:'Pintura original, na mesma malha. Compare as laterais e a junção; o candidato não foi promovido ao padrão.'});
   }
   return models;
 }
@@ -122,7 +131,8 @@ export class ComparisonView{
   updateStatus(){
     const framing=this.view.camera.projection_enabled===false?
       'Enquadramento aproximado: esta vista não alinhou bem com a malha.':'Linha pontilhada: altura do chão na prévia 3D.';
-    this.status.textContent=[this.variant?.note,framing].filter(Boolean).join(' ');
+    const preview=this.view.previewOnly?'Câmera ajustada para a comparação. A malha e a textura não mudaram.':'';
+    this.status.textContent=[this.variant?.note,preview,framing].filter(Boolean).join(' ');
   }
   hide(restoreFocus=false){
     this.loadVersion++;

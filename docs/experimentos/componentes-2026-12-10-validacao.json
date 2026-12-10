@@ -1,0 +1,85 @@
+{
+  "review_job": "cf282af0-1b92-48a2-a662-81a77c083314",
+  "source_job": "58e682a2-907f-4925-98d4-373c755b190e",
+  "lods": [
+    {
+      "file": "model.glb",
+      "triangles": 7996,
+      "closed": true,
+      "oriented": true,
+      "geometry_identical": true,
+      "uv_identical": true,
+      "normals_identical": true,
+      "part_ids_identical": true,
+      "tangents_identical": true,
+      "normal_image_identical": true
+    },
+    {
+      "file": "model-lod1.glb",
+      "triangles": 3998,
+      "closed": true,
+      "oriented": true,
+      "geometry_identical": true,
+      "uv_identical": true,
+      "normals_identical": true,
+      "part_ids_identical": true,
+      "tangents_identical": true,
+      "normal_image_identical": true
+    },
+    {
+      "file": "model-lod2.glb",
+      "triangles": 1988,
+      "closed": true,
+      "oriented": true,
+      "geometry_identical": true,
+      "uv_identical": true,
+      "normals_identical": true,
+      "part_ids_identical": true,
+      "tangents_identical": true,
+      "normal_image_identical": true
+    }
+  ],
+  "negative_controls": [
+    {
+      "case": "cat",
+      "job": "70563453-41f7-4c18-99b0-1822614d8890",
+      "applied": false,
+      "reason": "No accepted spare in back.",
+      "source_assets_unchanged": true,
+      "source_hashes": {
+        "model.glb": "df55f4c4fa1b3881a4f51694a6c901db9ed0a43670a19d49432e53adbd172e93",
+        "model-lod1.glb": "de9d4fe09d6bb0de66821c14c670deb686fab2025b26a94a5516c9f349543c05",
+        "model-lod2.glb": "e21332eb5d6d87b7a2db86610c87d4a6a65d2b39e4b45937b7a5c73c2b98015d",
+        "metadata.json": "67703c070669bbe7ad8da1fdd15b4218cb07f0db325374529b52d29a553f757a"
+      }
+    },
+    {
+      "case": "fisher",
+      "job": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+      "applied": false,
+      "reason": "Vehicle context is not supported in two images.",
+      "source_assets_unchanged": true,
+      "source_hashes": {
+        "model.glb": "aa373ce8f26bb3ed2d0937c5f1768e219eb71a98fb6d93eac7015e5c8256c81b",
+        "model-lod1.glb": "71f1c92d78ce09adabb2a2ab212e846991d8c6018d88e902c5763ffa432a4e36",
+        "model-lod2.glb": "dd0b869bb704eec5e2d178bebfe2e2eaefc2af7ebab5768795d4735bd514b7ce",
+        "metadata.json": "046f5982e5ca6bdb81790abc27dc198875826be52bd13c876e31ff27fbf13b22"
+      }
+    },
+    {
+      "case": "chest",
+      "job": "ab425c5c-d447-4f1c-a1bb-5158c958e35c",
+      "applied": false,
+      "reason": "Vehicle context is not supported in two images.",
+      "source_assets_unchanged": true,
+      "source_hashes": {
+        "model.glb": "ea79db67300f8a4beaabe1107bdf6d48bc359a26b5c07928f0f75f1887dbd6f7",
+        "model-lod1.glb": "d10dc8c828610f2e847e587539f36932daac08ae03a96fd3f8127091126a94dc",
+        "model-lod2.glb": "62322710a709fe0d767aed27e2ab6ade7578c842d9ab4770438f3f03bf98a19e",
+        "metadata.json": "c73b1a46f1d82f25618d0faba9784499e2f8da2b7c6dfacb4adfcb7f6bf6a3aa"
+      }
+    }
+  ],
+  "verified_package": true,
+  "initial_chest_artifacts_unchanged": 49
+}

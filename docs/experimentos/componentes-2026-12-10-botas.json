@@ -1,0 +1,93 @@
+{
+  "accepted": true,
+  "training_roles": [
+    "back",
+    "back_left"
+  ],
+  "validation_role": "back_right",
+  "cameras_changed": false,
+  "limitation": "Box centers are view-dependent component hypotheses, not exact anatomical landmarks. Validation boxes are associated after fitting, not used to fit 3D points.",
+  "reason": "Reserved component-center errors passed.",
+  "tracks": [
+    {
+      "training": [
+        {
+          "role": "back",
+          "pixel": [
+            224.1815185546875,
+            391.5898132324219
+          ]
+        },
+        {
+          "role": "back_left",
+          "pixel": [
+            242.9790802001953,
+            392.471435546875
+          ]
+        }
+      ],
+      "point": [
+        0.2321360921646027,
+        -0.01392953879119407,
+        0.15773502465079797
+      ],
+      "training_error_pixels": 0.5481655702850072,
+      "heldout_observed": [
+        220.93716430664062,
+        388.9122619628906
+      ],
+      "heldout_predicted": [
+        222.42900437958912,
+        387.18327901100486
+      ],
+      "heldout_error_pixels": 2.28363062931959
+    },
+    {
+      "training": [
+        {
+          "role": "back",
+          "pixel": [
+            291.3601379394531,
+            392.0110168457031
+          ]
+        },
+        {
+          "role": "back_left",
+          "pixel": [
+            294.7677307128906,
+            386.5852355957031
+          ]
+        }
+      ],
+      "point": [
+        -0.17765756828730356,
+        0.012622360783788145,
+        0.147929794241718
+      ],
+      "training_error_pixels": 0.07828925610736504,
+      "heldout_observed": [
+        280.7713623046875,
+        393.4351806640625
+      ],
+      "heldout_predicted": [
+        275.49541519201523,
+        397.6108306394356
+      ],
+      "heldout_error_pixels": 6.7284225976486045
+    }
+  ],
+  "mean_heldout_pixels": 4.506026613484098,
+  "max_heldout_pixels": 6.7284225976486045,
+  "job": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+  "person_context_roles": [
+    "front",
+    "back_left",
+    "back",
+    "back_right"
+  ],
+  "reference_sha256": {
+    "back": "3ae347db2fde9e1348a4584249e2a5e21373fcd42182082b5e33fe3160611ec9",
+    "back_left": "37a34c3edb0ec506716b409715ca309715c23dc094622132b82c6c07eeebeae6",
+    "back_right": "fd45bbf079ad1f2aefd757477a26b9298a4af821cf2d3411a5507634fa10d43e"
+  }
+}

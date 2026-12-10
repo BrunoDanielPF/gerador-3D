@@ -2,6 +2,14 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import {comparableViews,comparableModels,ComparisonView} from '../web/compare.js';
 const camera={position:[4,1,0],target:[0,1,0],fov:40};
+
+test('spare component review compares the unchanged geometry control with an explicit partial candidate',()=>{
+  const component={experimental:true,geometry_changed:false,control:'diagnostics/spare-component/control.glb'};
+  const models=comparableModels({spare_component_paint:component});
+  assert.match(models[0].label,/candidato parcial/);assert.equal(models.at(-1).file,component.control);
+  for(const control of ['../control.glb','https://example.com/control.glb'])assert.equal(comparableModels({spare_component_paint:{...component,control}}).length,1);
+  assert.equal(comparableModels({spare_component_paint:{...component,geometry_changed:true}}).length,1);
+});
 test('normal transfer exposes an actual baseline only when a normal map exists',()=>{
   const lod={normal_map:{matched_fraction:.9},diagnostic_models:{'normal-baseline':'diagnostics/normal-transfer/baseline.glb'}};
   assert.equal(comparableModels({lods:[lod]})[1].label,'Sem mapa de relevo · controle');
@@ -86,4 +94,23 @@ test('hat experiment exposes its real baseline without replacing unrelated model
   assert.equal(models[1].file,'diagnostics/hat-paint/baseline/model.glb');
   assert.equal(comparableModels({...meta,hat_paint:{experimental:false}}).length,1);
   assert.equal(comparableModels({...meta,structural_experiments:{hat_paint:{applied_to_final_model:false,baseline:'diagnostics/../outside.glb'}}}).length,1);
+});
+
+
+test('reviewed oblique cameras pair with exactly their own crops and never replace cardinal views',()=>{
+  const front={position:[0,1,4],target:[0,1,0],fov:40};
+  const oblique={position:[-3,3,4],target:[0,1,0],fov:40};
+  const meta={reference_images:{front:'reference-front.png'},reference_cameras:{front},comparison_views:{
+    front:{file:'references/front.png',camera:oblique},
+    front_left:{file:'references/front_left.png',camera:oblique},
+    back_left:{file:'references/front_left.png',camera:oblique},
+    back_right:{file:'../../back_right.png',camera:oblique},
+    front_right:{file:'references/front_right.png',camera:{...oblique,fov:0}}
+  }};
+  const views=comparableViews(meta);
+  assert.deepEqual(views.map(v=>v.role),['front','front_left']);
+  assert.equal(views[0].camera,front);
+  assert.equal(views[1].camera,oblique);
+  assert.equal(views[1].previewOnly,true);
+  assert.deepEqual(Object.keys(meta.reference_cameras),['front']);
 });

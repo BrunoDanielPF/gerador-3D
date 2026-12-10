@@ -80,3 +80,8 @@ geometria e UVs idênticas ao controle. 125 testes Python e 23 JavaScript.
 Próxima prioridade: correspondências orientadas por componentes identificáveis
 para lidar com padrões repetidos e desenhos divergentes. Correção de posições,
 emendas grandes e identidade de pintura do estepe continuam pendentes.
+
+
+## Retomada e componentes — 10/12/2026
+
+Mudanças recentes de escala, comparação e finalização preservadas. Identificação do estepe em três vistas e pintura parcial com proteção de incertezas; correspondências das botas verificadas em uma vista reservada. 146 testes Python e 25 JavaScript; três LODs fechados, atributos preservados e importação Godot validada. Candidato ainda não aprovado visualmente. Próxima prioridade: confirmação independente da carroceria e correção das emendas grandes, antes de animações. [Evidências e limites](COMPONENTES-E-ESTEPE.md).

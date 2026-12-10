@@ -128,7 +128,7 @@ npm run check
 ./.venv/Scripts/python.exe -m pip check
 ```
 
-A última verificação registrada passou em **125 testes Python e 23 JavaScript**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
+A última verificação registrada passou em **146 testes Python e 25 JavaScript**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
 
 Ensaios de geometria, sem pintura ou redução:
 
@@ -172,3 +172,5 @@ As mudanças passam a ser registradas com commits e push neste repositório. Var
 Este projeto integra modelos e bibliotecas de terceiros; não treinou um modelo fundacional próprio. Os pesos, ambientes virtuais, uploads, anexos pessoais e resultados gerados não são enviados ao Git.
 
 Consulte [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) para fontes, avisos e links dos termos dos motores e pesos. O manifesto npm existente declara ISC, mas ainda não há arquivo LICENSE próprio na raiz. Essa declaração não substitui as licenças dos componentes externos.
+
+O refinamento experimental do estepe identifica componentes em três vistas e preserva geometria e atributos dos LODs. A limpeza é parcial; emendas amplas continuam pendentes. Veja [componentes, controles e próximos passos](docs/COMPONENTES-E-ESTEPE.md), [reconstrução lateral](docs/RECONSTRUCAO-LATERAL.md) e [ensaios de pintura em outros objetos](docs/TESTE-CEGO-PINTURA.md).
