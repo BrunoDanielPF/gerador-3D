@@ -1,13 +1,8 @@
 """Portable OpenGL replacement for the paint model's normal/position rasterizer."""
-import importlib.util
-from pathlib import Path
 import moderngl
 import numpy as np
 from PIL import Image
 import trimesh
-
-ROOT=Path(__file__).resolve().parent.parent
-
 
 def prepare_paint_mesh(mesh_y_up):
     mesh=mesh_y_up.copy()
@@ -22,11 +17,18 @@ def prepare_paint_mesh(mesh_y_up):
 
 
 def orthographic_camera(elevation,azimuth):
-    path=ROOT/'vendor/Hunyuan3D-2/hy3dgen/texgen/differentiable_renderer/camera_utils.py'
-    spec=importlib.util.spec_from_file_location('local_paint_camera_utils',path)
-    module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
-    view=module.get_mv_matrix(elevation,azimuth,1.45)
-    projection=module.get_orthographic_projection_matrix(-.6,.6,-.6,.6,.1,100)
+    # Analytic spherical frame, including the poles. This auxiliary renderer
+    # needs no neural model or optional vendor checkout to construct a camera.
+    pitch,yaw=np.radians([-elevation,azimuth+90])
+    back=np.array([np.cos(pitch)*np.cos(yaw),np.cos(pitch)*np.sin(yaw),np.sin(pitch)])
+    right=np.array([-np.sin(yaw),np.cos(yaw),0.])
+    up=np.cross(back,right)
+    eye=back*1.45
+    view=np.eye(4,dtype=np.float32)
+    view[:3,:3]=np.stack([right,up,back])
+    view[:3,3]=-view[:3,:3]@eye
+    projection=np.diag([1/.6,1/.6,-2/99.9,1]).astype(np.float32)
+    projection[2,3]=-100.1/99.9
     return projection@view,np.linalg.inv(view)[:3,3]
 
 

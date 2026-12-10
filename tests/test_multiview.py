@@ -3,7 +3,14 @@ import numpy as np
 import trimesh
 from PIL import Image
 from app.multiview import MultiviewSampler
-from app.paint_controls import prepare_paint_mesh,render_controls
+from app.paint_controls import prepare_paint_mesh,render_controls,orthographic_camera
+
+def test_auxiliary_camera_has_expected_axes_and_finite_poles_without_vendor():
+    for elevation,azimuth,expected in [(0,0,[0,1.45,0]),(0,90,[-1.45,0,0]),(90,0,[0,0,-1.45]),(-90,180,[0,0,1.45])]:
+        matrix,eye=orthographic_camera(elevation,azimuth)
+        assert np.isfinite(matrix).all()
+        assert np.allclose(eye,expected,atol=1e-6)
+        assert np.allclose((matrix@np.array([0,0,0,1]))[:2],0,atol=1e-6)
 
 def test_paint_guides_keep_asymmetric_y_up_object_upright():
     base=trimesh.creation.box([1.5,.8,1]);base.apply_translation([0,.4,0])

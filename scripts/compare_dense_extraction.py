@@ -16,6 +16,7 @@ from app.texturing import SurfaceRenderer, pose_matrix
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('parent', type=Path)
 parser.add_argument('candidate', type=Path)
+parser.add_argument('--cameras', type=Path, help='Optional JSON list of two explicit comparison cameras.')
 args = parser.parse_args()
 meshes = []
 for folder in (args.parent, args.candidate):
@@ -31,8 +32,12 @@ if not control_metadata.exists():
     control_metadata = args.parent / 'benchmark.json'
 control_meta = json.loads(control_metadata.read_text(encoding='utf-8'))
 control_resolution = control_meta.get('shape_resolution', 256)
-camera = json.loads((ROOT / 'data/experiments/meshy-comparison/result.json').read_text())['same_camera']
-cameras = [camera, dict(position=[-2.9, 1.6, -3.2], target=[0, 1, 0], fov=40)]
+cameras = [dict(position=[3, 1.7, 3], target=[0, 1, 0], fov=40),
+           dict(position=[-3, 1.7, -3], target=[0, 1, 0], fov=40)]
+if args.cameras:
+    cameras=json.loads(args.cameras.read_text(encoding='utf-8'))
+    if not isinstance(cameras,list) or len(cameras)!=2:
+        raise ValueError('Supply exactly two comparison cameras.')
 report = {'control': str(args.parent), 'candidate': str(args.candidate),
           'triangles': [len(mesh.faces) for mesh in meshes],
           'common_transform': transform.tolist(), 'cameras': cameras,
