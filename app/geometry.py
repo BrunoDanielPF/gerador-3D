@@ -13,9 +13,11 @@ HUNYUAN_REVISION='f90a0f7df7d5e6f71109cf333f6a95a0ae3194a6'
 HUNYUAN_MV_REVISION='3a761b539b29fe4ff64714813aa9560fd66f5de0'
 
 
-def generate_hunyuan(image,resolution=256,steps=5,notify=lambda message:None,*,multiview=False,multiview_variant='turbo'):
+def generate_hunyuan(image,resolution=256,steps=5,notify=lambda message:None,*,multiview=False,multiview_variant='turbo',shared_scale_extents=None):
     if multiview_variant not in ('turbo','standard') or (not multiview and multiview_variant!='turbo'):
         raise ValueError('Variante de geometria incompatível com o motor selecionado.')
+    if shared_scale_extents is not None and not multiview:
+        raise ValueError('Common-scale framing requires multiview input.')
     import torch
     from huggingface_hub import hf_hub_download
     sys.path.insert(0,str(ROOT/'vendor'/'Hunyuan3D-2'))
@@ -40,6 +42,9 @@ def generate_hunyuan(image,resolution=256,steps=5,notify=lambda message:None,*,m
     from .geometry_progress import ReportingVolumeDecoder
     pipe.vae.volume_decoder=ReportingVolumeDecoder(VanillaVolumeDecoder(),notify)
     pipe.components={'conditioner':pipe.conditioner,'model':pipe.model,'vae':pipe.vae}
+    if shared_scale_extents is not None:
+        from .multiview_framing import SharedScaleImageProcessor
+        pipe.image_processor=SharedScaleImageProcessor(pipe.image_processor,shared_scale_extents)
     pipe.enable_model_cpu_offload();pipe.device=torch.device('cuda')
     try:
         notify('Gerando e extraindo a geometria Hunyuan na GPU…')

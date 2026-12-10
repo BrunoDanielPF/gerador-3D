@@ -1,4 +1,5 @@
 import importlib.util
+import logging
 import json
 import os
 import subprocess
@@ -13,6 +14,7 @@ from typing import Literal
 from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel, Field, field_validator, model_validator
 from app.reference_sheet import validate_reference_roles
+from app.model_job_state import atomic_job_json, read_final_progress, read_verified_export
 
 ROOT=Path(__file__).resolve().parent.parent
 DATA=ROOT/"data"
@@ -78,10 +80,9 @@ def identifier(value):
 
 def save(job_id,**fields):
     with lock:
+        payload={**active[job_id],**fields}
+        atomic_job_json(MODELS/job_id/"job.json",payload)
         active[job_id].update(fields)
-        temp=MODELS/job_id/"job.tmp"
-        temp.write_text(json.dumps(active[job_id],ensure_ascii=False),encoding="utf-8")
-        temp.replace(MODELS/job_id/"job.json")
 
 
 def worker(job_id):
@@ -120,14 +121,26 @@ def worker(job_id):
             elif process.returncode:
                 save(job_id,status="failed",message="A reconstrução falhou. Consulte worker.log na pasta desta geração para o diagnóstico.")
             else:
-                meta=json.loads((folder/"metadata.json").read_text(encoding="utf-8"))
-                if (folder/'progress.json').exists():
-                    save(job_id,**json.loads((folder/'progress.json').read_text(encoding='utf-8')))
-                save(job_id,status="completed",progress=100,message="Modelo low poly pronto para Godot.",metadata=meta,url=f"/models/{job_id}")
+                meta=read_verified_export(folder)
+                with lock:
+                    if active[job_id].get("cancel_requested"):
+                        save(job_id,status="cancelled",message="Reconstrução cancelada.")
+                    else:
+                        save(job_id,**read_final_progress(folder),status="completed",progress=100,
+                             message="Modelo low poly pronto para Godot.",metadata=meta,url=f"/models/{job_id}")
         finally:
             log.close()
     except Exception as error:
-        save(job_id,status="failed",message=f"Não foi possível concluir a reconstrução: {type(error).__name__}.")
+        logging.getLogger(__name__).exception("Model job %s failed during generation or finalization",job_id)
+        message=f"Não foi possível concluir a reconstrução: {type(error).__name__}."
+        try:
+            save(job_id,status="failed",message=message)
+        except PermissionError:
+            # A permanent write failure must not leave a job running forever
+            # in this session or present its package as successfully persisted.
+            logging.getLogger(__name__).exception("Model job %s status could not be saved",job_id)
+            with lock:
+                active[job_id].update(status="failed",message=message)
     finally:
         with lock:
             processes.pop(job_id,None)
