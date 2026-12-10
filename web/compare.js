@@ -1,0 +1,131 @@
+const ROLES=[
+  ['front','Frente'],['front_left','Frente ¾ esquerda'],['left','Lateral esquerda'],
+  ['back_left','Traseira ¾ esquerda'],['back','Traseira'],
+  ['back_right','Traseira ¾ direita'],['right','Lateral direita'],['front_right','Frente ¾ direita'],
+];
+const vector=v=>Array.isArray(v)&&v.length===3&&v.every(Number.isFinite);
+const cameraReady=c=>vector(c?.position)&&vector(c?.target)&&c.position.some((n,i)=>n!==c.target[i])
+  &&Number.isFinite(c?.fov)&&c.fov>0&&c.fov<180;
+export function comparableViews(meta){
+  return ROLES.flatMap(([role,label])=>{
+    const file=meta?.reference_images?.[role],camera=meta?.reference_cameras?.[role];
+    if(!cameraReady(camera)||typeof file!=='string'||!/^reference-[a-z0-9_-]+\.png$/i.test(file))return [];
+    return [{role,label,file,camera}];
+  });
+}
+export function comparableModels(meta){
+  const models=[{file:'model.glb',label:'Modelo atual',note:''}];
+  if(meta?.high_mesh==='model-high.glb'){
+    models.push({file:meta.high_mesh,label:'Volume original · antes da redução',note:'Geometria reconstruída antes dos refinamentos e da redução. A pintura final não foi aplicada a esta versão. Arquivo mais pesado: o carregamento pode demorar.'});
+  }
+  const spare=meta?.structural_experiments?.spare;
+  if(spare?.applied_to_final_model===false&&typeof spare.preview==='string'&&/^diagnostics\/[a-z0-9_/-]+\.glb$/i.test(spare.preview)){
+    models.push({file:spare.preview,label:'Estepe · protótipo sem pintura',note:'Protótipo separado: junção com a carroceria ainda irregular. As cores sólidas identificam peças; a pintura não foi aplicada.'});
+  }
+  const paint=meta?.structural_experiments?.spare_paint;
+  if(paint?.applied_to_final_model===false){
+    for(const [key,label,note] of [
+      ['baseline','Estepe · projeção livre','Experimento sobre a geometria v4: permite comparar o vazamento de pintura; não é o modelo final.'],
+      ['preview','Estepe · pintura por peça','Mesmo protótipo v4 com a fonte de pintura limitada ao estepe. Laterais sem referência recebem cor estimada. Junção e forma ainda precisam de revisão.'],
+    ]){
+      const file=paint[key];
+      if(typeof file==='string'&&/^diagnostics\/[a-z0-9_/-]+\.glb$/i.test(file))models.push({file,label,note});
+    }
+  }
+  const hat=meta?.structural_experiments?.hat_paint;
+  if(meta?.hat_paint?.experimental===true&&hat?.applied_to_final_model===false&&typeof hat.baseline==='string'&&/^diagnostics\/[a-z0-9_/-]+\.glb$/i.test(hat.baseline)){
+    models[0]={file:'model.glb',label:'Chapéu · pintura por peça',note:'Experimento com a forma preservada. Confira a pintura junto à aba e ao rosto; ainda não é uma versão aprovada.'};
+    models.push({file:hat.baseline,label:'Chapéu · pintura anterior',note:'Controle na mesma geometria, com a projeção global da pintura.'});
+  }
+  return models;
+}
+export class ComparisonView{
+  constructor({toggle,root,angles,models,image,imageError,viewport,status,close,floor},createViewer){
+    Object.assign(this,{toggle,root,angles,models,image,imageError,viewport,status,close,floor,createViewer});
+    this.loadVersion=0;
+    toggle.onclick=()=>this.root.hidden?this.open():this.hide();
+    close.onclick=()=>this.hide(true);
+  }
+  setJob(base,meta){
+    this.hide();
+    this.base=base;this.views=comparableViews(meta);this.variants=comparableModels(meta);this.variant=this.variants[0];
+    this.toggle.hidden=!this.views.length;
+  }
+  open(){
+    if(!this.views?.length||!this.root.hidden)return;
+    this.root.hidden=false;
+    this.toggle.setAttribute('aria-expanded','true');
+    const initial=this.views.find(view=>view.role==='left')||this.views[0];
+    this.buttons=this.views.map(view=>{
+      const button=document.createElement('button');
+      button.type='button';button.className='text-button';button.textContent=view.label;
+      button.onclick=()=>this.select(view);
+      return {button,view};
+    });
+    this.angles.replaceChildren(...this.buttons.map(({button})=>button));
+    if(this.models){
+      this.models.hidden=this.variants.length<2;
+      this.modelButtons=this.variants.map(variant=>{
+        const button=document.createElement('button');button.type='button';button.className='text-button';button.textContent=variant.label;
+        button.onclick=()=>this.selectModel(variant);return {button,variant};
+      });
+      this.models.replaceChildren(...this.modelButtons.map(({button})=>button));
+    }
+    try{this.viewer=this.createViewer(this.viewport);}
+    catch{this.viewer=null;}
+    this.select(initial);
+    this.buttons.find(({view})=>view===initial)?.button.focus({preventScroll:true});
+    this.root.scrollIntoView({block:'nearest'});
+    this.selectModel(this.variant);
+  }
+  selectModel(variant){
+    this.variant=variant;
+    for(const row of this.modelButtons||[])row.button.setAttribute('aria-pressed',String(row.variant===variant));
+    const viewer=this.viewer,version=++this.loadVersion;
+    if(viewer){
+      this.status.textContent='Carregando o modelo…';
+      viewer.load(this.base+'/'+variant.file).then(()=>{
+        if(this.viewer!==viewer||this.loadVersion!==version)return;
+        this.applyCamera();
+        this.updateStatus();
+      }).catch(()=>{
+        if(this.viewer!==viewer||this.loadVersion!==version)return;
+        this.status.textContent='Não foi possível abrir o modelo 3D.';
+      });
+    }else{this.status.textContent='Prévia 3D indisponível.';}
+  }
+  select(view){
+    this.view=view;
+    this.image.alt='Referência: '+view.label.toLowerCase();
+    this.image.hidden=false;
+    this.imageError.hidden=true;
+    this.image.onerror=()=>{
+      this.image.hidden=true;this.imageError.hidden=false;
+    };
+    this.image.src=this.base+'/'+view.file;
+    for(const row of this.buttons)row.button.setAttribute('aria-pressed',String(row.view===view));
+    if(this.viewer?.object){
+      this.applyCamera();
+      this.updateStatus();
+    }
+  }
+  applyCamera(){
+    this.viewer.referenceView(this.view.camera);
+    const y=this.viewer.originHeight();
+    this.floor.classList.toggle('has-guide',Number.isFinite(y)&&y>0&&y<100);
+    if(Number.isFinite(y))this.floor.style.setProperty('--floor-guide',y+'%');
+  }
+  updateStatus(){
+    const framing=this.view.camera.projection_enabled===false?
+      'Enquadramento aproximado: esta vista não alinhou bem com a malha.':'Linha pontilhada: altura do chão na prévia 3D.';
+    this.status.textContent=[this.variant?.note,framing].filter(Boolean).join(' ');
+  }
+  hide(restoreFocus=false){
+    this.loadVersion++;
+    this.root.hidden=true;
+    this.toggle.setAttribute('aria-expanded','false');
+    this.viewer?.dispose();this.viewer=null;this.view=null;
+    this.floor.classList.remove('has-guide');this.status.textContent='';
+    if(restoreFocus&&!this.toggle.hidden)this.toggle.focus();
+  }
+}

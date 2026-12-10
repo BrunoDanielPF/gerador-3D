@@ -1,0 +1,44 @@
+"""Local named-reference reconstruction worker, selected explicitly by the UI."""
+import argparse,json,sys,time
+from pathlib import Path
+ROOT=Path(__file__).resolve().parent.parent;sys.path.insert(0,str(ROOT))
+def main():
+    p=argparse.ArgumentParser();p.add_argument('--job',type=Path,required=True);folder=p.parse_args().job
+    settings=json.loads((folder/'request.json').read_text(encoding='utf-8'))
+    from app.process_preview import ProcessJournal,reference_analysis,geometry_preview
+    journal=ProcessJournal(folder)
+    progress=journal.notify
+    import torch
+    from app.reference_sheet import prepare_reference_sheet
+    from app.geometry import generate_hunyuan,clean_fragments
+    from app.turnaround import export_turnaround
+    from app.mesh import package_asset
+    from PIL import Image
+    if not torch.cuda.is_available():raise RuntimeError('CUDA indisponível.')
+    started=time.monotonic();torch.cuda.reset_peak_memory_stats();references=folder/'references'
+    journal.publish(5,'Separando as oito vistas e removendo fundo e legendas…','references')
+    prepare_reference_sheet(folder/'source.png',references,notify=lambda role:journal.publish(10,f'Preparando referência {role}…','references'),roles=settings.get('reference_roles'))
+    journal.publish(18,'Oito vistas recortadas e separadas do fundo.','references',
+        dict(file='references/prepared-sheet.png',label='Referências preparadas',kind='image',description='Recortes reais usados na geração.'))
+    reference_analysis(references,folder/'process')
+    journal.publish(22,'Contornos e paleta das referências disponíveis para conferência.','contours',
+        dict(file='process/contours-colors.png',label='Contornos e cores',kind='image',description='Verde: limite do objeto; lilás: bordas da imagem. Paleta observada. Visualização auxiliar, sem condicionamento extra da IA.'))
+    images={role:Image.open(references/f'{role}.png').convert('RGBA') for role in ('front','left','back','right')}
+    journal.publish(25,'Reconstruindo com frente, laterais e traseira na GPU…','geometry')
+    mesh,stats=generate_hunyuan(images,settings['resolution'],8,multiview=True,notify=lambda m:journal.publish(35,m,'geometry'))
+    mesh=clean_fragments(mesh)
+    geometry_preview(mesh,folder/'process',settings['size_m'])
+    journal.publish(55,'Volume reconstruído; prévia sem textura e profundidade disponíveis.','geometry',
+        dict(file='process/volume-depth.png',label='Volume e profundidade',kind='image',description='Profundidade relativa calculada da malha estimada. Não é uma medição física da imagem.'))
+    journal.publish(56,'Malha inicial disponível para explorar em 3D.','geometry',
+        dict(file='process/volume.glb',label='Explorar volume inicial',kind='model',description='Malha reconstruída reduzida para prévia; ainda sem textura nem refinamento de partes.'))
+    metadata=export_turnaround(mesh,references,folder,settings,stats,notify=progress)
+    metadata.update(generation_seconds=round(time.monotonic()-started,1),gpu=torch.cuda.get_device_name(0),
+                    peak_vram_mb=round(torch.cuda.max_memory_allocated()/1024**2))
+    (folder/'metadata.json').write_text(json.dumps(metadata,indent=2,ensure_ascii=False),encoding='utf-8');package_asset(folder)
+    journal.publish(100,'Modelo multivista pronto para revisão em 360 graus.','export',
+        dict(file='model.glb',label='Modelo final',kind='model',description='Resultado final com textura e refinamentos aplicados.'))
+    package_asset(folder)
+if __name__=='__main__':
+    from app.generation_lock import run_exclusive
+    run_exclusive(main)

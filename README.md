@@ -1,0 +1,161 @@
+# Forma Local · gerador 3D
+
+Transforme imagens de referência em modelos 3D estáticos, revise o resultado no navegador e exporte GLB para Godot 4. A reconstrução usa a GPU NVIDIA do próprio computador, com inferência local e sem chave de API.
+
+**Estado: protótipo experimental em desenvolvimento.** A fidelidade de forma, profundidade e pintura ainda está sendo refinada. Os modelos exigem revisão antes de entrar em um jogo.
+
+## O que já funciona
+
+- Importação de PNG, JPG e WebP, com remoção local de fundo.
+- Reconstrução de uma imagem com TripoSR ou Hunyuan 2mini experimental.
+- Prancha multivista 4 × 2 com conferência manual da ordem das oito vistas.
+- Prévia 3D com órbita, zoom, malha e comparação entre referência e resultado.
+- Comparação do volume original, antes dos refinamentos e da redução.
+- Etapas reais de processamento, contornos, profundidade estimada, histórico e diagnósticos.
+- Texturas UV, três níveis de detalhe e colisão convexa separada.
+- Exportação em GLB com Y para cima, escala em metros e base no chão.
+- Refinamentos experimentais de rosto e rodas, com rejeição de hipóteses incompatíveis.
+
+## Requisitos
+
+Ambiente verificado: **Windows, Python 3.12.8, GPU NVIDIA RTX 3050 Laptop com 6 GB de VRAM, 64 GB de RAM e Node.js 22**. Essa configuração descreve os testes locais, não um requisito mínimo garantido.
+
+Instale Python 3.12, Git e os drivers NVIDIA. Node.js é necessário para os testes JavaScript e a manutenção das dependências do visualizador. A inferência usa PyTorch 2.8 com CUDA 12.6; a instalação fixa está em `requirements-lock.txt`. Outras plataformas ainda não foram validadas.
+
+Reserve espaço para o ambiente Python e os pesos dos motores. Cada variante multivista Hunyuan baixa aproximadamente 4,93 GB de pesos, além dos componentes auxiliares. É necessária internet na instalação e no primeiro uso de cada componente.
+
+## Instalação e execução
+
+```powershell
+git clone https://github.com/BrunoDanielPF/gerador-3D.git
+cd gerador-3D
+./instalar.ps1
+./iniciar.ps1
+```
+
+Abra **http://127.0.0.1:8765**. O servidor permanece em localhost; não é um serviço público com autenticação e isolamento entre usuários.
+
+O instalador cria `.venv`, instala as dependências e obtém o código oficial TripoSR no commit fixado. Não altera o Python global. Os módulos Three.js e sua licença já estão em `web/vendor/three/`; não dependem de CDN.
+
+Para habilitar os motores Hunyuan experimentais:
+
+```powershell
+./instalar-experimento-hunyuan.ps1
+./iniciar.ps1
+```
+
+O instalador opcional obtém o código Hunyuan fixado e prepara as dependências adicionais. Os pesos são baixados no primeiro uso e ficam no cache local. As imagens de referência são processadas localmente, sem envio para uma API de geração.
+
+Depois de preparar todos os caches necessários, é possível iniciar em modo offline:
+
+```powershell
+$env:HF_HUB_OFFLINE = '1'
+./iniciar.ps1
+```
+
+O modo offline não substitui a preparação prévia dos pesos e configurações de cada motor.
+
+## Como gerar
+
+1. Importe uma referência com o objeto completo e fundo simples.
+2. Escolha o motor e confira a ordem das vistas, se usar uma prancha.
+3. Defina nome, dimensão em metros, resolução e orçamento de triângulos.
+4. Gere e acompanhe as etapas reais do processamento.
+5. Revise todos os lados. Use **Comparar referência e 3D** e **Volume original · antes da redução** para inspecionar perdas de forma.
+6. Baixe o pacote e configure os modelos na sua cena Godot.
+
+Os perfis iniciais sugerem 1.500 triângulos para mobile, 3.000 para navegador e 8.000 para desktop. São orçamentos editáveis de exportação, não garantias de desempenho ou limites do modelo neural. A reconstrução detalhada é preservada separadamente.
+
+### Preparar uma prancha multivista
+
+Use uma grade de quatro colunas e duas linhas, mantendo o mesmo objeto, pose, peças, proporções e iluminação:
+
+| Linha | Coluna 1 | Coluna 2 | Coluna 3 | Coluna 4 |
+| --- | --- | --- | --- | --- |
+| Superior | Frente | Frente 3/4 esquerda | Lateral esquerda | Traseira 3/4 esquerda |
+| Inferior | Traseira | Traseira 3/4 direita | Lateral direita | Frente 3/4 direita |
+
+Reserve os 16% inferiores de cada célula para legenda ou margem. Confira e, se necessário, corrija os rótulos dos recortes na interface antes de confirmar a ordem.
+
+No fluxo padrão multivista, **frente, traseira e laterais** condicionam a geometria e a textura. As quatro vistas intermediárias ajudam na inspeção e em experimentos; a prancha de oito células não significa que oito imagens sejam fornecidas diretamente ao motor neural.
+
+Prefira vistas maiores e coerentes. Mais ângulos não corrigem desenhos contraditórios automaticamente.
+
+## Arquivos exportados
+
+| Arquivo | Conteúdo |
+| --- | --- |
+| `model.glb` | Modelo principal com textura UV ou cores nos vértices |
+| `model-lod1.glb`, `model-lod2.glb` | Versões com orçamentos menores |
+| `model-high.glb` | Volume reconstruído antes dos refinamentos e da redução |
+| `collision.glb` | Colisão convexa aproximada, separada |
+| `model-texture.png` e variantes | Texturas dos níveis de detalhe |
+| `reference*.png` | Referências utilizadas na reconstrução |
+| `metadata.json`, `quality-report.json` | Parâmetros, medidas reais e diagnósticos disponíveis |
+| `process.json`, `process/`, `diagnostics/` | Histórico e artefatos das etapas disponíveis |
+| `GODOT.md`, `godot-asset.zip` | Instruções e pacote para importação |
+
+Copie os GLBs para o projeto Godot e arraste o modelo para uma cena 3D. Os LODs não fazem troca automática, e a colisão precisa ser vinculada ao corpo físico. Confira a direção frontal, a escala e o encaixe da colisão. Materiais com cores nos vértices precisam usá-las como albedo.
+
+## Qualidade e limitações atuais
+
+A reconstrução é uma estimativa. Peças pequenas podem desaparecer ou se fundir; regiões ocultas, proporções e posições podem divergir. A pintura ainda pode apresentar emendas, projeções duplicadas e vazamento de cor entre elementos. A iluminação presente na referência pode ficar gravada na textura; não há separação física completa de materiais.
+
+Os resultados são **estáticos, sem rig ou animações**. Rodas regularizadas continuam consolidadas na malha. Animação de rodas, personagens e acessórios é uma etapa futura.
+
+Aumentar a densidade da malha não garante fidelidade. No controle do gato, passar da extração Turbo 256 para 384 aumentou de cerca de 490 mil para 1,10 milhão de faces com pouca mudança visual. Um ensaio separado com **Hunyuan multivista Standard, outros pesos e 30 passos** melhorou alguns detalhes, mas manteve defeitos de traseira e proporção. Esse perfil permanece experimental e não está selecionável na interface padrão.
+
+O fluxo ainda não transfere relevo do mestre para os LODs por mapas de normais. Essa é uma etapa planejada, depois de validar a geometria detalhada. Não há alegação de qualidade equivalente a serviços comerciais.
+
+## Desenvolvimento e testes
+
+```powershell
+npm ci
+./.venv/Scripts/python.exe -m pytest -q
+node --test (Get-ChildItem tests -Filter '*.mjs' | ForEach-Object {$_.FullName})
+npm run check
+./.venv/Scripts/python.exe -m pip check
+```
+
+A última verificação registrada passou em **89 testes Python e 16 JavaScript**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
+
+Ensaios de geometria, sem pintura ou redução:
+
+```powershell
+./.venv/Scripts/python.exe scripts/benchmark_dense_multiview.py data/models/ID-DO-CONTROLE data/experiments/nova-pasta --resolution 384 --variant standard
+```
+
+O comando exige uma geração local anterior com referências preparadas. Guarda parâmetros, hashes das imagens, memória, tempo, malha bruta e malha limpa. Use uma pasta nova por ensaio. Dados locais e pesos não estão no Git.
+
+## Organização
+
+```text
+app/        API, integração dos motores, geometria, texturas e refinamentos
+web/        Interface e visualizador Three.js
+scripts/    Workers, comparações, benchmarks e validação no Godot
+tests/      Testes Python e JavaScript
+docs/       Estratégias, resultados observados e variantes recusadas
+data/       Referências e resultados locais; ignorado pelo Git
+vendor/     Checkouts dos motores; instalado localmente e ignorado pelo Git
+```
+
+O protótipo anterior de sprites permanece disponível no código; o foco atual é imagem para modelo 3D. Veja [o histórico de sprites](docs/SPRITES.md).
+
+## Evolução em andamento
+
+1. Validar a geometria detalhada antes de escolher o orçamento para jogos.
+2. Comparar perfis com gato, capivara e pescador, registrando melhorias e regressões.
+3. Refinar separação de elementos, profundidade e proporções.
+4. Preservar relevo ao criar LODs e validar os materiais na engine.
+5. Refinar pintura por elemento e coerência entre vistas.
+6. Preparar peças e pivôs para animação, em uma etapa posterior.
+
+Consulte [a progressão](docs/PROGRESSAO.md), [os ensaios de extração densa](docs/EXTRACAO-DENSA.md), [a comparação externa e a estratégia](docs/COMPARACAO-MESHY-E-GEOMETRIA.md) e [o refinamento do pescador](docs/EVOLUCAO-PESCADOR.md). Os relatórios podem mencionar caminhos em `data/`: são evidências locais, não arquivos distribuídos neste repositório.
+
+As mudanças passam a ser registradas com commits e push neste repositório. Variantes experimentais devem ficar identificadas e só substituir o fluxo padrão após comparação e verificação.
+
+## Componentes e licenças
+
+Este projeto integra modelos e bibliotecas de terceiros; não treinou um modelo fundacional próprio. Os pesos, ambientes virtuais, uploads, anexos pessoais e resultados gerados não são enviados ao Git.
+
+Consulte [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) para fontes, avisos e links dos termos dos motores e pesos. O manifesto npm existente declara ISC, mas ainda não há arquivo LICENSE próprio na raiz. Essa declaração não substitui as licenças dos componentes externos.

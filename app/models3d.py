@@ -1,0 +1,182 @@
+import importlib.util
+import json
+import os
+import subprocess
+import sys
+import threading
+import time
+import uuid
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+from typing import Literal
+
+from fastapi import APIRouter, HTTPException
+from pydantic import BaseModel, Field, field_validator
+from app.reference_sheet import validate_reference_roles
+
+ROOT=Path(__file__).resolve().parent.parent
+DATA=ROOT/"data"
+MODELS=DATA/"models"
+MODELS.mkdir(parents=True,exist_ok=True)
+router=APIRouter(prefix="/api/models",tags=["Low poly 3D"])
+executor=ThreadPoolExecutor(max_workers=1)
+lock=threading.RLock()
+active={}
+processes={}
+
+
+class Reconstruction(BaseModel):
+    engine: Literal['triposr','hunyuan-mini','hunyuan-mv']='triposr'
+    asset_id: str
+    name: str=Field(default="Meu modelo",min_length=1,max_length=80)
+    triangles: int=Field(default=3000,ge=100,le=20000)
+    resolution: Literal[96,128,192,256]=192
+    size_m: float=Field(default=2.0,ge=0.05,le=100)
+    flat: bool=False
+    remove_bg: bool=True
+    appearance: Literal['texture','vertex']='texture'
+    texture_resolution: Literal[512,1024,2048]=1024
+    projection_strength: float=Field(default=.95,ge=0,le=1)
+    coherent_parts: bool=True
+    regular_wheels: bool=False
+    segmented_head: bool=False
+    reference_roles: list[str] | None = None
+
+    @field_validator('reference_roles')
+    @classmethod
+    def check_reference_roles(cls, value):
+        if value is not None:
+            return list(validate_reference_roles(value))
+        return value
+
+
+def identifier(value):
+    try:
+        return str(uuid.UUID(value))
+    except ValueError:
+        raise HTTPException(404,"Identificador inválido.")
+
+
+def save(job_id,**fields):
+    with lock:
+        active[job_id].update(fields)
+        temp=MODELS/job_id/"job.tmp"
+        temp.write_text(json.dumps(active[job_id],ensure_ascii=False),encoding="utf-8")
+        temp.replace(MODELS/job_id/"job.json")
+
+
+def worker(job_id):
+    folder=MODELS/job_id
+    try:
+        with lock:
+            if active[job_id].get("cancel_requested"):
+                save(job_id,status="cancelled",message="Reconstrução cancelada.")
+                return
+            save(job_id,status="running",message="Iniciando reconstrução local…")
+            log=(folder/"worker.log").open("w",encoding="utf-8")
+            settings=json.loads((folder/'request.json').read_text(encoding='utf-8'))
+            script='reconstruct_multiview.py' if settings.get('engine')=='hunyuan-mv' else 'reconstruct.py'
+            process=subprocess.Popen([sys.executable,'-u',str(ROOT/"scripts"/script),"--job",str(folder)],
+                                     cwd=ROOT,stdout=log,stderr=subprocess.STDOUT,
+                                     env={**os.environ,'PYTHONIOENCODING':'utf-8'},
+                                     creationflags=subprocess.CREATE_NO_WINDOW if os.name=="nt" else 0)
+            processes[job_id]=process
+        try:
+            while process.poll() is None:
+                with lock:
+                    if active[job_id].get("cancel_requested"):
+                        process.terminate()
+                        process.wait(timeout=15)
+                        save(job_id,status="cancelled",message="Reconstrução cancelada.")
+                        return
+                progress=folder/"progress.json"
+                if progress.exists():
+                    try:
+                        save(job_id,**json.loads(progress.read_text(encoding="utf-8")))
+                    except (json.JSONDecodeError,PermissionError):
+                        pass
+                time.sleep(1)
+            if active[job_id].get("cancel_requested"):
+                save(job_id,status="cancelled",message="Reconstrução cancelada.")
+            elif process.returncode:
+                save(job_id,status="failed",message="A reconstrução falhou. Consulte worker.log na pasta desta geração para o diagnóstico.")
+            else:
+                meta=json.loads((folder/"metadata.json").read_text(encoding="utf-8"))
+                if (folder/'progress.json').exists():
+                    save(job_id,**json.loads((folder/'progress.json').read_text(encoding='utf-8')))
+                save(job_id,status="completed",progress=100,message="Modelo low poly pronto para Godot.",metadata=meta,url=f"/models/{job_id}")
+        finally:
+            log.close()
+    except Exception as error:
+        save(job_id,status="failed",message=f"Não foi possível concluir a reconstrução: {type(error).__name__}.")
+    finally:
+        with lock:
+            processes.pop(job_id,None)
+
+
+@router.get("/engine")
+def engine():
+    return {"engine":"TripoSR", "source_available":(ROOT/"vendor"/"TripoSR"/"tsr"/"system.py").exists(),
+            "dependencies_available":all(importlib.util.find_spec(m) is not None for m in ("omegaconf","trimesh","skimage","rembg","fast_simplification")),
+            "format":"GLB", "target":"Godot 4", "local":True,'part_refinement_available':True,'region_refinement_available':True,
+            'hunyuan_available':(ROOT/'vendor'/'Hunyuan3D-2'/'hy3dgen').exists() and all(importlib.util.find_spec(m) is not None for m in ('torchvision','pymeshlab'))}
+
+
+@router.post("",status_code=202)
+def create(request: Reconstruction):
+    request.asset_id=identifier(request.asset_id)
+    source=DATA/"assets"/f"{request.asset_id}.png"
+    if not source.exists():
+        raise HTTPException(404,"Importe uma imagem antes de gerar.")
+    if not engine()["source_available"] or not engine()["dependencies_available"]:
+        raise HTTPException(409,"Execute instalar.ps1 para preparar o motor 3D.")
+    if request.engine in ('hunyuan-mini','hunyuan-mv') and not engine()['hunyuan_available']:
+        raise HTTPException(409,'Execute instalar-experimento-hunyuan.ps1 para preparar esse motor experimental.')
+    if request.engine=='hunyuan-mv' and (request.appearance!='texture' or not request.remove_bg):
+        raise HTTPException(422,'O modo prancha usa textura UV e separação de fundo para cada vista.')
+    with lock:
+        if any(j["status"] in ("queued","running") for j in active.values()):
+            raise HTTPException(409,"Já há um modelo sendo gerado. Aguarde ou cancele.")
+        job_id=str(uuid.uuid4())
+        folder=MODELS/job_id
+        folder.mkdir()
+        import shutil
+        shutil.copyfile(source,folder/"source.png")
+        (folder/"request.json").write_text(request.model_dump_json(indent=2),encoding="utf-8")
+        active[job_id]={"id":job_id,"name":request.name,"status":"queued","progress":0,"message":"Na fila…"}
+        save(job_id)
+        executor.submit(worker,job_id)
+        return active[job_id].copy()
+
+
+@router.get("/{job_id}")
+def get(job_id: str):
+    job_id=identifier(job_id)
+    with lock:
+        if job_id in active:
+            return active[job_id].copy()
+    path=MODELS/job_id/"job.json"
+    if not path.exists():
+        raise HTTPException(404,"Modelo não encontrado.")
+    job=json.loads(path.read_text(encoding="utf-8"))
+    if job["status"] in ("queued","running"):
+        job.update(status="failed",message="O servidor foi encerrado durante a geração. Gere novamente.")
+    return job
+
+
+@router.post("/{job_id}/cancel")
+def cancel(job_id: str):
+    job_id=identifier(job_id)
+    with lock:
+        if job_id not in active:
+            raise HTTPException(404,"Geração não está ativa nesta sessão.")
+        if active[job_id]["status"] in ("queued","running"):
+            save(job_id,cancel_requested=True,message="Cancelando a reconstrução…")
+    return get(job_id)
+
+
+def shutdown():
+    with lock:
+        for process in processes.values():
+            if process.poll() is None:
+                process.terminate()

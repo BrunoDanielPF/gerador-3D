@@ -1,0 +1,26 @@
+MODELO DE SOLICITAÇÃO DE REFERÊNCIAS
+
+Crie uma prancha de referência do seguinte objeto:
+[NOME E DESCRIÇÃO DO OBJETO]
+
+Use a prancha modelo anexa. Mostre exatamente o mesmo objeto em oito vistas, em uma grade de quatro colunas e duas linhas, nesta ordem:
+
+Linha superior, da esquerda para a direita:
+1. Frente
+2. Frente 3/4 (esquerda)
+3. Lateral (esquerda)
+4. Traseira 3/4 (esquerda)
+
+Linha inferior, da esquerda para a direita:
+5. Traseira
+6. Traseira 3/4 (direita)
+7. Lateral (direita)
+8. Frente 3/4 (direita)
+
+Mantenha as mesmas peças, proporções, cores, materiais e pose em todas as vistas. Mude somente o ângulo de observação. Imagine a câmera girando ao redor de um único modelo 3D imóvel. Se houver personagem sobre um veículo, trate os dois como um conjunto rígido: a cabeça, o focinho, os olhos, os braços e os acessórios não devem mudar de pose nem se virar para acompanhar a câmera. Preserve diferenças reais entre os lados; não espelhe automaticamente os acessórios.
+
+Mostre o objeto inteiro, centralizado em cada célula, sem cortar suas extremidades. Use escala de câmera consistente, perspectiva discreta ou projeção ortográfica e iluminação uniforme. Fundo branco ou cinza claro, sem cenário nem sombras fortes.
+
+Use apenas as legendas previstas, na faixa inferior de cada célula. Reserve os 16% inferiores para legenda ou margem; mantenha o objeto acima dessa faixa. Não adicione título, cabeçalho, rodapé, marca-d'água, objetos extras ou personagens que não pertençam ao objeto solicitado.
+
+Entregue em PNG. Preferencialmente use 3072 × 2048 pixels ou mais, preservando a proporção 3:2 e a grade 4 × 2. Se possível, envie também cada vista em um arquivo separado, com os nomes correspondentes.

@@ -1,0 +1,83 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import {comparableViews,comparableModels,ComparisonView} from '../web/compare.js';
+const camera={position:[4,1,0],target:[0,1,0],fov:40};
+test('dense volume can be inspected without replacing the final model or allowing external paths',()=>{
+  const models=comparableModels({high_mesh:'model-high.glb'});
+  assert.deepEqual(models.map(x=>x.file),['model.glb','model-high.glb']);
+  assert.match(models[1].note,/antes dos refinamentos/);
+  for(const high_mesh of ['https://example.com/model-high.glb','../model-high.glb'])assert.equal(comparableModels({high_mesh}).length,1);
+});
+test('pairs only real named crops with valid matching cameras, in sheet order',()=>{
+  const reference_images={right:'reference-right.png',front:'reference-front.png',left:'reference-left.png',back:'missing.png',front_left:'reference-front_left.png'};
+  const reference_cameras={front:camera,left:{...camera,projection_enabled:false},right:{...camera,fov:0},back:camera};
+  const result=comparableViews({reference_images,reference_cameras});
+  assert.deepEqual(result.map(x=>x.role),['front','left']);
+  assert.equal(result[1].camera.projection_enabled,false);
+  assert.deepEqual(comparableViews({reference_camera:camera}),[]);
+});
+
+test('offers a structural prototype only as a separate local comparison model',()=>{
+  assert.equal(comparableModels({}).length,1);
+  const spare={applied_to_final_model:false,preview:'diagnostics/spare-depth/v2-spare-volume.glb'};
+  const models=comparableModels({structural_experiments:{spare}});
+  assert.equal(models[0].file,'model.glb');assert.equal(models.length,2);
+  assert.match(models[1].note,/pintura não foi aplicada/);
+  for(const preview of ['https://example.com/model.glb','../model.glb','diagnostics/../../model.glb']){
+    assert.equal(comparableModels({structural_experiments:{spare:{...spare,preview}}}).length,1);
+  }
+});
+
+test('switching prototype preserves the selected camera and ignores an older load failure',async()=>{
+  const e=()=>({hidden:true,attrs:{},classList:{toggle(){},remove(){}},style:{setProperty(){}},setAttribute(k,v){this.attrs[k]=v;},replaceChildren(){},focus(){},scrollIntoView(){}});
+  globalThis.document={createElement:e};
+  const nodes=Object.fromEntries(['toggle','root','angles','models','image','imageError','viewport','status','close','floor'].map(k=>[k,e()]));
+  const pending=[],captures=[];
+  const vm=new ComparisonView(nodes,()=>({load(url){return new Promise((resolve,reject)=>pending.push({url,resolve:()=>{this.object={};resolve();},reject}));},
+    referenceView(c){captures.push(c);},originHeight(){return 78;},dispose(){}}));
+  const back={...camera,position:[0,1,-4]};
+  vm.setJob('/models/test',{reference_images:{left:'reference-left.png',back:'reference-back.png'},reference_cameras:{left:camera,back},
+    structural_experiments:{spare:{applied_to_final_model:false,preview:'diagnostics/spare-depth/v2-spare-volume.glb'}}});
+  vm.open();vm.select(vm.views[1]);vm.selectModel(vm.variants[1]);
+  assert.equal(pending[1].url,'/models/test/diagnostics/spare-depth/v2-spare-volume.glb');
+  pending[1].resolve();await Promise.resolve();pending[0].reject(new Error('old request'));await Promise.resolve();await Promise.resolve();
+  assert.deepEqual(captures,[back]);assert.match(nodes.status.textContent,/Protótipo separado/);
+  assert.equal(nodes.image.src,'/models/test/reference-back.png');
+  vm.hide();
+});
+test('a late model load uses the last selected angle and disposal prevents stale camera updates',async()=>{
+  const e=()=>({hidden:true,attrs:{},classList:{toggle(){},remove(){}},style:{setProperty(){}},setAttribute(k,v){this.attrs[k]=v;},replaceChildren(){},focus(){},scrollIntoView(){}});
+  globalThis.document={createElement:e};
+  const nodes=Object.fromEntries(['toggle','root','angles','image','imageError','viewport','status','close','floor'].map(k=>[k,e()]));
+  const captures=[];let pending;
+  const vm=new ComparisonView(nodes,()=>({
+    load(){return new Promise(resolve=>{pending=()=>{this.object={};resolve();};});},
+    referenceView(c){captures.push(c);},originHeight(){return 78;},dispose(){captures.push('disposed');},
+  }));
+  const front={...camera,position:[0,1,4]};
+  vm.setJob('/models/test',{reference_images:{front:'reference-front.png',left:'reference-left.png'},reference_cameras:{front,left:camera}});
+  vm.open();assert.equal(nodes.image.src,'/models/test/reference-left.png');
+  vm.select(vm.views[0]);pending();await Promise.resolve();
+  assert.deepEqual(captures,[front]);
+  assert.equal(nodes.image.src,'/models/test/reference-front.png');
+  vm.hide();vm.open();vm.hide();pending();await Promise.resolve();
+  assert.deepEqual(captures,[front,'disposed','disposed']);
+  assert.equal(nodes.root.hidden,true);
+});
+
+test('compares both spare paint variants without replacing the main model or accepting unsafe paths',()=>{
+  const variants=comparableModels({structural_experiments:{spare_paint:{applied_to_final_model:false,baseline:'diagnostics/spare-paint/baseline.glb',preview:'diagnostics/spare-paint/by-part.glb'}}});
+  assert.deepEqual(variants.map(v=>v.file),['model.glb','diagnostics/spare-paint/baseline.glb','diagnostics/spare-paint/by-part.glb']);
+  assert.match(variants[2].note,/cor estimada/);
+  assert.equal(comparableModels({structural_experiments:{spare_paint:{applied_to_final_model:false,preview:'diagnostics/../../outside.glb'}}}).length,1);
+  assert.equal(comparableModels({structural_experiments:{spare_paint:{applied_to_final_model:true,preview:'diagnostics/spare-paint/by-part.glb'}}}).length,1);
+});
+
+test('hat experiment exposes its real baseline without replacing unrelated model labels',()=>{
+  const meta={hat_paint:{experimental:true},structural_experiments:{hat_paint:{applied_to_final_model:false,baseline:'diagnostics/hat-paint/baseline/model.glb'}}};
+  const models=comparableModels(meta);
+  assert.equal(models.length,2);assert.equal(models[0].file,'model.glb');assert.match(models[0].note,/ainda não/);
+  assert.equal(models[1].file,'diagnostics/hat-paint/baseline/model.glb');
+  assert.equal(comparableModels({...meta,hat_paint:{experimental:false}}).length,1);
+  assert.equal(comparableModels({...meta,structural_experiments:{hat_paint:{applied_to_final_model:false,baseline:'diagnostics/../outside.glb'}}}).length,1);
+});

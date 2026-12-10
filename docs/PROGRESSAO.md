@@ -1,0 +1,189 @@
+# Progressão do gerador
+
+O processo deste projeto compara versões reais, preserva os resultados anteriores e separa aparência de geometria. Melhorias não são aprovadas apenas por uma imagem renderizada na vista usada pela projeção.
+
+| Ciclo | Resultado | Limitação principal |
+|---|---|---|
+| TripoSR + cores nos vértices | Pipeline local e importação Godot funcionais | Perda forte de detalhes e volume aproximado |
+| Textura UV + projeção visível | Recuperação de rosto, estampas, faróis e vidros | A forma 3D continuou praticamente igual |
+| Hunyuan Turbo sem textura, 3k e 8k | Melhor definição de algumas formas, dentro da VRAM disponível | Mais tempo; irregularidades e ambiguidade das costas |
+| Hunyuan + UV inicial | Rosto/volume melhores, cor pior na frente do carro | Regressão registrada, sem substituir a versão estável |
+| Visibilidade por LOD + projeção mais forte | Erro de cor menor na vista de referência, com a nova geometria | Defeitos nas bordas e partes ocultas continuam |
+| Rodas regulares + auditoria 360° | Circularidade e simetria explícitas em um experimento marcado manualmente | Encaixes e profundidade ainda são hipóteses |
+| Pintura multivista local | Costas/lado oposto mais coerentes com influência moderada | Influência maior duplica elementos frontais na traseira; variantes reprovadas |
+
+Versão TripoSR refinada: `56524f8c-81d3-4299-9ee8-6de78ce143c5`.
+
+Experimento Hunyuan refinado: `f2fbb2f8-4681-4dac-8100-2c27ef680178`.
+
+Relatórios detalhados: `REFINAMENTO-3D.md` e `EXPERIMENTOS-GEOMETRIA.md`. Os PNGs/JSONs de comparação e as gerações ficam em `data/`, localmente.
+
+Próximos alvos: melhorar rodas e para-choque sem deformar a silhueta, conferir vistas laterais/traseiras com referências reais, comparar variantes de geometria com mais passos de inferência, e separar peças antes de rig/animação. O modo experimental ainda não substitui automaticamente o padrão TripoSR.
+
+Detalhes dos experimentos estruturais e da nova prancha multivista em `ESTRUTURA-E-MULTIVISTA.md`.
+
+Refinamento automático por partes implementado e testado: detecção local, proteção
+do focinho frontal, rejeição de projeções conflitantes, mapas de diagnóstico e
+rodas regulares opcionais. A melhora do rosto é parcial; olhos e costuras ainda
+exigem trabalho. Ciclos mantidos/rejeitados e verificações em `CICLOS-REFINAMENTO-PARTES.md`.
+# Ciclo de nitidez, profundidade e processo visível
+
+Comparação controlada entre textura de 1.024/2.048 px e malha de 8.000/16.000
+triângulos: ganho modesto nas bordas e nos relevos, sem corrigir as deformações
+principais. A mistura conservadora de cores teve alcance visual quase
+imperceptível e não foi ativada no fluxo normal.
+
+Implementado acompanhamento real no modo prancha, com recortes, contornos,
+paleta, malha inicial, profundidade relativa e etapas de exportação. Fluxo completo
+validado no navegador e no Godot; 23 testes automatizados passaram.
+
+Ver [evidências e próximos ciclos](NITIDEZ-PROFUNDIDADE-E-PROCESSO.md).
+
+
+## Máscaras previstas e proteção dos olhos
+
+Testadas segmentação por regiões, recalibração local, recorte da pintura e
+proteção por características. Recalibração e recortes rígidos regrediram. A
+proteção conservadora exige visibilidade frontal e lateral simultânea; preservou
+olhos de perfil, mas o ganho é pequeno e ainda há duplicações. Opção experimental
+desativada por padrão, sem alteração da geometria. Ver
+[comparações e decisões](REFINAMENTO-REGIONAL-DO-ROSTO.md).
+
+## Âncoras na superfície e profundidade local
+
+Implementado diagnóstico de correspondências com câmeras fixas e pontos
+restritos a triângulos visíveis. Testadas deformação por controles (reprovada
+por inversão de faces) e deformação suave de profundidade (ganho de 16% no erro
+médio, pequena perda de silhueta, defeitos visuais ainda presentes). A deformação
+não foi ativada automaticamente. O loading mostra traços versus superfície.
+Ver [medições e decisões](ANCORAS-E-PROFUNDIDADE.md).
+
+## Terceira vista e regressão de pintura na roda
+
+Refinada a extração dos traços e incorporada validação por vista omitida.
+Os dois olhos são acompanhados em três imagens; desacordos que não apareciam
+no ajuste de duas vistas agora são registrados. A deformação anterior mantém
+ganho parcial na avaliação mais rigorosa, mas continua sem aprovação automática.
+Geometria e textura da geração integrada ficaram idênticas ao controle.
+
+O estepe foi registrado em três ângulos para a etapa posterior de cores,
+com atenção à pintura atravessando limites entre carroceria e roda. Ver
+[análise das posições](ANALISE-EM-TRES-VISTAS.md) e
+[plano de pintura por elemento](PINTURA-POR-ELEMENTO.md).
+
+## Calibração cruzada: olhos, narinas e contornos
+
+Adicionados quatro traços com três observações cada. O ajuste conjunto e
+limitado do enquadramento reduziu os erros reservados para verificação em
+15% (narinas) e 8% (olhos), mas atingiu os limites de escala e manteve erros
+acima da tolerância. Candidato preservado para inspeção, sem mudar o modelo.
+44 testes passaram, incluindo proteção contra bloqueio de arquivo do loading
+interromper a segmentação. Ver [método e resultados](CALIBRACAO-CRUZADA.md).
+
+## Ângulos e estepe estrutural
+
+A calibração angular melhorou contornos, mas piorou olhos na validação
+cruzada e foi recusada. O estepe circular passou pela verificação dos
+limites em terceira vista (5,16 px / 2,33 px nas duas direções), porém a
+junção com a carroceria segue irregular. Duas variantes sem pintura foram
+preservadas como protótipos, comparáveis no navegador. Modelo final e textura
+ficaram iguais ao controle. Após as alterações da interface, passaram 58
+testes Python e 13 JavaScript. Ver [ângulos e estepe](ANGULOS-E-ESTEPE.md).
+
+## Estepe: junção suave, partes e LODs fechados
+
+A variante estrutural v4 preserva carroceria, pneu e disco como nós separados
+e passou no fechamento dos três LODs (7.988 / 3.992 / 1.990 triângulos),
+inclusive depois de exportar e importar no Godot. Um apoio retangular foi
+descartado por piorar a aparência; a variante suave ainda exige acabamento
+e não substitui o resultado pintado. 61 testes Python e 13 JavaScript
+passaram. Prints reais para celular e detalhes em [ângulos e estepe](ANGULOS-E-ESTEPE.md).
+
+## Teste independente com o gato
+
+Nova reconstrução em 158 segundos, com o mesmo código e parâmetros. A cauda
+foi reconstruída e as rodas passaram no ajuste, mas o detector confundiu
+personagem e carro; o refinamento do rosto foi recusado. Emendas da pintura
+reapareceram junto à cauda, e os dois LODs menores têm ligações não manifold.
+Nenhuma correção específica de estepe foi aplicada. Prints reais e protocolo
+congelado em [teste de generalização](TESTE-GENERALIZACAO-GATO.md).
+
+## Identidade de peças e fechamento dos LODs
+
+O teste com gato mostrou que um rosto pintado no carro confundia a seleção
+da cabeça. Um seletor experimental por proporção/posição e apoio de outras
+vistas recuperou cinco vistas da cabeça; as traseiras ausentes foram recusadas.
+Algumas máscaras ainda incluem a fruta, portanto a nova seleção não foi
+promovida à pintura. A validação de LODs foi generalizada às rodas de rodagem:
+no gato, as arestas não manifold caíram de 7/8 para 0/0 nos níveis menores.
+As três malhas finais estão fechadas e importaram no Godot. 64 testes Python
+e 13 JavaScript passaram. A nitidez da pintura ainda não melhorou; detalhes,
+ensaios recusados e próximos critérios em [identidade e LODs](IDENTIDADE-PECAS-E-LODS.md).
+
+## Pintura limitada por identidade de roda
+
+IDs das peças chegam ao atlas UV e podem limitar a origem da pintura a
+máscaras da mesma roda. Gato e capivara passaram por ensaios em cache, com
+os três LODs fechados e importação Godot válida. A mudança nas rodas de
+rodagem foi discreta; no protótipo de estepe v4, a lateral deixou de receber
+faixas da carroceria e a pata foi preservada. Partes sem fonte usam cor
+estimada, não detalhes recuperados. O protótipo pintado pode ser comparado
+no navegador, sem substituir o principal. 67 testes Python e 14 JavaScript
+passaram. Ver [pintura por identidade](PINTURA-POR-IDENTIDADE.md).
+
+## Teste independente com o pescador
+
+Geração nova em 152,3 s, código e preset congelados. Corpo e pernas ficaram
+reconhecíveis, mas a preparação apagou trechos da vara, a pintura do rosto
+invadiu o chapéu e apareceram 2/5 arestas não manifold nos dois LODs maiores.
+Rodas foram recusadas e a proteção de olhos fechados não foi aplicada; o
+alinhamento local da cabeça ainda foi aplicado ao humano, indicando falha
+de aplicabilidade. Os GLBs importam no Godot, mas o resultado não foi
+aprovado para animação. Prints reais e próximos critérios em
+[teste do pescador](TESTE-GENERALIZACAO-PESCADOR.md).
+
+## Pescador: vara preservada e LODs validados
+
+A preparação passou a recuperar acessórios alongados em fundo claro uniforme,
+recusando a faixa de sombras no chão. Ensaios com regiões pretas, lacunas
+preenchidas e sombras dos veículos foram descartados. A nova reconstrução
+preservou melhor a vara; a recusa do alinhamento de olhos fechados no humano
+reduziu a marca de rosto no chapéu. A validação de fechamento agora cobre o
+redutor genérico: todos os três LODs refinados passaram, contra 2/5 arestas
+não manifold nos níveis maiores do controle. Capivara manteve seu refinamento
+válido em regressão em cache. 72 testes Python e 14 JavaScript passaram.
+Veja [comparações, limites e próximos critérios](EVOLUCAO-PESCADOR.md).
+
+## Chapéu: máscara, identidade e limites da pintura
+
+Foi implementada uma análise experimental de chapéu/rosto em quatro vistas,
+com identidade levada ao UV. Variantes que incluíam o rosto ou alteravam a
+testa foram recusadas. A variante conservadora preservou a região frontal
+e os texels fora do chapéu estimado, mas o ganho visual foi quase imperceptível:
+a máscara da peça inteira não resolve o desalinhamento da faixa azul dentro
+dela. O candidato permanece separado do fluxo normal. Gato e capivara sem
+chapéu foram recusados; os três LODs permaneceram fechados e importaram no
+Godot. 79 testes Python e 15 JavaScript passaram. Ver
+[comparações e critérios](PINTURA-DO-CHAPEU.md).
+
+## Comparação externa: qualidade densa antes do orçamento low-poly
+
+A captura do Meshy mostrou um perfil de Alto Detalhe com 2,29 milhões de
+faces. Nosso gato tem 490.578 triângulos antes da redução e aproximadamente
+8 mil depois. A comparação interna isolada mostrou perdas na simplificação
+e também limitações já presentes no volume inicial. O fluxo atual ainda
+não transfere relevo high-to-low por normal map. A prioridade passa a ser
+validar a forma detalhada, comparar perfis/modelo base e só então derivar
+LODs preservando detalhes. Os ensaios de faixa não passaram nos critérios e
+foram mantidos como recusados. Ver [evidências e plano revisado](COMPARACAO-MESHY-E-GEOMETRIA.md).
+
+## Extração densa e perfil Standard
+
+O Turbo 384 produziu 1,10 milhão de faces, mas quase não mudou a forma em
+relação ao Turbo 256. O perfil Standard com outros pesos e 30 passos trouxe
+melhora visível de bigodes, patas e sino lateral no gato, ainda com falhas
+na cauda/traseira e alterações de proporção. Permanece experimental e não
+substitui o padrão. O comparador permite inspecionar o volume original e
+as próximas gerações mostram o avanço real da extração volumétrica. 89
+testes Python e 16 JavaScript passaram; abertura do volume denso verificada
+no navegador. Ver [ensaios, limites e comparação](EXTRACAO-DENSA.md).

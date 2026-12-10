@@ -1,0 +1,16 @@
+{
+  "name": "forma-local",
+  "version": "1.0.0",
+  "description": "Reconstrução local de imagens em modelos 3D GLB para Godot.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check web/model.js && node --check web/viewer.js && node --check web/process.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "three": "0.180.0"
+  }
+}

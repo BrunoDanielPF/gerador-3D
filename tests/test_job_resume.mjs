@@ -1,0 +1,78 @@
+import { readFileSync } from 'node:fs';
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import vm from 'node:vm';
+
+const source=readFileSync(new URL('../web/model.js',import.meta.url),'utf8').replace(/^import .*;\r?$/gm,'');
+const state=new Map();
+
+async function page(initial, {cancelRequested=false, sheet={ready:true,roles:[]}}={}){
+  let url=new URL(initial);
+  const elements=new Map(), requests=[];
+  const el=id=>{
+    if(!elements.has(id))elements.set(id,{value:'',hidden:false,checked:false,classList:{toggle(){}},parentElement:{},setAttribute(){}});
+    return elements.get(id);
+  };
+  el('engine').value='triposr';
+  el('name').value='New model';
+  el('cancel').hidden=true;
+  el('progress-section').hidden=true;
+  const fetch=async(path,options)=>{
+    requests.push([path,options?.method,options?.body]);
+    let data={};
+    if(path==='/api/models')data={id:'B',status:'queued'};
+    if(path==='/api/models/A')data={id:'A',status:'failed',message:'Previous attempt'};
+    if(path==='/api/models/B')data={id:'B',status:'running',progress:25,cancel_requested:cancelRequested};
+    if(path.endsWith('/cancel'))data={id:'B',status:'running',cancel_requested:true};
+    return {ok:true,json:async()=>data};
+  };
+  const sandbox={
+    document:{getElementById:el,querySelectorAll:()=>[]},
+    ModelViewer:class{},ProcessView:class{update(){}},
+    ReferenceSheetCheck:class{get ready(){return sheet.ready;}get roles(){return sheet.roles;}setActive(){}setSource(){}},
+    URL,URLSearchParams,fetch,
+    location:{get href(){return url.href;},get search(){return url.search;}},
+    history:{replaceState(_state,_title,next){url=new URL(next,url);}},
+    localStorage:{getItem:key=>state.get(key),setItem:(key,value)=>state.set(key,value)},
+    setTimeout(){},clearTimeout(){},
+  };
+  const context=vm.createContext(sandbox);
+  vm.runInContext(source,context);
+  await new Promise(setImmediate);
+  return {context,el,requests,url:()=>url};
+}
+
+test('the new job replaces the old link and resumes controls after refresh',async()=>{
+  state.clear();
+  const first=await page('http://localhost:8765/?model=A&keep=1');
+  await vm.runInContext("asset={id:'test'}; $('generate').onclick()",first.context);
+  assert.equal(first.url().searchParams.get('model'),'B');
+  assert.equal(first.url().searchParams.get('keep'),'1');
+  assert.equal(state.get('forma-last-job'),'B');
+  const reopened=await page(first.url().href);
+  assert(!reopened.requests.some(([path])=>path==='/api/models/A'));
+  assert(reopened.requests.some(([path])=>path==='/api/models/B'));
+  assert.equal(reopened.el('progress').value,25);
+  assert.equal(reopened.el('progress-section').hidden,false);
+  assert.equal(reopened.el('cancel').hidden,false);
+  assert.equal(reopened.el('cancel').disabled,false);
+  await reopened.el('cancel').onclick();
+  assert(reopened.requests.some(([path,method])=>path==='/api/models/B/cancel'&&method==='POST'));
+  const cancelling=await page(first.url().href,{cancelRequested:true});
+  assert.equal(cancelling.el('cancel').disabled,true);
+});
+
+test('multiview requires confirmation and submits the chosen cell order',async()=>{
+  state.clear();
+  const roles=['left','front_left','front','back_left','back','back_right','right','front_right'];
+  const sheet={ready:false,roles};
+  const p=await page('http://localhost:8765/',{sheet});
+  p.el('engine').value='hunyuan-mv';
+  await vm.runInContext("asset={id:'test'}; refresh(); $('generate').onclick()",p.context);
+  assert.equal(p.el('generate').disabled,true);
+  assert(!p.requests.some(([path,method])=>path==='/api/models'&&method==='POST'));
+  sheet.ready=true;
+  await vm.runInContext("refresh(); $('generate').onclick()",p.context);
+  const req=p.requests.find(([path,method])=>path==='/api/models'&&method==='POST');
+  assert.deepEqual(JSON.parse(req[2]).reference_roles,roles);
+});

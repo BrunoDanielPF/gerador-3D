@@ -1,0 +1,6 @@
+# Experimental geometry benchmark. Install matching torchvision CUDA via the
+# optional setup script before these Python dependencies.
+pymeshlab==2025.7.post1
+pygltflib==1.16.5
+# Optional structural wheel-repair experiment (CPU mesh booleans).
+manifold3d==3.3.2

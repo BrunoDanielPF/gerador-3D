@@ -1,0 +1,12 @@
+omegaconf==2.3.0
+einops==0.8.1
+trimesh==4.6.8
+scikit-image==0.25.2
+fast-simplification==0.1.11
+rembg[cpu]==2.0.67
+imageio==2.37.0
+xatlas==0.0.11
+moderngl==5.12.0
+
+# Closed-surface LOD validation for every reconstruction engine.
+manifold3d==3.3.2
