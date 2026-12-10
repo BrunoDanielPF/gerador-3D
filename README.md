@@ -90,6 +90,7 @@ Prefira vistas maiores e coerentes. Mais ângulos não corrigem desenhos contrad
 | `model-high.glb` | Volume reconstruído antes dos refinamentos e da redução |
 | `collision.glb` | Colisão convexa aproximada, separada |
 | `model-texture.png` e variantes | Texturas dos níveis de detalhe |
+| `model-normal.png` e variantes | Mapas de normais opcionais, também incorporados no GLB |
 | `reference*.png` | Referências utilizadas na reconstrução |
 | `metadata.json`, `quality-report.json` | Parâmetros, medidas reais e diagnósticos disponíveis |
 | `process.json`, `process/`, `diagnostics/` | Histórico e artefatos das etapas disponíveis |
@@ -105,7 +106,9 @@ Os resultados são **estáticos, sem rig ou animações**. Rodas regularizadas c
 
 Aumentar a densidade da malha não garante fidelidade. No controle do gato, passar da extração Turbo 256 para 384 aumentou de cerca de 490 mil para 1,10 milhão de faces com pouca mudança visual. Um ensaio separado com **Hunyuan multivista Standard, outros pesos e 30 passos** melhorou alguns detalhes, mas manteve defeitos de traseira e proporção. Esse perfil permanece experimental e não está selecionável na interface padrão.
 
-O fluxo ainda não transfere relevo do mestre para os LODs por mapas de normais. Essa é uma etapa planejada, depois de validar a geometria detalhada. Não há alegação de qualidade equivalente a serviços comerciais.
+A opção experimental **Preservar relevo nos LODs** transfere normais do mestre para os modelos leves e inclui os mapas no GLB. Ela exige faces suaves e não recupera silhuetas ou peças ausentes. Pescador e capivara foram importados no Godot com os três LODs e seus mapas. Ainda não há medição de desempenho em celulares físicos nem alegação de qualidade equivalente a serviços comerciais.
+
+A opção **Proteger pintura das rodas** exige correção das rodas e restringe as fontes por instância e por região de pneu/cubo. O estepe ainda não está coberto; áreas sem fonte válida usam cores estimadas. Veja [relevo e pintura por peça](docs/PRESERVACAO-RELEVO.md).
 
 A repetição com o pescador confirmou ganhos locais de definição e regressões de contorno no Standard. A troca de perfil não foi promovida ao padrão. Veja [a comparação com controles de resolução e silhueta](docs/PERFIS-GEOMETRIA-PESCADOR.md).
 
@@ -119,7 +122,7 @@ npm run check
 ./.venv/Scripts/python.exe -m pip check
 ```
 
-A última verificação registrada passou em **90 testes Python e 16 JavaScript**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
+A última verificação registrada passou em **104 testes Python e 18 JavaScript**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
 
 Ensaios de geometria, sem pintura ou redução:
 
@@ -142,6 +145,8 @@ vendor/     Checkouts dos motores; instalado localmente e ignorado pelo Git
 ```
 
 O protótipo anterior de sprites permanece disponível no código; o foco atual é imagem para modelo 3D. Veja [o histórico de sprites](docs/SPRITES.md).
+
+O [plano de implementação](docs/PLANO-IMPLEMENTACAO.md) registra o que foi implementado, o que passou nos testes e as pendências restantes. A capivara também foi avaliada com [câmeras fixas e recalibradas](docs/PERFIS-GEOMETRIA-CAPIVARA.md).
 
 ## Evolução em andamento
 

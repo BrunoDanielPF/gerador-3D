@@ -8,13 +8,18 @@ from app.vehicle_structure import select_road_wheels
 from app.region_masks import accept_region_mask,MASK_MODEL,MASK_REVISION
 
 
+class WheelMasks(dict):
+    def __init__(self):
+        super().__init__();self.subregions={}
+
+
 def segment_road_wheels(references,detections,output,notify=lambda s:None):
     import torch
     from transformers import SamModel,SamProcessor
     output=Path(output);output.mkdir(parents=True,exist_ok=True)
     processor=SamProcessor.from_pretrained(MASK_MODEL,revision=MASK_REVISION)
     model=SamModel.from_pretrained(MASK_MODEL,revision=MASK_REVISION,use_safetensors=True).eval()
-    device='cuda' if torch.cuda.is_available() else 'cpu';started=time.monotonic();records={};masks={};priors={}
+    device='cuda' if torch.cuda.is_available() else 'cpu';started=time.monotonic();records={};masks=WheelMasks();priors={}
     canvas=Image.new('RGB',(1024,552),'#151923');draw=ImageDraw.Draw(canvas)
     try:
         model.to(device)
@@ -38,6 +43,8 @@ def segment_road_wheels(references,detections,output,notify=lambda s:None):
                     mask,report=max(usable,key=lambda v:v[1]['score']);file=f'wheel-{group}.png';Image.fromarray(np.uint8(mask)*255).save(output/file)
                     masks[group]=(role,mask);yy,xx=np.indices(mask.shape);r=np.sqrt(((xx-center[0])/max(1,(box[2]-box[0])/2))**2+((yy-center[1])/max(1,(box[3]-box[1])/2))**2)
                     rgb=np.asarray(image)/255
+                    masks.subregions[group*2+1]=mask&(r>.70)
+                    masks.subregions[group*2+2]=mask&(r<.60)
                     for part,region in ((group*2+1,mask&(r>.75)),(group*2+2,mask&(r<.50))):
                         values=rgb[region];priors[part]=np.median(values,axis=0).tolist() if len(values)>8 else None
                     records[key].update(report,file=file,role=role,box=box.tolist(),priors={str(i):priors[i] for i in (group*2+1,group*2+2)})
@@ -45,7 +52,7 @@ def segment_road_wheels(references,detections,output,notify=lambda s:None):
                 del result,inputs
             canvas.paste(Image.fromarray(tile),(column*512,40));draw.text((column*512+10,12),role,fill='white')
         canvas.save(output/'wheel-masks.png');report=dict(model=MASK_MODEL,revision=MASK_REVISION,seconds=round(time.monotonic()-started,2),views=records,
-                applied=False,scope='four road wheels only; spare and tail excluded',limitations=['SAM masks are hypotheses','Tire and hub share the whole-wheel source mask','Unobserved tire surfaces use a measured per-wheel color prior'])
+                applied=False,scope='four road wheels only; spare and tail excluded',source_gates='tire r>.70; hub r<.60 inside accepted instance mask',limitations=['SAM masks are hypotheses','Tire/hub source split is an estimated ellipse, not independent semantic segmentation','Unobserved surfaces use a measured per-wheel color prior'])
         (output/'wheels.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
         if len(masks)!=4 or any(value is None for value in priors.values()):return None,report
         report['applied']=True;(output/'wheels.json').write_text(json.dumps(report,indent=2),encoding='utf-8');return (masks,priors),report
@@ -58,6 +65,7 @@ class WheelPaintSampler:
     """Reject incompatible sources for known wheel IDs; retain the body sampler."""
     def __init__(self,base,masks,priors,scope="four road wheels; body unchanged"):
         self.base=base;self.masks=masks;self.priors=priors;self.coverage=base.coverage;self.scope=scope
+        self.subregions=getattr(masks,'subregions',{})
 
     def sample_surface_parts(self,points,normals,part_ids):
         colors=self.base.sample_surface(points,normals);before=colors.copy()
@@ -73,7 +81,14 @@ class WheelPaintSampler:
             for group,(source_role,mask) in self.masks.items():
                 if role!=source_role:continue
                 inside=map_coordinates(mask.astype(float),[xy[:,1],xy[:,0]],order=0,mode='constant',cval=0)>.5
-                allowed|=((ids-1)//2==group)&inside
+                instance=((ids-1)//2==group)&inside
+                if self.subregions:
+                    for part in (group*2+1,group*2+2):
+                        region=self.subregions.get(part)
+                        if region is not None:
+                            part_inside=map_coordinates(region.astype(float),[xy[:,1],xy[:,0]],order=0,mode='constant',cval=0)>.5
+                            allowed|=instance&(ids==part)&part_inside
+                else:allowed|=instance
             rejected|=(weight>.0001)&(~allowed)
             use=allowed&(weight>best)&(weight>.0001);colors[indices[use]]=color[use];best[use]=weight[use];accepted|=use
         self.last_labels=self.base.last_labels.copy()
@@ -83,7 +98,8 @@ class WheelPaintSampler:
             incompatible_source_candidate_fraction=float(rejected.mean()) if len(indices) else 0,
             changed_fraction=float((np.max(np.abs(colors[wheel]-before[wheel]),axis=1)>1/255).mean()) if len(indices) else 0,
             identity='part IDs carried through LOD and UV; nearest source mask gate',
-            limitations='Whole-wheel mask does not independently segment tire and hub; priors are inferred flat colors, not recovered hidden texture'))
+            source_subregions=bool(self.subregions),
+            limitations='Tire/hub source split is an estimated ellipse; priors are inferred flat colors, not recovered hidden texture'))
         diagnostic=np.tile([.2,.25,.35],(len(points),1));diagnostic[indices]=[1,.55,.05];diagnostic[indices[accepted]]=[.1,.8,.35]
         self.last_diagnostics=dict(self.base.last_diagnostics,**{'wheel-paint-sources':diagnostic})
         return colors

@@ -1,0 +1,48 @@
+# Plano de implementação: qualidade antes da animação
+
+Iniciado em 9 de dezembro de 2026. Registrar cada etapa concluída com testes,
+comparação de resultados, commit e push. Nenhuma opção experimental deve
+substituir silenciosamente o controle.
+
+| Etapa | Implementação / verificação | Critério |
+| --- | --- | --- |
+| 1. Validar a capivara | Turbo 256/384 e Standard 384, imagens preservadas, mesma semente, análise das quatro silhuetas | Registrar ganhos e regressões; não usar número de faces como nota de qualidade |
+| 2. Medir posições | Comparar câmeras fixas e recalibradas, preservando a geometria | Distinguir enquadramento de deformação; não deslocar peças apenas para melhorar um ângulo |
+| 3. Preservar relevo | Transferir normais do mestre para UVs dos LODs, com correspondência limitada e neutro onde não houver suporte | Testes de direção, orientação UV e rejeição de superfícies distantes; material e tangentes válidos no Godot |
+| 4. Pintura por peça | Tornar a proteção das rodas acessível e verificar combinações de parâmetros | Pintura da carroceria não pode ser projetada nas rodas; preservar o corpo e explicitar áreas estimadas |
+| 5. Integrar e revisar | Opções explícitas na interface, progresso real, comparação antes/depois e exportação GLB | Testes completos e imagens reais; mudança de padrão só com evidência |
+| 6. Animação | Separação, pivôs e rig depois de validar geometria/material | Não confundir rotação da câmera com animação de rodas ou personagem; essa fase depende das anteriores |
+
+O plano inclui pesquisa com resultado incerto: testes podem rejeitar um
+perfil, sem significar que a fidelidade foi resolvida. Animação continua
+posterior à qualidade estática, conforme a ordem definida no projeto.
+
+## Registro de execução
+
+- Etapa 1 concluída: capivara comparada em Turbo 256/384 e Standard 384.
+  [Resultados](PERFIS-GEOMETRIA-CAPIVARA.md). Standard permanece experimental.
+- Etapa 2: comparação de câmeras fixas e recalibradas implementada e
+  executada na capivara. Correção estrutural de posições ainda pendente;
+  o diagnóstico não altera a geometria ou as câmeras de produção.
+- Etapa 3 implementada: mapas de normais, raios limitados, UVs e tangentes
+  verificadas, correção de UVs sem área e controles com normais preservadas.
+  Pescador e capivara, seis LODs, importados no Godot com mapas ativos.
+- Etapa 4 parcial: filtros separados de origem para pneu/cubo implementados
+  e pintura por roda acessível na interface. O estepe e demais acessórios
+  continuam pendentes; a cobertura observada das rodas ainda é baixa.
+- Etapa 5 implementada para essas opções: validação de parâmetros/capacidade,
+  controles no navegador e exportação. 104 testes Python e 18 JavaScript
+  passaram. [Evidências e limites](PRESERVACAO-RELEVO.md).
+- Etapa 6 não iniciada: separação para animação, pivôs e rig continuam
+  posteriores à correção da forma e da pintura, conforme a ordem do projeto.
+
+## Próximo ciclo
+
+1. Combinar o diagnóstico de câmeras com traços locais para avaliar correções
+   de posições, mantendo uma vista de verificação fora do ajuste.
+2. Preservar silhuetas de acessórios finos durante a redução; normal maps
+   não corrigem a vara quebrada geometricamente no LOD mais leve.
+3. Trabalhar o estepe como identidade própria de pintura, sem introduzir
+   a junção geométrica irregular dos protótipos anteriores.
+4. Medir custo e qualidade em dispositivos reais antes de escolher os
+   padrões de textura/relevo para mobile e navegador.

@@ -1,0 +1,498 @@
+{
+  "control": "58586698-fe2e-4c0a-8507-299597fc7e84",
+  "resolution": 512,
+  "fixed_cameras": true,
+  "refit_diagnostic": true,
+  "models": [
+    {
+      "source": "58586698-fe2e-4c0a-8507-299597fc7e84",
+      "engine": "Hunyuan3D-2mv Turbo",
+      "steps": 8,
+      "resolution": 256,
+      "triangles": 497708,
+      "views": {
+        "front": {
+          "iou": 0.9497641265287411,
+          "observed_pixels": 65695,
+          "predicted_pixels": 66150,
+          "refit_iou": 0.9497641265287411,
+          "diagnostic_camera_z_up": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 270,
+            "parameters": [
+              269.96653950605247,
+              1.335747335753512,
+              3.9365661199964177,
+              -0.001598341739301463,
+              -0.06214925204527817
+            ],
+            "center": [
+              -0.005960610122157151,
+              0.01145031081399811,
+              -0.0024635949846942284
+            ],
+            "position": [
+              -0.00985726478077581,
+              -3.92404448185361,
+              0.02715274983822004
+            ],
+            "target": [
+              -0.007558951588900532,
+              0.011451244238789753,
+              -0.0646128470299724
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.9619,
+            "coarse_color_error": 0.3256,
+            "fit_cost": 0.0381,
+            "projection_enabled": true
+          },
+          "target_shift_m": 0.0
+        },
+        "left": {
+          "iou": 0.9408950354264566,
+          "observed_pixels": 79260,
+          "predicted_pixels": 80169,
+          "refit_iou": 0.9408950354264566,
+          "diagnostic_camera_z_up": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 0,
+            "parameters": [
+              0.41007883474334034,
+              2.2109418323673755,
+              4.076576281725657,
+              -0.0008347086399063025,
+              -0.04370401776820387
+            ],
+            "center": [
+              -0.005960610122157151,
+              0.01145031081399811,
+              -0.0024635949846942284
+            ],
+            "position": [
+              4.067482573846713,
+              0.0397706315185774,
+              0.11110115045022553
+            ],
+            "target": [
+              -0.0059546359749003365,
+              0.010615623553343688,
+              -0.0461676127528981
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.9444,
+            "coarse_color_error": 0.3434,
+            "fit_cost": 0.0556,
+            "projection_enabled": true
+          },
+          "target_shift_m": 0.0
+        },
+        "back": {
+          "iou": 0.9264668319435053,
+          "observed_pixels": 64071,
+          "predicted_pixels": 64145,
+          "refit_iou": 0.9264668319435053,
+          "diagnostic_camera_z_up": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 90,
+            "parameters": [
+              91.00545930372202,
+              1.5262383831322726,
+              4.0067762606534485,
+              0.0012134425401998596,
+              -0.03544212900451541
+            ],
+            "center": [
+              -0.005960610122157151,
+              0.01145031081399811,
+              -0.0024635949846942284
+            ],
+            "position": [
+              -0.07745852856427156,
+              4.016167090783891,
+              0.06881369910167698
+            ],
+            "target": [
+              -0.00717386582582193,
+              0.011429017719071101,
+              -0.03790572398920964
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.934,
+            "coarse_color_error": 0.3705,
+            "fit_cost": 0.066,
+            "projection_enabled": true
+          },
+          "target_shift_m": 0.0
+        },
+        "right": {
+          "iou": 0.9264829047196769,
+          "observed_pixels": 78356,
+          "predicted_pixels": 78059,
+          "refit_iou": 0.9264829047196769,
+          "diagnostic_camera_z_up": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 180,
+            "parameters": [
+              177.25183567813622,
+              3.010905293259677,
+              4.128085986103171,
+              0.03063344375604327,
+              -0.04424347979969646
+            ],
+            "center": [
+              -0.005960610122157151,
+              0.01145031081399811,
+              -0.0024635949846942284
+            ],
+            "position": [
+              -4.125075694756388,
+              0.17850460634897483,
+              0.17012488416028307
+            ],
+            "target": [
+              -0.007429365099743866,
+              -0.019147902126800908,
+              -0.046707074784390686
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.9314,
+            "coarse_color_error": 0.3437,
+            "fit_cost": 0.0686,
+            "projection_enabled": true
+          },
+          "target_shift_m": 0.0
+        }
+      },
+      "mean_iou": 0.9359022246545949,
+      "mean_refit_iou": 0.9359022246545949
+    },
+    {
+      "source": "capy-turbo-384",
+      "engine": "Hunyuan3D-2mv Turbo",
+      "steps": 8,
+      "resolution": 384,
+      "triangles": 1122500,
+      "views": {
+        "front": {
+          "iou": 0.9489112474920335,
+          "observed_pixels": 65695,
+          "predicted_pixels": 66410,
+          "refit_iou": 0.9469328212685512,
+          "diagnostic_camera_z_up": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 270,
+            "parameters": [
+              269.71880985216865,
+              0.6690611016479951,
+              3.966280114958946,
+              0.00038254975783211026,
+              -0.054672436136505784
+            ],
+            "center": [
+              -0.004662051074850071,
+              0.011257818349922899,
+              -0.002810418393651204
+            ],
+            "position": [
+              -0.023743389405838963,
+              -3.9547059950788306,
+              -0.011168388493878169
+            ],
+            "target": [
+              -0.004279505923952055,
+              0.011255940920344955,
+              -0.05748285453015699
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.9562,
+            "coarse_color_error": 0.3247,
+            "fit_cost": 0.0438,
+            "projection_enabled": true
+          },
+          "target_shift_m": 0.0079019615203238
+        },
+        "left": {
+          "iou": 0.940984164408201,
+          "observed_pixels": 79260,
+          "predicted_pixels": 80450,
+          "refit_iou": 0.9393680614859095,
+          "diagnostic_camera_z_up": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 0,
+            "parameters": [
+              1.070032115449507,
+              2.5231373423238237,
+              4.09351472522164,
+              -0.005018137081985989,
+              -0.04587297005157626
+            ],
+            "center": [
+              -0.004662051074850071,
+              0.011257818349922899,
+              -0.002810418393651204
+            ],
+            "position": [
+              4.084264677735862,
+              0.08261077779796626,
+              0.1315246826878577
+            ],
+            "target": [
+              -0.004568339884290196,
+              0.006240556348953974,
+              -0.04868338844522747
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.9433,
+            "coarse_color_error": 0.3426,
+            "fit_cost": 0.0567,
+            "projection_enabled": true
+          },
+          "target_shift_m": 0.005268087751681282
+        },
+        "back": {
+          "iou": 0.9263355342136854,
+          "observed_pixels": 64071,
+          "predicted_pixels": 64300,
+          "refit_iou": 0.9317702368754144,
+          "diagnostic_camera_z_up": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 90,
+            "parameters": [
+              89.99972424181438,
+              4.260652097516412,
+              4.018623005495844,
+              -0.003260127770834325,
+              -0.053761990261395304
+            ],
+            "center": [
+              -0.004662051074850071,
+              0.011257818349922899,
+              -0.002810418393651204
+            ],
+            "position": [
+              -0.0013826355719824312,
+              4.018774901570619,
+              0.24198673433302956
+            ],
+            "target": [
+              -0.0014019233040535048,
+              0.011257802659292165,
+              -0.05657240865504651
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.9372,
+            "coarse_color_error": 0.3694,
+            "fit_cost": 0.0628,
+            "projection_enabled": true
+          },
+          "target_shift_m": 0.019667629377892987
+        },
+        "right": {
+          "iou": 0.9267125226100973,
+          "observed_pixels": 78356,
+          "predicted_pixels": 78226,
+          "refit_iou": 0.9278543999802442,
+          "diagnostic_camera_z_up": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 180,
+            "parameters": [
+              177.1702892778487,
+              3.066871803655011,
+              4.139843835039328,
+              0.02961567077977414,
+              -0.03428453565499597
+            ],
+            "center": [
+              -0.004662051074850071,
+              0.011257818349922899,
+              -0.002810418393651204
+            ],
+            "position": [
+              -4.134998143649042,
+              0.18576009162608548,
+              0.18439271032404242
+            ],
+            "target": [
+              -0.006124108449050428,
+              -0.018321741213574903,
+              -0.037094954048647176
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.932,
+            "coarse_color_error": 0.3447,
+            "fit_cost": 0.068,
+            "projection_enabled": true
+          },
+          "target_shift_m": 0.009799325348355734
+        }
+      },
+      "mean_iou": 0.9357358671810042,
+      "mean_refit_iou": 0.9364813799025298
+    },
+    {
+      "source": "capy-standard-384",
+      "engine": "Hunyuan3D-2mv Standard",
+      "steps": 30,
+      "resolution": 384,
+      "triangles": 1129496,
+      "views": {
+        "front": {
+          "iou": 0.940518849764563,
+          "observed_pixels": 65695,
+          "predicted_pixels": 65356,
+          "refit_iou": 0.9484589599833883,
+          "diagnostic_camera_z_up": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 270,
+            "parameters": [
+              271.12380787696117,
+              1.762455028713626,
+              3.911726066790796,
+              -0.014602536550621858,
+              -0.08356864598797546
+            ],
+            "center": [
+              -0.0015606421563804096,
+              -0.006912354837863344,
+              -0.001493637237713008
+            ],
+            "position": [
+              0.060523588998692035,
+              -3.9163222249585337,
+              0.0352459514437166
+            ],
+            "target": [
+              -0.016160369891187132,
+              -0.007198752780877324,
+              -0.08506228322568847
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.9493,
+            "coarse_color_error": 0.3227,
+            "fit_cost": 0.0507,
+            "projection_enabled": true
+          },
+          "target_shift_m": 0.029172655602676144
+        },
+        "left": {
+          "iou": 0.9446389228886168,
+          "observed_pixels": 79260,
+          "predicted_pixels": 79617,
+          "refit_iou": 0.9443651577804614,
+          "diagnostic_camera_z_up": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 0,
+            "parameters": [
+              -1.290544768675217,
+              2.050736936417259,
+              4.057841267267328,
+              0.014475422131314569,
+              -0.052935610220806104
+            ],
+            "center": [
+              -0.0015606421563804096,
+              -0.006912354837863344,
+              -0.001493637237713008
+            ],
+            "position": [
+              4.0529790690463665,
+              -0.08377419530397753,
+              0.09077845186799062
+            ],
+            "target": [
+              -0.001234621620837683,
+              0.007559395453312773,
+              -0.05442924745851911
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.9477,
+            "coarse_color_error": 0.3435,
+            "fit_cost": 0.0523,
+            "projection_enabled": true
+          },
+          "target_shift_m": 0.010059245215338634
+        },
+        "back": {
+          "iou": 0.9255474672574641,
+          "observed_pixels": 64071,
+          "predicted_pixels": 63691,
+          "refit_iou": 0.936920278416693,
+          "diagnostic_camera_z_up": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 90,
+            "parameters": [
+              90.14520961743008,
+              5.473973249292394,
+              4.005456948686177,
+              -0.00024885172927620466,
+              -0.07297406216832492
+            ],
+            "center": [
+              -0.0015606421563804096,
+              -0.006912354837863344,
+              -0.001493637237713008
+            ],
+            "position": [
+              -0.01141686016021893,
+              3.980266069131015,
+              0.30762718424104324
+            ],
+            "target": [
+              -0.0013117912263050464,
+              -0.006911724152217242,
+              -0.07446769940603792
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.9397,
+            "coarse_color_error": 0.3689,
+            "fit_cost": 0.0603,
+            "projection_enabled": true
+          },
+          "target_shift_m": 0.04159330107423289
+        },
+        "right": {
+          "iou": 0.9290925983276557,
+          "observed_pixels": 78356,
+          "predicted_pixels": 77370,
+          "refit_iou": 0.9341970636456651,
+          "diagnostic_camera_z_up": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 180,
+            "parameters": [
+              180.0370241611993,
+              1.5205092955889652,
+              4.1002725680046845,
+              -0.0037882781565953174,
+              -0.04155037742147591
+            ],
+            "center": [
+              -0.0015606421563804096,
+              -0.006912354837863344,
+              -0.001493637237713008
+            ],
+            "position": [
+              -4.100391058536277,
+              -0.005772713896087668,
+              0.06575581052744423
+            ],
+            "target": [
+              -0.001563090116990569,
+              -0.0031240774721961904,
+              -0.04304401465918892
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.9383,
+            "coarse_color_error": 0.3442,
+            "fit_cost": 0.0617,
+            "projection_enabled": true
+          },
+          "target_shift_m": 0.017567123737567057
+        }
+      },
+      "mean_iou": 0.9349494595595749,
+      "mean_refit_iou": 0.9409853649565518
+    }
+  ],
+  "limitation": "Contour agreement only. Fixed-camera scores favor the original control. Refit scores are diagnostic: independent view recalibration can mask inconsistent references. No production camera or geometry is changed."
+}

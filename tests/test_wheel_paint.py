@@ -3,7 +3,7 @@ import numpy as np
 import pytest
 import trimesh
 from PIL import Image
-from app.wheel_paint import WheelPaintSampler
+from app.wheel_paint import WheelPaintSampler,WheelMasks
 from app.texturing import SurfaceRenderer,TextureBaker,pose_matrix
 
 
@@ -16,6 +16,17 @@ class Base:
     def observations(self,p,n):
         yield 'left',np.tile([.1,.8,.2],(len(p),1)),np.full(len(p),.5),np.ones(len(p))
         yield 'right',np.tile([.9,.1,.1],(len(p),1)),np.ones(len(p)),np.ones(len(p))
+
+
+def test_tire_cannot_borrow_hub_pixels_even_inside_its_own_wheel_mask():
+    masks=WheelMasks();masks[0]=('right',np.ones((512,512),bool))
+    tire=np.zeros((512,512),bool);tire[:,:200]=True
+    masks.subregions={1:tire,2:~tire}
+    sampler=WheelPaintSampler(Base(),masks,{1:[.1,.1,.1],2:[.6,.4,.2]})
+    points=np.array([[-.5,0,0],[.5,0,0],[-.5,0,0],[.5,0,0],[0,0,0]])
+    colors=sampler.sample_surface_parts(points,np.tile([0,0,1],(5,1)),np.array([1,1,2,2,0]))
+    np.testing.assert_allclose(colors,[[.9,.1,.1],[.1,.1,.1],[.6,.4,.2],[.9,.1,.1],[.8,.1,.8]])
+    assert sampler.last_report['wheel_paint']['source_subregions'] is True
 
 
 def test_wheel_source_requires_matching_instance_and_mask_not_just_visibility():

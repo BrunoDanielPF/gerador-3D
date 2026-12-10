@@ -200,3 +200,16 @@ O Standard trouxe definição em alguns detalhes, mas não melhorou o encaixe
 dos contornos nas câmeras fixas. Ficou experimental; o padrão permanece
 Turbo. As medições, ressalvas e próximos controles estão em
 [perfis de geometria do pescador](PERFIS-GEOMETRIA-PESCADOR.md).
+
+## Preservação de relevo e controle da capivara
+
+Transferência de normais implementada nos três LODs, com UVs/tangentes
+explícitas e mapas incorporados no GLB. Pescador e capivara passaram na
+importação Godot. O comparador possui um controle sem mapa com posições e
+normais iguais. Pintura por roda ganhou filtros separados de pneu/cubo.
+104 testes Python e 18 JavaScript passaram. [Resultados e limitações](PRESERVACAO-RELEVO.md).
+
+A capivara foi comparada nos três perfis, com câmeras fixas e recalibradas.
+O Standard continua experimental; a medição não substitui a correção da
+forma. [Ensaio da capivara](PERFIS-GEOMETRIA-CAPIVARA.md) e
+[plano em execução](PLANO-IMPLEMENTACAO.md).

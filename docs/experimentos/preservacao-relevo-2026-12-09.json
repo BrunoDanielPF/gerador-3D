@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-09",
+  "experimental": true,
+  "validation": {
+    "python_tests": 104,
+    "javascript_tests": 18,
+    "godot": "4.7.1",
+    "normal_mapped_lods_imported": 6
+  },
+  "jobs": [
+    {
+      "case": "fisher",
+      "id": "2a29faf1-a0d1-4496-84d4-9684de96223e",
+      "geometry_reused_from": "6763ba43-250c-4761-9c2d-e7c7f66817d6",
+      "lods": [
+        {
+          "file": "model.glb",
+          "triangles": 7972,
+          "vertices": 23916,
+          "normal_map": {
+            "source": "bounded rays to original dense geometry",
+            "resolution": 2048,
+            "eligible_texels": 2445571,
+            "matched_texels": 2440061,
+            "frame_repaired_faces": 35,
+            "matched_fraction": 0.9977469474409044,
+            "excluded_part_texels": 0,
+            "max_distance_fraction": 0.02,
+            "unmatched": "neutral tangent normal",
+            "tangents": "explicit per-corner, using exported glTF UV orientation",
+            "texture": "model-normal.png",
+            "repaired_uv_triangles": 8
+          },
+          "wheel_paint": null
+        },
+        {
+          "file": "model-lod1.glb",
+          "triangles": 3986,
+          "vertices": 11958,
+          "normal_map": {
+            "source": "bounded rays to original dense geometry",
+            "resolution": 1024,
+            "eligible_texels": 547153,
+            "matched_texels": 545539,
+            "frame_repaired_faces": 52,
+            "matched_fraction": 0.9970501852315532,
+            "excluded_part_texels": 0,
+            "max_distance_fraction": 0.02,
+            "unmatched": "neutral tangent normal",
+            "tangents": "explicit per-corner, using exported glTF UV orientation",
+            "texture": "model-lod1-normal.png",
+            "repaired_uv_triangles": 8
+          },
+          "wheel_paint": null
+        },
+        {
+          "file": "model-lod2.glb",
+          "triangles": 1998,
+          "vertices": 5994,
+          "normal_map": {
+            "source": "bounded rays to original dense geometry",
+            "resolution": 512,
+            "eligible_texels": 123291,
+            "matched_texels": 122857,
+            "frame_repaired_faces": 32,
+            "matched_fraction": 0.9964798728212116,
+            "excluded_part_texels": 0,
+            "max_distance_fraction": 0.02,
+            "unmatched": "neutral tangent normal",
+            "tangents": "explicit per-corner, using exported glTF UV orientation",
+            "texture": "model-lod2-normal.png",
+            "repaired_uv_triangles": 8
+          },
+          "wheel_paint": null
+        }
+      ]
+    },
+    {
+      "case": "capy",
+      "id": "58e682a2-907f-4925-98d4-373c755b190e",
+      "geometry_reused_from": "58586698-fe2e-4c0a-8507-299597fc7e84",
+      "lods": [
+        {
+          "file": "model.glb",
+          "triangles": 7996,
+          "vertices": 23988,
+          "normal_map": {
+            "source": "bounded rays to original dense geometry",
+            "resolution": 2048,
+            "eligible_texels": 2003442,
+            "matched_texels": 1755130,
+            "frame_repaired_faces": 110,
+            "matched_fraction": 0.8760573053774454,
+            "excluded_part_texels": 433559,
+            "max_distance_fraction": 0.02,
+            "unmatched": "neutral tangent normal",
+            "tangents": "explicit per-corner, using exported glTF UV orientation",
+            "texture": "model-normal.png",
+            "repaired_uv_triangles": 49
+          },
+          "wheel_paint": {
+            "applied": true,
+            "scope": "four road wheels; body unchanged",
+            "wheel_texels": 433559,
+            "observed_fraction": 0.20390996381115373,
+            "material_prior_fraction": 0.7960900361888462,
+            "incompatible_source_candidate_fraction": 0.2537071079138018,
+            "changed_fraction": 0.7985625947102932,
+            "identity": "part IDs carried through LOD and UV; nearest source mask gate",
+            "source_subregions": true,
+            "limitations": "Tire/hub source split is an estimated ellipse; priors are inferred flat colors, not recovered hidden texture"
+          }
+        },
+        {
+          "file": "model-lod1.glb",
+          "triangles": 3998,
+          "vertices": 11994,
+          "normal_map": {
+            "source": "bounded rays to original dense geometry",
+            "resolution": 1024,
+            "eligible_texels": 437560,
+            "matched_texels": 382841,
+            "frame_repaired_faces": 94,
+            "matched_fraction": 0.8749451503793766,
+            "excluded_part_texels": 95397,
+            "max_distance_fraction": 0.02,
+            "unmatched": "neutral tangent normal",
+            "tangents": "explicit per-corner, using exported glTF UV orientation",
+            "texture": "model-lod1-normal.png",
+            "repaired_uv_triangles": 41
+          },
+          "wheel_paint": {
+            "applied": true,
+            "scope": "four road wheels; body unchanged",
+            "wheel_texels": 95397,
+            "observed_fraction": 0.20937765338532657,
+            "material_prior_fraction": 0.7906223466146735,
+            "incompatible_source_candidate_fraction": 0.25352998521966097,
+            "changed_fraction": 0.7934421417864294,
+            "identity": "part IDs carried through LOD and UV; nearest source mask gate",
+            "source_subregions": true,
+            "limitations": "Tire/hub source split is an estimated ellipse; priors are inferred flat colors, not recovered hidden texture"
+          }
+        },
+        {
+          "file": "model-lod2.glb",
+          "triangles": 1988,
+          "vertices": 5964,
+          "normal_map": {
+            "source": "bounded rays to original dense geometry",
+            "resolution": 512,
+            "eligible_texels": 93225,
+            "matched_texels": 81182,
+            "frame_repaired_faces": 81,
+            "matched_fraction": 0.870817913649772,
+            "excluded_part_texels": 20446,
+            "max_distance_fraction": 0.02,
+            "unmatched": "neutral tangent normal",
+            "tangents": "explicit per-corner, using exported glTF UV orientation",
+            "texture": "model-lod2-normal.png",
+            "repaired_uv_triangles": 34
+          },
+          "wheel_paint": {
+            "applied": true,
+            "scope": "four road wheels; body unchanged",
+            "wheel_texels": 20446,
+            "observed_fraction": 0.22248850630930256,
+            "material_prior_fraction": 0.7775114936906975,
+            "incompatible_source_candidate_fraction": 0.25193191822361344,
+            "changed_fraction": 0.7813264208158075,
+            "identity": "part IDs carried through LOD and UV; nearest source mask gate",
+            "source_subregions": true,
+            "limitations": "Tire/hub source split is an estimated ellipse; priors are inferred flat colors, not recovered hidden texture"
+          }
+        }
+      ]
+    }
+  ],
+  "visual_comparison": {
+    "job": "2a29faf1-a0d1-4496-84d4-9684de96223e",
+    "lod": "model-lod2.glb",
+    "triangles": 1998,
+    "camera": {
+      "position": [
+        3,
+        1.7,
+        3
+      ],
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "fov": 40
+    },
+    "silhouette_preserved": true,
+    "clay_rgb_mae_without": 0.04731263592839241,
+    "clay_rgb_mae_with": 0.00944593083113432,
+    "interpretation": "One camera and fixed clay lighting against the reconstructed master, not a score against the reference photo. Normal maps do not restore silhouette."
+  },
+  "limitations": [
+    "Normal maps preserve existing surface detail, not silhouettes or missing parts.",
+    "Wheel paint protection excludes the spare wheel.",
+    "Most wheel texels still use measured material priors.",
+    "Ray coverage and one-view shading error are not general fidelity scores."
+  ]
+}

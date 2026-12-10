@@ -13,6 +13,7 @@ Os pesos e os checkouts dos motores não são redistribuídos neste repositório
 | rembg / U²-Net | Remoção de fundo | [Projeto](https://github.com/danielgatis/rembg) |
 | Three.js 0.180.0 | Visualizador no navegador | MIT; [aviso incluído](web/vendor/three/LICENSE.txt) |
 | Manifold | Redução e validação de superfícies fechadas | [Projeto](https://github.com/elalish/manifold) |
+| embreex | Interseção local de raios para transferência de normais | [Pacote e termos](https://pypi.org/project/embreex/) |
 
 Os instaladores fixam os commits dos motores e as dependências Python;
 os workers fixam as revisões dos pesos Hunyuan. Consulte os termos de cada
