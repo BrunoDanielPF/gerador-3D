@@ -11,7 +11,7 @@ from scipy.spatial import cKDTree
 def package_asset(folder):
     with zipfile.ZipFile(folder/"godot-asset.zip","w",zipfile.ZIP_DEFLATED) as archive:
         for path in folder.iterdir():
-            if path.is_file() and (path.suffix == ".glb" or path.name.endswith('-texture.png') or (path.name.startswith('reference-') and path.suffix=='.png') or path.name in ("metadata.json","GODOT.md","reference.png","quality-report.json","head-alignment.json","parts.json","process.json")):
+            if path.is_file() and (path.suffix == ".glb" or path.name.endswith(('-texture.png','-normal.png')) or (path.name.startswith('reference-') and path.suffix=='.png') or path.name in ("metadata.json","GODOT.md","reference.png","quality-report.json","head-alignment.json","parts.json","process.json")):
                 archive.write(path,path.name)
         for name in ('diagnostics','process'):
             diagnostics=folder/name
@@ -76,6 +76,8 @@ def collision_hull(source):
 
 
 def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, settings=None, appearance=None,lod_builder=None,notify=lambda p,m:None):
+    if flat and getattr(appearance,'normal_maps',False):
+        raise ValueError('Preservar relevo exige normais suaves; desative Faces marcadas.')
     folder.mkdir(parents=True, exist_ok=True)
     source=source.copy()
     source.fix_normals()
@@ -91,6 +93,10 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
         if appearance is not None:
             mesh=appearance(mesh,name,folder)
         mesh.apply_transform(transform)
+        if '_TANGENT' in mesh.vertex_attributes:
+            tangent=mesh.vertex_attributes['_TANGENT'].copy()
+            tangent[:,:3]=trimesh.util.unitize(tangent[:,:3]@transform[:3,:3].T)
+            mesh.vertex_attributes['_TANGENT']=tangent
         if lod_builder and index==0:collision_source=mesh.copy()
         if appearance is not None:
             for relative in appearance.last_stats.get('diagnostic_models',{}).values():
@@ -99,7 +105,11 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
         if flat:
             # Split corners for hard face normals while retaining vertex colors.
             mesh.unmerge_vertices()
-        mesh.export(folder/name, file_type="glb", include_normals=True)
+        if '_TANGENT' in mesh.vertex_attributes:
+            from .normal_maps import export_normal_glb
+            export_normal_glb(mesh,folder/name)
+        else:
+            mesh.export(folder/name, file_type="glb", include_normals=True)
         record={"file":name,"triangles":len(mesh.faces),"vertices":len(mesh.vertices),"bytes":(folder/name).stat().st_size}
         if reduction_validation:record['reduction_validation']=reduction_validation
         if appearance is not None:record.update(appearance.last_stats)

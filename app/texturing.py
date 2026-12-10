@@ -33,10 +33,15 @@ def camera_matrices(parameters, center, fov=40):
 
 
 class SurfaceRenderer:
-    def __init__(self,mesh,clay=False,normal_pass=False):
+    def __init__(self,mesh,clay=False,normal_pass=False,normal_mapped=False):
         self.ctx=moderngl.create_standalone_context()
         self.texture=None
-        if normal_pass:
+        if normal_mapped:
+            from .normal_maps import tangent_mesh
+            mesh=tangent_mesh(mesh)
+            self.setup_normal_clay(mesh)
+            layout='3f 3f 2f 4f';attributes=('position','normal','uv','tangent')
+        elif normal_pass:
             self.setup_normals(mesh)
             layout='3f 3f';attributes=('position','normal')
         elif clay:
@@ -63,6 +68,28 @@ class SurfaceRenderer:
         self.indices=self.ctx.buffer(np.asarray(mesh.faces,dtype='i4').tobytes())
         self.vao=self.ctx.vertex_array(self.program,[(self.buffer,layout,*attributes)],self.indices)
         self.frames={}
+
+    def setup_normal_clay(self,mesh):
+        image=mesh.visual.material.normalTexture
+        if image is None:raise ValueError('A normal texture is required for detail rendering.')
+        self.program=self.ctx.program(vertex_shader='''#version 330
+            uniform mat4 mvp;in vec3 position;in vec3 normal;in vec2 uv;in vec4 tangent;
+            out vec3 n;out vec4 t;out vec2 vuv;out vec3 vposition;
+            void main(){gl_Position=mvp*vec4(position,1);n=normal;t=tangent;vuv=uv;vposition=position;}
+        ''',fragment_shader='''#version 330
+            uniform mat3 normal_to_view;uniform sampler2D detail;
+            in vec3 n;in vec4 t;in vec2 vuv;in vec3 vposition;
+            layout(location=0)out vec4 appearance;layout(location=1)out vec4 world_position;
+            void main(){vec3 N=normalize(n);vec3 T=normalize(t.xyz-N*dot(N,t.xyz));
+                vec3 B=cross(N,T)*t.w;vec3 d=normalize(texture(detail,vuv).rgb*2-1);
+                vec3 normal=normal_to_view*normalize(T*d.x+B*d.y+N*d.z);
+                float light=0.25+0.55*max(dot(normal,normalize(vec3(1,2,3))),0)+0.2*max(dot(normal,normalize(vec3(-2,-1,1))),0);
+                appearance=vec4(vec3(.72,.79,.88)*light,1);world_position=vec4(vposition,1);}
+        ''')
+        image=image.convert('RGB');self.texture=self.ctx.texture(image.size,3,np.asarray(image)[::-1].copy().tobytes())
+        self.texture.filter=(moderngl.LINEAR,moderngl.LINEAR);self.program['detail']=0
+        vertices=np.column_stack([mesh.vertices,mesh.vertex_normals,mesh.visual.uv,mesh.vertex_attributes['_TANGENT']]).astype('f4')
+        self.buffer=self.ctx.buffer(vertices.tobytes())
 
     def setup_normals(self,mesh):
         self.program=self.ctx.program(vertex_shader='''#version 330
@@ -222,6 +249,7 @@ class TextureBaker:
     def __init__(self,source,reference,color_sampler,resolution=1024,projection_strength=.95,calibration=None):
         self.source=source;self.reference=np.asarray(reference,dtype=np.float32)/255
         self.color_sampler=color_sampler;self.resolution=resolution;self.projection_strength=projection_strength
+        self.normal_maps=False
         # Color anchors and silhouette drive calibration; no claim of geometric ground truth.
         coarse=source.simplify_quadric_decimation(face_count=8000) if len(source.faces)>8000 else source
         from scipy.spatial import cKDTree
@@ -240,6 +268,10 @@ class TextureBaker:
         options=xatlas.PackOptions();options.resolution=resolution;options.padding=4;options.bilinear=True
         atlas.generate(pack_options=options)
         vmapping,indices,uvs=atlas[0]
+        repaired_uv=0
+        if self.normal_maps:
+            from .normal_maps import repair_uv_triangles
+            vmapping,indices,uvs,repaired_uv=repair_uv_triangles(mesh,vmapping,indices,uvs,resolution)
         positions,normals=rasterize_uv(mesh,indices,uvs,vmapping,resolution)
         # Visibility must match the exported LOD, not the dense reconstruction.
         # Otherwise legitimate decimation deviations become false occlusions.
@@ -270,7 +302,22 @@ class TextureBaker:
         result=trimesh.Trimesh(vertices=mesh.vertices[vmapping],faces=indices,process=False)
         result.visual=trimesh.visual.TextureVisuals(uv=uvs,material=material)
         if '_PART_ID' in mesh.vertex_attributes:result.vertex_attributes['_PART_ID']=np.asarray(mesh.vertex_attributes['_PART_ID'])[vmapping]
+        normal_stats=None;normal_baseline=None
+        if self.normal_maps:
+            from .normal_maps import bake_normal_map
+            result.vertex_normals=mesh.vertex_normals[vmapping]
+            result,normal_texture,normal_stats=bake_normal_map(self.source,result,resolution)
+            normal_name=filename.replace('.glb','-normal.png');normal_texture.save(folder/normal_name)
+            result.visual.material.normalTexture=normal_texture
+            normal_stats['texture']=normal_name
+            normal_stats['repaired_uv_triangles']=repaired_uv
+            if filename=='model.glb':
+                from .normal_maps import export_normal_glb
+                baseline=result.copy(include_cache=True);baseline.visual.material=result.visual.material.copy();baseline.visual.material.normalTexture=None
+                path=folder/'diagnostics/normal-transfer/baseline.glb';path.parent.mkdir(parents=True,exist_ok=True)
+                export_normal_glb(baseline,path);normal_baseline='diagnostics/normal-transfer/baseline.glb'
         diagnostic_files={}
+        if normal_baseline:diagnostic_files['normal-baseline']=normal_baseline
         for label,values in getattr(self.color_sampler,'last_diagnostics',{}).items():
             diagnostic=np.zeros_like(pixels);diagnostic[occupied]=values
             diagnostic[gutter]=diagnostic[nearest[0][gutter],nearest[1][gutter]]
@@ -285,6 +332,7 @@ class TextureBaker:
         self.last_stats={'texture':texture_name,'resolution':resolution,'projected_texel_fraction':round(float((weights>.1).mean()),4),
                          'uv_vertices':len(result.vertices),'camera_fit':self.camera,'appearance_revision':'uv-lod-angle-v3'}
         if diagnostic_files:self.last_stats['diagnostic_models']=diagnostic_files
+        if normal_stats:self.last_stats['normal_map']=normal_stats
         return result
 
     def project(self,points,normals):

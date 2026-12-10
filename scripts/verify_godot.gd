@@ -28,6 +28,8 @@ func _initialize() -> void:
 		var triangles := 0
 		var colors := 0
 		var textures := 0
+		var normal_maps := 0
+		var tangent_vertices := 0
 		for instance in instances:
 			for surface in range(instance.mesh.get_surface_count()):
 				var arrays: Array = instance.mesh.surface_get_arrays(surface)
@@ -38,10 +40,17 @@ func _initialize() -> void:
 				var material: Material = instance.mesh.surface_get_material(surface)
 				if material is BaseMaterial3D and material.albedo_texture != null:
 					textures += 1
+				if material is BaseMaterial3D and material.normal_enabled and material.normal_texture != null:
+					normal_maps += 1
+					if arrays[Mesh.ARRAY_TANGENT] == null or arrays[Mesh.ARRAY_TANGENT].is_empty():
+						push_error("Mapa de normais sem tangentes: " + filename)
+						quit(1)
+						return
+					tangent_vertices += arrays[Mesh.ARRAY_TANGENT].size() / 4
 		if triangles < 1 or (filename != "collision.glb" and colors < 1 and textures < 1):
 			push_error("Geometria ou cores ausentes: " + filename)
 			quit(1)
 			return
-		print("GODOT_OK ", filename, " triangles=", triangles, " colored_vertices=", colors, " textures=", textures)
+		print("GODOT_OK ", filename, " triangles=", triangles, " colored_vertices=", colors, " textures=", textures, " normal_maps=", normal_maps, " tangent_vertices=", tangent_vertices)
 		scene.free()
 	quit(0)

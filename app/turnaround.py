@@ -71,6 +71,7 @@ def export_turnaround(mesh_y_up,references,folder,settings,geometry_stats,notify
         except (OSError,RuntimeError,ImportError,ValueError) as error:
             paint_report={'applied':False,'reason':'Wheel masks unavailable: '+str(error)}
     baker=ReferenceSetBaker(source,views,settings.get('texture_resolution',1024),head_alignment=alignment,wheel_paint=wheel_paint)
+    baker.normal_maps=settings.get('normal_maps',False)
     notify(80,f'Aplicando {len(roles)} referências nas faces visíveis e preparando os LODs…')
     metadata=export_asset(source,folder,settings['triangles'],settings['size_m'],settings['flat'],settings,appearance=baker,lod_builder=wheel_builder,notify=notify)
     transform=godot_transform(source,settings['size_m']);cameras={}
@@ -78,7 +79,7 @@ def export_turnaround(mesh_y_up,references,folder,settings,geometry_stats,notify
         camera=camera.copy()
         for key in ('position','target'):camera[key]=trimesh.transform_points([camera[key]],transform)[0].tolist()
         cameras[role]=camera
-    metadata.update(generator=f'Hunyuan3D-2mv Turbo + {len(roles)} actual named texture references',geometry_engine=geometry_stats,
+    metadata.update(generator=f'{geometry_stats.get("engine","Hunyuan3D-2mv")} + {len(roles)} actual named texture references',geometry_engine=geometry_stats,
                     colors=f'UV texture from {len(roles)} observed references; unobserved surfaces use a neutral prior',
                     reference_cameras=cameras,reference_images={role:f'reference-{role}.png' for role in views},
                     input_contract='4x2-turnaround-v1',geometry_reference_count=4,texture_reference_count=len(roles),hidden_appearance_generated=False,

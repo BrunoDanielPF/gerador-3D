@@ -6,7 +6,7 @@ import vm from 'node:vm';
 const source=readFileSync(new URL('../web/model.js',import.meta.url),'utf8').replace(/^import .*;\r?$/gm,'');
 const state=new Map();
 
-async function page(initial, {cancelRequested=false, sheet={ready:true,roles:[]}}={}){
+async function page(initial, {cancelRequested=false, sheet={ready:true,roles:[]},capabilities={}}={}){
   let url=new URL(initial);
   const elements=new Map(), requests=[];
   const el=id=>{
@@ -20,6 +20,7 @@ async function page(initial, {cancelRequested=false, sheet={ready:true,roles:[]}
   const fetch=async(path,options)=>{
     requests.push([path,options?.method,options?.body]);
     let data={};
+    if(path==='/api/models/engine')data=capabilities;
     if(path==='/api/models')data={id:'B',status:'queued'};
     if(path==='/api/models/A')data={id:'A',status:'failed',message:'Previous attempt'};
     if(path==='/api/models/B')data={id:'B',status:'running',progress:25,cancel_requested:cancelRequested};
@@ -75,4 +76,24 @@ test('multiview requires confirmation and submits the chosen cell order',async()
   await vm.runInContext("refresh(); $('generate').onclick()",p.context);
   const req=p.requests.find(([path,method])=>path==='/api/models'&&method==='POST');
   assert.deepEqual(JSON.parse(req[2]).reference_roles,roles);
+});
+
+
+test('detail options follow server capability and reject incompatible UI combinations',async()=>{
+  state.clear();
+  const p=await page('http://localhost:8765/',{capabilities:{part_refinement_available:true,region_refinement_available:true,normal_maps_available:true,wheel_paint_available:true}});
+  p.el('engine').value='hunyuan-mv';p.el('regular-wheels').checked=true;
+  vm.runInContext('updateEngineMode()',p.context);
+  assert.equal(p.el('normal-maps').disabled,false);assert.equal(p.el('wheel-paint').disabled,false);
+  p.el('normal-maps').checked=true;p.el('wheel-paint').checked=true;
+  await vm.runInContext("asset={id:'test'}; $('generate').onclick()",p.context);
+  const payload=JSON.parse(p.requests.find(([path,method])=>path==='/api/models'&&method==='POST')[2]);
+  assert.equal(payload.normal_maps,true);assert.equal(payload.wheel_paint,true);
+  p.el('flat').checked=true;p.el('flat').onchange();
+  assert.equal(p.el('normal-maps').disabled,true);assert.equal(p.el('normal-maps').checked,false);
+  p.el('regular-wheels').checked=false;p.el('regular-wheels').onchange();
+  assert.equal(p.el('wheel-paint').disabled,true);assert.equal(p.el('wheel-paint').checked,false);
+  const old=await page('http://localhost:8765/');old.el('engine').value='hunyuan-mv';
+  vm.runInContext('updateEngineMode()',old.context);
+  assert.equal(old.el('normal-maps').disabled,true);assert.equal(old.el('wheel-paint').disabled,true);
 });

@@ -2,6 +2,12 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import {comparableViews,comparableModels,ComparisonView} from '../web/compare.js';
 const camera={position:[4,1,0],target:[0,1,0],fov:40};
+test('normal transfer exposes an actual baseline only when a normal map exists',()=>{
+  const lod={normal_map:{matched_fraction:.9},diagnostic_models:{'normal-baseline':'diagnostics/normal-transfer/baseline.glb'}};
+  assert.equal(comparableModels({lods:[lod]})[1].label,'Sem mapa de relevo · controle');
+  assert.equal(comparableModels({lods:[{...lod,normal_map:null}]}).length,1);
+  assert.equal(comparableModels({lods:[{...lod,diagnostic_models:{'normal-baseline':'diagnostics/../outside.glb'}}]}).length,1);
+});
 test('dense volume can be inspected without replacing the final model or allowing external paths',()=>{
   const models=comparableModels({high_mesh:'model-high.glb'});
   assert.deepEqual(models.map(x=>x.file),['model.glb','model-high.glb']);

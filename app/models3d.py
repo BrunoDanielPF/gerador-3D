@@ -11,7 +11,7 @@ from pathlib import Path
 from typing import Literal
 
 from fastapi import APIRouter, HTTPException
-from pydantic import BaseModel, Field, field_validator
+from pydantic import BaseModel, Field, field_validator, model_validator
 from app.reference_sheet import validate_reference_roles
 
 ROOT=Path(__file__).resolve().parent.parent
@@ -40,7 +40,17 @@ class Reconstruction(BaseModel):
     coherent_parts: bool=True
     regular_wheels: bool=False
     segmented_head: bool=False
+    normal_maps: bool=False
+    wheel_paint: bool=False
     reference_roles: list[str] | None = None
+
+    @model_validator(mode='after')
+    def validate_detail_options(self):
+        if self.normal_maps and (self.engine!='hunyuan-mv' or self.appearance!='texture' or self.flat):
+            raise ValueError('Preservar relevo exige prancha multivista, textura UV e faces suaves.')
+        if self.wheel_paint and (self.engine!='hunyuan-mv' or not self.regular_wheels):
+            raise ValueError('Proteger pintura das rodas exige prancha multivista e correção das rodas.')
+        return self
 
     @field_validator('reference_roles')
     @classmethod
@@ -119,6 +129,7 @@ def engine():
     return {"engine":"TripoSR", "source_available":(ROOT/"vendor"/"TripoSR"/"tsr"/"system.py").exists(),
             "dependencies_available":all(importlib.util.find_spec(m) is not None for m in ("omegaconf","trimesh","skimage","rembg","fast_simplification")),
             "format":"GLB", "target":"Godot 4", "local":True,'part_refinement_available':True,'region_refinement_available':True,
+            'normal_maps_available':importlib.util.find_spec('embreex') is not None,'wheel_paint_available':True,
             'hunyuan_available':(ROOT/'vendor'/'Hunyuan3D-2'/'hy3dgen').exists() and all(importlib.util.find_spec(m) is not None for m in ('torchvision','pymeshlab'))}
 
 
@@ -132,6 +143,8 @@ def create(request: Reconstruction):
         raise HTTPException(409,"Execute instalar.ps1 para preparar o motor 3D.")
     if request.engine in ('hunyuan-mini','hunyuan-mv') and not engine()['hunyuan_available']:
         raise HTTPException(409,'Execute instalar-experimento-hunyuan.ps1 para preparar esse motor experimental.')
+    if request.normal_maps and not engine().get('normal_maps_available',False):
+        raise HTTPException(409,'Instale as dependências atualizadas de requirements-3d.txt e reinicie o servidor para preservar relevo.')
     if request.engine=='hunyuan-mv' and (request.appearance!='texture' or not request.remove_bg):
         raise HTTPException(422,'O modo prancha usa textura UV e separação de fundo para cada vista.')
     with lock:

@@ -18,6 +18,10 @@ export function comparableModels(meta){
   if(meta?.high_mesh==='model-high.glb'){
     models.push({file:meta.high_mesh,label:'Volume original · antes da redução',note:'Geometria reconstruída antes dos refinamentos e da redução. A pintura final não foi aplicada a esta versão. Arquivo mais pesado: o carregamento pode demorar.'});
   }
+  const normalBaseline=meta?.lods?.[0]?.diagnostic_models?.['normal-baseline'];
+  if(meta?.lods?.[0]?.normal_map&&typeof normalBaseline==='string'&&/^diagnostics\/[a-z0-9_/-]+\.glb$/i.test(normalBaseline)){
+    models.push({file:normalBaseline,label:'Sem mapa de relevo · controle',note:'Mesma geometria e pintura, com o mapa de normais desativado. Compare a iluminação dos detalhes; a silhueta permanece igual.'});
+  }
   const spare=meta?.structural_experiments?.spare;
   if(spare?.applied_to_final_model===false&&typeof spare.preview==='string'&&/^diagnostics\/[a-z0-9_/-]+\.glb$/i.test(spare.preview)){
     models.push({file:spare.preview,label:'Estepe · protótipo sem pintura',note:'Protótipo separado: junção com a carroceria ainda irregular. As cores sólidas identificam peças; a pintura não foi aplicada.'});
