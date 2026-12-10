@@ -42,10 +42,13 @@ class Reconstruction(BaseModel):
     segmented_head: bool=False
     normal_maps: bool=False
     wheel_paint: bool=False
+    preserve_thin_parts: bool=False
     reference_roles: list[str] | None = None
 
     @model_validator(mode='after')
     def validate_detail_options(self):
+        if self.preserve_thin_parts and self.engine!='hunyuan-mv':
+            raise ValueError('A proteção de partes finas é experimental para prancha multivista.')
         if self.normal_maps and (self.engine!='hunyuan-mv' or self.appearance!='texture' or self.flat):
             raise ValueError('Preservar relevo exige prancha multivista, textura UV e faces suaves.')
         if self.wheel_paint and (self.engine!='hunyuan-mv' or not self.regular_wheels):
@@ -130,6 +133,7 @@ def engine():
             "dependencies_available":all(importlib.util.find_spec(m) is not None for m in ("omegaconf","trimesh","skimage","rembg","fast_simplification")),
             "format":"GLB", "target":"Godot 4", "local":True,'part_refinement_available':True,'region_refinement_available':True,
             'normal_maps_available':importlib.util.find_spec('embreex') is not None,'wheel_paint_available':True,
+            'thin_parts_available':all(importlib.util.find_spec(m) is not None for m in ('embreex','pymeshlab')),
             'hunyuan_available':(ROOT/'vendor'/'Hunyuan3D-2'/'hy3dgen').exists() and all(importlib.util.find_spec(m) is not None for m in ('torchvision','pymeshlab'))}
 
 
@@ -145,6 +149,8 @@ def create(request: Reconstruction):
         raise HTTPException(409,'Execute instalar-experimento-hunyuan.ps1 para preparar esse motor experimental.')
     if request.normal_maps and not engine().get('normal_maps_available',False):
         raise HTTPException(409,'Instale as dependências atualizadas de requirements-3d.txt e reinicie o servidor para preservar relevo.')
+    if request.preserve_thin_parts and not engine().get('thin_parts_available',False):
+        raise HTTPException(409,'Atualize as dependências base e experimentais para proteger partes finas.')
     if request.engine=='hunyuan-mv' and (request.appearance!='texture' or not request.remove_bg):
         raise HTTPException(422,'O modo prancha usa textura UV e separação de fundo para cada vista.')
     with lock:

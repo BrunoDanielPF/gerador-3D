@@ -59,7 +59,7 @@ def remove_wheel_volumes(source,parameters):
             cutters.append(trimesh.boolean.intersection([cylinder,box],engine='manifold'))
     return trimesh.boolean.difference([source,*cutters],engine='manifold')
 
-def constrained_vehicle_lod(body,parameters,budget,sections):
+def constrained_vehicle_lod(body,parameters,budget,sections,body_reducer=None):
     if budget<356:raise ValueError('Regular wheels require at least 356 triangles per LOD.')
     sections=min(sections,max(8,(budget-100)//32))
     parts=[]
@@ -71,13 +71,13 @@ def constrained_vehicle_lod(body,parameters,budget,sections):
             hub.apply_transform(trimesh.transformations.rotation_matrix(np.pi/2,[0,1,0]))
             hub.apply_translation([side*(track+width/2+width*.04375),height,back if rear else front]);hub.visual.vertex_colors=[230,158,72,255];parts.append(hub)
     wheel_faces=sum(len(p.faces) for p in parts);target=max(100,budget-wheel_faces)
-    reduced,closure=closed_body_lod(body,target)
+    reduced,closure=closed_body_lod(body,target,reducer=body_reducer)
     reduced.visual.vertex_colors=[183,123,62,255]
     result=trimesh.util.concatenate([reduced,*parts])
     result.vertex_attributes['_PART_ID']=np.concatenate([np.zeros(len(reduced.vertices),dtype='float32'),*[np.full(len(part.vertices),i+1,dtype='float32') for i,part in enumerate(parts)]])[:,None]
     return result,{'body_triangles':len(reduced.faces),'wheel_triangles':wheel_faces,'segments':sections,'body_closure':closure,'part_labels':{0:'body',1:'front_right_tire',2:'front_right_hub',3:'front_left_tire',4:'front_left_hub',5:'back_right_tire',6:'back_right_hub',7:'back_left_tire',8:'back_left_hub'}}
 
-def make_wheel_builder(source,views,detections,size_m):
+def make_wheel_builder(source,views,detections,size_m,preserve_thin_parts=False):
     from app.mesh import godot_transform
     from app.texturing import pose_matrix
     transform=godot_transform(source,size_m);inverse=np.linalg.inv(transform)
@@ -90,8 +90,12 @@ def make_wheel_builder(source,views,detections,size_m):
     if parameters is None:return None,report
     try:body=remove_wheel_volumes(world,parameters)
     except (ValueError,ImportError,RuntimeError) as error:return None,dict(report,applied=False,reason=str(error))
+    body_reducer=None
+    if preserve_thin_parts:
+        from .thin_parts import ThicknessReducer
+        body_reducer=ThicknessReducer(body)
     def builder(source,budget,level):
-        mesh,stats=constrained_vehicle_lod(body,parameters,budget,(32,20,12)[level]);mesh.apply_transform(inverse)
+        mesh,stats=constrained_vehicle_lod(body,parameters,budget,(32,20,12)[level],body_reducer=body_reducer);mesh.apply_transform(inverse)
         builder.last_stats=stats;return mesh
     builder.last_stats={};report['scope']='Four road wheels; spare tire unchanged; static consolidated mesh'
     return builder,report

@@ -1,0 +1,153 @@
+{
+  "case": "6763ba43-250c-4761-9c2d-e7c7f66817d6",
+  "budget": 2000,
+  "thickness": {
+    "method": "bounded inverse thickness weights + topology/normal constrained quadrics",
+    "weighted": true,
+    "valid_ray_fraction": 0.9977115173576724,
+    "thickness_measurement": "face-center inward chords; minimum incident chord per vertex",
+    "thin_vertex_fraction": 0.05012180213622208,
+    "maximum_weight": 64.0,
+    "limitation": "Inward ray chords approximate local thickness; they do not identify semantic parts or recover missing geometry."
+  },
+  "cameras": [
+    {
+      "position": [
+        3.2093023255813953,
+        1.7488372093023254,
+        3.2093023255813953
+      ],
+      "target": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "fov": 40
+    },
+    {
+      "position": [
+        -3.2093023255813953,
+        1.7488372093023254,
+        -3.2093023255813953
+      ],
+      "target": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "fov": 40
+    }
+  ],
+  "methods": [
+    {
+      "method": "current",
+      "triangles": 1998,
+      "closure": {
+        "method": "quadric reduction + solid and exact-position topology validation at float32 export precision",
+        "detail_protection": null,
+        "before_closed": false,
+        "after_closed": true,
+        "before_triangles": 2000,
+        "after_triangles": 1998,
+        "maximum_export_quantization": 2.9732339590360368e-08,
+        "reduction_attempts": 1,
+        "separated_contact_vertices": 6,
+        "maximum_contact_displacement": 5.964504003529587e-06
+      },
+      "seconds": 0.27,
+      "views": [
+        {
+          "silhouette_iou": 0.9739853847082981,
+          "thin_pixels": 3562,
+          "thin_surface_coverage": 0.8354856822010107
+        },
+        {
+          "silhouette_iou": 0.9753975763865572,
+          "thin_pixels": 3440,
+          "thin_surface_coverage": 0.8220930232558139
+        }
+      ],
+      "mean_thin_coverage": 0.8287893527284123,
+      "mean_iou": 0.9746914805474276
+    },
+    {
+      "method": "topology_unweighted",
+      "triangles": 2000,
+      "closure": {
+        "method": "quadric reduction + solid and exact-position topology validation at float32 export precision",
+        "detail_protection": {
+          "method": "bounded inverse thickness weights + topology/normal constrained quadrics",
+          "weighted": false,
+          "valid_ray_fraction": 0.9977115173576724,
+          "thickness_measurement": "face-center inward chords; minimum incident chord per vertex",
+          "thin_vertex_fraction": 0.05012180213622208,
+          "maximum_weight": 1.0,
+          "limitation": "Inward ray chords approximate local thickness; they do not identify semantic parts or recover missing geometry."
+        },
+        "before_closed": true,
+        "after_closed": true,
+        "before_triangles": 2000,
+        "after_triangles": 2000,
+        "maximum_export_quantization": 2.978670943232231e-08,
+        "reduction_attempts": 1,
+        "separated_contact_vertices": 0,
+        "maximum_contact_displacement": 0.0
+      },
+      "seconds": 3.34,
+      "views": [
+        {
+          "silhouette_iou": 0.9856494783003176,
+          "thin_pixels": 3562,
+          "thin_surface_coverage": 0.9590117911285795
+        },
+        {
+          "silhouette_iou": 0.9863539119804401,
+          "thin_pixels": 3440,
+          "thin_surface_coverage": 0.9566860465116279
+        }
+      ],
+      "mean_thin_coverage": 0.9578489188201037,
+      "mean_iou": 0.9860016951403788
+    },
+    {
+      "method": "topology_weighted",
+      "triangles": 2000,
+      "closure": {
+        "method": "quadric reduction + solid and exact-position topology validation at float32 export precision",
+        "detail_protection": {
+          "method": "bounded inverse thickness weights + topology/normal constrained quadrics",
+          "weighted": true,
+          "valid_ray_fraction": 0.9977115173576724,
+          "thickness_measurement": "face-center inward chords; minimum incident chord per vertex",
+          "thin_vertex_fraction": 0.05012180213622208,
+          "maximum_weight": 64.0,
+          "limitation": "Inward ray chords approximate local thickness; they do not identify semantic parts or recover missing geometry."
+        },
+        "before_closed": true,
+        "after_closed": true,
+        "before_triangles": 2000,
+        "after_triangles": 2000,
+        "maximum_export_quantization": 2.9773745802152973e-08,
+        "reduction_attempts": 1,
+        "separated_contact_vertices": 0,
+        "maximum_contact_displacement": 0.0
+      },
+      "seconds": 3.22,
+      "views": [
+        {
+          "silhouette_iou": 0.9852423606180989,
+          "thin_pixels": 3562,
+          "thin_surface_coverage": 0.9814710836608647
+        },
+        {
+          "silhouette_iou": 0.9863260660321147,
+          "thin_pixels": 3440,
+          "thin_surface_coverage": 0.9741279069767442
+        }
+      ],
+      "mean_thin_coverage": 0.9777994953188045,
+      "mean_iou": 0.9857842133251068
+    }
+  ],
+  "limitation": "Coverage measures proximity to visible thin regions of the reconstructed master within 2% of its extent. It does not measure accuracy against the supplied image. Reducer choice and weighting are separate variables."
+}

@@ -1,0 +1,34 @@
+{
+  "case_id": "chest",
+  "kind": "non-character prop",
+  "source_sha256": "7cec919c30a427a7e91376fb43ab0d9b8a5f9b5e8af1a9d61ef7a726b4911019",
+  "rgba_sha256": "274b0dca7a996966fc9fda0da408a9ca779f9e98d2272fd7bf5a10b8f9edf7b9",
+  "size": [
+    1280,
+    853
+  ],
+  "image_distributed": false,
+  "reference_roles": [
+    "front",
+    "front_left",
+    "left",
+    "back_left",
+    "back",
+    "back_right",
+    "right",
+    "front_right"
+  ],
+  "independent_baseline": "630f90a3-83a6-4992-b98c-d01083867cea",
+  "baseline_commit": "6ecaca42b0f1291a1ec4ad735b4c96d2963c4dd8",
+  "expected_head_refinement": false,
+  "expected_wheel_refinement": false,
+  "manual_review": [
+    "curved lid",
+    "front lock",
+    "rear hinges",
+    "side handles",
+    "metal bands",
+    "paint agreement in oblique views"
+  ],
+  "limitation": "Only the first run is an independent application-development control. Later runs using these findings are development/regression cases; foundational model training data is unknown."
+}

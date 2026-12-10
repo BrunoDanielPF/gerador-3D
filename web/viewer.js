@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {fitBoxDistance} from './framing.js?v=1';
 
 export class ModelViewer {
   constructor(container,{fixed=false}={}){
@@ -25,7 +26,7 @@ export class ModelViewer {
   renderFrame(){this.renderer.render(this.scene,this.camera);}
   originHeight(){this.camera.updateMatrixWorld();return (1-new THREE.Vector3(0,0,0).project(this.camera).y)*50;}
   referenceView(camera){this.referenceFov=camera.fov;this.camera.position.fromArray(camera.position);this.controls.target.fromArray(camera.target);this.camera.near=.01;this.camera.far=1000;this.controls.autoRotate=false;this.controls.update();this.resize();}
-  reset(){if(!this.object)return;this.referenceFov=null;this.camera.fov=35;const bounds=new THREE.Box3().setFromObject(this.object),center=bounds.getCenter(new THREE.Vector3()),size=bounds.getSize(new THREE.Vector3()).length();this.controls.target.copy(center);this.camera.position.copy(center).add(new THREE.Vector3(size*.85,size*.5,size*.95));this.camera.near=Math.max(.001,size/1000);this.camera.far=Math.max(100,size*20);this.camera.updateProjectionMatrix();this.controls.update();}
+  reset(){if(!this.object)return;this.referenceFov=null;this.camera.fov=35;const bounds=new THREE.Box3().setFromObject(this.object),center=bounds.getCenter(new THREE.Vector3()),size=bounds.getSize(new THREE.Vector3()).length();const frame=fitBoxDistance(bounds.min.toArray(),bounds.max.toArray(),this.camera.aspect,this.camera.fov);this.controls.target.copy(center);this.camera.position.copy(center).add(new THREE.Vector3(...frame.direction).multiplyScalar(frame.distance));this.camera.near=Math.max(.001,size/1000);this.camera.far=Math.max(100,size*20,frame.distance*2);this.camera.updateProjectionMatrix();this.controls.update();if(this.fixed)this.renderFrame();}
   disposeObject(object){const textures=new Set(),materials=new Set();object.traverse(o=>{if(o.isMesh){o.geometry.dispose();for(const m of Array.isArray(o.material)?o.material:[o.material]){materials.add(m);for(const value of Object.values(m))if(value?.isTexture)textures.add(value);}}});for(const texture of textures)texture.dispose();for(const material of materials)material.dispose();}
   async load(url){const version=++this.loadVersion;const gltf=await this.loader.loadAsync(url);if(version!==this.loadVersion){this.disposeObject(gltf.scene);return;}if(this.object){this.scene.remove(this.object);this.disposeObject(this.object);}this.object=gltf.scene;this.object.traverse(o=>{if(o.isMesh){o.material.side=THREE.DoubleSide;o.material.wireframe=this.wire;}});this.scene.add(this.object);this.reset();if(this.fixed)this.renderFrame();}
   async inspectBounds(url){

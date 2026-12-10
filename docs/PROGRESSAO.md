@@ -213,3 +213,23 @@ A capivara foi comparada nos três perfis, com câmeras fixas e recalibradas.
 O Standard continua experimental; a medição não substitui a correção da
 forma. [Ensaio da capivara](PERFIS-GEOMETRIA-CAPIVARA.md) e
 [plano em execução](PLANO-IMPLEMENTACAO.md).
+
+## Baú independente e preservação de peças finas
+
+O primeiro baú foi gerado antes dos ajustes específicos, com protocolo e 49
+artefatos congelados. Virou caso registrado de regressão após essa avaliação;
+não é mais um teste inédito. Cabeça e rodas não foram aplicadas ao objeto.
+[Controle, medições e limitações](TESTE-GENERALIZACAO-BAU.md).
+
+Novo redutor opcional preserva topologia/normais e prioriza regiões finas.
+Na comparação com o mestre denso, a cobertura fina do pescador passou de
+82,88% para 97,78%. A maior parte veio da troca do redutor; os pesos tiveram
+ganho adicional no pescador, mas foram ligeiramente inferiores à variante
+sem pesos no baú. Continua experimental e desativado por padrão.
+[Comparação de três variantes](ACESSORIOS-FINOS.md).
+
+Os três LODs do pescador e do baú importaram no Godot com mapas de normais.
+A recentralização da prévia passou a considerar também a largura do painel,
+corrigindo o corte de objetos largos. 108 testes Python e 20 JavaScript
+passaram. Pintura oblíqua, correção estrutural de posições e estepe seguem
+pendentes; a animação continua em uma fase posterior.

@@ -62,7 +62,7 @@ def export_turnaround(mesh_y_up,references,folder,settings,geometry_stats,notify
             if settings['triangles']<1500:wheel_report={'applied':False,'reason':'Use at least 1,500 triangles to preserve regular wheels in all LODs.'}
             else:
                 from app.vehicle_structure import make_wheel_builder
-                wheel_builder,wheel_report=make_wheel_builder(source,views,parts['detections'],settings['size_m'])
+                wheel_builder,wheel_report=make_wheel_builder(source,views,parts['detections'],settings['size_m'],preserve_thin_parts=settings.get('preserve_thin_parts',False))
     wheel_paint=None;paint_report={'applied':False,'reason':'Experimental wheel painting not requested.'}
     if settings.get('wheel_paint',False) and wheel_builder and parts:
         from app.wheel_paint import segment_road_wheels

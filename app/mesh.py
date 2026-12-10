@@ -23,12 +23,13 @@ def package_asset(folder):
             if path.is_file():archive.write(path,path.relative_to(folder))
 
 
-def simplify_colored(source, triangles):
+def simplify_colored(source, triangles,reducer=None):
     if source.is_watertight and source.is_winding_consistent:
         from app.solid_lod import closed_body_lod
-        reduced,report=closed_body_lod(source,triangles)
+        reduced,report=closed_body_lod(source,triangles,reducer=reducer)
         reduced.metadata['reduction_validation']=report
     else:
+        if reducer:raise ValueError('Thin-part reduction requires a closed oriented source.')
         reduced=source.copy() if len(source.faces)<=triangles else source.simplify_quadric_decimation(face_count=triangles)
         reduced.metadata['reduction_validation']={'after_closed':False,'reason':'Source is not closed and oriented; no speculative repair.'}
     if source.visual.kind == "vertex":
@@ -84,10 +85,15 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
     transform=godot_transform(source,size_m)
     normalized=source.copy();normalized.apply_transform(transform)
     normalized.export(folder/'model-high.glb',file_type='glb',include_normals=True)
+    thin_reducer=None
+    if (settings or {}).get('preserve_thin_parts') and not lod_builder:
+        from .thin_parts import ThicknessReducer
+        notify(80,'Medindo espessura e protegendo regiões finas na redução…')
+        thin_reducer=ThicknessReducer(source)
     lods = [];collision_source=normalized
     for index, target in enumerate((budget, max(100,budget//2), max(100,budget//4))):
         notify(81+index*4,f'Preparando geometria e textura do nível {index}…')
-        mesh = lod_builder(source,target,index) if lod_builder else simplify_colored(source, target)
+        mesh = lod_builder(source,target,index) if lod_builder else simplify_colored(source, target,reducer=thin_reducer)
         reduction_validation=mesh.metadata.get('reduction_validation')
         name = "model.glb" if index == 0 else f"model-lod{index}.glb"
         if appearance is not None:

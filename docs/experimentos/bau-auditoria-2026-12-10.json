@@ -1,0 +1,346 @@
+{
+  "job": "d99ec210-92f4-441c-aef6-dff2a487ee67",
+  "method": "Independent camera fitting per view, canonical yaw constrained; not known-camera ground truth.",
+  "views": [
+    {
+      "role": "front",
+      "held_out": false,
+      "silhouette_iou": 0.9362177250523378,
+      "color_mae_common": 0.009367870383755146,
+      "camera": {
+        "fit_version": "canonical-view-v1",
+        "azimuth_hint": 270,
+        "parameters": [
+          272.630478488359,
+          -4.902179146758087,
+          6.397966709921021,
+          -0.006999750360635395,
+          -0.014229236398663879
+        ],
+        "center": [
+          8.96751880645752e-05,
+          0.0002776980400085449,
+          0.6017573192439158
+        ],
+        "position": [
+          0.2856539543132067,
+          -6.367889905693109,
+          0.04079100616720921
+        ],
+        "target": [
+          -0.006902699518899103,
+          -4.3551191321188564e-05,
+          0.5875280828452519
+        ],
+        "fov": 40,
+        "silhouette_iou": 0.9329,
+        "coarse_color_error": 0.022,
+        "fit_cost": 0.0671,
+        "projection_enabled": true
+      }
+    },
+    {
+      "role": "left",
+      "held_out": false,
+      "silhouette_iou": 0.9058372390285471,
+      "color_mae_common": 0.0369443498036594,
+      "camera": {
+        "fit_version": "canonical-view-v1",
+        "azimuth_hint": 0,
+        "parameters": [
+          3.0962091280302406,
+          12.315931186578526,
+          6.321242620623139,
+          -0.042237914028411906,
+          -0.14788634992636662
+        ],
+        "center": [
+          8.96751880645752e-05,
+          0.0002776980400085449,
+          0.6017573192439158
+        ],
+        "position": [
+          6.169123420359622,
+          0.2916716031328373,
+          1.8022049610174196
+        ],
+        "target": [
+          0.0023710609306476175,
+          -0.041898559031536504,
+          0.4538709693175492
+        ],
+        "fov": 40,
+        "silhouette_iou": 0.9046,
+        "coarse_color_error": 0.0363,
+        "fit_cost": 0.0954,
+        "projection_enabled": true
+      }
+    },
+    {
+      "role": "back",
+      "held_out": false,
+      "silhouette_iou": 0.9251093674050413,
+      "color_mae_common": 0.030598011669337996,
+      "camera": {
+        "fit_version": "canonical-view-v1",
+        "azimuth_hint": 90,
+        "parameters": [
+          86.92172541117857,
+          -5.212513472627299,
+          6.386967019082648,
+          -0.0381631236158739,
+          -0.012474356427584703
+        ],
+        "center": [
+          8.96751880645752e-05,
+          0.0002776980400085449,
+          0.6017573192439158
+        ],
+        "position": [
+          0.37976066607165065,
+          6.349604945648166,
+          0.00902649510942044
+        ],
+        "target": [
+          0.0381977333910268,
+          -0.001771668720753287,
+          0.5892829628163312
+        ],
+        "fov": 40,
+        "silhouette_iou": 0.9307,
+        "coarse_color_error": 0.0324,
+        "fit_cost": 0.0693,
+        "projection_enabled": true
+      }
+    },
+    {
+      "role": "right",
+      "held_out": false,
+      "silhouette_iou": 0.9164155894644767,
+      "color_mae_common": 0.03057501826993696,
+      "camera": {
+        "fit_version": "canonical-view-v1",
+        "azimuth_hint": 180,
+        "parameters": [
+          176.62027136883322,
+          12.245677210207054,
+          6.349089177282204,
+          0.043180045176006036,
+          -0.10314684307942973
+        ],
+        "center": [
+          8.96751880645752e-05,
+          0.0002776980400085449,
+          0.6017573192439158
+        ],
+        "position": [
+          -6.196293575035139,
+          0.32295543283042777,
+          1.845277321827235
+        ],
+        "target": [
+          -0.0024559262407389875,
+          -0.04282724616326813,
+          0.4986104761644861
+        ],
+        "fov": 40,
+        "silhouette_iou": 0.9078,
+        "coarse_color_error": 0.0269,
+        "fit_cost": 0.0922,
+        "projection_enabled": true
+      }
+    },
+    {
+      "role": "front_left",
+      "held_out": true,
+      "silhouette_iou": 0.9252827009687976,
+      "color_mae_common": 0.10953679341209234,
+      "camera": {
+        "fit_version": "canonical-view-v1",
+        "azimuth_hint": 315,
+        "parameters": [
+          312.92635148588016,
+          -10.555657154398897,
+          6.3424384884010765,
+          0.07466412626016507,
+          0.020789605594590234
+        ],
+        "center": [
+          8.96751880645752e-05,
+          0.0002776980400085449,
+          0.6017573192439158
+        ],
+        "position": [
+          4.30122937891522,
+          -4.5144033062322,
+          -0.5393280209224749
+        ],
+        "target": [
+          0.054760969249256664,
+          0.05112827675715329,
+          0.622546924838506
+        ],
+        "fov": 40,
+        "silhouette_iou": 0.9314,
+        "coarse_color_error": 0.102,
+        "fit_cost": 0.0686,
+        "projection_enabled": true
+      }
+    },
+    {
+      "role": "back_left",
+      "held_out": true,
+      "silhouette_iou": 0.9260086739387567,
+      "color_mae_common": 0.09502440129721683,
+      "camera": {
+        "fit_version": "canonical-view-v1",
+        "azimuth_hint": 45,
+        "parameters": [
+          45.37631698399899,
+          -10.518830644533907,
+          6.390256800476213,
+          -0.08249883704900876,
+          0.024456627211247
+        ],
+        "center": [
+          8.96751880645752e-05,
+          0.0002776980400085449,
+          0.6017573192439158
+        ],
+        "position": [
+          4.472190954161299,
+          4.414068602327661,
+          -0.5403828296335083
+        ],
+        "target": [
+          0.058807047063035175,
+          -0.057673387838819576,
+          0.6262139464551628
+        ],
+        "fov": 40,
+        "silhouette_iou": 0.9323,
+        "coarse_color_error": 0.0886,
+        "fit_cost": 0.0677,
+        "projection_enabled": true
+      }
+    },
+    {
+      "role": "back_right",
+      "held_out": true,
+      "silhouette_iou": 0.9232207894477803,
+      "color_mae_common": 0.0914371864827056,
+      "camera": {
+        "fit_version": "canonical-view-v1",
+        "azimuth_hint": 135,
+        "parameters": [
+          133.73173274435274,
+          -10.98664191726409,
+          6.331375763975435,
+          0.013275016704703175,
+          0.013408274730300361
+        ],
+        "center": [
+          8.96751880645752e-05,
+          0.0002776980400085449,
+          0.6017573192439158
+        ],
+        "position": [
+          -4.306054248454167,
+          4.482202861147318,
+          -0.5914688294982156
+        ],
+        "target": [
+          -0.009502644741150769,
+          -0.00889909153400515,
+          0.6151655939742162
+        ],
+        "fov": 40,
+        "silhouette_iou": 0.9377,
+        "coarse_color_error": 0.0861,
+        "fit_cost": 0.0623,
+        "projection_enabled": true
+      }
+    },
+    {
+      "role": "front_right",
+      "held_out": true,
+      "silhouette_iou": 0.925852096336721,
+      "color_mae_common": 0.1159171662124208,
+      "camera": {
+        "fit_version": "canonical-view-v1",
+        "azimuth_hint": 225,
+        "parameters": [
+          228.22262559808678,
+          -12.309999218942572,
+          6.365807813454272,
+          -0.01882172704111708,
+          0.005154652358498546
+        ],
+        "center": [
+          8.96751880645752e-05,
+          0.0002776980400085449,
+          0.6017573192439158
+        ],
+        "position": [
+          -4.157578973099726,
+          -4.6252681064281225,
+          -0.7502839601098447
+        ],
+        "target": [
+          -0.01394642352481067,
+          0.012817448505338377,
+          0.6069119716024144
+        ],
+        "fov": 40,
+        "silhouette_iou": 0.9344,
+        "coarse_color_error": 0.1106,
+        "fit_cost": 0.0656,
+        "projection_enabled": true
+      }
+    }
+  ],
+  "lods": [
+    {
+      "file": "model.glb",
+      "triangles": 8000,
+      "closed": true,
+      "oriented": true,
+      "budget": 8000
+    },
+    {
+      "file": "model-lod1.glb",
+      "triangles": 4000,
+      "closed": true,
+      "oriented": true,
+      "budget": 4000
+    },
+    {
+      "file": "model-lod2.glb",
+      "triangles": 2000,
+      "closed": true,
+      "oriented": true,
+      "budget": 2000
+    }
+  ],
+  "head_refinement_applied": false,
+  "wheel_refinement_applied": false,
+  "case_id": "chest",
+  "manual_review": [
+    "curved lid",
+    "front lock",
+    "rear hinges",
+    "side handles",
+    "metal bands",
+    "paint agreement in oblique views"
+  ],
+  "case_checks": {
+    "source_identity": true,
+    "view_order": true,
+    "lods_closed_and_budgeted": true,
+    "head_abstention": true,
+    "wheel_abstention": true
+  },
+  "limitations": "Contours and unlit RGB do not evaluate internal depth, semantic parts or physical material. Held-out views belong to the same supplied sheet.",
+  "conditioning_mean_iou": 0.9208949802376007,
+  "held_out_mean_iou": 0.925091065173014
+}

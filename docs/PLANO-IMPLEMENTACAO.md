@@ -40,9 +40,18 @@ posterior à qualidade estática, conforme a ordem definida no projeto.
 
 1. Combinar o diagnóstico de câmeras com traços locais para avaliar correções
    de posições, mantendo uma vista de verificação fora do ajuste.
-2. Preservar silhuetas de acessórios finos durante a redução; normal maps
-   não corrigem a vara quebrada geometricamente no LOD mais leve.
+2. Preservação de acessórios finos implementada como opção experimental e
+   comparada com redutor anterior e variante sem pesos. Pescador melhorou;
+   baú não favoreceu os pesos adicionais. Expandir a avaliação antes de
+   promover um padrão. [Resultados](ACESSORIOS-FINOS.md).
 3. Trabalhar o estepe como identidade própria de pintura, sem introduzir
    a junção geométrica irregular dos protótipos anteriores.
 4. Medir custo e qualidade em dispositivos reais antes de escolher os
    padrões de textura/relevo para mobile e navegador.
+
+Registro de 10/12: baú acrescentado como controle independente inicial,
+seguido por regressão registrada; 49 artefatos originais preservados. O
+diagnóstico de poses oblíquas não encontrou correção que passasse o critério
+conservador. Não houve relabelagem automática nem alteração das câmeras de
+produção. Prévia corrigida para recentralizar objetos largos. 108 testes
+Python e 20 JavaScript passaram. [Auditoria do baú](TESTE-GENERALIZACAO-BAU.md).
