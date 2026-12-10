@@ -92,6 +92,8 @@ class WheelPaintSampler:
             rejected|=(weight>.0001)&(~allowed)
             use=allowed&(weight>best)&(weight>.0001);colors[indices[use]]=color[use];best[use]=weight[use];accepted|=use
         self.last_labels=self.base.last_labels.copy()
+        self.last_observed=getattr(self.base,'last_observed',self.last_labels>=0).copy();self.last_observed[indices]=accepted
+        self.last_protected=getattr(self.base,'last_protected',np.zeros(len(points),bool))|wheel
         self.last_report=dict(self.base.last_report,wheel_paint=dict(applied=True,scope=self.scope,
             wheel_texels=len(indices),observed_fraction=float(accepted.mean()) if len(indices) else 0,
             material_prior_fraction=float((~accepted).mean()) if len(indices) else 0,

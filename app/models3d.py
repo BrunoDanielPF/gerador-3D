@@ -44,10 +44,13 @@ class Reconstruction(BaseModel):
     wheel_paint: bool=False
     preserve_thin_parts: bool=False
     precise_visibility: bool=False
+    local_paint_completion: bool=False
     reference_roles: list[str] | None = None
 
     @model_validator(mode='after')
     def validate_detail_options(self):
+        if self.local_paint_completion and (self.engine!='hunyuan-mv' or not self.precise_visibility):
+            raise ValueError('Completar lacunas exige prancha multivista e verificação por raios.')
         if self.precise_visibility and self.engine!='hunyuan-mv':
             raise ValueError('A verificação por raios exige prancha multivista.')
         if self.preserve_thin_parts and self.engine!='hunyuan-mv':
@@ -137,6 +140,7 @@ def engine():
             "format":"GLB", "target":"Godot 4", "local":True,'part_refinement_available':True,'region_refinement_available':True,
             'normal_maps_available':importlib.util.find_spec('embreex') is not None,'wheel_paint_available':True,
             'precise_visibility_available':importlib.util.find_spec('embreex') is not None,
+            'local_paint_completion_available':importlib.util.find_spec('embreex') is not None,
             'thin_parts_available':all(importlib.util.find_spec(m) is not None for m in ('embreex','pymeshlab')),
             'hunyuan_available':(ROOT/'vendor'/'Hunyuan3D-2'/'hy3dgen').exists() and all(importlib.util.find_spec(m) is not None for m in ('torchvision','pymeshlab'))}
 

@@ -115,9 +115,14 @@ def test_baker_exports_rotated_tangents_and_normal_maps_in_every_lod(tmp_path):
     try:reference=Image.fromarray(np.uint8(np.clip(renderer.render(matrix,64),0,1)*255))
     finally:renderer.close()
     camera=dict(position=eye.tolist(),target=target.tolist(),fov=40,projection_enabled=True)
-    baker=TextureBaker(source,reference,lambda p:np.tile([.3,.5,.7],(len(p),1)),256,0,calibration=(camera,matrix))
+    def colors(points):
+        colors.last_diagnostics={'probe':np.tile([.8,.1,.2],(len(points),1))}
+        return np.tile([.3,.5,.7],(len(points),1))
+    baker=TextureBaker(source,reference,colors,256,0,calibration=(camera,matrix))
     baker.normal_maps=True
     metadata=export_asset(source,tmp_path,100,2,False,appearance=baker)
+    diagnostic=next(iter(trimesh.load(tmp_path/metadata['lods'][0]['diagnostic_models']['probe'],force='scene',process=False).geometry.values()))
+    assert diagnostic.visual.kind=='texture' and len(diagnostic.visual.uv)==len(diagnostic.vertices)
     for lod in metadata['lods']:
         raw=(tmp_path/lod['file']).read_bytes();length=struct.unpack_from('<I',raw,12)[0];tree=json.loads(raw[20:20+length])
         assert 'normalTexture' in tree['materials'][0]

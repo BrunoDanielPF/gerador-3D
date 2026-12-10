@@ -39,6 +39,7 @@ class ReferenceSetSampler:
         overlap=count>=2;disagreement=np.mean(maximum-minimum,axis=1)
         conflict=overlap&(disagreement>.18)
         self.last_labels=labels
+        self.last_observed=labels>=0;self.last_protected=np.zeros(len(points),bool)
         self.last_report={'observed_fraction':float((best>0).mean()),'overlap_fraction':float(overlap.mean()),
                           'photometric_conflict_fraction':float(conflict.mean()),
                           'conflict_fraction_of_overlap':float(conflict.sum()/max(1,overlap.sum())),
@@ -119,6 +120,7 @@ class CoherentHeadSampler(ReferenceSetSampler):
         source_map=np.tile([.12,.4,.75],(len(points),1));source_map[head]=[1,.45,.05]
         for i in range(len(self.local.views)):source_map[self.last_labels==len(self.views)+i]=[.8,.15,.75] if i==0 else [.35,.1,.7]
         self.last_diagnostics['head-sources']=source_map
+        self.last_observed=self.last_labels>=0;self.last_protected=head.copy()
         rejection_map=np.tile([.15,.3,.5],(len(points),1));rejection_map[head]=[.15,.65,.35];rejection_map[indices[rejected]]=[1,.12,.08]
         self.last_diagnostics['muzzle-rejections']=rejection_map
         if getattr(self.region,'eye_boxes',[]):
@@ -132,12 +134,14 @@ class CoherentHeadSampler(ReferenceSetSampler):
         return colors
 
 class ReferenceSetBaker(TextureBaker):
-    def __init__(self,source,views,resolution=1024,head_alignment=None,blend_compatible=False,wheel_paint=None,precise_visibility=False):
+    def __init__(self,source,views,resolution=1024,head_alignment=None,blend_compatible=False,wheel_paint=None,precise_visibility=False,local_paint_completion=False):
         self.views=views;self.head_alignment=head_alignment;self.blend_compatible=blend_compatible;self.wheel_paint=wheel_paint
         self.precise_visibility=precise_visibility
         front=views['front']
         super().__init__(source,front[0],lambda points:np.tile([.65,.42,.22],(len(points),1)),
                          resolution,0,calibration=(front[1],front[2]))
+        if local_paint_completion and not precise_visibility:raise ValueError('Local completion requires first-hit visibility.')
+        self.local_paint_completion=local_paint_completion
 
     def __call__(self,mesh,filename,folder):
         sampler=CoherentHeadSampler(mesh,self.views,*self.head_alignment,blend_compatible=self.blend_compatible,precise_visibility=self.precise_visibility) if self.head_alignment else ReferenceSetSampler(mesh,self.views,blend_compatible=self.blend_compatible,precise_visibility=self.precise_visibility)

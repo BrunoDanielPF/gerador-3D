@@ -68,3 +68,15 @@ Prioridade seguinte: correspondências locais verificadas entre peças/vistas
 para calibração conjunta; depois fontes de pintura válidas para as regiões
 recusadas, incluindo identidade do estepe. Oclusão correta não substitui
 alinhamento nem separação de peças.
+
+Terceiro ciclo de 10/12: correspondências locais nas imagens originais
+testadas com baú/pescador/capivara e calibração angular em dois grupos
+independentes de traços. Nenhum ajuste promovido. Preenchimento de pequenas
+lacunas implementado como opção explícita, com proteção de observações,
+rosto e rodas. Três casos comparados e baú integrado/validado no Godot, com
+geometria e UVs idênticas ao controle. 125 testes Python e 23 JavaScript.
+[Evidências](CORRESPONDENCIAS-E-LACUNAS.md).
+
+Próxima prioridade: correspondências orientadas por componentes identificáveis
+para lidar com padrões repetidos e desenhos divergentes. Correção de posições,
+emendas grandes e identidade de pintura do estepe continuam pendentes.

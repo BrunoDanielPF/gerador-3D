@@ -244,3 +244,17 @@ padrão. Baú completo validado no navegador e Godot; 115 testes Python e 22
 JavaScript passaram. A hipótese de câmeras com bordas internas não apresentou
 ganho consistente e ficou fora do fluxo normal.
 [Evidências e próxima etapa](OCLUSAO-E-CALIBRACAO.md).
+
+## Correspondências originais e preenchimento local de cor
+
+Traços de aparência foram associados nas três referências traseiras de cada
+caso, com correspondência recíproca, deduplicação e dois grupos de validação.
+Os ajustes não passaram: pouca evidência no baú, regressão no pescador e ganho
+insuficiente na capivara. Câmeras preservadas.
+
+Pequenas lacunas de pintura podem agora receber estimativas locais opcionais,
+sem mudar pixels observados ou regiões protegidas de rosto/rodas. Baú,
+pescador e capivara foram comparados; o efeito é local e não resolve as grandes
+emendas nem o estepe. O baú foi integrado nos três LODs e importado no Godot.
+125 testes Python e 23 JavaScript passaram.
+[Comparações e limites](CORRESPONDENCIAS-E-LACUNAS.md).

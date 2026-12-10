@@ -114,6 +114,8 @@ A opção experimental **Preservar acessórios finos** usa espessura estimada pa
 
 A opção **Verificar oclusão por raios** impede que projeções ocultas atravessem superfícies próximas. É experimental e pode aumentar as regiões com cor estimada. Foi comparada no baú, pescador e capivara; o ganho visual foi discreto. Veja [resultados e o ensaio de câmeras recusado](docs/OCLUSAO-E-CALIBRACAO.md).
 
+**Completar pequenas falhas de cor** estima cores em lacunas locais com vizinhos concordantes, preservando regiões observadas e protegidas do rosto/rodas. Exige verificação por raios e fica desativada por padrão. O alinhamento por traços nas imagens originais foi testado nos três casos e recusado por falta de ganho consistente. Veja [comparações, limites e integração](docs/CORRESPONDENCIAS-E-LACUNAS.md).
+
 A repetição com o pescador confirmou ganhos locais de definição e regressões de contorno no Standard. A troca de perfil não foi promovida ao padrão. Veja [a comparação com controles de resolução e silhueta](docs/PERFIS-GEOMETRIA-PESCADOR.md).
 
 ## Desenvolvimento e testes
@@ -126,7 +128,7 @@ npm run check
 ./.venv/Scripts/python.exe -m pip check
 ```
 
-A última verificação registrada passou em **115 testes Python e 22 JavaScript**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
+A última verificação registrada passou em **125 testes Python e 23 JavaScript**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
 
 Ensaios de geometria, sem pintura ou redução:
 

@@ -70,7 +70,7 @@ def export_turnaround(mesh_y_up,references,folder,settings,geometry_stats,notify
             wheel_paint,paint_report=segment_road_wheels(references,parts['detections'],folder/'diagnostics/wheel-paint',notify=lambda s:notify(79,s))
         except (OSError,RuntimeError,ImportError,ValueError) as error:
             paint_report={'applied':False,'reason':'Wheel masks unavailable: '+str(error)}
-    baker=ReferenceSetBaker(source,views,settings.get('texture_resolution',1024),head_alignment=alignment,wheel_paint=wheel_paint,precise_visibility=settings.get('precise_visibility',False))
+    baker=ReferenceSetBaker(source,views,settings.get('texture_resolution',1024),head_alignment=alignment,wheel_paint=wheel_paint,precise_visibility=settings.get('precise_visibility',False),local_paint_completion=settings.get('local_paint_completion',False))
     baker.normal_maps=settings.get('normal_maps',False)
     notify(80,f'Aplicando {len(roles)} referências nas faces visíveis e preparando os LODs…')
     metadata=export_asset(source,folder,settings['triangles'],settings['size_m'],settings['flat'],settings,appearance=baker,lod_builder=wheel_builder,notify=notify)
@@ -87,6 +87,7 @@ def export_turnaround(mesh_y_up,references,folder,settings,geometry_stats,notify
     metadata.update(head_alignment=head_report,wheel_structure=wheel_report,wheel_paint=paint_report)
     if alignment:metadata['texture_reference_count']=len(set(views)|set(alignment[1]))
     quality={'head_alignment':head_report,'wheel_structure':wheel_report,'projection_quality':metadata['lods'][0].get('projection_quality'),
+             'paint_completion':metadata['lods'][0].get('paint_completion'),
              'interpretation':'Automatic regional hypotheses and photometric conflicts; visual review still required.',
              'diagnostic_models':metadata['lods'][0].get('diagnostic_models',{})}
     (folder/'quality-report.json').write_text(json.dumps(quality,indent=2),encoding='utf-8')

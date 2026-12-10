@@ -1,0 +1,77 @@
+{
+  "job": "ab425c5c-d447-4f1c-a1bb-5158c958e35c",
+  "control": "829242db-af16-49bf-ae80-d16ea758aadb",
+  "lods": [
+    {
+      "file": "model.glb",
+      "triangles": 8000,
+      "geometry_identical": true,
+      "uv_identical": true,
+      "closed": true,
+      "oriented": true,
+      "paint_completion": {
+        "method": "local consensus on connected normal-direction patches; estimated, not observed",
+        "radius_fraction": 0.01,
+        "color_range": 0.08,
+        "required_neighbors": 8,
+        "estimated_texels": 118384,
+        "estimated_fraction": 0.03798966438783448,
+        "unobserved_before": 921770,
+        "unobserved_after": 803386,
+        "observed_unchanged": true,
+        "limitation": "Geometric patches are not semantic identities. Only small gaps with local color consensus are filled; no hidden detail is recovered.",
+        "applied_texels": 118384,
+        "applied_fraction": 0.03798966438783448,
+        "protected_texels": 0
+      }
+    },
+    {
+      "file": "model-lod1.glb",
+      "triangles": 4000,
+      "geometry_identical": true,
+      "uv_identical": true,
+      "closed": true,
+      "oriented": true,
+      "paint_completion": {
+        "method": "local consensus on connected normal-direction patches; estimated, not observed",
+        "radius_fraction": 0.01,
+        "color_range": 0.08,
+        "required_neighbors": 8,
+        "estimated_texels": 21582,
+        "estimated_fraction": 0.02779176394384987,
+        "unobserved_before": 225784,
+        "unobserved_after": 204202,
+        "observed_unchanged": true,
+        "limitation": "Geometric patches are not semantic identities. Only small gaps with local color consensus are filled; no hidden detail is recovered.",
+        "applied_texels": 21582,
+        "applied_fraction": 0.02779176394384987,
+        "protected_texels": 0
+      }
+    },
+    {
+      "file": "model-lod2.glb",
+      "triangles": 2000,
+      "geometry_identical": true,
+      "uv_identical": true,
+      "closed": true,
+      "oriented": true,
+      "paint_completion": {
+        "method": "local consensus on connected normal-direction patches; estimated, not observed",
+        "radius_fraction": 0.01,
+        "color_range": 0.08,
+        "required_neighbors": 8,
+        "estimated_texels": 1591,
+        "estimated_fraction": 0.010183182068382852,
+        "unobserved_before": 45285,
+        "unobserved_after": 43694,
+        "observed_unchanged": true,
+        "limitation": "Geometric patches are not semantic identities. Only small gaps with local color consensus are filled; no hidden detail is recovered.",
+        "applied_texels": 1591,
+        "applied_fraction": 0.010183182068382852,
+        "protected_texels": 0
+      }
+    }
+  ],
+  "frozen_artifacts_unchanged": 49,
+  "zip_valid": true
+}

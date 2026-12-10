@@ -1,0 +1,40 @@
+{
+  "job": "58586698-fe2e-4c0a-8507-299597fc7e84",
+  "production_changed": false,
+  "resolution": 1024,
+  "completion": {
+    "method": "local consensus on connected normal-direction patches; estimated, not observed",
+    "radius_fraction": 0.01,
+    "color_range": 0.08,
+    "required_neighbors": 8,
+    "estimated_texels": 10289,
+    "estimated_fraction": 0.01657003897316971,
+    "unobserved_before": 236836,
+    "unobserved_after": 226547,
+    "observed_unchanged": true,
+    "limitation": "Geometric patches are not semantic identities. Only small gaps with local color consensus are filled; no hidden detail is recovered."
+  },
+  "eligible_prior_texels": 189159,
+  "filled_prior_texels": 5069,
+  "filled_prior_fraction": 0.008163429638934518,
+  "recorded_provenance_required": true,
+  "regional_diagnostic_protected_texels": 93803,
+  "protected_pixels_unchanged": true,
+  "observed_pixels_unchanged": true,
+  "limitation": "Both modes use the same nearest-resized existing texture. Fills are estimates from local consensus, not recovered detail. Geometric patches are not semantic identities; no source camera or mesh is changed.",
+  "visible_changes": [
+    {
+      "view": 0,
+      "changed_visible_fraction": 0.00890720553044403
+    },
+    {
+      "view": 1,
+      "changed_visible_fraction": 0.008432400502104408
+    },
+    {
+      "view": 2,
+      "changed_visible_fraction": 0.005000505831514748
+    }
+  ],
+  "seconds": 7.92
+}

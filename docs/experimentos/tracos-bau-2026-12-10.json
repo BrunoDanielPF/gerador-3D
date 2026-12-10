@@ -1,0 +1,165 @@
+{
+  "job": "829242db-af16-49bf-ae80-d16ea758aadb",
+  "tracks": {
+    "track_000": [
+      {
+        "role": "back_left",
+        "pixel": [
+          288.13238525390625,
+          250.84815979003906
+        ]
+      },
+      {
+        "role": "back",
+        "pixel": [
+          169.49560546875,
+          283.9888610839844
+        ]
+      },
+      {
+        "role": "back_right",
+        "pixel": [
+          341.17724609375,
+          268.327392578125
+        ]
+      }
+    ]
+  },
+  "extraction": {
+    "method": "SIFT mutual ratio matches with a closed three-image cycle and spatial deduplication",
+    "roles": [
+      "back_left",
+      "back",
+      "back_right"
+    ],
+    "keypoints": {
+      "back_left": 276,
+      "back": 148,
+      "back_right": 252
+    },
+    "pair_matches": {
+      "back_left-back": 12,
+      "back-back_right": 13,
+      "back_left-back_right": 19
+    },
+    "raw_cycles": 1,
+    "distinct_tracks": 1,
+    "span_fraction": {
+      "back_left": 0,
+      "back": 0,
+      "back_right": 0
+    },
+    "minimum_tracks": 4,
+    "validation_protocol": "Two folds with at least two training and two reserved tracks each.",
+    "sufficient": false,
+    "limitation": "Repeated motifs and stylized changes can still produce incorrect correspondences; no semantic identity is asserted."
+  },
+  "accepted": false,
+  "production_changed": false,
+  "limitation": "Raw image appearance matches can be false. Reserved tracks do not enter either fit, but extraction uses the same drawing set; not independent 3D ground truth.",
+  "baseline_views": {
+    "back_left": {
+      "matrix": [
+        [
+          -1.9554779088627166,
+          1.929958113110989,
+          0.0,
+          0.22630310418734043
+        ],
+        [
+          0.3523305843630056,
+          0.35698944430869484,
+          2.701305955716165,
+          -1.691726193692257
+        ],
+        [
+          -0.6913336406874904,
+          -0.7004751309544495,
+          0.18274131899799695,
+          6.26246160249598
+        ],
+        [
+          -0.6906426525408761,
+          -0.6997750058860291,
+          0.18255866900399592,
+          6.276192275556953
+        ]
+      ],
+      "position": [
+        4.472190954161299,
+        4.414068602327661,
+        -0.5403828296335083
+      ],
+      "scale": 512
+    },
+    "back": {
+      "matrix": [
+        [
+          -2.7435130956720473,
+          0.14754004300192977,
+          0.0,
+          0.1050573738625164
+        ],
+        [
+          0.013404024780751367,
+          0.24924838553980236,
+          2.736115448009917,
+          -1.6124166356074006
+        ],
+        [
+          -0.05353161609550815,
+          -0.995422576829493,
+          0.0909409760082671,
+          6.320038435753027
+        ],
+        [
+          -0.05347811123184446,
+          -0.9944276517152205,
+          0.09085008048002294,
+          6.3337115607547725
+        ]
+      ],
+      "position": [
+        0.37976066607165065,
+        6.349604945648166,
+        0.00902649510942044
+      ],
+      "scale": 512
+    },
+    "back_right": {
+      "matrix": [
+        [
+          -1.9852843120239978,
+          -1.899283646758544,
+          0.0,
+          -0.035767350548885635
+        ],
+        [
+          -0.36196572649451175,
+          0.3783557445599802,
+          2.697120670977625,
+          -1.6592484488861814
+        ],
+        [
+          0.6792915892211596,
+          -0.7100503064259068,
+          0.19077080662110762,
+          6.200480929417801
+        ],
+        [
+          0.6786126371079949,
+          -0.7093406109672101,
+          0.19058013115222094,
+          6.214273552177003
+        ]
+      ],
+      "position": [
+        -4.306054248454167,
+        4.482202861147318,
+        -0.5914688294982156
+      ],
+      "scale": 512
+    }
+  },
+  "reason": "Insufficient spatially distinct three-view tracks for two-fold validation."
+}

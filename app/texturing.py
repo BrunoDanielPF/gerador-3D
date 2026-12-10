@@ -231,7 +231,7 @@ def fit_reference_camera(mesh,reference,resolution=96,color_weight=.25,azimuth_h
         renderer.close()
 
 
-def rasterize_uv(mesh,indices,uvs,vmapping,resolution):
+def rasterize_uv(mesh,indices,uvs,vmapping,resolution,record_faces=False):
     context=moderngl.create_standalone_context()
     resources=[]
     try:
@@ -240,10 +240,12 @@ def rasterize_uv(mesh,indices,uvs,vmapping,resolution):
             out vec3 surface_position; out vec3 surface_normal; out float surface_part;
             void main(){gl_Position=vec4(uv*2-1,0,1);surface_position=position;surface_normal=normal;surface_part=part;}
         ''',fragment_shader='''#version 330
+            uniform bool record_faces;
             in vec3 surface_position;in vec3 surface_normal;in float surface_part;
             layout(location=0)out vec4 positions;layout(location=1)out vec4 normals;
-            void main(){positions=vec4(surface_position,surface_part+1);normals=vec4(surface_normal,1);}
+            void main(){positions=vec4(surface_position,surface_part+1);normals=vec4(surface_normal,record_faces?float(gl_PrimitiveID+1):1.0);}
         ''');resources.append(program)
+        program['record_faces']=record_faces
         part_ids=np.asarray(mesh.vertex_attributes.get('_PART_ID',np.zeros(len(mesh.vertices))),dtype=float).reshape(-1)
         if len(part_ids)!=len(mesh.vertices) or not np.isfinite(part_ids).all() or np.any(part_ids<0) or np.any(part_ids!=np.rint(part_ids)):
             raise ValueError('Invalid surface part IDs.')
@@ -264,6 +266,7 @@ class TextureBaker:
         self.source=source;self.reference=np.asarray(reference,dtype=np.float32)/255
         self.color_sampler=color_sampler;self.resolution=resolution;self.projection_strength=projection_strength
         self.normal_maps=False
+        self.local_paint_completion=False
         # Color anchors and silhouette drive calibration; no claim of geometric ground truth.
         coarse=source.simplify_quadric_decimation(face_count=8000) if len(source.faces)>8000 else source
         from scipy.spatial import cKDTree
@@ -286,7 +289,7 @@ class TextureBaker:
         if self.normal_maps:
             from .normal_maps import repair_uv_triangles
             vmapping,indices,uvs,repaired_uv=repair_uv_triangles(mesh,vmapping,indices,uvs,resolution)
-        positions,normals=rasterize_uv(mesh,indices,uvs,vmapping,resolution)
+        positions,normals=rasterize_uv(mesh,indices,uvs,vmapping,resolution,record_faces=self.local_paint_completion)
         # Visibility must match the exported LOD, not the dense reconstruction.
         # Otherwise legitimate decimation deviations become false occlusions.
         renderer=SurfaceRenderer(mesh)
@@ -306,6 +309,20 @@ class TextureBaker:
             raise ValueError('A avaliação de cores produziu valores inválidos; o modelo não foi exportado.')
         projected,weights=self.project(points,surface_normals)
         colors=colors*(1-weights[:,None])+projected*weights[:,None]
+        completion_report=None
+        if self.local_paint_completion:
+            from .local_paint import complete_local_paint
+            if not hasattr(self.color_sampler,'last_observed'):raise ValueError('Local completion requires recorded surface observations.')
+            observed=self.color_sampler.last_observed|(weights>.1)
+            protected=getattr(self.color_sampler,'last_protected',np.zeros(len(points),bool))
+            surface=trimesh.Trimesh(mesh.vertices[vmapping],indices,process=False)
+            if '_PART_ID' in mesh.vertex_attributes:surface.vertex_attributes['_PART_ID']=np.asarray(mesh.vertex_attributes['_PART_ID'])[vmapping]
+            proposals,filled,completion_report=complete_local_paint(surface,points,surface_normals,colors,observed,np.rint(normals[occupied,3]-1).astype(int))
+            prior=np.array([.65,.42,.22]);eligible=(~observed)&(~protected)&(np.max(np.abs(colors-prior),axis=1)<1e-6)
+            selected=filled&eligible;colors[selected]=proposals[selected]
+            completion_report.update(applied_texels=int(selected.sum()),applied_fraction=float(selected.mean()),protected_texels=int(protected.sum()))
+            diagnostic=np.tile([.22,.25,.3],(len(points),1));diagnostic[observed]=[.15,.65,.35];diagnostic[selected]=[.7,.2,.95]
+            self.color_sampler.last_diagnostics['paint-completion']=diagnostic
         pixels=np.zeros((resolution,resolution,3),dtype=np.float32);pixels[occupied]=colors
         # Fill a small gutter around UV islands to avoid dark seams under filtering.
         distance,nearest=distance_transform_edt(~occupied,return_indices=True)
@@ -339,7 +356,7 @@ class TextureBaker:
             diagnostic_dir=folder/'diagnostics';diagnostic_dir.mkdir(exist_ok=True)
             diagnostic_image.save(diagnostic_dir/f'{filename[:-4]}-{label}.png')
             if filename=='model.glb':
-                diagnostic_mesh=result.copy();diagnostic_mesh.visual=trimesh.visual.TextureVisuals(uv=uvs,
+                diagnostic_mesh=result.copy(include_cache=True);diagnostic_mesh.visual=trimesh.visual.TextureVisuals(uv=result.visual.uv.copy(),
                     material=trimesh.visual.material.PBRMaterial(baseColorTexture=diagnostic_image,roughnessFactor=1,metallicFactor=0))
                 path=diagnostic_dir/f'{label}.glb';diagnostic_mesh.export(path,include_normals=True)
                 diagnostic_files[label]='diagnostics/'+path.name
@@ -347,6 +364,7 @@ class TextureBaker:
                          'uv_vertices':len(result.vertices),'camera_fit':self.camera,'appearance_revision':'uv-lod-angle-v3'}
         if diagnostic_files:self.last_stats['diagnostic_models']=diagnostic_files
         if normal_stats:self.last_stats['normal_map']=normal_stats
+        if completion_report:self.last_stats['paint_completion']=completion_report
         return result
 
     def project(self,points,normals):

@@ -1,0 +1,1019 @@
+{
+  "job": "58586698-fe2e-4c0a-8507-299597fc7e84",
+  "tracks": {
+    "track_000": [
+      {
+        "role": "back_left",
+        "pixel": [
+          283.9844970703125,
+          236.60372924804688
+        ]
+      },
+      {
+        "role": "back",
+        "pixel": [
+          301.5626525878906,
+          239.78929138183594
+        ]
+      },
+      {
+        "role": "back_right",
+        "pixel": [
+          289.6813049316406,
+          234.1200408935547
+        ]
+      }
+    ],
+    "track_001": [
+      {
+        "role": "back_left",
+        "pixel": [
+          361.6739196777344,
+          309.2471618652344
+        ]
+      },
+      {
+        "role": "back",
+        "pixel": [
+          257.89324951171875,
+          316.58575439453125
+        ]
+      },
+      {
+        "role": "back_right",
+        "pixel": [
+          158.7504119873047,
+          313.7023010253906
+        ]
+      }
+    ],
+    "track_002": [
+      {
+        "role": "back_left",
+        "pixel": [
+          275.8694152832031,
+          409.6158447265625
+        ]
+      },
+      {
+        "role": "back",
+        "pixel": [
+          330.18878173828125,
+          412.60711669921875
+        ]
+      },
+      {
+        "role": "back_right",
+        "pixel": [
+          229.153076171875,
+          409.6895751953125
+        ]
+      }
+    ],
+    "track_003": [
+      {
+        "role": "back_left",
+        "pixel": [
+          369.0675048828125,
+          327.0771484375
+        ]
+      },
+      {
+        "role": "back",
+        "pixel": [
+          267.0304260253906,
+          337.0483703613281
+        ]
+      },
+      {
+        "role": "back_right",
+        "pixel": [
+          165.85174560546875,
+          331.83984375
+        ]
+      }
+    ]
+  },
+  "extraction": {
+    "method": "SIFT mutual ratio matches with a closed three-image cycle and spatial deduplication",
+    "roles": [
+      "back_left",
+      "back",
+      "back_right"
+    ],
+    "keypoints": {
+      "back_left": 423,
+      "back": 304,
+      "back_right": 461
+    },
+    "pair_matches": {
+      "back_left-back": 27,
+      "back-back_right": 34,
+      "back_left-back_right": 39
+    },
+    "raw_cycles": 5,
+    "distinct_tracks": 4,
+    "span_fraction": {
+      "back_left": 0.3838229847810979,
+      "back": 0.3658795100644157,
+      "back_right": 0.427763626738326
+    },
+    "minimum_tracks": 4,
+    "validation_protocol": "Two folds with at least two training and two reserved tracks each.",
+    "sufficient": true,
+    "limitation": "Repeated motifs and stylized changes can still produce incorrect correspondences; no semantic identity is asserted."
+  },
+  "accepted": false,
+  "production_changed": false,
+  "limitation": "Raw image appearance matches can be false. Reserved tracks do not enter either fit, but extraction uses the same drawing set; not independent 3D ground truth.",
+  "baseline_views": {
+    "back_left": {
+      "matrix": [
+        [
+          -2.181291298603707,
+          1.6705090365061743,
+          0.0,
+          -0.17885933521273542
+        ],
+        [
+          0.08414513973040032,
+          0.10987373136130703,
+          2.7439897100808395,
+          -2.658878784249284
+        ],
+        [
+          -0.6078512842946021,
+          -0.793710592580804,
+          0.050421353685048485,
+          3.9728483450830803
+        ],
+        [
+          -0.6072437367840627,
+          -0.7929172786451909,
+          0.050370957529441235,
+          3.9888674871669547
+        ]
+      ],
+      "position": [
+        2.4001694025375557,
+        3.241124621191327,
+        0.7656011722059064
+      ],
+      "scale": 512
+    },
+    "back": {
+      "matrix": [
+        [
+          -2.747470021825902,
+          0.006375702393606994,
+          0.0,
+          -0.005701355464592926
+        ],
+        [
+          -0.000662424647823605,
+          -0.28545746793935467,
+          2.7326078689786923,
+          -2.564891710569573
+        ],
+        [
+          -0.002310315981407606,
+          -0.995580331074963,
+          -0.10400225150319574,
+          4.10199901070385
+        ],
+        [
+          -0.0023080068200068984,
+          -0.9945852482852827,
+          -0.1038983012268307,
+          4.117889066665166
+        ]
+      ],
+      "position": [
+        0.007203917773063122,
+        3.998603136078898,
+        1.356333505153429
+      ],
+      "scale": 512
+    },
+    "back_right": {
+      "matrix": [
+        [
+          -2.2512287275274208,
+          -1.57499250371813,
+          0.0,
+          0.128946424655171
+        ],
+        [
+          -0.08211443112844398,
+          0.11737094993438033,
+          2.7437407768819897,
+          -2.6502998935955024
+        ],
+        [
+          0.5730435118579109,
+          -0.8190845435595829,
+          0.05218855736981798,
+          3.9337662989245437
+        ],
+        [
+          0.5724707547246196,
+          -0.8182658683536262,
+          0.05213639489368622,
+          3.949824503523319
+        ]
+      ],
+      "position": [
+        -2.2515334260083977,
+        3.3001192970780733,
+        0.7573887401705854
+      ],
+      "scale": 512
+    }
+  },
+  "folds": {
+    "0": {
+      "version": "angular-bundle-v1",
+      "accepted": false,
+      "automatic_application": false,
+      "geometry_changed": false,
+      "paint_changed": false,
+      "training_tracks": [
+        "track_000",
+        "track_001"
+      ],
+      "validation_tracks": [
+        "track_002",
+        "track_003"
+      ],
+      "fixed_role": "back",
+      "method": "bounded yaw/pitch orbit + framing + free feature points; fresh silhouette rasterization for validation",
+      "limitations": [
+        "Sparse stylized feature hypotheses",
+        "Original 3D contours are an optimization approximation",
+        "Reprojection is not physical depth ground truth"
+      ],
+      "reason": "Angular candidate failed validation; established projection retained.",
+      "optimizer_success": true,
+      "evaluations": 16,
+      "center": [
+        -0.0009861290454864502,
+        0.001507788896560669,
+        1.002893328666687
+      ],
+      "corrections": {
+        "back": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "back_left": [
+          0.5658342130379559,
+          -0.24171964797033896,
+          0.4936005674187743,
+          -2.131031289566537,
+          0.004140550003543347
+        ],
+        "back_right": [
+          -0.6016274796365016,
+          -0.9506641167644904,
+          -0.7820590135833868,
+          -0.9472414303871014,
+          0.0014152331638149515
+        ]
+      },
+      "bounds": {
+        "angle_degrees": 6,
+        "shift_pixels": 12,
+        "scale_fraction": 0.03
+      },
+      "validation_before": {
+        "stable": true,
+        "mean_pixels": 61.367946840257424,
+        "max_normalized": 0.2589651877628301,
+        "observations": [
+          {
+            "track": "track_002",
+            "role": "back_left",
+            "training_roles": [
+              "back",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 114.85045043609587,
+            "normalized": 0.22431728600799974
+          },
+          {
+            "track": "track_002",
+            "role": "back",
+            "training_roles": [
+              "back_left",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 77.72385428230781,
+            "normalized": 0.15180440289513245
+          },
+          {
+            "track": "track_002",
+            "role": "back_right",
+            "training_roles": [
+              "back_left",
+              "back"
+            ],
+            "stable": true,
+            "pixels": 132.59017613456902,
+            "normalized": 0.2589651877628301
+          },
+          {
+            "track": "track_003",
+            "role": "back_left",
+            "training_roles": [
+              "back",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 12.565915426801514,
+            "normalized": 0.024542803567971706
+          },
+          {
+            "track": "track_003",
+            "role": "back",
+            "training_roles": [
+              "back_left",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 18.163155197955916,
+            "normalized": 0.03547491249600765
+          },
+          {
+            "track": "track_003",
+            "role": "back_right",
+            "training_roles": [
+              "back_left",
+              "back"
+            ],
+            "stable": true,
+            "pixels": 12.314129563814467,
+            "normalized": 0.02405103430432513
+          }
+        ]
+      },
+      "validation_after": {
+        "stable": true,
+        "mean_pixels": 61.35794927294907,
+        "max_normalized": 0.2606486866603977,
+        "observations": [
+          {
+            "track": "track_002",
+            "role": "back_left",
+            "training_roles": [
+              "back",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 117.2299634982834,
+            "normalized": 0.22896477245758476
+          },
+          {
+            "track": "track_002",
+            "role": "back",
+            "training_roles": [
+              "back_left",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 77.6856982167677,
+            "normalized": 0.15172987932962442
+          },
+          {
+            "track": "track_002",
+            "role": "back_right",
+            "training_roles": [
+              "back_left",
+              "back"
+            ],
+            "stable": true,
+            "pixels": 133.45212757012362,
+            "normalized": 0.2606486866603977
+          },
+          {
+            "track": "track_003",
+            "role": "back_left",
+            "training_roles": [
+              "back",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 12.43985473854386,
+            "normalized": 0.024296591286218475
+          },
+          {
+            "track": "track_003",
+            "role": "back",
+            "training_roles": [
+              "back_left",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 17.73877889901645,
+            "normalized": 0.0346460525371415
+          },
+          {
+            "track": "track_003",
+            "role": "back_right",
+            "training_roles": [
+              "back_left",
+              "back"
+            ],
+            "stable": true,
+            "pixels": 9.601272714959387,
+            "normalized": 0.018752485771405054
+          }
+        ]
+      },
+      "validation_improvement": 0.0001629118753863068,
+      "contours": {
+        "back_left": {
+          "before": {
+            "iou": 0.9133786015782712,
+            "symmetric_pixels": 5.337633335127411
+          },
+          "after": {
+            "iou": 0.915828163923216,
+            "symmetric_pixels": 5.217558457740835
+          },
+          "loss": -0.0024495623449447557
+        },
+        "back": {
+          "before": {
+            "iou": 0.9267286016599379,
+            "symmetric_pixels": 4.120363521257151
+          },
+          "after": {
+            "iou": 0.9267286016599379,
+            "symmetric_pixels": 4.120363521257151
+          },
+          "loss": 0.0
+        },
+        "back_right": {
+          "before": {
+            "iou": 0.9186260977903724,
+            "symmetric_pixels": 5.115336276536903
+          },
+          "after": {
+            "iou": 0.9196879806635904,
+            "symmetric_pixels": 5.133818252990516
+          },
+          "loss": -0.0010618828732179564
+        }
+      },
+      "training_before": {
+        "stable": true,
+        "mean_pixels": 12.145263124169723,
+        "max_normalized": 0.03886873997158687,
+        "observations": [
+          {
+            "track": "track_000",
+            "role": "back_left",
+            "training_roles": [
+              "back",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 11.258264509917288,
+            "normalized": 0.021988797870932202
+          },
+          {
+            "track": "track_000",
+            "role": "back",
+            "training_roles": [
+              "back_left",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 9.330476452315832,
+            "normalized": 0.01822358682092936
+          },
+          {
+            "track": "track_000",
+            "role": "back_right",
+            "training_roles": [
+              "back_left",
+              "back"
+            ],
+            "stable": true,
+            "pixels": 7.092663412200016,
+            "normalized": 0.013852858226953157
+          },
+          {
+            "track": "track_001",
+            "role": "back_left",
+            "training_roles": [
+              "back",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 12.0283719038136,
+            "normalized": 0.023492913874635937
+          },
+          {
+            "track": "track_001",
+            "role": "back",
+            "training_roles": [
+              "back_left",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 19.90079486545248,
+            "normalized": 0.03886873997158687
+          },
+          {
+            "track": "track_001",
+            "role": "back_right",
+            "training_roles": [
+              "back_left",
+              "back"
+            ],
+            "stable": true,
+            "pixels": 13.261007601319116,
+            "normalized": 0.0259004054713264
+          }
+        ]
+      },
+      "training_after": {
+        "stable": true,
+        "mean_pixels": 11.78180216694988,
+        "max_normalized": 0.038399907612932244,
+        "observations": [
+          {
+            "track": "track_000",
+            "role": "back_left",
+            "training_roles": [
+              "back",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 10.90676903134497,
+            "normalized": 0.021302283264345644
+          },
+          {
+            "track": "track_000",
+            "role": "back",
+            "training_roles": [
+              "back_left",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 8.56629664185349,
+            "normalized": 0.0167310481286201
+          },
+          {
+            "track": "track_000",
+            "role": "back_right",
+            "training_roles": [
+              "back_left",
+              "back"
+            ],
+            "stable": true,
+            "pixels": 8.527609371414218,
+            "normalized": 0.016655487053543395
+          },
+          {
+            "track": "track_001",
+            "role": "back_left",
+            "training_roles": [
+              "back",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 12.252757056833783,
+            "normalized": 0.023931166126628482
+          },
+          {
+            "track": "track_001",
+            "role": "back",
+            "training_roles": [
+              "back_left",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 19.66075269782131,
+            "normalized": 0.038399907612932244
+          },
+          {
+            "track": "track_001",
+            "role": "back_right",
+            "training_roles": [
+              "back_left",
+              "back"
+            ],
+            "stable": true,
+            "pixels": 10.776628202431505,
+            "normalized": 0.021048101957874033
+          }
+        ]
+      },
+      "gates": {
+        "contours": true,
+        "interior_solution": true,
+        "meaningful_gain": false,
+        "independent_error": false
+      }
+    },
+    "1": {
+      "version": "angular-bundle-v1",
+      "accepted": false,
+      "automatic_application": false,
+      "geometry_changed": false,
+      "paint_changed": false,
+      "training_tracks": [
+        "track_002",
+        "track_003"
+      ],
+      "validation_tracks": [
+        "track_000",
+        "track_001"
+      ],
+      "fixed_role": "back",
+      "method": "bounded yaw/pitch orbit + framing + free feature points; fresh silhouette rasterization for validation",
+      "limitations": [
+        "Sparse stylized feature hypotheses",
+        "Original 3D contours are an optimization approximation",
+        "Reprojection is not physical depth ground truth"
+      ],
+      "reason": "Angular candidate failed validation; established projection retained.",
+      "optimizer_success": true,
+      "evaluations": 23,
+      "center": [
+        -0.0009861290454864502,
+        0.001507788896560669,
+        1.002893328666687
+      ],
+      "corrections": {
+        "back": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "back_left": [
+          0.6251280542592735,
+          -0.21759612484338672,
+          0.44407953658827165,
+          -2.070315353009788,
+          0.004317799225401007
+        ],
+        "back_right": [
+          -0.5349669971981295,
+          -0.9820454593097494,
+          -0.8815487212179446,
+          -0.9421353914249724,
+          0.0009527343051845557
+        ]
+      },
+      "bounds": {
+        "angle_degrees": 6,
+        "shift_pixels": 12,
+        "scale_fraction": 0.03
+      },
+      "validation_before": {
+        "stable": true,
+        "mean_pixels": 12.145263124169723,
+        "max_normalized": 0.03886873997158687,
+        "observations": [
+          {
+            "track": "track_000",
+            "role": "back_left",
+            "training_roles": [
+              "back",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 11.258264509917288,
+            "normalized": 0.021988797870932202
+          },
+          {
+            "track": "track_000",
+            "role": "back",
+            "training_roles": [
+              "back_left",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 9.330476452315832,
+            "normalized": 0.01822358682092936
+          },
+          {
+            "track": "track_000",
+            "role": "back_right",
+            "training_roles": [
+              "back_left",
+              "back"
+            ],
+            "stable": true,
+            "pixels": 7.092663412200016,
+            "normalized": 0.013852858226953157
+          },
+          {
+            "track": "track_001",
+            "role": "back_left",
+            "training_roles": [
+              "back",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 12.0283719038136,
+            "normalized": 0.023492913874635937
+          },
+          {
+            "track": "track_001",
+            "role": "back",
+            "training_roles": [
+              "back_left",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 19.90079486545248,
+            "normalized": 0.03886873997158687
+          },
+          {
+            "track": "track_001",
+            "role": "back_right",
+            "training_roles": [
+              "back_left",
+              "back"
+            ],
+            "stable": true,
+            "pixels": 13.261007601319116,
+            "normalized": 0.0259004054713264
+          }
+        ]
+      },
+      "validation_after": {
+        "stable": true,
+        "mean_pixels": 11.755168211564056,
+        "max_normalized": 0.03841111618685532,
+        "observations": [
+          {
+            "track": "track_000",
+            "role": "back_left",
+            "training_roles": [
+              "back",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 10.747544098119741,
+            "normalized": 0.02099129706664012
+          },
+          {
+            "track": "track_000",
+            "role": "back",
+            "training_roles": [
+              "back_left",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 8.532165742911099,
+            "normalized": 0.01666438621662324
+          },
+          {
+            "track": "track_000",
+            "role": "back_right",
+            "training_roles": [
+              "back_left",
+              "back"
+            ],
+            "stable": true,
+            "pixels": 8.333597190388675,
+            "normalized": 0.01627655701247788
+          },
+          {
+            "track": "track_001",
+            "role": "back_left",
+            "training_roles": [
+              "back",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 12.50849719314855,
+            "normalized": 0.02443065858036826
+          },
+          {
+            "track": "track_001",
+            "role": "back",
+            "training_roles": [
+              "back_left",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 19.666491487669923,
+            "normalized": 0.03841111618685532
+          },
+          {
+            "track": "track_001",
+            "role": "back_right",
+            "training_roles": [
+              "back_left",
+              "back"
+            ],
+            "stable": true,
+            "pixels": 10.742713557146356,
+            "normalized": 0.020981862416301476
+          }
+        ]
+      },
+      "validation_improvement": 0.03211909932435775,
+      "contours": {
+        "back_left": {
+          "before": {
+            "iou": 0.9133786015782712,
+            "symmetric_pixels": 5.337633335127411
+          },
+          "after": {
+            "iou": 0.9158250802916142,
+            "symmetric_pixels": 5.139877413616595
+          },
+          "loss": -0.0024464787133430255
+        },
+        "back": {
+          "before": {
+            "iou": 0.9267286016599379,
+            "symmetric_pixels": 4.120363521257151
+          },
+          "after": {
+            "iou": 0.9267286016599379,
+            "symmetric_pixels": 4.120363521257151
+          },
+          "loss": 0.0
+        },
+        "back_right": {
+          "before": {
+            "iou": 0.9186260977903724,
+            "symmetric_pixels": 5.115336276536903
+          },
+          "after": {
+            "iou": 0.9194369498602142,
+            "symmetric_pixels": 5.097241899067956
+          },
+          "loss": -0.000810852069841772
+        }
+      },
+      "training_before": {
+        "stable": true,
+        "mean_pixels": 61.367946840257424,
+        "max_normalized": 0.2589651877628301,
+        "observations": [
+          {
+            "track": "track_002",
+            "role": "back_left",
+            "training_roles": [
+              "back",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 114.85045043609587,
+            "normalized": 0.22431728600799974
+          },
+          {
+            "track": "track_002",
+            "role": "back",
+            "training_roles": [
+              "back_left",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 77.72385428230781,
+            "normalized": 0.15180440289513245
+          },
+          {
+            "track": "track_002",
+            "role": "back_right",
+            "training_roles": [
+              "back_left",
+              "back"
+            ],
+            "stable": true,
+            "pixels": 132.59017613456902,
+            "normalized": 0.2589651877628301
+          },
+          {
+            "track": "track_003",
+            "role": "back_left",
+            "training_roles": [
+              "back",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 12.565915426801514,
+            "normalized": 0.024542803567971706
+          },
+          {
+            "track": "track_003",
+            "role": "back",
+            "training_roles": [
+              "back_left",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 18.163155197955916,
+            "normalized": 0.03547491249600765
+          },
+          {
+            "track": "track_003",
+            "role": "back_right",
+            "training_roles": [
+              "back_left",
+              "back"
+            ],
+            "stable": true,
+            "pixels": 12.314129563814467,
+            "normalized": 0.02405103430432513
+          }
+        ]
+      },
+      "training_after": {
+        "stable": true,
+        "mean_pixels": 61.30529125613857,
+        "max_normalized": 0.26026192232723866,
+        "observations": [
+          {
+            "track": "track_002",
+            "role": "back_left",
+            "training_roles": [
+              "back",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 116.91518532796108,
+            "normalized": 0.228349971343674
+          },
+          {
+            "track": "track_002",
+            "role": "back",
+            "training_roles": [
+              "back_left",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 77.5368236581236,
+            "normalized": 0.15143910870727265
+          },
+          {
+            "track": "track_002",
+            "role": "back_right",
+            "training_roles": [
+              "back_left",
+              "back"
+            ],
+            "stable": true,
+            "pixels": 133.2541042315462,
+            "normalized": 0.26026192232723866
+          },
+          {
+            "track": "track_003",
+            "role": "back_left",
+            "training_roles": [
+              "back",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 12.704407830549144,
+            "normalized": 0.024813296544041297
+          },
+          {
+            "track": "track_003",
+            "role": "back",
+            "training_roles": [
+              "back_left",
+              "back_right"
+            ],
+            "stable": true,
+            "pixels": 17.76359056696459,
+            "normalized": 0.03469451282610272
+          },
+          {
+            "track": "track_003",
+            "role": "back_right",
+            "training_roles": [
+              "back_left",
+              "back"
+            ],
+            "stable": true,
+            "pixels": 9.657635921686815,
+            "normalized": 0.01886257015954456
+          }
+        ]
+      },
+      "gates": {
+        "contours": true,
+        "interior_solution": true,
+        "meaningful_gain": false,
+        "independent_error": true
+      }
+    }
+  }
+}

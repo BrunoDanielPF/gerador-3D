@@ -81,21 +81,22 @@ test('multiview requires confirmation and submits the chosen cell order',async()
 
 test('detail options follow server capability and reject incompatible UI combinations',async()=>{
   state.clear();
-  const p=await page('http://localhost:8765/',{capabilities:{part_refinement_available:true,region_refinement_available:true,normal_maps_available:true,wheel_paint_available:true,thin_parts_available:true,precise_visibility_available:true}});
+  const p=await page('http://localhost:8765/',{capabilities:{part_refinement_available:true,region_refinement_available:true,normal_maps_available:true,wheel_paint_available:true,thin_parts_available:true,precise_visibility_available:true,local_paint_completion_available:true}});
   p.el('engine').value='hunyuan-mv';p.el('regular-wheels').checked=true;
   vm.runInContext('updateEngineMode()',p.context);
   assert.equal(p.el('normal-maps').disabled,false);assert.equal(p.el('wheel-paint').disabled,false);
-  p.el('normal-maps').checked=true;p.el('wheel-paint').checked=true;p.el('preserve-thin-parts').checked=true;p.el('precise-visibility').checked=true;
+  p.el('normal-maps').checked=true;p.el('wheel-paint').checked=true;p.el('preserve-thin-parts').checked=true;p.el('precise-visibility').checked=true;vm.runInContext('updateEngineMode()',p.context);p.el('local-paint-completion').checked=true;
   await vm.runInContext("asset={id:'test'}; $('generate').onclick()",p.context);
   const payload=JSON.parse(p.requests.find(([path,method])=>path==='/api/models'&&method==='POST')[2]);
-  assert.equal(payload.normal_maps,true);assert.equal(payload.wheel_paint,true);assert.equal(payload.preserve_thin_parts,true);assert.equal(payload.precise_visibility,true);
+  assert.equal(payload.normal_maps,true);assert.equal(payload.wheel_paint,true);assert.equal(payload.preserve_thin_parts,true);assert.equal(payload.precise_visibility,true);assert.equal(payload.local_paint_completion,true);
+  p.el('precise-visibility').checked=false;p.el('precise-visibility').onchange();assert.equal(p.el('local-paint-completion').disabled,true);assert.equal(p.el('local-paint-completion').checked,false);
   p.el('flat').checked=true;p.el('flat').onchange();
   assert.equal(p.el('normal-maps').disabled,true);assert.equal(p.el('normal-maps').checked,false);
   p.el('regular-wheels').checked=false;p.el('regular-wheels').onchange();
   assert.equal(p.el('wheel-paint').disabled,true);assert.equal(p.el('wheel-paint').checked,false);
   const old=await page('http://localhost:8765/');old.el('engine').value='hunyuan-mv';
   vm.runInContext('updateEngineMode()',old.context);
-  assert.equal(old.el('normal-maps').disabled,true);assert.equal(old.el('wheel-paint').disabled,true);assert.equal(old.el('preserve-thin-parts').disabled,true);assert.equal(old.el('precise-visibility').disabled,true);
+  assert.equal(old.el('normal-maps').disabled,true);assert.equal(old.el('wheel-paint').disabled,true);assert.equal(old.el('preserve-thin-parts').disabled,true);assert.equal(old.el('precise-visibility').disabled,true);assert.equal(old.el('local-paint-completion').disabled,true);
 });
 
 test('whole turnaround opens with the fitted 3D camera; selecting a view retains reference alignment',async()=>{
@@ -106,4 +107,13 @@ test('whole turnaround opens with the fitted 3D camera; selecting a view retains
   assert.equal(vm.runInContext('alignments',p.context),1);
   await vm.runInContext("referenceVariants=null;loadModel('/model.glb')",p.context);
   assert.equal(vm.runInContext('alignments',p.context),2);
+});
+
+test('saved completion stays checked while server capabilities are still pending',async()=>{
+  state.clear();const p=await page('http://localhost:8765/');
+  p.el('engine').value='hunyuan-mv';p.el('precise-visibility').checked=true;p.el('local-paint-completion').checked=true;
+  vm.runInContext('updateEngineMode()',p.context);
+  assert.equal(p.el('local-paint-completion').checked,true);assert.equal(p.el('local-paint-completion').disabled,true);
+  vm.runInContext('supportsPreciseVisibility=true;supportsLocalPaint=true;updateEngineMode()',p.context);
+  assert.equal(p.el('local-paint-completion').checked,true);assert.equal(p.el('local-paint-completion').disabled,false);
 });
