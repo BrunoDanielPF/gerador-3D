@@ -1,0 +1,53 @@
+{
+  "job": "58586698-fe2e-4c0a-8507-299597fc7e84",
+  "applied_to_production": false,
+  "resolution": 1024,
+  "modes": {
+    "raster": {
+      "observed_fraction": 0.6554739588366025,
+      "overlap_fraction": 0.04039520726640255,
+      "photometric_conflict_fraction": 0.01930299223757529,
+      "conflict_fraction_of_overlap": 0.4778535262927082,
+      "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector.",
+      "seconds": 1.744
+    },
+    "first-hit": {
+      "observed_fraction": 0.6278368280349148,
+      "overlap_fraction": 0.03896994878732245,
+      "photometric_conflict_fraction": 0.01861049376751377,
+      "conflict_fraction_of_overlap": 0.47756012893627575,
+      "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector.",
+      "first_hit_visibility": {
+        "views": {
+          "front": {
+            "raster_candidates": 98374,
+            "ray_rejected": 1739,
+            "ray_visible": 96635
+          },
+          "left": {
+            "raster_candidates": 129121,
+            "ray_rejected": 8111,
+            "ray_visible": 121010
+          },
+          "back": {
+            "raster_candidates": 86467,
+            "ray_rejected": 1633,
+            "ray_visible": 84834
+          },
+          "right": {
+            "raster_candidates": 131865,
+            "ray_rejected": 8556,
+            "ray_visible": 123309
+          }
+        },
+        "tolerance": 2.0057866573333742e-05,
+        "limitation": "Rejects occluded projections on this LOD; does not identify parts or correct camera/geometry errors."
+      },
+      "seconds": 1.959
+    }
+  },
+  "limitation": "Same LOD geometry, UVs, cameras and generic sampler in both modes. Regional head/wheel refinements are not replayed. Unobserved regions retain the generic flat prior. No independent ground-truth part labels.",
+  "changed_texel_fraction": 0.028244274809160305,
+  "newly_unobserved_fraction": 0.027637130801687764,
+  "reassigned_visible_fraction": 0.0006071440074725417
+}

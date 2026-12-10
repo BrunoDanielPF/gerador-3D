@@ -1,0 +1,547 @@
+{
+  "job": "d99ec210-92f4-441c-aef6-dff2a487ee67",
+  "applied_to_production": false,
+  "views": [
+    {
+      "role": "front_left",
+      "candidates": [
+        {
+          "weight": 0,
+          "camera": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 315,
+            "parameters": [
+              312.92635148588016,
+              -10.555657154398897,
+              6.3424384884010765,
+              0.07466412626016507,
+              0.020789605594590234
+            ],
+            "center": [
+              8.96751880645752e-05,
+              0.0002776980400085449,
+              0.6017573192439158
+            ],
+            "position": [
+              4.30122937891522,
+              -4.5144033062322,
+              -0.5393280209224749
+            ],
+            "target": [
+              0.054760969249256664,
+              0.05112827675715329,
+              0.622546924838506
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.9314,
+            "coarse_color_error": 0.1018,
+            "fit_cost": 0.0686,
+            "projection_enabled": true
+          },
+          "iou": 0.925703737886479,
+          "color_mae": 0.10768094938653,
+          "edge_distance": 0.014441725666584138,
+          "edge_pixels": 566
+        },
+        {
+          "weight": 1,
+          "camera": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 315,
+            "parameters": [
+              315.648989823991,
+              -8.207841961699293,
+              6.237180242664376,
+              0.09809921866875819,
+              0.01291362366849829
+            ],
+            "center": [
+              8.96751880645752e-05,
+              0.0002776980400085449,
+              0.6017573192439158
+            ],
+            "position": [
+              4.483005336417084,
+              -4.2450269568571155,
+              -0.2757763590671366
+            ],
+            "target": [
+              0.06866614850149375,
+              0.0704255705046341,
+              0.6146709429124141
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.92,
+            "coarse_color_error": 0.1022,
+            "fit_cost": 0.1049,
+            "projection_enabled": true,
+            "edge_alignment": {
+              "weight": 1,
+              "available": true,
+              "distance": 0.024912040723125795,
+              "pixels": 125,
+              "limitation": "Geometric normal boundaries versus image lines; not semantic correspondences or a camera ground truth."
+            }
+          },
+          "iou": 0.9165141811527905,
+          "color_mae": 0.10718675848629367,
+          "edge_distance": 0.014565596637781347,
+          "edge_pixels": 570
+        },
+        {
+          "weight": 3,
+          "camera": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 315,
+            "parameters": [
+              313.6640490755894,
+              -9.295822194713553,
+              6.281289221441043,
+              0.08827402048711187,
+              0.019867814581690266
+            ],
+            "center": [
+              8.96751880645752e-05,
+              0.0002776980400085449,
+              0.6017573192439158
+            ],
+            "position": [
+              4.343776324449326,
+              -4.422990572705179,
+              -0.39300321396128035
+            ],
+            "target": [
+              0.06394714627698812,
+              0.06122461001335088,
+              0.6216251338256061
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.9261,
+            "coarse_color_error": 0.1044,
+            "fit_cost": 0.1413,
+            "projection_enabled": true,
+            "edge_alignment": {
+              "weight": 3,
+              "available": true,
+              "distance": 0.022458054400246917,
+              "pixels": 124,
+              "limitation": "Geometric normal boundaries versus image lines; not semantic correspondences or a camera ground truth."
+            }
+          },
+          "iou": 0.9196612497138933,
+          "color_mae": 0.10757579491193998,
+          "edge_distance": 0.01498568655678331,
+          "edge_pixels": 572
+        }
+      ],
+      "diagnostic_candidate": 0,
+      "passes_local_gate": false
+    },
+    {
+      "role": "back_left",
+      "candidates": [
+        {
+          "weight": 0,
+          "camera": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 45,
+            "parameters": [
+              45.37631698399899,
+              -10.518830644533907,
+              6.390256800476213,
+              -0.08249883704900876,
+              0.024456627211247
+            ],
+            "center": [
+              8.96751880645752e-05,
+              0.0002776980400085449,
+              0.6017573192439158
+            ],
+            "position": [
+              4.472190954161299,
+              4.414068602327661,
+              -0.5403828296335083
+            ],
+            "target": [
+              0.058807047063035175,
+              -0.057673387838819576,
+              0.6262139464551628
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.9323,
+            "coarse_color_error": 0.0886,
+            "fit_cost": 0.0677,
+            "projection_enabled": true
+          },
+          "iou": 0.9246959775491114,
+          "color_mae": 0.09171409428439352,
+          "edge_distance": 0.015557137953979361,
+          "edge_pixels": 554
+        },
+        {
+          "weight": 1,
+          "camera": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 45,
+            "parameters": [
+              48.222014348054266,
+              -10.191743415460698,
+              6.353234802032355,
+              -0.06944533314040538,
+              0.022796389265628297
+            ],
+            "center": [
+              8.96751880645752e-05,
+              0.0002776980400085449,
+              0.6017573192439158
+            ],
+            "position": [
+              4.21790537926259,
+              4.617063419071067,
+              -0.4996061540527682
+            ],
+            "target": [
+              0.051877285254602695,
+              -0.04598997683757835,
+              0.6245537085095442
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.9318,
+            "coarse_color_error": 0.0869,
+            "fit_cost": 0.095,
+            "projection_enabled": true,
+            "edge_alignment": {
+              "weight": 1,
+              "available": true,
+              "distance": 0.026866928032383972,
+              "pixels": 123,
+              "limitation": "Geometric normal boundaries versus image lines; not semantic correspondences or a camera ground truth."
+            }
+          },
+          "iou": 0.9178176795580111,
+          "color_mae": 0.0904507054973813,
+          "edge_distance": 0.015634706970530505,
+          "edge_pixels": 568
+        },
+        {
+          "weight": 3,
+          "camera": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 45,
+            "parameters": [
+              43.0594621760049,
+              -9.212433536847831,
+              6.318962657626618,
+              -0.08890017210906234,
+              0.029126134485433077
+            ],
+            "center": [
+              8.96751880645752e-05,
+              0.0002776980400085449,
+              0.6017573192439158
+            ],
+            "position": [
+              4.618157513393147,
+              4.193991165145954,
+              -0.38075339150254306
+            ],
+            "target": [
+              0.06078688994228454,
+              -0.06467681467543723,
+              0.630883453729349
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.9262,
+            "coarse_color_error": 0.0882,
+            "fit_cost": 0.1391,
+            "projection_enabled": true,
+            "edge_alignment": {
+              "weight": 3,
+              "available": true,
+              "distance": 0.021678603495756038,
+              "pixels": 122,
+              "limitation": "Geometric normal boundaries versus image lines; not semantic correspondences or a camera ground truth."
+            }
+          },
+          "iou": 0.918704868390403,
+          "color_mae": 0.09129389415317277,
+          "edge_distance": 0.016105291609730118,
+          "edge_pixels": 556
+        }
+      ],
+      "diagnostic_candidate": 0,
+      "passes_local_gate": false
+    },
+    {
+      "role": "left",
+      "candidates": [
+        {
+          "weight": 0,
+          "camera": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 0,
+            "parameters": [
+              3.0962091280302406,
+              12.315931186578526,
+              6.321242620623139,
+              -0.042237914028411906,
+              -0.14788634992636662
+            ],
+            "center": [
+              8.96751880645752e-05,
+              0.0002776980400085449,
+              0.6017573192439158
+            ],
+            "position": [
+              6.169123420359622,
+              0.2916716031328373,
+              1.8022049610174196
+            ],
+            "target": [
+              0.0023710609306476175,
+              -0.041898559031536504,
+              0.4538709693175492
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.9046,
+            "coarse_color_error": 0.0363,
+            "fit_cost": 0.0954,
+            "projection_enabled": true
+          },
+          "iou": 0.8972556894243642,
+          "color_mae": 0.034251811609506536,
+          "edge_distance": 0.014223633209146882,
+          "edge_pixels": 378
+        },
+        {
+          "weight": 1,
+          "camera": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 0,
+            "parameters": [
+              -2.14664291008686,
+              -11.114347835333822,
+              6.3688926983919725,
+              0.021208111439390314,
+              0.08518785831006943
+            ],
+            "center": [
+              8.96751880645752e-05,
+              0.0002776980400085449,
+              0.6017573192439158
+            ],
+            "position": [
+              6.245938852450997,
+              -0.21261575211490322,
+              -0.5407715737313042
+            ],
+            "target": [
+              0.0008840721284064865,
+              0.021470926305819624,
+              0.6869451775539853
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.9288,
+            "coarse_color_error": 0.0787,
+            "fit_cost": 0.0905,
+            "projection_enabled": true,
+            "edge_alignment": {
+              "weight": 1,
+              "available": true,
+              "distance": 0.019316563798471794,
+              "pixels": 82,
+              "limitation": "Geometric normal boundaries versus image lines; not semantic correspondences or a camera ground truth."
+            }
+          },
+          "iou": 0.9216216216216216,
+          "color_mae": 0.07949581349085873,
+          "edge_distance": 0.009897848710790769,
+          "edge_pixels": 384
+        },
+        {
+          "weight": 3,
+          "camera": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 0,
+            "parameters": [
+              1.7410733241646377,
+              -11.314903412409656,
+              6.3575731162114915,
+              -0.031851013073220184,
+              0.08738306241101135
+            ],
+            "center": [
+              8.96751880645752e-05,
+              0.0002776980400085449,
+              0.6017573192439158
+            ],
+            "position": [
+              6.232184530891271,
+              0.15784783130493665,
+              -0.5582231490086033
+            ],
+            "target": [
+              0.0010573976901028666,
+              -0.0315586105862988,
+              0.6891403816549272
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.9187,
+            "coarse_color_error": 0.0794,
+            "fit_cost": 0.1391,
+            "projection_enabled": true,
+            "edge_alignment": {
+              "weight": 3,
+              "available": true,
+              "distance": 0.019275584119800498,
+              "pixels": 83,
+              "limitation": "Geometric normal boundaries versus image lines; not semantic correspondences or a camera ground truth."
+            }
+          },
+          "iou": 0.917002688172043,
+          "color_mae": 0.08115588886724705,
+          "edge_distance": 0.010780071129598109,
+          "edge_pixels": 385
+        }
+      ],
+      "diagnostic_candidate": 1,
+      "passes_local_gate": true
+    },
+    {
+      "role": "back",
+      "candidates": [
+        {
+          "weight": 0,
+          "camera": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 90,
+            "parameters": [
+              86.92172541117857,
+              -5.212513472627299,
+              6.386967019082648,
+              -0.0381631236158739,
+              -0.012474356427584703
+            ],
+            "center": [
+              8.96751880645752e-05,
+              0.0002776980400085449,
+              0.6017573192439158
+            ],
+            "position": [
+              0.37976066607165065,
+              6.349604945648166,
+              0.00902649510942044
+            ],
+            "target": [
+              0.0381977333910268,
+              -0.001771668720753287,
+              0.5892829628163312
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.9307,
+            "coarse_color_error": 0.0324,
+            "fit_cost": 0.0693,
+            "projection_enabled": true
+          },
+          "iou": 0.9186851211072664,
+          "color_mae": 0.029416926682671877,
+          "edge_distance": 0.011369656999490338,
+          "edge_pixels": 527
+        },
+        {
+          "weight": 1,
+          "camera": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 90,
+            "parameters": [
+              86.80736899787277,
+              -4.784364327552971,
+              6.394089934968589,
+              0.0046905546758786295,
+              -0.012047481991988688
+            ],
+            "center": [
+              8.96751880645752e-05,
+              0.0002776980400085449,
+              0.6017573192439158
+            ],
+            "position": [
+              0.35027224069356067,
+              6.362460201610295,
+              0.05640499023674972
+            ],
+            "target": [
+              -0.00459359944352871,
+              0.0005389295321408248,
+              0.5897098372519272
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.9355,
+            "coarse_color_error": 0.0227,
+            "fit_cost": 0.082,
+            "projection_enabled": true,
+            "edge_alignment": {
+              "weight": 1,
+              "available": true,
+              "distance": 0.017526262010189485,
+              "pixels": 112,
+              "limitation": "Geometric normal boundaries versus image lines; not semantic correspondences or a camera ground truth."
+            }
+          },
+          "iou": 0.9232293214462606,
+          "color_mae": 0.013956901414713885,
+          "edge_distance": 0.009808676159248422,
+          "edge_pixels": 527
+        },
+        {
+          "weight": 3,
+          "camera": {
+            "fit_version": "canonical-view-v1",
+            "azimuth_hint": 90,
+            "parameters": [
+              93.05749899046228,
+              -4.4327648432158675,
+              6.351335836231971,
+              -0.09083924500830086,
+              0.0008800525487771439
+            ],
+            "center": [
+              8.96751880645752e-05,
+              0.0002776980400085449,
+              0.6017573192439158
+            ],
+            "position": [
+              -0.24695522994651825,
+              6.328446068139977,
+              0.11174780422019598
+            ],
+            "target": [
+              0.09079961146895299,
+              0.005122890873660959,
+              0.6026373717926929
+            ],
+            "fov": 40,
+            "silhouette_iou": 0.9053,
+            "coarse_color_error": 0.0385,
+            "fit_cost": 0.1449,
+            "projection_enabled": true,
+            "edge_alignment": {
+              "weight": 3,
+              "available": true,
+              "distance": 0.016731006324273504,
+              "pixels": 116,
+              "limitation": "Geometric normal boundaries versus image lines; not semantic correspondences or a camera ground truth."
+            }
+          },
+          "iou": 0.892400482509047,
+          "color_mae": 0.03825679220505754,
+          "edge_distance": 0.011498687485170047,
+          "edge_pixels": 538
+        }
+      ],
+      "diagnostic_candidate": 1,
+      "passes_local_gate": true
+    }
+  ],
+  "limitation": "The same image supports fitting and diagnostics. Higher-resolution scoring is not an independent test. Existing texture RGB is diagnostic and can bias camera comparisons; no automatic promotion."
+}

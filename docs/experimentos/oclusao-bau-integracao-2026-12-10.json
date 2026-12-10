@@ -1,0 +1,110 @@
+{
+  "job": "829242db-af16-49bf-ae80-d16ea758aadb",
+  "control": "d99ec210-92f4-441c-aef6-dff2a487ee67",
+  "lods": [
+    {
+      "file": "model.glb",
+      "triangles": 8000,
+      "closed": true,
+      "oriented": true,
+      "geometry_identical_to_control": true,
+      "uv_identical_to_control": true,
+      "first_hit_visibility": {
+        "views": {
+          "front": {
+            "raster_candidates": 706276,
+            "ray_rejected": 7501,
+            "ray_visible": 698775
+          },
+          "left": {
+            "raster_candidates": 433971,
+            "ray_rejected": 5176,
+            "ray_visible": 428795
+          },
+          "back": {
+            "raster_candidates": 681382,
+            "ray_rejected": 2117,
+            "ray_visible": 679265
+          },
+          "right": {
+            "raster_candidates": 494565,
+            "ray_rejected": 11423,
+            "ray_visible": 483142
+          }
+        },
+        "tolerance": 1.988238036632538e-05,
+        "limitation": "Rejects occluded projections on this LOD; does not identify parts or correct camera/geometry errors."
+      }
+    },
+    {
+      "file": "model-lod1.glb",
+      "triangles": 4000,
+      "closed": true,
+      "oriented": true,
+      "geometry_identical_to_control": true,
+      "uv_identical_to_control": true,
+      "first_hit_visibility": {
+        "views": {
+          "front": {
+            "raster_candidates": 177376,
+            "ray_rejected": 2239,
+            "ray_visible": 175137
+          },
+          "left": {
+            "raster_candidates": 111876,
+            "ray_rejected": 2058,
+            "ray_visible": 109818
+          },
+          "back": {
+            "raster_candidates": 170003,
+            "ray_rejected": 666,
+            "ray_visible": 169337
+          },
+          "right": {
+            "raster_candidates": 129567,
+            "ray_rejected": 3902,
+            "ray_visible": 125665
+          }
+        },
+        "tolerance": 1.98818176984787e-05,
+        "limitation": "Rejects occluded projections on this LOD; does not identify parts or correct camera/geometry errors."
+      }
+    },
+    {
+      "file": "model-lod2.glb",
+      "triangles": 2000,
+      "closed": true,
+      "oriented": true,
+      "geometry_identical_to_control": true,
+      "uv_identical_to_control": true,
+      "first_hit_visibility": {
+        "views": {
+          "front": {
+            "raster_candidates": 35774,
+            "ray_rejected": 422,
+            "ray_visible": 35352
+          },
+          "left": {
+            "raster_candidates": 23572,
+            "ray_rejected": 474,
+            "ray_visible": 23098
+          },
+          "back": {
+            "raster_candidates": 34443,
+            "ray_rejected": 153,
+            "ray_visible": 34290
+          },
+          "right": {
+            "raster_candidates": 26417,
+            "ray_rejected": 940,
+            "ray_visible": 25477
+          }
+        },
+        "tolerance": 1.9884833097457886e-05,
+        "limitation": "Rejects occluded projections on this LOD; does not identify parts or correct camera/geometry errors."
+      }
+    }
+  ],
+  "zip_valid": true,
+  "original_frozen_artifacts_unchanged": 49
+}

@@ -11,12 +11,13 @@ from app.generation_lock import run_exclusive
 
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('job');p.add_argument('--output',type=Path,required=True);p.add_argument('--name',default='Capivara · calibração cruzada (volume em cache)');p.add_argument('--wheel-paint',action='store_true');p.add_argument('--normal-maps',action='store_true');p.add_argument('--preserve-thin-parts',action='store_true');args=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('job');p.add_argument('--output',type=Path,required=True);p.add_argument('--name',default='Capivara · calibração cruzada (volume em cache)');p.add_argument('--wheel-paint',action='store_true');p.add_argument('--normal-maps',action='store_true');p.add_argument('--preserve-thin-parts',action='store_true');p.add_argument('--precise-visibility',action='store_true');args=p.parse_args()
     parent=ROOT/'data/models'/str(uuid.UUID(args.job));old=json.loads((parent/'metadata.json').read_text(encoding='utf-8'))
     settings=json.loads((parent/'request.json').read_text(encoding='utf-8'));settings['name']=args.name
     if args.wheel_paint:settings['wheel_paint']=True
     if args.normal_maps:settings['normal_maps']=True
     if args.preserve_thin_parts:settings['preserve_thin_parts']=True
+    if args.precise_visibility:settings['precise_visibility']=True
     job_id=str(uuid.uuid4());folder=ROOT/'data/models'/job_id;folder.mkdir();started=time.monotonic()
     args.output.mkdir(parents=True,exist_ok=True);(args.output/'cached-submission.json').write_text(json.dumps(dict(id=job_id,geometry_reused_from=args.job)),encoding='utf-8')
     print('JOB',job_id,flush=True)

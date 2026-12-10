@@ -55,3 +55,16 @@ diagnóstico de poses oblíquas não encontrou correção que passasse o critér
 conservador. Não houve relabelagem automática nem alteração das câmeras de
 produção. Prévia corrigida para recentralizar objetos largos. 108 testes
 Python e 20 JavaScript passaram. [Auditoria do baú](TESTE-GENERALIZACAO-BAU.md).
+
+Segundo ciclo de 10/12: hipótese de câmeras com bordas internas comparada em
+baú e pescador, sem promoção por falta de ganho consistente. Proteção opcional
+de pintura por primeiro encontro de raios implementada e testada em três
+casos; corrige a aceitação de projeções ocultas próximas, mas aumenta áreas
+com cor estimada. Baú integrado nos três LODs, com geometria/UVs iguais ao
+controle e importação Godot válida. 115 testes Python e 22 JavaScript.
+[Resultados e limites](OCLUSAO-E-CALIBRACAO.md).
+
+Prioridade seguinte: correspondências locais verificadas entre peças/vistas
+para calibração conjunta; depois fontes de pintura válidas para as regiões
+recusadas, incluindo identidade do estepe. Oclusão correta não substitui
+alinhamento nem separação de peças.

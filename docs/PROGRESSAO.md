@@ -233,3 +233,14 @@ A recentralização da prévia passou a considerar também a largura do painel,
 corrigindo o corte de objetos largos. 108 testes Python e 20 JavaScript
 passaram. Pintura oblíqua, correção estrutural de posições e estepe seguem
 pendentes; a animação continua em uma fase posterior.
+
+## Pintura com verificação de oclusão
+
+Teste de duas camadas reproduziu tinta atravessando superfícies próximas.
+Novo filtro opcional usa o primeiro encontro dos raios para recusar essas
+projeções. Baú, pescador e capivara comparados com geometria/UVs/câmeras iguais;
+efeito visual discreto e aumento de regiões com cor estimada, sem promoção ao
+padrão. Baú completo validado no navegador e Godot; 115 testes Python e 22
+JavaScript passaram. A hipótese de câmeras com bordas internas não apresentou
+ganho consistente e ficou fora do fluxo normal.
+[Evidências e próxima etapa](OCLUSAO-E-CALIBRACAO.md).

@@ -169,10 +169,16 @@ class SurfaceRenderer:
         self.ctx.release()
 
 
-def fit_reference_camera(mesh,reference,resolution=96,color_weight=.25,azimuth_hint=None,landmarks=None):
+def fit_reference_camera(mesh,reference,resolution=96,color_weight=.25,azimuth_hint=None,landmarks=None,edge_weight=0):
+    if not np.isfinite(edge_weight) or edge_weight<0:raise ValueError('Edge weight must be finite and nonnegative.')
     renderer=SurfaceRenderer(mesh)
     ref=np.asarray(reference.resize((resolution,resolution),Image.Resampling.LANCZOS),dtype=float)/255
     mask=ref[:,:,3]>.5
+    edge_renderer=None;edge_evidence=None
+    if edge_weight:
+        from app.edge_alignment import InteriorEdgeEvidence
+        edge_evidence=InteriorEdgeEvidence(ref)
+        if edge_evidence.available:edge_renderer=SurfaceRenderer(mesh,normal_pass=True)
     center=mesh.bounds.mean(axis=0)
     extent=float(mesh.extents.max())
     bounds=[(0,360),(-15,55),(extent*1.1,extent*3.2),(-extent*.18,extent*.18),(-extent*.18,extent*.18)]
@@ -185,6 +191,9 @@ def fit_reference_camera(mesh,reference,resolution=96,color_weight=.25,azimuth_h
         iou=float(intersection.sum()/max(1,union.sum()))
         color=float(np.abs(rendered[:,:,:3][intersection]-ref[:,:,:3][intersection]).mean()) if intersection.any() else 1
         cost=(1-iou)*(1-color_weight)+color*color_weight
+        if edge_renderer is not None:
+            edge_cost,_=edge_evidence.score(edge_renderer.render(matrix,resolution))
+            cost+=edge_weight*edge_cost
         if landmarks is not None:
             points,pixels=landmarks;clip=np.column_stack([points,np.ones(len(points))])@matrix.T
             projected=clip[:,:2]/clip[:,3:4]*np.array([.5,-.5])+.5
@@ -208,12 +217,17 @@ def fit_reference_camera(mesh,reference,resolution=96,color_weight=.25,azimuth_h
         camera={'fit_version':'grid-v2' if azimuth_hint is None else 'canonical-view-v1','azimuth_hint':azimuth_hint,
                 'parameters':list(parameters),'center':center.tolist(),'position':eye.tolist(),'target':target.tolist(),'fov':40,
                 'silhouette_iou':round(iou,4),'coarse_color_error':round(color,4),'fit_cost':round(cost,4),'projection_enabled':iou>=.55}
+        if edge_weight:
+            edge_cost,edge_pixels=edge_evidence.score(edge_renderer.render(matrix,resolution)) if edge_renderer is not None else (.08,0)
+            camera['edge_alignment']={'weight':edge_weight,'available':edge_renderer is not None,'distance':edge_cost,'pixels':edge_pixels,
+                                      'limitation':'Geometric normal boundaries versus image lines; not semantic correspondences or a camera ground truth.'}
         if landmarks is not None:
             points,pixels=landmarks;clip=np.column_stack([points,np.ones(len(points))])@matrix.T
             projected=(clip[:,:2]/clip[:,3:4]*np.array([.5,-.5])+.5)*np.array(reference.size)
             camera.update(fit_version='canonical-landmark-v1',landmark_error_pixels=float(np.linalg.norm(projected-pixels,axis=1).mean()))
         return camera,matrix
     finally:
+        if edge_renderer is not None:edge_renderer.close()
         renderer.close()
 
 

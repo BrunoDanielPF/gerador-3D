@@ -112,6 +112,8 @@ A opção **Proteger pintura das rodas** exige correção das rodas e restringe 
 
 A opção experimental **Preservar acessórios finos** usa espessura estimada para orientar a redução dos LODs. Melhorou a preservação da vara do pescador; os pesos não superaram a redução sem pesos no baú. Permanece desativada por padrão. Veja [comparações isoladas e limites](docs/ACESSORIOS-FINOS.md) e [o controle independente do baú](docs/TESTE-GENERALIZACAO-BAU.md).
 
+A opção **Verificar oclusão por raios** impede que projeções ocultas atravessem superfícies próximas. É experimental e pode aumentar as regiões com cor estimada. Foi comparada no baú, pescador e capivara; o ganho visual foi discreto. Veja [resultados e o ensaio de câmeras recusado](docs/OCLUSAO-E-CALIBRACAO.md).
+
 A repetição com o pescador confirmou ganhos locais de definição e regressões de contorno no Standard. A troca de perfil não foi promovida ao padrão. Veja [a comparação com controles de resolução e silhueta](docs/PERFIS-GEOMETRIA-PESCADOR.md).
 
 ## Desenvolvimento e testes
@@ -124,7 +126,7 @@ npm run check
 ./.venv/Scripts/python.exe -m pip check
 ```
 
-A última verificação registrada passou em **108 testes Python e 20 JavaScript**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
+A última verificação registrada passou em **115 testes Python e 22 JavaScript**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
 
 Ensaios de geometria, sem pintura ou redução:
 

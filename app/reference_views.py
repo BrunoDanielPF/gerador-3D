@@ -4,8 +4,12 @@ from scipy.ndimage import map_coordinates
 from app.texturing import SurfaceRenderer,TextureBaker
 
 class ReferenceSetSampler:
-    def __init__(self,mesh,views,fallback=(.65,.42,.22),blend_compatible=False):
+    def __init__(self,mesh,views,fallback=(.65,.42,.22),blend_compatible=False,precise_visibility=False):
         self.blend_compatible=blend_compatible
+        self.visibility=None;self.visibility_counts={}
+        if precise_visibility:
+            from app.projection_visibility import FirstHitVisibility
+            self.visibility=FirstHitVisibility(mesh)
         self.views=[];self.coverage=[];self.fallback=fallback;self.extent=float(mesh.extents.max())
         renderer=SurfaceRenderer(mesh)
         try:
@@ -40,6 +44,8 @@ class ReferenceSetSampler:
                           'conflict_fraction_of_overlap':float(conflict.sum()/max(1,overlap.sum())),
                           'interpretation':'RGB disagreement between visible projections; not a semantic face-error detector.'}
         if self.blend_compatible:self.last_report['compatible_blended_fraction']=float(use.mean())
+        if getattr(self,'visibility',None) is not None:self.last_report['first_hit_visibility']=dict(views=self.visibility_counts.copy(),tolerance=self.visibility.tolerance,
+            limitation='Rejects occluded projections on this LOD; does not identify parts or correct camera/geometry errors.')
         diagnostic=np.tile([.22,.25,.3],(len(points),1));diagnostic[best>0]=[.15,.65,.35];diagnostic[conflict]=[1,.12,.08]
         self.last_diagnostics={'conflicts':diagnostic}
         self.coverage.append(float((best>0).mean()))
@@ -57,13 +63,18 @@ class ReferenceSetSampler:
             facing=np.maximum(np.sum(normals*direction,axis=1),0)
             alpha=map_coordinates(image[:,:,3],coordinates,order=1,mode='constant',cval=0)
             weight=valid*(np.linalg.norm(visible-points,axis=1)<self.extent*.02)*facing**4*(alpha>.9)
+            if getattr(self,'visibility',None) is not None:
+                candidates=np.flatnonzero(weight>.0001)
+                exact=self.visibility.visible(points[candidates],camera['position'])
+                weight[candidates[~exact]]=0
+                self.visibility_counts[role]={'raster_candidates':len(candidates),'ray_rejected':int((~exact).sum()),'ray_visible':int(exact.sum())}
             color=np.column_stack([map_coordinates(image[:,:,channel],coordinates,order=1,mode='nearest') for channel in range(3)])
             yield role,color,weight,facing
 
 class CoherentHeadSampler(ReferenceSetSampler):
-    def __init__(self,mesh,views,region,patches,blend_compatible=False):
-        super().__init__(mesh,views,blend_compatible=blend_compatible);self.region=region
-        self.local=ReferenceSetSampler(mesh,patches)
+    def __init__(self,mesh,views,region,patches,blend_compatible=False,precise_visibility=False):
+        super().__init__(mesh,views,blend_compatible=blend_compatible,precise_visibility=precise_visibility);self.region=region
+        self.local=ReferenceSetSampler(mesh,patches,precise_visibility=precise_visibility)
 
     def sample_surface(self,points,normals):
         colors=super().sample_surface(points,normals);baseline=colors.copy();head=self.region.mask(points);indices=np.flatnonzero(head)
@@ -121,14 +132,15 @@ class CoherentHeadSampler(ReferenceSetSampler):
         return colors
 
 class ReferenceSetBaker(TextureBaker):
-    def __init__(self,source,views,resolution=1024,head_alignment=None,blend_compatible=False,wheel_paint=None):
+    def __init__(self,source,views,resolution=1024,head_alignment=None,blend_compatible=False,wheel_paint=None,precise_visibility=False):
         self.views=views;self.head_alignment=head_alignment;self.blend_compatible=blend_compatible;self.wheel_paint=wheel_paint
+        self.precise_visibility=precise_visibility
         front=views['front']
         super().__init__(source,front[0],lambda points:np.tile([.65,.42,.22],(len(points),1)),
                          resolution,0,calibration=(front[1],front[2]))
 
     def __call__(self,mesh,filename,folder):
-        sampler=CoherentHeadSampler(mesh,self.views,*self.head_alignment,blend_compatible=self.blend_compatible) if self.head_alignment else ReferenceSetSampler(mesh,self.views,blend_compatible=self.blend_compatible)
+        sampler=CoherentHeadSampler(mesh,self.views,*self.head_alignment,blend_compatible=self.blend_compatible,precise_visibility=self.precise_visibility) if self.head_alignment else ReferenceSetSampler(mesh,self.views,blend_compatible=self.blend_compatible,precise_visibility=self.precise_visibility)
         if self.wheel_paint:
             from app.wheel_paint import WheelPaintSampler
             sampler=WheelPaintSampler(sampler,*self.wheel_paint)

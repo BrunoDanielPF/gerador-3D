@@ -81,19 +81,29 @@ test('multiview requires confirmation and submits the chosen cell order',async()
 
 test('detail options follow server capability and reject incompatible UI combinations',async()=>{
   state.clear();
-  const p=await page('http://localhost:8765/',{capabilities:{part_refinement_available:true,region_refinement_available:true,normal_maps_available:true,wheel_paint_available:true,thin_parts_available:true}});
+  const p=await page('http://localhost:8765/',{capabilities:{part_refinement_available:true,region_refinement_available:true,normal_maps_available:true,wheel_paint_available:true,thin_parts_available:true,precise_visibility_available:true}});
   p.el('engine').value='hunyuan-mv';p.el('regular-wheels').checked=true;
   vm.runInContext('updateEngineMode()',p.context);
   assert.equal(p.el('normal-maps').disabled,false);assert.equal(p.el('wheel-paint').disabled,false);
-  p.el('normal-maps').checked=true;p.el('wheel-paint').checked=true;p.el('preserve-thin-parts').checked=true;
+  p.el('normal-maps').checked=true;p.el('wheel-paint').checked=true;p.el('preserve-thin-parts').checked=true;p.el('precise-visibility').checked=true;
   await vm.runInContext("asset={id:'test'}; $('generate').onclick()",p.context);
   const payload=JSON.parse(p.requests.find(([path,method])=>path==='/api/models'&&method==='POST')[2]);
-  assert.equal(payload.normal_maps,true);assert.equal(payload.wheel_paint,true);assert.equal(payload.preserve_thin_parts,true);
+  assert.equal(payload.normal_maps,true);assert.equal(payload.wheel_paint,true);assert.equal(payload.preserve_thin_parts,true);assert.equal(payload.precise_visibility,true);
   p.el('flat').checked=true;p.el('flat').onchange();
   assert.equal(p.el('normal-maps').disabled,true);assert.equal(p.el('normal-maps').checked,false);
   p.el('regular-wheels').checked=false;p.el('regular-wheels').onchange();
   assert.equal(p.el('wheel-paint').disabled,true);assert.equal(p.el('wheel-paint').checked,false);
   const old=await page('http://localhost:8765/');old.el('engine').value='hunyuan-mv';
   vm.runInContext('updateEngineMode()',old.context);
-  assert.equal(old.el('normal-maps').disabled,true);assert.equal(old.el('wheel-paint').disabled,true);assert.equal(old.el('preserve-thin-parts').disabled,true);
+  assert.equal(old.el('normal-maps').disabled,true);assert.equal(old.el('wheel-paint').disabled,true);assert.equal(old.el('preserve-thin-parts').disabled,true);assert.equal(old.el('precise-visibility').disabled,true);
+});
+
+test('whole turnaround opens with the fitted 3D camera; selecting a view retains reference alignment',async()=>{
+  state.clear();const p=await page('http://localhost:8765/');
+  await vm.runInContext("var alignments=0;viewer={load:async()=>{},setRotate:()=>{},referenceView:()=>alignments++};referenceCamera={position:[3,0,0]};referenceVariants={};$('reference-view-select').value='all';loadModel('/model.glb')",p.context);
+  assert.equal(vm.runInContext('alignments',p.context),0);
+  await vm.runInContext("$('reference-view-select').value='back';loadModel('/model.glb')",p.context);
+  assert.equal(vm.runInContext('alignments',p.context),1);
+  await vm.runInContext("referenceVariants=null;loadModel('/model.glb')",p.context);
+  assert.equal(vm.runInContext('alignments',p.context),2);
 });

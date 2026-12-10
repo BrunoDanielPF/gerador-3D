@@ -70,7 +70,7 @@ def export_turnaround(mesh_y_up,references,folder,settings,geometry_stats,notify
             wheel_paint,paint_report=segment_road_wheels(references,parts['detections'],folder/'diagnostics/wheel-paint',notify=lambda s:notify(79,s))
         except (OSError,RuntimeError,ImportError,ValueError) as error:
             paint_report={'applied':False,'reason':'Wheel masks unavailable: '+str(error)}
-    baker=ReferenceSetBaker(source,views,settings.get('texture_resolution',1024),head_alignment=alignment,wheel_paint=wheel_paint)
+    baker=ReferenceSetBaker(source,views,settings.get('texture_resolution',1024),head_alignment=alignment,wheel_paint=wheel_paint,precise_visibility=settings.get('precise_visibility',False))
     baker.normal_maps=settings.get('normal_maps',False)
     notify(80,f'Aplicando {len(roles)} referências nas faces visíveis e preparando os LODs…')
     metadata=export_asset(source,folder,settings['triangles'],settings['size_m'],settings['flat'],settings,appearance=baker,lod_builder=wheel_builder,notify=notify)
