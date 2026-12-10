@@ -1,0 +1,163 @@
+{
+  "control": "6763ba43-250c-4761-9c2d-e7c7f66817d6",
+  "resolution": 512,
+  "fixed_cameras": true,
+  "models": [
+    {
+      "source": "6763ba43-250c-4761-9c2d-e7c7f66817d6",
+      "engine": "Hunyuan3D-2mv Turbo",
+      "steps": 8,
+      "resolution": 256,
+      "triangles": 224166,
+      "views": {
+        "front": {
+          "iou": 0.9151396693541819,
+          "observed_pixels": 34720,
+          "predicted_pixels": 35828
+        },
+        "left": {
+          "iou": 0.8437713245886724,
+          "observed_pixels": 23848,
+          "predicted_pixels": 24787
+        },
+        "back": {
+          "iou": 0.9064959538853785,
+          "observed_pixels": 33606,
+          "predicted_pixels": 35188
+        },
+        "right": {
+          "iou": 0.8221210775606868,
+          "observed_pixels": 23944,
+          "predicted_pixels": 25297
+        }
+      },
+      "mean_iou": 0.8718820063472299
+    },
+    {
+      "source": "fisher-turbo-384",
+      "engine": "Hunyuan3D-2mv Turbo",
+      "steps": 8,
+      "resolution": 384,
+      "triangles": 505798,
+      "views": {
+        "front": {
+          "iou": 0.9161700975081257,
+          "observed_pixels": 34720,
+          "predicted_pixels": 36025
+        },
+        "left": {
+          "iou": 0.8436684196587341,
+          "observed_pixels": 23848,
+          "predicted_pixels": 24882
+        },
+        "back": {
+          "iou": 0.9067972445846129,
+          "observed_pixels": 33606,
+          "predicted_pixels": 35319
+        },
+        "right": {
+          "iou": 0.8221704738670806,
+          "observed_pixels": 23944,
+          "predicted_pixels": 25353
+        }
+      },
+      "mean_iou": 0.8722015589046384
+    },
+    {
+      "source": "fisher-standard-384",
+      "engine": "Hunyuan3D-2mv Standard",
+      "steps": 30,
+      "resolution": 384,
+      "triangles": 526392,
+      "views": {
+        "front": {
+          "iou": 0.9032667386609071,
+          "observed_pixels": 34720,
+          "predicted_pixels": 35777
+        },
+        "left": {
+          "iou": 0.8190645266475852,
+          "observed_pixels": 23848,
+          "predicted_pixels": 26360
+        },
+        "back": {
+          "iou": 0.8969438521677328,
+          "observed_pixels": 33606,
+          "predicted_pixels": 35788
+        },
+        "right": {
+          "iou": 0.817217403770339,
+          "observed_pixels": 23944,
+          "predicted_pixels": 26760
+        }
+      },
+      "mean_iou": 0.8591231303116411
+    }
+  ],
+  "limitation": "Contour agreement only: does not assess internal detail, depth, paint or hidden surfaces. Cameras were fitted to the original control; candidates are not refitted.",
+  "date": "2026-12-09",
+  "promotion_approved": false,
+  "decision": "Standard improves some internal forms but does not improve fixed-camera reference silhouette agreement; preserve Turbo default and continue shape validation.",
+  "benchmarks": [
+    {
+      "engine": "Hunyuan3D-2mv Turbo",
+      "shape_steps": 8,
+      "shape_resolution": 384,
+      "seed": 12345,
+      "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+      "weights_subfolder": "hunyuan3d-dit-v2-mv-turbo",
+      "conditioning_views": [
+        "front",
+        "left",
+        "back",
+        "right"
+      ],
+      "reference_sha256": {
+        "front": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3",
+        "left": "d390a02453b873845a9178ef91150558130b5e58b3a6cb91328d564134c1c09d",
+        "back": "3ae347db2fde9e1348a4584249e2a5e21373fcd42182082b5e33fe3160611ec9",
+        "right": "d9cbee255836b3488b97dc9f3e4db55bb330864e4fa66e2d5bf70dc15d025ab4"
+      },
+      "triangles": 505798,
+      "raw_triangles": 505804,
+      "vertices": 252887,
+      "watertight": true,
+      "winding_consistent": true,
+      "shape_seconds": 219.0,
+      "seconds": 225.5,
+      "peak_vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "checkpoint_cached_before_run": true
+    },
+    {
+      "engine": "Hunyuan3D-2mv Standard",
+      "shape_steps": 30,
+      "shape_resolution": 384,
+      "seed": 12345,
+      "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+      "weights_subfolder": "hunyuan3d-dit-v2-mv",
+      "conditioning_views": [
+        "front",
+        "left",
+        "back",
+        "right"
+      ],
+      "reference_sha256": {
+        "front": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3",
+        "left": "d390a02453b873845a9178ef91150558130b5e58b3a6cb91328d564134c1c09d",
+        "back": "3ae347db2fde9e1348a4584249e2a5e21373fcd42182082b5e33fe3160611ec9",
+        "right": "d9cbee255836b3488b97dc9f3e4db55bb330864e4fa66e2d5bf70dc15d025ab4"
+      },
+      "triangles": 526392,
+      "raw_triangles": 526444,
+      "vertices": 263180,
+      "watertight": true,
+      "winding_consistent": true,
+      "shape_seconds": 336.0,
+      "seconds": 342.2,
+      "peak_vram_mb": 2893,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "checkpoint_cached_before_run": true
+    }
+  ]
+}

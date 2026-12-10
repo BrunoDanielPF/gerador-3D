@@ -107,6 +107,8 @@ Aumentar a densidade da malha não garante fidelidade. No controle do gato, pass
 
 O fluxo ainda não transfere relevo do mestre para os LODs por mapas de normais. Essa é uma etapa planejada, depois de validar a geometria detalhada. Não há alegação de qualidade equivalente a serviços comerciais.
 
+A repetição com o pescador confirmou ganhos locais de definição e regressões de contorno no Standard. A troca de perfil não foi promovida ao padrão. Veja [a comparação com controles de resolução e silhueta](docs/PERFIS-GEOMETRIA-PESCADOR.md).
+
 ## Desenvolvimento e testes
 
 ```powershell
@@ -117,7 +119,7 @@ npm run check
 ./.venv/Scripts/python.exe -m pip check
 ```
 
-A última verificação registrada passou em **89 testes Python e 16 JavaScript**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
+A última verificação registrada passou em **90 testes Python e 16 JavaScript**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
 
 Ensaios de geometria, sem pintura ou redução:
 

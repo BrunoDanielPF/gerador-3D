@@ -1,5 +1,11 @@
 # Avaliação separada: autoria, mercado e publicação
 
+Atualização posterior à avaliação: o código foi publicado a pedido do
+responsável no repositório `BrunoDanielPF/gerador-3D`. Consulte
+[o registro de publicação e validação do clone](PUBLICACAO-GITHUB.md).
+As observações abaixo descrevem o estado anterior à primeira publicação;
+a publicação do código não representa o lançamento de um serviço hospedado.
+
 Consulta em 9 de dezembro de 2026. Esta avaliação não altera o gerador,
 os parâmetros dos testes nem a fila de refinamento. Não é uma busca exaustiva
 de anterioridade ou uma aprovação jurídica de distribuição.

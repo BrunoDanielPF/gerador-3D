@@ -187,3 +187,16 @@ substitui o padrão. O comparador permite inspecionar o volume original e
 as próximas gerações mostram o avanço real da extração volumétrica. 89
 testes Python e 16 JavaScript passaram; abertura do volume denso verificada
 no navegador. Ver [ensaios, limites e comparação](EXTRACAO-DENSA.md).
+
+## Publicação dos fontes e controle do pescador
+
+Fontes enviados para `BrunoDanielPF/gerador-3D`, com README, exclusões de
+dados locais e avisos de terceiros. A validação de um clone encontrou e
+corrigiu a dependência das câmeras auxiliares de um checkout opcional;
+depois passaram 90 testes Python e 16 JavaScript. Ver [publicação](PUBLICACAO-GITHUB.md).
+
+O pescador foi gerado em Turbo 384 e Standard 384 com os mesmos recortes.
+O Standard trouxe definição em alguns detalhes, mas não melhorou o encaixe
+dos contornos nas câmeras fixas. Ficou experimental; o padrão permanece
+Turbo. As medições, ressalvas e próximos controles estão em
+[perfis de geometria do pescador](PERFIS-GEOMETRIA-PESCADOR.md).
