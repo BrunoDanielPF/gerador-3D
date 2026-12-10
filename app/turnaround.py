@@ -93,6 +93,9 @@ def export_turnaround(mesh_y_up,references,folder,settings,geometry_stats,notify
     (folder/'quality-report.json').write_text(json.dumps(quality,indent=2),encoding='utf-8')
     metadata['quality_report']='quality-report.json'
     (folder/'metadata.json').write_text(json.dumps(metadata,indent=2,ensure_ascii=False),encoding='utf-8')
+    if settings.get('head_quality_cycle',False):
+        from app.head_cycle import integrate_head_cycle
+        metadata=integrate_head_cycle(folder,metadata,notify)
     with (folder/'GODOT.md').open('a',encoding='utf-8') as f:
         f.write(f'\n\nModo multivista: quatro imagens reais condicionam a forma; {len(roles)} vistas pintam a textura. Áreas não observadas permanecem aproximadas. Marcações e projeções não garantem coerência perfeita entre vistas.\n')
     package_asset(folder)

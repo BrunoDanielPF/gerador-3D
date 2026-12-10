@@ -117,3 +117,13 @@ test('saved completion stays checked while server capabilities are still pending
   vm.runInContext('supportsPreciseVisibility=true;supportsLocalPaint=true;updateEngineMode()',p.context);
   assert.equal(p.el('local-paint-completion').checked,true);assert.equal(p.el('local-paint-completion').disabled,false);
 });
+
+test('head evaluation is explicit and requires regional head evidence and server support',async()=>{
+  state.clear();const p=await page('http://localhost:8765/',{capabilities:{head_quality_cycle_available:true,region_refinement_available:true}});
+  p.el('engine').value='hunyuan-mv';p.el('coherent-parts').checked=true;p.el('segmented-head').checked=true;p.el('head-quality-cycle').checked=true;
+  vm.runInContext('updateEngineMode();asset={id:"head"};',p.context);
+  assert.equal(p.el('head-quality-cycle').disabled,false);
+  await vm.runInContext("$('generate').onclick()",p.context);
+  const payload=JSON.parse(p.requests.find(([path,method])=>path==='/api/models'&&method==='POST')[2]);assert.equal(payload.head_quality_cycle,true);
+  p.el('segmented-head').checked=false;p.el('segmented-head').onchange();assert.equal(p.el('head-quality-cycle').disabled,true);
+});

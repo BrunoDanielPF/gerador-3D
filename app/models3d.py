@@ -42,6 +42,7 @@ class Reconstruction(BaseModel):
     coherent_parts: bool=True
     regular_wheels: bool=False
     segmented_head: bool=False
+    head_quality_cycle: bool=False
     normal_maps: bool=False
     wheel_paint: bool=False
     preserve_thin_parts: bool=False
@@ -51,6 +52,8 @@ class Reconstruction(BaseModel):
 
     @model_validator(mode='after')
     def validate_detail_options(self):
+        if self.head_quality_cycle and (self.engine!='hunyuan-mv' or not self.coherent_parts or not self.segmented_head or self.appearance!='texture'):
+            raise ValueError('Avaliar cabeça exige prancha multivista, textura UV e refinamento regional do rosto.')
         if self.local_paint_completion and (self.engine!='hunyuan-mv' or not self.precise_visibility):
             raise ValueError('Completar lacunas exige prancha multivista e verificação por raios.')
         if self.precise_visibility and self.engine!='hunyuan-mv':
@@ -154,6 +157,7 @@ def engine():
             'normal_maps_available':importlib.util.find_spec('embreex') is not None,'wheel_paint_available':True,
             'precise_visibility_available':importlib.util.find_spec('embreex') is not None,
             'local_paint_completion_available':importlib.util.find_spec('embreex') is not None,
+            'head_quality_cycle_available':importlib.util.find_spec('embreex') is not None and importlib.util.find_spec('transformers') is not None,
             'thin_parts_available':all(importlib.util.find_spec(m) is not None for m in ('embreex','pymeshlab')),
             'hunyuan_available':(ROOT/'vendor'/'Hunyuan3D-2'/'hy3dgen').exists() and all(importlib.util.find_spec(m) is not None for m in ('torchvision','pymeshlab'))}
 

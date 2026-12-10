@@ -93,6 +93,7 @@ class ProcessJournal:
     def notify(self, value, message):
         stage = 'alignment' if value < 78 else 'parts' if value < 80 else 'texture' if value < 96 else 'export'
         available=[dict(file='diagnostics/wheel-paint/wheel-masks.png',label='Máscaras das rodas',kind='image',description='Hipóteses por roda nas referências laterais; delimitam quais pixels podem pintar cada roda.'),
+                   dict(file='diagnostics/head-quality/comparison.jpg',label='Cabeça · forma e pintura avaliadas',kind='image',stage='parts',description='Referência, mestre cinza, LOD cinza, pintura anterior e tentativa local. Consulte o relatório: uma tentativa exibida pode ter sido recusada.'),
                    dict(file='diagnostics/wheel-paint-sources.glb',label='Origem da pintura das rodas',kind='model',description='Verde: amostra lateral aceita. Laranja: cor estimada na região sem referência válida. Cinza: outras peças.'),
                    dict(file='diagnostics/parts/parts.png',label='Partes detectadas',kind='image',description='Hipóteses do detector local. Caixas não são máscaras exatas.'),
                    dict(file='diagnostics/regions/region-masks.png',label='Regiões do rosto',kind='image',description='Verde: região estimada da cabeça. Máscaras e traços passam por verificações antes de alterar a projeção.'),

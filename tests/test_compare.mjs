@@ -3,6 +3,12 @@ import test from 'node:test';
 import {comparableViews,comparableModels,ComparisonView} from '../web/compare.js';
 const camera={position:[4,1,0],target:[0,1,0],fov:40};
 
+test('head cycle exposes only accepted isolated candidates and never refused attempts',()=>{
+  const head={paint_candidate_accepted:true,applied_to_final_model:false,preview:'diagnostics/head-quality/candidate.glb'};
+  assert.equal(comparableModels({head_quality_cycle:head}).length,2);
+  for(const bad of [{...head,paint_candidate_accepted:false},{...head,preview:'../candidate.glb'},{...head,applied_to_final_model:true}])assert.equal(comparableModels({head_quality_cycle:bad}).length,1);
+});
+
 test('body paint review adds a separate candidate without replacing the current model',()=>{
   const body={experimental:true,geometry_changed:false,preview:'diagnostics/body-alignment/candidate.glb'};
   const variants=comparableModels({body_panel_review:body});

@@ -271,3 +271,7 @@ Contornos, volume cinza e diagnósticos recuperados no histórico, distinguindo 
 ### Janela, lanternas e marcas protegidas
 
 A vista reservada direita da capivara melhorou de 13,31 para 4,29 px de erro médio; a esquerda foi recusada por um erro máximo de 14,10 px. Ensaio separado aplica somente a correção validada na direita e preserva marcas/contornos selecionados nos três LODs. Gato, pescador e baú se abstiveram, sem mudar os controles. 153 testes Python e 27 JavaScript. As emendas amplas permanecem: próxima hipótese inclui referências laterais e contornos próprios da junção. [Comparações](ALINHAMENTO-CARROCERIA.md).
+
+### Cabeça: avaliação e tentativas limitadas
+
+Implementado ciclo experimental com avaliações separadas de forma e pintura, cinco variantes locais e proteção contra regressões em outras vistas. Capivara: cinco tentativas recusadas. Gato/pescador: abstenção por evidência ou aparência fora do contrato. A duplicação permanece pendente; nenhuma correção foi promovida. README documentado com oito imagens reais recortadas. 159 testes Python e 29 JavaScript. [Relatório](CICLO-AVALIACAO-CABECA.md).

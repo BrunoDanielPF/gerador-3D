@@ -54,6 +54,10 @@ export function comparableModels(meta){
   if(body?.experimental===true&&body.geometry_changed===false&&typeof body.preview==='string'&&/^diagnostics\/[a-z0-9_/-]+\.glb$/i.test(body.preview)){
     models.push({file:body.preview,label:'Carroceria · pintura protegida (parcial)',note:'Ensaio separado: ajuste local somente na vista validada e proteção de marcas/contornos. Mesma geometria; emendas grandes permanecem. Não substitui o modelo atual.'});
   }
+  const head=meta?.head_quality_cycle;
+  if(head?.paint_candidate_accepted===true&&head.applied_to_final_model===false&&typeof head.preview==='string'&&/^diagnostics\/[a-z0-9_/-]+\.glb$/i.test(head.preview)){
+    models.push({file:head.preview,label:'Cabeça · candidato avaliado (experimental)',note:'Candidato separado que passou nas métricas de aparência. A forma ainda exige revisão; não é aprovação visual completa.'});
+  }
   return models;
 }
 export class ComparisonView{

@@ -93,3 +93,7 @@ Implementada identificação experimental de painéis com exclusões, duas fonte
 ### Ajuste local e proteção de estampas
 
 Implementadas correspondências de janela/lanternas, validação na vista oposta e proteção conservadora de marcas/contornos. Só a vista direita da capivara passou; o ensaio de pintura usa essa correção e uma fonte coerente por região. Modelo principal preservado e candidato separado no navegador. 153 testes Python e 27 JavaScript. Próximo passo: fontes laterais e rastreamento independente das bordas do pneu/carroceria; emendas amplas ainda não resolvidas. [Evidências e limites](ALINHAMENTO-CARROCERIA.md).
+
+### Ciclo da cabeça
+
+Concluída a infraestrutura de avaliação separada de forma/pintura, tentativas locais limitadas, recusa de regressões e integração opcional na interface/pipeline. Os ensaios não aprovaram correção da duplicação. Permanecem pendentes: melhores máscaras/identidade em cenas com veículo, correspondências faciais, crítico semântico geral e reconstrução neural quando a forma falhar. 159 testes Python e 29 JavaScript. [Resultados e limites](CICLO-AVALIACAO-CABECA.md).
