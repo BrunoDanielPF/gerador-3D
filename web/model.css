@@ -25,6 +25,7 @@
 .pipeline-steps{margin:0 0 14px;padding:0;list-style:none;display:grid;gap:6px}
 .pipeline-step{position:relative;display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;align-items:center;--step-tone:#abb8cd;--step-border:#3b455a;--step-bg:#192131}
 .pipeline-step[data-state=done]{--step-tone:#a6e3a1;--step-border:#446450;--step-bg:#1b3028}
+.pipeline-step[data-state=reused]{--step-tone:#bcb3e8;--step-border:#665b8b;--step-bg:#282338}
 .pipeline-step[data-state=active]{--step-tone:#b2d9ff;--step-border:#7cbcff;--step-bg:#233c58}
 .pipeline-step[data-state=failed]{--step-tone:#ffacaf;--step-border:#ba737b;--step-bg:#3a2833}
 .pipeline-step[data-state=cancelled],.pipeline-step[data-state=cancelling]{--step-tone:#ffcf8f;--step-border:#966c45;--step-bg:#39302a}

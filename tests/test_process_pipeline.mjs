@@ -20,6 +20,12 @@ test('handles queued and legacy jobs without fabricated stages',()=>{
   assert.deepEqual(states('completed',null),['done']);
 });
 
+test('reused evidence is inspectable and distinguished from new execution',()=>{
+  const data={stages,stage:'export',events:[{stage:'contours',origin:'reused'},{stage:'geometry',origin:'reused'},{stage:'texture',origin:'reused'},{stage:'texture'}],artifacts:[{file:'diagnostics/spare-component/masks.jpg',kind:'image',stage:'parts'}]};
+  assert.deepEqual(states('completed',data),['untracked','reused','reused','untracked','done','done']);
+  assert.equal(artifactsForStage(data,'parts').length,1);
+});
+
 test('artifact grouping and manual model selection use only recorded files',()=>{
   const process={events:[{stage:'alignment'}],artifacts:[
     {file:'references/prepared-sheet.png',kind:'image'},

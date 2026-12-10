@@ -26,8 +26,9 @@ def main():
     shutil.copytree(parent/'references',folder/'references');shutil.copytree(parent/'process',folder/'process')
     (folder/'request.json').write_text(json.dumps(settings,indent=2,ensure_ascii=False),encoding='utf-8')
     journal=ProcessJournal(folder)
+    journal.reuse_previews(parent)
     journal.publish(22,'Referências e volume neural reaproveitados da geração '+args.job+'.','geometry',
-        dict(file='references/prepared-sheet.png',label='Referências preservadas',kind='image',description='Mesmas oito imagens da geração de controle.'))
+        dict(file='references/prepared-sheet.png',label='Referências preservadas',kind='image',description='Mesmas oito imagens da geração de controle.'),origin='reused')
     journal.publish(56,'Recalculando alinhamento e refinamento sobre o volume em cache.','alignment',
         dict(file='process/volume.glb',label='Volume preservado do controle',kind='model',description='Volume já calculado; nenhuma nova inferência neural neste teste.'))
     raw=np.load(parent/'reconstruction.npz');mesh=trimesh.Trimesh(raw['vertices'],raw['faces'],process=False)

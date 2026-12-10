@@ -7,6 +7,24 @@ from PIL import Image,ImageDraw
 from app.process_preview import ProcessJournal,reference_analysis,geometry_preview
 
 
+def test_reused_previews_recover_copied_evidence_without_inventing_stage_execution(tmp_path):
+    source=tmp_path/'source';target=tmp_path/'target'
+    for folder in (source,target):
+        (folder/'process').mkdir(parents=True)
+        (folder/'process/contours-colors.png').write_bytes(b'edges')
+        (folder/'process/volume.glb').write_bytes(b'volume')
+    (source/'process.json').write_text(json.dumps(dict(events=[dict(stage='alignment',seconds=250,message='historical')],artifacts=[dict(file='../outside.glb',kind='model')])),encoding='utf-8')
+    journal=ProcessJournal(target);journal.reuse_previews(source);journal.publish(100,'Packaged','export')
+    data=json.loads((target/'process.json').read_text(encoding='utf-8'))
+    assert {a['file'] for a in data['artifacts']}=={'process/contours-colors.png','process/volume.glb'}
+    reused=[e for e in data['events'] if e.get('origin')=='reused']
+    assert {e['stage'] for e in reused}=={'contours','geometry','alignment'}
+    assert all('seconds' not in e and e['source_job']=='source' for e in reused)
+    assert not any(e['stage']=='texture' for e in data['events'])
+    with pytest.raises(ValueError,match='Unknown pipeline stage'):
+        journal.publish(100,'Invalid','refinement')
+
+
 def test_transient_progress_reader_lock_is_retried_without_disabling_refinement(tmp_path,monkeypatch):
     from pathlib import Path
     import app.process_preview as preview
@@ -64,7 +82,8 @@ def test_previews_show_observed_edges_and_actual_normalized_volume(tmp_path):
     preview=Image.open(output/'volume-depth.png')
     assert preview.size==(1024,286) and len(preview.getcolors(1024*286))>20
     preview.save(references/'prepared-sheet.png')
+    preview.convert('RGB').save(output/'source-masks.jpg')
     from app.mesh import package_asset
     package_asset(tmp_path)
     with zipfile.ZipFile(tmp_path/'godot-asset.zip') as archive:
-        assert {'process/volume.glb','process/volume-depth.png','references/prepared-sheet.png'}<=set(archive.namelist())
+        assert {'process/volume.glb','process/volume-depth.png','process/source-masks.jpg','references/prepared-sheet.png'}<=set(archive.namelist())

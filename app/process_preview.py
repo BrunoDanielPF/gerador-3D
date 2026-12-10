@@ -39,7 +39,41 @@ class ProcessJournal:
         self.folder = Path(folder); self.started = time.monotonic()
         self.events = []; self.artifacts = []; self.stages = tuple(stages); self.stage = self.stages[0][0]; self.value = 0
 
-    def publish(self, value, message, stage=None, artifact=None):
+    def reuse_previews(self, source):
+        """Expose copied evidence explicitly as reused, without inventing execution."""
+        source=Path(source)
+        path=source/'process.json'
+        previous=json.loads(path.read_text(encoding='utf-8')) if path.is_file() else {}
+        known={stage for stage,_ in self.stages}
+        artifacts=list(previous.get('artifacts',[]))+[
+            dict(file='process/contours-colors.png',kind='image',label='Contornos e cores preservados',stage='contours',description='Bordas e paleta observadas na geração anterior; análise reutilizada.'),
+            dict(file='process/volume.glb',kind='model',label='Volume sem textura preservado',stage='geometry',description='Prévia real da superfície reconstruída anteriormente, sem pintura.'),
+            dict(file='process/volume-depth.png',kind='image',label='Volume e profundidade preservados',stage='geometry',description='Volume e profundidade relativa registrados na geração anterior.')]
+        stages=set()
+        for artifact in artifacts:
+            relative=Path(artifact['file'])
+            if relative.is_absolute() or '..' in relative.parts:continue
+            if not (source/relative).is_file() or not (self.folder/relative).is_file():continue
+            item=dict(artifact,origin='reused',source_job=source.name)
+            if not item.get('stage'):
+                name=relative.as_posix()
+                item['stage']=('references' if name in ('reference.png','references/prepared-sheet.png') else
+                    'contours' if name=='process/contours-colors.png' else
+                    'geometry' if name.startswith('process/volume') else
+                    'alignment' if name.startswith('diagnostics/anchors/') else
+                    'parts' if name.startswith(('diagnostics/regions/','diagnostics/parts/','diagnostics/wheel-paint')) else
+                    'texture' if name=='model.glb' else None)
+            self.artifacts=[a for a in self.artifacts if a['file']!=item['file']]
+            self.artifacts.append(item)
+            if item.get('stage') in known:stages.add(item['stage'])
+        stages.update(e['stage'] for e in previous.get('events',[]) if e.get('stage') in known)
+        for stage,label in self.stages:
+            if stage in stages:
+                self.events.append(dict(stage=stage,message=label+': registros da geração anterior preservados.',origin='reused',source_job=source.name))
+
+    def publish(self, value, message, stage=None, artifact=None, *, origin=None):
+        if stage is not None and stage not in {key for key,_ in self.stages}:
+            raise ValueError('Unknown pipeline stage: '+stage)
         self.value = max(self.value, min(100, value))
         if stage: self.stage = stage
         if artifact and artifact not in self.artifacts:
@@ -47,6 +81,7 @@ class ProcessJournal:
                 raise FileNotFoundError(artifact['file'])
             self.artifacts.append(artifact)
         event = dict(stage=self.stage, message=message, seconds=round(time.monotonic()-self.started,1))
+        if origin:event['origin']=origin
         if not self.events or self.events[-1]['message'] != message: self.events.append(event)
         payload = dict(progress=self.value, message=message, process=dict(stage=self.stage,
             stages=[dict(id=k,label=v) for k,v in self.stages], events=self.events,

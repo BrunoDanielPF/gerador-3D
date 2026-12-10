@@ -20,8 +20,8 @@ def main():
     started=time.monotonic();job_id=str(uuid.uuid4());folder=ROOT/'data/models'/job_id
     shutil.copytree(source,folder,ignore=shutil.ignore_patterns('godot-asset.zip','job.json','metadata.json','quality-report.json','process.json','progress.json'))
     meta=json.loads((source/'metadata.json').read_text(encoding='utf-8'));name='Capivara · revisão experimental do estepe';meta['settings']['name']=name
-    journal=ProcessJournal(folder);journal.publish(22,'Referências preservadas do controle.','references',dict(file='references/prepared-sheet.png',label='Referências preservadas',kind='image',description='As mesmas imagens, sem nova geração neural.'))
-    journal.publish(56,'Volume e geometria reutilizados; revisão apenas da pintura.','geometry',dict(file='model-high.glb',label='Volume preservado',kind='model',description='Geometria de controle, sem remodelar o estepe.'))
+    journal=ProcessJournal(folder);journal.reuse_previews(source);journal.publish(22,'Referências preservadas do controle.','references',dict(file='references/prepared-sheet.png',label='Referências preservadas',kind='image',description='As mesmas imagens, sem nova geração neural.'),origin='reused')
+    journal.publish(56,'Volume e geometria reutilizados; revisão apenas da pintura.','geometry',origin='reused')
     diagnostic=folder/'diagnostics/spare-component';diagnostic.mkdir(parents=True,exist_ok=True)
     shutil.copyfile(source/'model.glb',diagnostic/'control.glb');shutil.copyfile(args.experiment/'report.json',diagnostic/'report.json')
     canvas=Image.new('RGB',(1536,540),'#151923');draw=ImageDraw.Draw(canvas)
@@ -30,7 +30,7 @@ def main():
         rgb=Image.new('RGB',image.size,'white');rgb.paste(image,mask=image.getchannel('A'));pixels=np.array(rgb);pixels[mask]=np.uint8(pixels[mask]*.55+np.array([30,190,120])*.45)
         canvas.paste(Image.fromarray(pixels),(col*512,25));draw.text((col*512+8,5),role,fill='white')
     canvas.save(diagnostic/'masks.jpg',quality=94)
-    journal.publish(80,'Componente confirmado nas três vistas; regiões incertas preservadas.','refinement',dict(file='diagnostics/spare-component/masks.jpg',label='Fontes do estepe',kind='image',description='Máscaras locais aceitas; a confiança automática não comprova identidade perfeita.'))
+    journal.publish(80,'Componente confirmado nas três vistas; regiões incertas preservadas.','parts',dict(file='diagnostics/spare-component/masks.jpg',label='Fontes do estepe',kind='image',stage='parts',description='Máscaras locais aceitas; a confiança automática não comprova identidade perfeita.'))
     validation=[]
     for level,lod in enumerate(meta['lods']):
         candidate=load_paint_mesh(args.experiment/f'component-{level}.glb');control=load_paint_mesh(source/lod['file'])
@@ -65,7 +65,8 @@ def main():
     (folder/'quality-report.json').write_text(json.dumps(quality,indent=2),encoding='utf-8');(folder/'metadata.json').write_text(json.dumps(meta,indent=2,ensure_ascii=False),encoding='utf-8')
     request=json.loads((folder/'request.json').read_text(encoding='utf-8'));request['name']=name;(folder/'request.json').write_text(json.dumps(request,indent=2,ensure_ascii=False),encoding='utf-8')
     with (folder/'GODOT.md').open('a',encoding='utf-8') as file:file.write('\n\nRevisão experimental de pintura por componente: geometria e UVs preservadas. Emendas amplas ainda não resolvidas; candidato não aprovado visualmente.\n')
-    journal.publish(100,'Prévia experimental preparada; emendas amplas ainda exigem revisão.','export',dict(file='model.glb',label='Candidato parcial do estepe',kind='model',description='Compare com o controle preservado. Sem nova inferência, remodelagem ou animação.'))
+    journal.publish(96,'Texturas candidatas exportadas nos três LODs.','texture',dict(file='model.glb',label='Candidato parcial do estepe',kind='model',description='Compare com o controle preservado. Sem nova inferência, remodelagem ou animação.'))
+    journal.publish(100,'Prévia experimental preparada; emendas amplas ainda exigem revisão.','export')
     process=json.loads((folder/'process.json').read_text(encoding='utf-8'));job=dict(id=job_id,name=name,status='completed',progress=100,message='Prévia experimental do estepe; revisão visual pendente.',metadata=meta,process=process,url='/models/'+job_id)
     (folder/'job.json').write_text(json.dumps(job,ensure_ascii=False),encoding='utf-8');package_asset(folder)
     args.output.mkdir(parents=True,exist_ok=True);(args.output/'review-job.json').write_text(json.dumps(dict(id=job_id,source=source.name,validation=validation),indent=2),encoding='utf-8');print(job_id,flush=True)

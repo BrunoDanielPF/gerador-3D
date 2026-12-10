@@ -17,7 +17,7 @@ def package_asset(folder):
             diagnostics=folder/name
             if diagnostics.exists():
                 for path in diagnostics.rglob('*'):
-                    if path.is_file() and path.suffix in ('.glb','.png','.json'):archive.write(path,path.relative_to(folder))
+                    if path.is_file() and path.suffix in ('.glb','.png','.jpg','.jpeg','.json'):archive.write(path,path.relative_to(folder))
         for name in ('prepared-sheet.png','references.json'):
             path=folder/'references'/name
             if path.is_file():archive.write(path,path.relative_to(folder))

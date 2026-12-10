@@ -1,7 +1,7 @@
 /** Progress is derived from the job and the worker's actual milestones. */
-const LABELS={waiting:'Aguardando',active:'Em execução',done:'Concluída',failed:'Falhou',cancelled:'Cancelada',untracked:'Sem registro',cancelling:'Cancelando'};
+const LABELS={waiting:'Aguardando',active:'Em execução',done:'Concluída',reused:'Reutilizada',failed:'Falhou',cancelled:'Cancelada',untracked:'Sem registro',cancelling:'Cancelando'};
 const JOB_LABELS={queued:'Na fila',running:'Em execução',completed:'Concluído',failed:'Falhou',cancelled:'Cancelado'};
-const SYMBOLS={active:'▶',done:'✓',failed:'!',cancelled:'×',untracked:'–',cancelling:'…'};
+const SYMBOLS={active:'▶',done:'✓',reused:'↺',failed:'!',cancelled:'×',untracked:'–',cancelling:'…'};
 const formatSeconds=value=>typeof value==='number'&&Number.isFinite(value)?value.toLocaleString('pt-BR',{maximumFractionDigits:1})+' s':null;
 export function pipelineSteps(job){
   const data=job.process;
@@ -14,6 +14,8 @@ export function pipelineSteps(job){
     let state='waiting';
     if(job.status==='completed'){
       state=!data?.stages?.length||seen.has(stage.id)||index===current?'done':'untracked';
+      const recorded=events.filter(e=>e.stage===stage.id);
+      if(recorded.length&&recorded.every(e=>e.origin==='reused'))state='reused';
     }else if(job.status!=='queued'){
       if(index===current)state=job.status==='running'?(job.cancel_requested?'cancelling':'active'):job.status==='failed'?'failed':job.status==='cancelled'?'cancelled':'waiting';
       else if(seen.has(stage.id))state='done';
@@ -33,7 +35,7 @@ const PREVIEW_STAGES = [
 export function artifactsForStage(process, stageId){
   const artifacts=new Map();
   for(const a of process?.artifacts||[]){
-    const stages=PREVIEW_STAGES.find(([pattern])=>pattern.test(a.file))?.[1]||[];
+    const stages=a.stage?[a.stage]:PREVIEW_STAGES.find(([pattern])=>pattern.test(a.file))?.[1]||[];
     if(stages.includes(stageId))artifacts.set(a.file,a);
   }
   return [...artifacts.values()];
