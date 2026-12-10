@@ -4,6 +4,60 @@ Transforme imagens de referência em modelos 3D estáticos, revise o resultado n
 
 **Estado: protótipo experimental em desenvolvimento.** A fidelidade de forma, profundidade e pintura ainda está sendo refinada. Os modelos exigem revisão antes de entrar em um jogo.
 
+## Como uma referência vira um modelo
+
+As imagens abaixo são recortes de entradas, diagnósticos e renderizações reais do protótipo. Não representam resultados ideais: preservam as limitações observadas durante os testes.
+
+### 1. Separar e conferir as vistas
+
+A prancha é dividida em oito imagens, com remoção de fundo e conferência da ordem. No fluxo atual, quatro vistas cardinais condicionam a geometria; as demais também ajudam nos diagnósticos e refinamentos.
+
+![Oito vistas recortadas e preparadas](docs/images/pipeline/01-referencias.webp)
+
+### 2. Inspecionar bordas e contornos
+
+O limite do objeto e as bordas da imagem são destacados para inspeção. Esse mapa auxiliar não é um condicionamento neural extra nem uma garantia de reconstrução correta.
+
+![Contornos e bordas observados nas referências](docs/images/pipeline/02-bordas.webp)
+
+### 3. Observar as cores da referência
+
+A paleta mostra cores medidas dos pixels do objeto. A pintura posterior ainda precisa respeitar a identidade das peças e a visibilidade entre vistas.
+
+![Paletas medidas e referências correspondentes](docs/images/pipeline/03-paleta.webp)
+
+### 4. Reconstruir e conferir o volume sem pintura
+
+A superfície estimada pode ser explorada em 3D antes da textura. Isso ajuda a distinguir defeitos de forma de problemas introduzidos na pintura.
+
+![Volume real reconstruído, com material cinza](docs/images/pipeline/04-volume.webp)
+
+### 5. Visualizar a profundidade relativa
+
+O mapa representa a profundidade da superfície reconstruída em relação à câmera. Não mede distâncias físicas reais a partir do desenho.
+
+![Profundidade relativa calculada da malha](docs/images/pipeline/05-profundidade.webp)
+
+### 6. Identificar regiões e conferir alinhamentos
+
+Modelos locais propõem partes e máscaras. As regiões destacadas são hipóteses; podem confundir acessórios, outras faces ou o próprio veículo e precisam passar por verificações.
+
+![Hipóteses de regiões da cabeça nas referências](docs/images/pipeline/06-regioes.webp)
+
+### 7. Aplicar a pintura na superfície
+
+As imagens são projetadas nas partes visíveis e exportadas como textura UV. Abaixo está a mesma malha cinza e pintada; as emendas ainda visíveis fazem parte do resultado real em desenvolvimento.
+
+![Mesma geometria sem pintura e com textura UV](docs/images/pipeline/07-pintura.webp)
+
+### 8. Avaliar, tentar corrigir e comparar novamente
+
+O ciclo experimental da cabeça separa mestre cinza, LOD cinza e pintura. Testa correções locais e recusa tentativas que piorem outras vistas ou apaguem marcas legítimas. Na comparação abaixo, o ensaio exibido foi recusado: a duplicação ainda não foi resolvida com segurança.
+
+![Referência, volumes cinza, pintura anterior e tentativa não aprovada](docs/images/pipeline/08-avaliacao.webp)
+
+Depois da revisão, o pacote disponibiliza GLBs, três níveis de detalhe, materiais e colisão para Godot. A animação permanece uma etapa futura. As imagens foram preparadas por [um script reproduzível](scripts/build_readme_images.py), com [fontes e hashes dos artefatos locais](docs/images/pipeline/sources.json).
+
 ## O que já funciona
 
 - Importação de PNG, JPG e WebP, com remoção local de fundo.
@@ -128,7 +182,7 @@ npm run check
 ./.venv/Scripts/python.exe -m pip check
 ```
 
-A última verificação registrada passou em **153 testes Python e 27 JavaScript**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
+A última verificação registrada passou em **159 testes Python e 29 JavaScript**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
 
 Ensaios de geometria, sem pintura ou redução:
 
@@ -178,3 +232,5 @@ O refinamento experimental do estepe identifica componentes em três vistas e pr
 A pipeline distingue etapas reutilizadas de novas execuções e oferece contornos, paleta e volume sem textura. A separação de painéis da carroceria foi testada; a nova pintura foi recusada por degradar desenhos do para-choque. Veja [diagnóstico, comparações e próxima hipótese](docs/CARROCERIA-E-PIPELINE.md).
 
 Janela e lanternas agora orientam um ensaio de alinhamento com vista reservada. Uma vista passou; a outra foi preservada. A pintura candidata protege marcas e contornos, mas emendas grandes permanecem. Veja [comparações, controles e limites](docs/ALINHAMENTO-CARROCERIA.md).
+
+A opção **Avaliar forma e pintura da cabeça** separa os diagnósticos e testa até cinco correções locais com rejeição de regressões entre vistas. As tentativas atuais não corrigiram a duplicação com segurança; os controles foram preservados. Veja [o ciclo, resultados e pendências](docs/CICLO-AVALIACAO-CABECA.md).

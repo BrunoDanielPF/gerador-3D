@@ -147,5 +147,3 @@ def run_cycle(folder,out):
     draw.text((8,1180),'Forma e pintura separadas; nenhuma reconstrução neural nova. Malhas e câmeras preservadas.',font=font,fill='white');canvas.save(out/'comparison.jpg',quality=95)
     report['matrices']={r:v[2].tolist() for r,v in views.items()};report['cameras']={r:v[1] for r,v in views.items()};save();print('DONE',folder.name,report['decision'],flush=True)
     return report
-
-
