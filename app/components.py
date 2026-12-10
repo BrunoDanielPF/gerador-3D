@@ -50,7 +50,7 @@ def confirm_spare_component(views,alphas):
     return selections,dict(report,accepted=True,reason='Three rear component observations and repeated vehicle context passed.')
 
 
-def detect_components(cases,output,roles=('front','back_left','back','back_right'),notify=print):
+def detect_components(cases,output,roles=('front','back_left','back','back_right'),notify=print,prompt=PROMPT):
     import torch
     from transformers import AutoProcessor,AutoModelForZeroShotObjectDetection
     output=Path(output);output.mkdir(parents=True,exist_ok=True)
@@ -64,7 +64,7 @@ def detect_components(cases,output,roles=('front','back_left','back','back_right
             records[name]={};canvas=Image.new('RGB',(1024,1080),'#151923');draw=ImageDraw.Draw(canvas)
             for index,role in enumerate(roles):
                 rgba=Image.open(Path(folder)/'references'/f'{role}.png').convert('RGBA');image=Image.new('RGB',rgba.size,'white');image.paste(rgba,mask=rgba.getchannel('A'))
-                inputs=processor(images=image,text=PROMPT,return_tensors='pt').to(device)
+                inputs=processor(images=image,text=prompt,return_tensors='pt').to(device)
                 with torch.inference_mode():prediction=model(**inputs)
                 found=processor.post_process_grounded_object_detection(prediction,inputs.input_ids,threshold=.20,text_threshold=.20,target_sizes=[image.size[::-1]])[0]
                 raw=[dict(box=b.cpu().tolist(),score=float(s),label=l) for b,s,l in zip(found['boxes'],found['scores'],found['text_labels'])]
@@ -75,7 +75,7 @@ def detect_components(cases,output,roles=('front','back_left','back','back_right
                 x=index%2*512;y=index//2*540;canvas.paste(tile,(x,y+25));draw.text((x+8,y+5),role,fill='white')
                 notify(name+' '+role+' '+str([(c['kind'],round(c['score'],2),c['accepted']) for c in candidates]))
             canvas.save(output/f'{name}-components.jpg',quality=94)
-        report=dict(model=PART_MODEL,revision=PART_REVISION,prompt=PROMPT,seconds=round(time.monotonic()-started,2),cases=records,
+        report=dict(model=PART_MODEL,revision=PART_REVISION,prompt=prompt,seconds=round(time.monotonic()-started,2),cases=records,
                     limitation='Local detector boxes and scores are hypotheses, not masks or proof of semantic identity. No geometry or painting is changed.')
         (output/'components.json').write_text(json.dumps(report,indent=2),encoding='utf-8');return report
     finally:

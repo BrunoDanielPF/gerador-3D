@@ -263,3 +263,7 @@ emendas nem o estepe. O baú foi integrado nos três LODs e importado no Godot.
 ## Retomada e componentes — 10/12/2026
 
 Mudanças recentes de escala, comparação e finalização preservadas. Identificação do estepe em três vistas e pintura parcial com proteção de incertezas; correspondências das botas verificadas em uma vista reservada. 146 testes Python e 25 JavaScript; três LODs fechados, atributos preservados e importação Godot validada. Candidato ainda não aprovado visualmente. Próxima prioridade: confirmação independente da carroceria e correção das emendas grandes, antes de animações. [Evidências e limites](COMPONENTES-E-ESTEPE.md).
+
+### Carroceria e histórico restaurado
+
+Contornos, volume cinza e diagnósticos recuperados no histórico, distinguindo reutilização de execução. Três ensaios de separação de painéis: máscaras identificadas, mas pintura v3 recusada por regressão nos desenhos do para-choque; controle visual preservado. Gato, pescador e baú recusaram aplicação indevida. 149 testes Python e 26 JavaScript. Próxima hipótese: alinhamento próprio da carroceria e proteção das estampas. [Evidências](CARROCERIA-E-PIPELINE.md).

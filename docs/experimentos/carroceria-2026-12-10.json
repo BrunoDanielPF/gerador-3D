@@ -1,0 +1,910 @@
+{
+  "capy": {
+    "job": "58e682a2-907f-4925-98d4-373c755b190e",
+    "case": "capy",
+    "applied": true,
+    "confirmation": {
+      "accepted": true,
+      "vehicle_context_roles": [
+        "front",
+        "back_left",
+        "back_right"
+      ],
+      "views": {
+        "back": [
+          {
+            "box": [
+              196.26446533203125,
+              280.6886291503906,
+              318.06103515625,
+              401.0132141113281
+            ],
+            "score": 0.732171356678009,
+            "label": "a spare tire",
+            "kind": "spare",
+            "accepted": true,
+            "area_fraction": 0.15213455531781342,
+            "reason": "Confidence and extent gates passed."
+          }
+        ],
+        "back_left": [
+          {
+            "box": [
+              295.2367858886719,
+              275.899169921875,
+              402.6344909667969,
+              387.412353515625
+            ],
+            "score": 0.6829840540885925,
+            "label": "a spare tire",
+            "kind": "spare",
+            "accepted": true,
+            "area_fraction": 0.09159243173486777,
+            "reason": "Confidence and extent gates passed."
+          }
+        ],
+        "back_right": [
+          {
+            "box": [
+              116.58587646484375,
+              279.7386169433594,
+              223.90390014648438,
+              390.6879577636719
+            ],
+            "score": 0.6670354604721069,
+            "label": "a spare tire",
+            "kind": "spare",
+            "accepted": true,
+            "area_fraction": 0.09275425711316285,
+            "reason": "Confidence and extent gates passed."
+          }
+        ]
+      },
+      "limitation": "Three-view component boxes remain hypotheses; mask and geometric cross-validation are separate gates.",
+      "reason": "Three rear component observations and repeated vehicle context passed."
+    },
+    "geometry_changed": false,
+    "visual_accepted": false,
+    "body_segmentation": {
+      "views": {
+        "back": {
+          "accepted": true,
+          "box": [
+            133.05859375,
+            238.97862243652344,
+            378.769287109375,
+            452.4451904296875
+          ],
+          "positive_points": [
+            [
+              155,
+              393
+            ],
+            [
+              209,
+              413
+            ],
+            [
+              300,
+              413
+            ],
+            [
+              355,
+              393
+            ]
+          ],
+          "negative_points": [
+            [
+              257.0,
+              341.0
+            ],
+            [
+              256.0,
+              286.5
+            ],
+            [
+              175.5,
+              354.5
+            ],
+            [
+              338.0,
+              354.5
+            ],
+            [
+              257.5,
+              342.5
+            ],
+            [
+              257.0,
+              341.0
+            ]
+          ],
+          "candidates": [
+            {
+              "accepted": true,
+              "score": 0.8821680545806885,
+              "seed_support": 0.9991220368744512,
+              "pixels": 2437
+            },
+            {
+              "accepted": true,
+              "score": 0.9046590924263,
+              "seed_support": 0.9760023412350015,
+              "pixels": 2374
+            },
+            {
+              "accepted": true,
+              "score": 0.8921400308609009,
+              "seed_support": 0.848990342405619,
+              "pixels": 2128
+            }
+          ],
+          "selected": {
+            "accepted": true,
+            "score": 0.8821680545806885,
+            "seed_support": 0.9991220368744512,
+            "pixels": 2437
+          }
+        },
+        "back_left": {
+          "accepted": true,
+          "box": [
+            86.23234558105469,
+            227.2820281982422,
+            424.82763671875,
+            447.96600341796875
+          ],
+          "positive_points": [
+            [
+              133,
+              329
+            ],
+            [
+              199,
+              348
+            ],
+            [
+              300,
+              396
+            ],
+            [
+              380,
+              395
+            ]
+          ],
+          "negative_points": [
+            [
+              349.0,
+              332.0
+            ],
+            [
+              275.5,
+              351.5
+            ],
+            [
+              220.0,
+              407.0
+            ],
+            [
+              318.5,
+              281.5
+            ],
+            [
+              163.0,
+              286.0
+            ],
+            [
+              122.0,
+              382.5
+            ],
+            [
+              406.5,
+              340.5
+            ],
+            [
+              215.5,
+              289.0
+            ]
+          ],
+          "candidates": [
+            {
+              "accepted": true,
+              "score": 0.8681716918945312,
+              "seed_support": 0.9821564160971906,
+              "pixels": 3914
+            },
+            {
+              "accepted": true,
+              "score": 0.907521665096283,
+              "seed_support": 0.939445709946849,
+              "pixels": 3762
+            },
+            {
+              "accepted": true,
+              "score": 0.8791508674621582,
+              "seed_support": 0.8071374335611238,
+              "pixels": 3076
+            }
+          ],
+          "selected": {
+            "accepted": true,
+            "score": 0.8681716918945312,
+            "seed_support": 0.9821564160971906,
+            "pixels": 3914
+          }
+        },
+        "back_right": {
+          "accepted": true,
+          "box": [
+            89.76502990722656,
+            218.44113159179688,
+            423.15814208984375,
+            450.6822814941406
+          ],
+          "positive_points": [
+            [
+              133,
+              398
+            ],
+            [
+              214,
+              399
+            ],
+            [
+              310,
+              347
+            ],
+            [
+              373,
+              330
+            ]
+          ],
+          "negative_points": [
+            [
+              170.0,
+              336.0
+            ],
+            [
+              242.0,
+              353.0
+            ],
+            [
+              293.5,
+              408.0
+            ],
+            [
+              191.5,
+              284.0
+            ],
+            [
+              110.5,
+              345.0
+            ],
+            [
+              387.5,
+              384.5
+            ],
+            [
+              295.5,
+              288.0
+            ],
+            [
+              344.0,
+              285.0
+            ]
+          ],
+          "candidates": [
+            {
+              "accepted": true,
+              "score": 0.8702343106269836,
+              "seed_support": 0.9913076341647771,
+              "pixels": 3874
+            },
+            {
+              "accepted": true,
+              "score": 0.897648274898529,
+              "seed_support": 0.9871504157218443,
+              "pixels": 3834
+            },
+            {
+              "accepted": true,
+              "score": 0.897047758102417,
+              "seed_support": 0.8900226757369615,
+              "pixels": 3331
+            }
+          ],
+          "selected": {
+            "accepted": true,
+            "score": 0.8702343106269836,
+            "seed_support": 0.9913076341647771,
+            "pixels": 3874
+          }
+        }
+      },
+      "accepted": true,
+      "model": "facebook/sam-vit-base",
+      "revision": "70c1a07f894ebb5b307fd9eaaee97b9dfc16068f",
+      "limitation": "Warm painted-panel hypothesis plus box/point-prompted SAM. Windows, lamps, wheels and spare are excluded; unobserved pixels are never filled. Not a general semantic classifier."
+    },
+    "lods": [
+      {
+        "file": "model.glb",
+        "triangles": 7996,
+        "body_paint": {
+          "candidate_texels": 197702,
+          "two_view_body_texels": 6847,
+          "spare_overlap_rejected": 76681,
+          "protected_unchanged": true,
+          "outside_scope_unchanged": true,
+          "estimated_colors": false,
+          "max_rgb_disagreement": 0.12
+        }
+      },
+      {
+        "file": "model-lod1.glb",
+        "triangles": 3998,
+        "body_paint": {
+          "candidate_texels": 42807,
+          "two_view_body_texels": 1213,
+          "spare_overlap_rejected": 16669,
+          "protected_unchanged": true,
+          "outside_scope_unchanged": true,
+          "estimated_colors": false,
+          "max_rgb_disagreement": 0.12
+        }
+      },
+      {
+        "file": "model-lod2.glb",
+        "triangles": 1988,
+        "body_paint": {
+          "candidate_texels": 9286,
+          "two_view_body_texels": 280,
+          "spare_overlap_rejected": 3515,
+          "protected_unchanged": true,
+          "outside_scope_unchanged": true,
+          "estimated_colors": false,
+          "max_rgb_disagreement": 0.12
+        }
+      }
+    ],
+    "fit": {
+      "accepted": true,
+      "automatic_application": false,
+      "training_roles": [
+        "back",
+        "back_left"
+      ],
+      "assumptions": [
+        "Circular rigid spare",
+        "Axis parallel to vehicle rear",
+        "Box detections and camera fits are approximate",
+        "Hidden depth is inferred"
+      ],
+      "reason": "Cross-view spare bounds passed.",
+      "parameters": [
+        -0.02624152061229124,
+        0.589983138027065,
+        -0.8204984280686064,
+        0.2653711906087468,
+        0.1918294517576018
+      ],
+      "observations": {
+        "back": {
+          "observed": [
+            196.26446533203125,
+            280.6886291503906,
+            318.06103515625,
+            401.0132141113281
+          ],
+          "predicted": [
+            197.83608473151358,
+            283.1213860873126,
+            316.964918245694,
+            404.661369514289
+          ],
+          "rms_pixels": 2.392634738981832,
+          "held_out": false
+        },
+        "back_left": {
+          "observed": [
+            295.2367858886719,
+            275.899169921875,
+            402.6344909667969,
+            387.412353515625
+          ],
+          "predicted": [
+            294.9965874660126,
+            271.90999058175606,
+            401.9278437520376,
+            385.16736376975564
+          ],
+          "rms_pixels": 2.3189747915331798,
+          "held_out": false
+        },
+        "back_right": {
+          "observed": [
+            116.58587646484375,
+            279.7386169433594,
+            223.90390014648438,
+            390.6879577636719
+          ],
+          "predicted": [
+            114.93342888874501,
+            270.8254592122616,
+            227.2760916982704,
+            387.33026055069325
+          ],
+          "rms_pixels": 5.119100755190411,
+          "held_out": true
+        }
+      },
+      "interior_solution": true,
+      "optimizer_success": true
+    },
+    "cameras": {
+      "back": {
+        "fit_version": "canonical-view-v1",
+        "azimuth_hint": 90,
+        "parameters": [
+          91.00545930372202,
+          1.5262383831322726,
+          4.0067762606534485,
+          0.0012134425401998596,
+          -0.03544212900451541
+        ],
+        "center": [
+          -0.005960610122157151,
+          0.01145031081399811,
+          -0.0024635949846942284
+        ],
+        "position": [
+          -0.07283862423333864,
+          1.0738285127006415,
+          -4.031421314429951
+        ],
+        "target": [
+          -0.0020928591259614677,
+          0.9664089570789789,
+          -0.0004101664085611924
+        ],
+        "fov": 40,
+        "silhouette_iou": 0.934,
+        "coarse_color_error": 0.2258,
+        "fit_cost": 0.066,
+        "projection_enabled": true
+      },
+      "back_left": {
+        "fit_version": "canonical-view-v1",
+        "azimuth_hint": 45,
+        "parameters": [
+          52.55384667837139,
+          -2.8872650995547944,
+          4.037077828668163,
+          0.06339980241375176,
+          -0.033940680609887766
+        ],
+        "center": [
+          -0.0009861290454864502,
+          0.001507788896560669,
+          1.002893328666687
+        ],
+        "position": [
+          2.4001694025375557,
+          0.7656011722059066,
+          -3.241124621191327
+        ],
+        "target": [
+          -0.051320823830989876,
+          0.9689526480567993,
+          -0.04005585560493106
+        ],
+        "fov": 40,
+        "silhouette_iou": 0.9145,
+        "coarse_color_error": 0.1541,
+        "fit_cost": 0.0855,
+        "projection_enabled": true
+      },
+      "back_right": {
+        "fit_version": "canonical-view-v1",
+        "azimuth_hint": 135,
+        "parameters": [
+          124.97719782708297,
+          -2.9885503453769457,
+          3.9983821367474275,
+          -0.04687633447692238,
+          -0.037043358478776815
+        ],
+        "center": [
+          -0.0009861290454864502,
+          0.001507788896560669,
+          1.002893328666687
+        ],
+        "position": [
+          -2.2515334260083977,
+          0.7573887401705857,
+          -3.3001192970780733
+        ],
+        "target": [
+          0.03742341349283928,
+          0.9658499701879102,
+          -0.028379665942811924
+        ],
+        "fov": 40,
+        "silhouette_iou": 0.9221,
+        "coarse_color_error": 0.1582,
+        "fit_cost": 0.0779,
+        "projection_enabled": true
+      }
+    },
+    "matrices": {
+      "back": [
+        [
+          -2.7470543840456454,
+          0.0,
+          0.04821183992167234,
+          -0.005729422959931588
+        ],
+        [
+          0.0012841095703586805,
+          2.7465027038174123,
+          0.07316706499025527,
+          -2.654212115478076
+        ],
+        [
+          0.017558999550832295,
+          -0.026661382855193587,
+          1.000491306159141,
+          4.043300698017452
+        ],
+        [
+          0.01754144932639368,
+          -0.026634734796367802,
+          0.9994913148486368,
+          4.059249422956965
+        ]
+      ],
+      "back_left": [
+        [
+          -2.181291298603707,
+          1.0228917722520077e-16,
+          -1.6705090365061743,
+          -0.17885933521273542
+        ],
+        [
+          0.08414513973040032,
+          2.7439897100808395,
+          -0.10987373136130686,
+          -2.658878784249284
+        ],
+        [
+          -0.6078512842946021,
+          0.05042135368504844,
+          0.793710592580804,
+          3.9728483450830803
+        ],
+        [
+          -0.6072437367840627,
+          0.050370957529441186,
+          0.7929172786451909,
+          3.9888674871669547
+        ]
+      ],
+      "back_right": [
+        [
+          -2.2512287275274208,
+          -9.644047641797418e-17,
+          1.57499250371813,
+          0.128946424655171
+        ],
+        [
+          -0.08211443112844398,
+          2.7437407768819897,
+          -0.11737094993438016,
+          -2.6502998935955024
+        ],
+        [
+          0.5730435118579109,
+          0.05218855736981793,
+          0.8190845435595829,
+          3.9337662989245437
+        ],
+        [
+          0.5724707547246196,
+          0.05213639489368617,
+          0.8182658683536262,
+          3.949824503523319
+        ]
+      ]
+    },
+    "components": {
+      "accepted": true,
+      "vehicle_context_roles": [
+        "front",
+        "back_left",
+        "back_right"
+      ],
+      "views": {
+        "back": [
+          {
+            "box": [
+              196.26446533203125,
+              280.6886291503906,
+              318.06103515625,
+              401.0132141113281
+            ],
+            "score": 0.732171356678009,
+            "label": "a spare tire",
+            "kind": "spare",
+            "accepted": true,
+            "area_fraction": 0.15213455531781342,
+            "reason": "Confidence and extent gates passed."
+          }
+        ],
+        "back_left": [
+          {
+            "box": [
+              295.2367858886719,
+              275.899169921875,
+              402.6344909667969,
+              387.412353515625
+            ],
+            "score": 0.6829840540885925,
+            "label": "a spare tire",
+            "kind": "spare",
+            "accepted": true,
+            "area_fraction": 0.09159243173486777,
+            "reason": "Confidence and extent gates passed."
+          }
+        ],
+        "back_right": [
+          {
+            "box": [
+              116.58587646484375,
+              279.7386169433594,
+              223.90390014648438,
+              390.6879577636719
+            ],
+            "score": 0.6670354604721069,
+            "label": "a spare tire",
+            "kind": "spare",
+            "accepted": true,
+            "area_fraction": 0.09275425711316285,
+            "reason": "Confidence and extent gates passed."
+          }
+        ]
+      },
+      "limitation": "Three-view component boxes remain hypotheses; mask and geometric cross-validation are separate gates.",
+      "reason": "Three rear component observations and repeated vehicle context passed."
+    },
+    "reference_sha256": {
+      "back": "f08b5644aa9a3105f9cad30f1e525f1202ab0ee3e0c6f4df9343f86f5cb2c690",
+      "back_left": "e61f920341d0ceb4d8d26af4451e29e6acbc38bb23bf7f9b971e9c9302ba61ae",
+      "back_right": "72a156d961017a4ee2f567d580cfdf153d97c79882f31e7e278d402f82671f18"
+    },
+    "segmentation": {
+      "model": "facebook/sam-vit-base",
+      "revision": "70c1a07f894ebb5b307fd9eaaee97b9dfc16068f",
+      "views": {
+        "back": {
+          "candidates": [
+            {
+              "accepted": true,
+              "score": 0.9872806072235107,
+              "area_ratio": 0.7343507758036351,
+              "outside_fraction": 0.0,
+              "prompt_consistent": true,
+              "reason": "passed size/containment/prompt gates",
+              "span_fraction": [
+                0.9524077744341686,
+                0.9557481543554371
+              ]
+            },
+            {
+              "accepted": true,
+              "score": 0.9779769778251648,
+              "area_ratio": 0.7337366560320097,
+              "outside_fraction": 0.0,
+              "prompt_consistent": true,
+              "reason": "passed size/containment/prompt gates",
+              "span_fraction": [
+                0.9524077744341686,
+                0.9557481543554371
+              ]
+            },
+            {
+              "accepted": true,
+              "score": 0.9913643598556519,
+              "area_ratio": 0.7337366560320097,
+              "outside_fraction": 0.0,
+              "prompt_consistent": true,
+              "reason": "passed size/containment/prompt gates",
+              "span_fraction": [
+                0.9524077744341686,
+                0.9557481543554371
+              ]
+            }
+          ],
+          "accepted": true,
+          "selected": {
+            "accepted": true,
+            "score": 0.9913643598556519,
+            "area_ratio": 0.7337366560320097,
+            "outside_fraction": 0.0,
+            "prompt_consistent": true,
+            "reason": "passed size/containment/prompt gates",
+            "span_fraction": [
+              0.9524077744341686,
+              0.9557481543554371
+            ]
+          }
+        },
+        "back_left": {
+          "candidates": [
+            {
+              "accepted": true,
+              "score": 0.9745469093322754,
+              "area_ratio": 0.7401308920393723,
+              "outside_fraction": 0.0,
+              "prompt_consistent": true,
+              "reason": "passed size/containment/prompt gates",
+              "span_fraction": [
+                0.9497409644442727,
+                0.950560252912921
+              ]
+            },
+            {
+              "accepted": true,
+              "score": 0.9793125987052917,
+              "area_ratio": 0.7410493757727243,
+              "outside_fraction": 0.0,
+              "prompt_consistent": true,
+              "reason": "passed size/containment/prompt gates",
+              "span_fraction": [
+                0.9497409644442727,
+                0.950560252912921
+              ]
+            },
+            {
+              "accepted": true,
+              "score": 0.9821720123291016,
+              "area_ratio": 0.739796897954517,
+              "outside_fraction": 0.0,
+              "prompt_consistent": true,
+              "reason": "passed size/containment/prompt gates",
+              "span_fraction": [
+                0.9497409644442727,
+                0.950560252912921
+              ]
+            }
+          ],
+          "accepted": true,
+          "selected": {
+            "accepted": true,
+            "score": 0.9821720123291016,
+            "area_ratio": 0.739796897954517,
+            "outside_fraction": 0.0,
+            "prompt_consistent": true,
+            "reason": "passed size/containment/prompt gates",
+            "span_fraction": [
+              0.9497409644442727,
+              0.950560252912921
+            ]
+          }
+        },
+        "back_right": {
+          "candidates": [
+            {
+              "accepted": true,
+              "score": 0.9792241454124451,
+              "area_ratio": 0.7478879418423765,
+              "outside_fraction": 0.0,
+              "prompt_consistent": true,
+              "reason": "passed size/containment/prompt gates",
+              "span_fraction": [
+                0.9504461273213849,
+                0.9553909848970785
+              ]
+            },
+            {
+              "accepted": true,
+              "score": 0.9855327010154724,
+              "area_ratio": 0.7471320753093522,
+              "outside_fraction": 0.0,
+              "prompt_consistent": true,
+              "reason": "passed size/containment/prompt gates",
+              "span_fraction": [
+                0.9504461273213849,
+                0.9553909848970785
+              ]
+            },
+            {
+              "accepted": true,
+              "score": 0.9919371604919434,
+              "area_ratio": 0.7462922236059919,
+              "outside_fraction": 0.0,
+              "prompt_consistent": true,
+              "reason": "passed size/containment/prompt gates",
+              "span_fraction": [
+                0.9504461273213849,
+                0.9553909848970785
+              ]
+            }
+          ],
+          "accepted": true,
+          "selected": {
+            "accepted": true,
+            "score": 0.9919371604919434,
+            "area_ratio": 0.7462922236059919,
+            "outside_fraction": 0.0,
+            "prompt_consistent": true,
+            "reason": "passed size/containment/prompt gates",
+            "span_fraction": [
+              0.9504461273213849,
+              0.9553909848970785
+            ]
+          }
+        }
+      },
+      "accepted": true,
+      "limitation": "SAM masks and confidence are hypotheses. Filling mask holes preserves intentional marks such as the paw."
+    },
+    "limitation": "Only two agreeing visible panel sources are accepted. Large geometric/projection seams can remain; not promoted to default.",
+    "source_assets_unchanged": true,
+    "visual_review": {
+      "accepted": false,
+      "reason": "Bumper artwork degraded; large spare seams remain."
+    }
+  },
+  "cat": {
+    "job": "70563453-41f7-4c18-99b0-1822614d8890",
+    "case": "cat",
+    "applied": false,
+    "confirmation": {
+      "accepted": false,
+      "vehicle_context_roles": [
+        "front",
+        "back_left",
+        "back",
+        "back_right"
+      ],
+      "views": {
+        "back": []
+      },
+      "limitation": "Three-view component boxes remain hypotheses; mask and geometric cross-validation are separate gates.",
+      "reason": "No accepted spare in back."
+    },
+    "geometry_changed": false,
+    "visual_accepted": false,
+    "source_assets_unchanged": true
+  },
+  "fisher": {
+    "job": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+    "case": "fisher",
+    "applied": false,
+    "confirmation": {
+      "accepted": false,
+      "vehicle_context_roles": [],
+      "views": {},
+      "limitation": "Three-view component boxes remain hypotheses; mask and geometric cross-validation are separate gates.",
+      "reason": "Vehicle context is not supported in two images."
+    },
+    "geometry_changed": false,
+    "visual_accepted": false,
+    "source_assets_unchanged": true
+  },
+  "chest": {
+    "job": "ab425c5c-d447-4f1c-a1bb-5158c958e35c",
+    "case": "chest",
+    "applied": false,
+    "confirmation": {
+      "accepted": false,
+      "vehicle_context_roles": [],
+      "views": {},
+      "limitation": "Three-view component boxes remain hypotheses; mask and geometric cross-validation are separate gates.",
+      "reason": "Vehicle context is not supported in two images."
+    },
+    "geometry_changed": false,
+    "visual_accepted": false,
+    "source_assets_unchanged": true
+  }
+}

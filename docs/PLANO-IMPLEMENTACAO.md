@@ -85,3 +85,7 @@ emendas grandes e identidade de pintura do estepe continuam pendentes.
 ## Retomada e componentes — 10/12/2026
 
 Mudanças recentes de escala, comparação e finalização preservadas. Identificação do estepe em três vistas e pintura parcial com proteção de incertezas; correspondências das botas verificadas em uma vista reservada. 146 testes Python e 25 JavaScript; três LODs fechados, atributos preservados e importação Godot validada. Candidato ainda não aprovado visualmente. Próxima prioridade: confirmação independente da carroceria e correção das emendas grandes, antes de animações. [Evidências e limites](COMPONENTES-E-ESTEPE.md).
+
+### Carroceria e pipeline — rodada seguinte
+
+Implementada identificação experimental de painéis com exclusões, duas fontes visíveis concordantes e proteção de peças; pintura recusada por regressão nas estampas. Corrigidos diário das revisões, nome da etapa de refinamento, etapa de texturas e acesso ao volume cinza. 149 testes Python e 26 JavaScript. Próxima prioridade: correspondências de janela/lanternas/painéis, validação em vista reservada e proteção dos desenhos; emendas grandes e animações permanecem pendentes. [Resultados](CARROCERIA-E-PIPELINE.md).
