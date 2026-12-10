@@ -5,6 +5,18 @@ from PIL import Image
 from scipy.ndimage import binary_dilation, binary_erosion, map_coordinates
 
 
+def artwork_guard(texture):
+    """Protect existing dark marks and high-contrast edges, including their margins.
+
+    This conservative contrast guard also protects shadows and UV seams. It is
+    not semantic recognition of a paw or a guarantee for every possible decal.
+    """
+    from scipy.ndimage import maximum_filter,minimum_filter
+    rgb=np.asarray(texture.convert('RGB'),float)/255
+    contrast=(maximum_filter(rgb,size=(3,3,1))-minimum_filter(rgb,size=(3,3,1))).max(axis=2)
+    return binary_dilation((rgb.max(axis=2)<.60)|(contrast>.16),iterations=2)
+
+
 def panel_candidates(image, vehicle_box, exclusions):
     """Warm panel hypothesis for this experiment, not a universal body classifier."""
     rgba=np.asarray(image.convert('RGBA'));rgb=rgba[:,:,:3]/255
@@ -64,7 +76,7 @@ def segment_body_panels(references, detections, spare_masks, output):
         if torch.cuda.is_available():torch.cuda.empty_cache()
 
 
-def observed_body_layer(points,normals,colors,parameters,sampler,body_masks,spare_masks,protected,max_disagreement=.12):
+def observed_body_layer(points,normals,colors,parameters,sampler,body_masks,spare_masks,protected,max_disagreement=.12,*,coherent_sources=False):
     """Two visible, independently masked, agreeing sources; abstain on spare overlap."""
     x,y,z,radius,width=np.asarray(parameters,float)
     region=(np.linalg.norm(points[:,:2]-[x,y],axis=1)<radius*1.6)&(np.abs(points[:,2]-z)<width*2.5)&~protected
@@ -75,12 +87,28 @@ def observed_body_layer(points,normals,colors,parameters,sampler,body_masks,spar
         tire=map_coordinates(binary_dilation(spare_masks[role],iterations=5).astype(float),[xy[:,1],xy[:,0]],order=0,mode='constant',cval=0)>.5
         body=map_coordinates(body_masks[role].astype(float),[xy[:,1],xy[:,0]],order=0,mode='constant',cval=0)>.5
         contradicted|=visible&tire;samples.append(color);valid.append(visible&body&~tire)
-    output=colors.copy();accepted=np.zeros(len(index),bool);replacement=np.zeros((len(index),3));best=np.full(len(index),np.inf)
+    output=colors.copy();accepted=np.zeros(len(index),bool);replacement=np.zeros((len(index),3));best=np.full(len(index),np.inf);pair_support=[np.zeros(len(index),bool) for _ in samples]
     for i in range(len(samples)):
         for j in range(i):
             disagreement=np.max(np.abs(samples[i]-samples[j]),axis=1)
-            use=valid[i]&valid[j]&~contradicted&(disagreement<=max_disagreement)&(disagreement<best)
+            compatible=valid[i]&valid[j]&~contradicted&(disagreement<=max_disagreement)
+            pair_support[i]|=compatible;pair_support[j]|=compatible
+            use=compatible&(disagreement<best)
             replacement[use]=(samples[i][use]+samples[j][use])/2;best[use]=disagreement[use];accepted|=use
+    eligible=int(accepted.sum());source_regions=[]
+    if coherent_sources:
+        # One observed source per left/right, upper/lower patch; leave unsupported
+        # pixels untouched instead of switching sources inside a painted mark.
+        groups=(points[index,0]>x).astype(int)+2*(points[index,1]>y).astype(int)
+        applied=np.zeros(len(index),bool)
+        for group in range(4):
+            scope=(groups==group)&accepted
+            counts=[int((scope&v).sum()) for v in pair_support]
+            if not counts or max(counts)==0:continue
+            source=int(np.argmax(counts));use=scope&pair_support[source]
+            replacement[use]=samples[source][use];applied|=use
+            source_regions.append(dict(region=group,role=sampler.views[source][0],texels=int(use.sum())))
+        accepted=applied
     output[index[accepted]]=replacement[accepted]
     changed=np.zeros(len(points),bool);changed[index[accepted]]=True
-    return output,changed,dict(candidate_texels=len(index),two_view_body_texels=int(accepted.sum()),spare_overlap_rejected=int(contradicted.sum()),protected_unchanged=bool(np.array_equal(output[protected],colors[protected])),outside_scope_unchanged=bool(np.array_equal(output[~changed],colors[~changed])),estimated_colors=False,max_rgb_disagreement=max_disagreement)
+    return output,changed,dict(candidate_texels=len(index),two_view_eligible_texels=eligible,two_view_body_texels=int(accepted.sum()),source_regions=source_regions,coherent_sources=coherent_sources,spare_overlap_rejected=int(contradicted.sum()),protected_unchanged=bool(np.array_equal(output[protected],colors[protected])),outside_scope_unchanged=bool(np.array_equal(output[~changed],colors[~changed])),estimated_colors=False,max_rgb_disagreement=max_disagreement)

@@ -267,3 +267,7 @@ Mudanças recentes de escala, comparação e finalização preservadas. Identifi
 ### Carroceria e histórico restaurado
 
 Contornos, volume cinza e diagnósticos recuperados no histórico, distinguindo reutilização de execução. Três ensaios de separação de painéis: máscaras identificadas, mas pintura v3 recusada por regressão nos desenhos do para-choque; controle visual preservado. Gato, pescador e baú recusaram aplicação indevida. 149 testes Python e 26 JavaScript. Próxima hipótese: alinhamento próprio da carroceria e proteção das estampas. [Evidências](CARROCERIA-E-PIPELINE.md).
+
+### Janela, lanternas e marcas protegidas
+
+A vista reservada direita da capivara melhorou de 13,31 para 4,29 px de erro médio; a esquerda foi recusada por um erro máximo de 14,10 px. Ensaio separado aplica somente a correção validada na direita e preserva marcas/contornos selecionados nos três LODs. Gato, pescador e baú se abstiveram, sem mudar os controles. 153 testes Python e 27 JavaScript. As emendas amplas permanecem: próxima hipótese inclui referências laterais e contornos próprios da junção. [Comparações](ALINHAMENTO-CARROCERIA.md).

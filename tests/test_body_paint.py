@@ -3,6 +3,26 @@ from PIL import Image
 from app.body_paint import panel_candidates,observed_body_layer
 
 
+def test_artwork_guard_preserves_dark_marks_and_edges_but_allows_flat_panels():
+    from app.body_paint import artwork_guard
+    rgb=np.full((48,48,3),[230,170,100],np.uint8);rgb[10:18,10:18]=[60,30,10]
+    guard=artwork_guard(Image.fromarray(rgb))
+    assert guard[10:18,10:18].all() and guard[8:20,8:20].any()
+    assert not guard[30:40,30:40].any()
+
+
+def test_coherent_body_source_must_participate_in_the_agreeing_pair():
+    class Three:
+        views=[(r,None,None,np.eye(4)) for r in ('back','back_left','back_right')]
+        def observations(self,points,normals):
+            for role,color in zip(('back','back_left','back_right'),[(.1,.2,.8),(.8,.5,.2),(.82,.52,.22)]):
+                yield role,np.tile(color,(len(points),1)),np.ones(len(points)),np.ones(len(points))
+    body={r:np.ones((512,512),bool) for r in ('back','back_left','back_right')};spare={r:np.zeros((512,512),bool) for r in body}
+    output,changed,report=observed_body_layer(np.array([[0,0,0.]]),np.array([[0,0,-1.]]),np.zeros((1,3)),[0,0,0,1,1],Three(),body,spare,np.array([False]),coherent_sources=True)
+    assert changed.all() and report['source_regions'][0]['role']=='back_left'
+    np.testing.assert_allclose(output,[[.8,.5,.2]])
+
+
 class Observations:
     views=[('back',None,None,np.eye(4)),('back_left',None,None,np.eye(4))]
     def __init__(self,second=(.8,.5,.2),visible=True):self.second=second;self.visible=visible

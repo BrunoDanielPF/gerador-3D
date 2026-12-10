@@ -89,3 +89,7 @@ Mudanças recentes de escala, comparação e finalização preservadas. Identifi
 ### Carroceria e pipeline — rodada seguinte
 
 Implementada identificação experimental de painéis com exclusões, duas fontes visíveis concordantes e proteção de peças; pintura recusada por regressão nas estampas. Corrigidos diário das revisões, nome da etapa de refinamento, etapa de texturas e acesso ao volume cinza. 149 testes Python e 26 JavaScript. Próxima prioridade: correspondências de janela/lanternas/painéis, validação em vista reservada e proteção dos desenhos; emendas grandes e animações permanecem pendentes. [Resultados](CARROCERIA-E-PIPELINE.md).
+
+### Ajuste local e proteção de estampas
+
+Implementadas correspondências de janela/lanternas, validação na vista oposta e proteção conservadora de marcas/contornos. Só a vista direita da capivara passou; o ensaio de pintura usa essa correção e uma fonte coerente por região. Modelo principal preservado e candidato separado no navegador. 153 testes Python e 27 JavaScript. Próximo passo: fontes laterais e rastreamento independente das bordas do pneu/carroceria; emendas amplas ainda não resolvidas. [Evidências e limites](ALINHAMENTO-CARROCERIA.md).

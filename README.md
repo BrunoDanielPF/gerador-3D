@@ -128,7 +128,7 @@ npm run check
 ./.venv/Scripts/python.exe -m pip check
 ```
 
-A última verificação registrada passou em **149 testes Python e 26 JavaScript**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
+A última verificação registrada passou em **153 testes Python e 27 JavaScript**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
 
 Ensaios de geometria, sem pintura ou redução:
 
@@ -176,3 +176,5 @@ Consulte [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) para fontes, avisos e 
 O refinamento experimental do estepe identifica componentes em três vistas e preserva geometria e atributos dos LODs. A limpeza é parcial; emendas amplas continuam pendentes. Veja [componentes, controles e próximos passos](docs/COMPONENTES-E-ESTEPE.md), [reconstrução lateral](docs/RECONSTRUCAO-LATERAL.md) e [ensaios de pintura em outros objetos](docs/TESTE-CEGO-PINTURA.md).
 
 A pipeline distingue etapas reutilizadas de novas execuções e oferece contornos, paleta e volume sem textura. A separação de painéis da carroceria foi testada; a nova pintura foi recusada por degradar desenhos do para-choque. Veja [diagnóstico, comparações e próxima hipótese](docs/CARROCERIA-E-PIPELINE.md).
+
+Janela e lanternas agora orientam um ensaio de alinhamento com vista reservada. Uma vista passou; a outra foi preservada. A pintura candidata protege marcas e contornos, mas emendas grandes permanecem. Veja [comparações, controles e limites](docs/ALINHAMENTO-CARROCERIA.md).

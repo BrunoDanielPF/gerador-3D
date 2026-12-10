@@ -1,7 +1,7 @@
 import {ProcessView} from './process.js?v=reused-evidence-v6';
 import {ReferenceSheetCheck} from './reference-sheet.js?v=2';
 import {ModelViewer} from './viewer.js?v=visibility-framing-v3';
-import {ComparisonView} from './compare.js?v=component-oblique-review-v2';
+import {ComparisonView} from './compare.js?v=body-landmarks-v3';
 import {buildExportChecks,renderExportChecks} from './export-check.js?v=1';
 const $=id=>document.getElementById(id);
 let asset=null,jobId=null,viewer=null,referenceCamera=null,referenceVariants=null,supportsPartRefinement=false,supportsRegionRefinement=false,supportsNormalMaps=false,supportsWheelPaint=false,supportsThinParts=false,supportsPreciseVisibility=false,supportsLocalPaint=false;

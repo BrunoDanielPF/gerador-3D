@@ -3,6 +3,14 @@ import test from 'node:test';
 import {comparableViews,comparableModels,ComparisonView} from '../web/compare.js';
 const camera={position:[4,1,0],target:[0,1,0],fov:40};
 
+test('body paint review adds a separate candidate without replacing the current model',()=>{
+  const body={experimental:true,geometry_changed:false,preview:'diagnostics/body-alignment/candidate.glb'};
+  const variants=comparableModels({body_panel_review:body});
+  assert.equal(variants[0].file,'model.glb');assert.equal(variants.length,2);assert.match(variants[1].label,/parcial/);
+  for(const preview of ['../candidate.glb','https://example.com/candidate.glb'])assert.equal(comparableModels({body_panel_review:{...body,preview}}).length,1);
+  assert.equal(comparableModels({body_panel_review:{...body,geometry_changed:true}}).length,1);
+});
+
 test('spare component review compares the unchanged geometry control with an explicit partial candidate',()=>{
   const component={experimental:true,geometry_changed:false,control:'diagnostics/spare-component/control.glb'};
   const models=comparableModels({spare_component_paint:component});

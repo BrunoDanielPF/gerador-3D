@@ -50,6 +50,10 @@ export function comparableModels(meta){
     models[0]={file:'model.glb',label:'Estepe · candidato parcial',note:'Mesma geometria e UVs; fontes segmentadas do estepe. Desenho frontal preservado, cores ocultas estimadas e emendas amplas ainda pendentes.'};
     models.push({file:component.control,label:'Estepe · controle preservado',note:'Pintura original, na mesma malha. Compare as laterais e a junção; o candidato não foi promovido ao padrão.'});
   }
+  const body=meta?.body_panel_review;
+  if(body?.experimental===true&&body.geometry_changed===false&&typeof body.preview==='string'&&/^diagnostics\/[a-z0-9_/-]+\.glb$/i.test(body.preview)){
+    models.push({file:body.preview,label:'Carroceria · pintura protegida (parcial)',note:'Ensaio separado: ajuste local somente na vista validada e proteção de marcas/contornos. Mesma geometria; emendas grandes permanecem. Não substitui o modelo atual.'});
+  }
   return models;
 }
 export class ComparisonView{
