@@ -1,0 +1,5263 @@
+{
+  "manifest": {
+    "status": "completed",
+    "annotations": "docs\\annotations\\head-landmarks-v1.json",
+    "annotations_sha256": "d39df3615994c9436054cf211bd6b601067ee09476f176553cda3de6d876913b",
+    "input_sha256": {
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/metadata.json": "046f5982e5ca6bdb81790abc27dc198875826be52bd13c876e31ff27fbf13b22",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/model-high.glb": "07c98ecbe7316c36f99c33380b287529d1ad5dc2ceea91bc32632395ca751bc0",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/model.glb": "aa373ce8f26bb3ed2d0937c5f1768e219eb71a98fb6d93eac7015e5c8256c81b",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/model-lod1.glb": "71f1c92d78ce09adabb2a2ab212e846991d8c6018d88e902c5763ffa432a4e36",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/model-lod2.glb": "dd0b869bb704eec5e2d178bebfe2e2eaefc2af7ebab5768795d4735bd514b7ce",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/front.png": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/front_left.png": "63d9b9cd10da939d63d4011501c5125d80e2eefdea8d749a7ebb867fcf406930",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/left.png": "d390a02453b873845a9178ef91150558130b5e58b3a6cb91328d564134c1c09d",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/back_left.png": "37a34c3edb0ec506716b409715ca309715c23dc094622132b82c6c07eeebeae6",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/back.png": "3ae347db2fde9e1348a4584249e2a5e21373fcd42182082b5e33fe3160611ec9",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/back_right.png": "fd45bbf079ad1f2aefd757477a26b9298a4af821cf2d3411a5507634fa10d43e",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/right.png": "d9cbee255836b3488b97dc9f3e4db55bb330864e4fa66e2d5bf70dc15d025ab4",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/front_right.png": "28e1e327003fb321084e762611cae3cf428d90f7f8a1c67ce2260fd7e81aa102",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/parts.json": "72a3823745e5c0e76231efbf664ed1d975780fd3e3394663f2319814987d3076",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/regions.json": "2e81fef9bc110f3523750d0614f88fbe0604c1566195eca121dbd84e3a85b3b8",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-back.png": "31af02313d7a77fa4e8d34990638b1b9b28b5f158cae5742ccf3529731f71245",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-back_left.png": "ba2fe2e3e92912885e4311a503be7039f5dfbcf9be2c81dc7360a1b09bbbea5d",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-back_right.png": "928a853d164f8deb9bea5f34b9813ebe35f959849f105ed6af9b1edf78a4e1f6",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-front.png": "bae74323f060a012233e7c7dd97cbc4ffc9ff40784d539d6bf9c79564b593b9d",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-front_left.png": "0ac940cfab167023e5c53dde66e5f87aa1d6a41f35a8375ef14105c6d8165a65",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-front_right.png": "fd7af7d85d3d3a7c3838a85403e0ba93f297a69c06ee355921c4dc9af51882a3",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-left.png": "029012f0dc5f1eb1fa19c710c59b8f922bb6328ee290dc9f2c314d2d33a5ba56",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-right.png": "c7ea80b87eec7e91f0213bde6990fa1f9a1ac634fcaf65958f23f29e5360a0c2",
+      "data\\experiments\\stage-quality-v4\\fisher\\report.json": "29c9f2f53701742e8d5b136ff6ffff1637817d7c6ec447bd2c55529a354f541f",
+      "data\\experiments\\head-bundles-v1\\manifest.json": "51a6a465f129683d6a9b7d37075674496e36e759a0026a16c7cad047026d82da",
+      "data\\experiments\\head-bundles-v1\\fisher\\report.json": "170219a2ebb87ef55adecc6ac067d9320e25a9542a7e539d333fd1a4144fead2",
+      "data\\experiments\\regional-bundle-v3\\fisher\\report.json": "4fe2217133a5b0282a21e3dc5f3f43b9f5e48e3d78ce588c1a9132438f0728bd",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/metadata.json": "67703c070669bbe7ad8da1fdd15b4218cb07f0db325374529b52d29a553f757a",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/model-high.glb": "4c97342b27a6a1c23f2be5449441dfac4aa282f67a19b891463735f2cc714f28",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/model.glb": "df55f4c4fa1b3881a4f51694a6c901db9ed0a43670a19d49432e53adbd172e93",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/model-lod1.glb": "de9d4fe09d6bb0de66821c14c670deb686fab2025b26a94a5516c9f349543c05",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/model-lod2.glb": "e21332eb5d6d87b7a2db86610c87d4a6a65d2b39e4b45937b7a5c73c2b98015d",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/front.png": "7f0ef93615364e50308300e75f377714734250f3d7ecb6473bf2177a65843d17",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/front_left.png": "d1500af5a4c4684d7554e05a2cbd3d260317990773e0bba5893a12d7158795ee",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/left.png": "434a6e957351bc723702389252a85b5cb3451c84ad9839f8fadb6a4e948a6f7c",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/back_left.png": "97dce873f823751a935b9462f2ef6d08c45fce36f84cefc66afaf56109b90fdc",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/back.png": "3a18dfca39d48bc31561e9d7ab665e0575c723e08e141f948369cf8ffebf5038",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/back_right.png": "c81e06d07cd286145f4ed8ff4f79e0e4fde448bd079a2f2783a99a53cb9f635d",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/right.png": "c1ccfc0ad11f291ed059d252e00f3172e14a3987fb95a4555d7d5f5b6859bf32",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/front_right.png": "2e832fccd63e709134825160146dcdbf963b889ba0cf75363c1a56e0f7c93e4f",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/parts.json": "614c37cabfd2a217782ad6ad8169e49268e9059844d555ecda3fa90876f645d8",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/regions.json": "061373836b56457cdfb6b3a6d86153b9579ba8c02e9225ddff4f4be26aa26512",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-back.png": "c85639f09124953036317d871bb119ed81ad755941d76e3a65b2a660af936da2",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-back_left.png": "e9f21dc9bc047a8f60f3f94b300a7e360c55f0a952472799e606ad62eb11ca23",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-front.png": "48780d02ca2a143f2ca9597e44572f6f4ecfa3ff229c51bbfdd03bf265f68aea",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-front_left.png": "2a40706d9687c05fe69d2b776f279cfb4bb3021003cce8ba290ad2f81b5aac1c",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-left.png": "7e42487bdc98587594e58303a7e99584f6058543fff479dca41af78505767918",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-right.png": "4a632a03547d4584a5be87c3d84d5442494ac7ebe624f7eedeeb291447891f8d",
+      "data\\experiments\\stage-quality-v4\\cat\\report.json": "27fcf4825d36de3528bafeaf99f4d7dc85df2c0f975f0a16e1f77e085c383448",
+      "data\\experiments\\head-bundles-v1\\cat\\report.json": "e00f6eeb10b78d0053281b53af85dc75ab595cb51db6ec1978621d154a60aba5",
+      "data\\experiments\\regional-bundle-v3\\cat\\report.json": "d3a8c224231c7138eaf420914c5d6be73e72a4cf829d84944af5221926044d5c",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/metadata.json": "d28b2929306f75046e0c9fc98cd2ed37cf10d81d6e299c6d651206c28159b09c",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/model-high.glb": "2a050d84d54f341dd85f84e7d4c627feedb040e99044e7836ed260e7c6431535",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/model.glb": "75e59f6a1aa22f1c5f03b64ffca81675d2e78819dc8b17e3a082afdde56b0d2d",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/model-lod1.glb": "171534253cd43619e59ad4a574f66087d8ef4f9d2038754def2aeb1fb8c621e5",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/model-lod2.glb": "76db3454b8619b0ebf2a9c6500f89dfb89a26ff00a6a775f9eb0584e0aaee7c2",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/front.png": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/front_left.png": "96b10a5282e87b33f3fc19d643414ade197a86ddfde3c70b12987e86e748a7c5",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/left.png": "7e7d1a24f7cdf996061fb01ce02e5d39712b1c919c2fbdb026b2a9b2b1a55f7b",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/back_left.png": "e61f920341d0ceb4d8d26af4451e29e6acbc38bb23bf7f9b971e9c9302ba61ae",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/back.png": "f08b5644aa9a3105f9cad30f1e525f1202ab0ee3e0c6f4df9343f86f5cb2c690",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/back_right.png": "72a156d961017a4ee2f567d580cfdf153d97c79882f31e7e278d402f82671f18",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/right.png": "7fe8ae98e17ac40bf9669f8b01c383fb1b47c69ceb30d958e700267d80b02a98",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/front_right.png": "f13e979ad1732680a5b1bd3fa029c92984994067629fe851a298e691c0beed37",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/parts.json": "50e4c2b9f5cf95d68470826866a559bee5a8b581d8b4568ad9c5f23d775f1bf0",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/regions.json": "bd7be29a569f71f97314b032bce82ca747b0cedb60171953bfc47ad05bb7913a",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-back_left.png": "0d53b8aa84d599fd2fe9e6992b9d4e74aa6f1f0e2c231fa67a3186660a77461a",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-front.png": "5b2ac215240fb758ef67a029f06ba7e056b3c6055f7298b3b6bd88fd86e177fe",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-front_left.png": "52e92e61ff78ddacebc594cf578b2738360dad1cc83e51c4b9f8af5c7b6a1310",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-front_right.png": "64641c9b6657426b46caac4d457422c01555758c73d0ddc72815fd5dc599b475",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-left.png": "70a4ea65d19fbf9aea2e6699188f0b251856a460c9c256cef9c6e5a02ec57ecc",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-right.png": "090c40f356c8d41de2d354b5a1e41183b8955694833fc44e45da5baf10ce9a01",
+      "data\\experiments\\stage-quality-v4\\capy\\report.json": "76cc191d542e66706ddc995acf6b5fca5f602c2a151782291b727317d6c6b32b",
+      "data\\experiments\\head-bundles-v1\\capy\\report.json": "3b35d008f70c91559793dc18732e3d6d4e1b7d680545f4dcab121d7d41a8a73f",
+      "data\\experiments\\regional-bundle-v3\\capy\\report.json": "382c393ae5afc4e260b09ed094c8188c581c3b4e6a2a872728650cc3f76a0674",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/metadata.json": "c73b1a46f1d82f25618d0faba9784499e2f8da2b7c6dfacb4adfcb7f6bf6a3aa",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/model-high.glb": "3261264c761b96334c638bfb19d5e5e779f498177160ee3f621af48983493b46",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/model.glb": "ea79db67300f8a4beaabe1107bdf6d48bc359a26b5c07928f0f75f1887dbd6f7",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/model-lod1.glb": "d10dc8c828610f2e847e587539f36932daac08ae03a96fd3f8127091126a94dc",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/model-lod2.glb": "62322710a709fe0d767aed27e2ab6ade7578c842d9ab4770438f3f03bf98a19e",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/front.png": "ed91ea08fdee90d68f2b030eaa76385e962b12ba6d7ecf2d97c6dccf297dd642",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/front_left.png": "8d007dae721f49370c2a6aac3bf38562730e7d24c2ac0e3aef9e0e30a7551f84",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/left.png": "6d18609096d4db0f805fa3e2b3240ff71d203bb3aa68aeacf68e87e3304b2bdf",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/back_left.png": "f3584f5a58079c79aa8eaed2d1db37e7bc4a1076ea57e1dd5ec627532115d3f6",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/back.png": "71b32c6491cecd535b5d8cb39ca61c7b179c2c31ebb222bca11298dc6fec7723",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/back_right.png": "50a4994afd7118c97b85f32b3bcd36130fa177a840c6b36cd309075c0d1f9582",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/right.png": "80753dd12933d380e57d12b28f3822aa57c5f2ec9379c17eca1b3cd5d846593a",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/front_right.png": "3f98fd5df3115f3d139bb6c9ffb71a9525ec74e8d2e55b332d317ce2489c4d20",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/parts.json": "c87951c2d68b37b5fe5dbb88d1958b4f3a15a5641dbe487fdd9b7baf5dcc9778",
+      "data\\experiments\\stage-quality-v4\\chest\\report.json": "1cd1abe1bd34d7f3ab09029a918769bf95a45dc88eac62ae4b7c5953b791ca93",
+      "data\\experiments\\head-bundles-v1\\chest\\report.json": "237ea0debec2ab0f877b3d3982f617347607430257e80689ae0e93be7e634f40"
+    },
+    "code_sha256": {
+      "app/semantic_tracks.py": "d1b7250930f39b98884e92704c2c683ed87cb99c95e414b24fe9b8a720894b20",
+      "scripts/experiment_semantic_correspondences.py": "34fd6d14004f201224dede6dbb9f44fc8f80746d12d0942c310a738e9cce1d53",
+      "app/surface_anchors.py": "4ec80ba67d8169a447b1f1c059e08d4d32a3770f46669a94f4af6e948a6cbff6"
+    },
+    "registration": "Silhouettes only; 8px translation, 6% scale bounds. Reserved silhouettes used; reserved landmarks excluded.",
+    "applied_to_final_model": false,
+    "new_neural_inference": false,
+    "known_development_cases": true,
+    "source_unchanged": true
+  },
+  "cases": {
+    "fisher": {
+      "source": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+      "tracks": {
+        "fixed": {
+          "eye_plus_x": {
+            "training": [
+              {
+                "role": "front",
+                "pixel": [
+                  273,
+                  143
+                ]
+              },
+              {
+                "role": "left",
+                "pixel": [
+                  238,
+                  142
+                ]
+              }
+            ],
+            "validation": [
+              {
+                "role": "front_left",
+                "pixel": [
+                  260,
+                  141
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixel": [
+                  292,
+                  139
+                ]
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left"
+            ],
+            "validation_roles": [
+              "front_left",
+              "front_right"
+            ],
+            "geometry_eligible": false,
+            "training_eligible": true,
+            "semantic_identity_source": "Explicit assisted annotation; not an automatic semantic detector.",
+            "free": {
+              "accepted": true,
+              "point": [
+                0.11074481034223713,
+                1.6504930858283546,
+                0.15102020940689426
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    273,
+                    143
+                  ],
+                  "projected": [
+                    272.73256130568467,
+                    144.21257638188183
+                  ],
+                  "pixels": 1.2417185418260943,
+                  "normalized": 0.0024252315270040905
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    238,
+                    142
+                  ],
+                  "projected": [
+                    237.9116005508004,
+                    140.7362719426905
+                  ],
+                  "pixels": 1.2668161135105678,
+                  "normalized": 0.0024742502217003277
+                }
+              ],
+              "minimum_ray_angle_degrees": 82.09849011833775,
+              "condition_number": 1.5439692015899915,
+              "max_normalized_error": 0.0024742502217003277,
+              "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+            },
+            "training_perturbation_max_prediction_pixels": 1.776630921252452,
+            "reserved_free": [
+              {
+                "role": "front_left",
+                "observed": [
+                  260,
+                  141
+                ],
+                "predicted": [
+                  258.9932998887214,
+                  139.86074902862708
+                ],
+                "pixels": 1.5203084850853237
+              },
+              {
+                "role": "front_right",
+                "observed": [
+                  292,
+                  139
+                ],
+                "predicted": [
+                  293.5156857801503,
+                  148.07317108879667
+                ],
+                "pixels": 9.198898683577594
+              }
+            ],
+            "training_consistent": true,
+            "free_consistent": false,
+            "surface": {
+              "accepted": true,
+              "reason": "Surface/reprojection gates passed.",
+              "point": [
+                0.10920269155061578,
+                1.650632722561938,
+                0.14517045359528966
+              ],
+              "face": 4040,
+              "barycentric": [
+                0.031854557293086005,
+                0.04307031701212021,
+                0.9250751256947938
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    273,
+                    143
+                  ],
+                  "projected": [
+                    272.5016151044291,
+                    144.2943299391334
+                  ],
+                  "pixels": 1.3869670131154146,
+                  "normalized": 0.002708919947491044
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    238,
+                    142
+                  ],
+                  "projected": [
+                    238.86662675187128,
+                    140.79690251831587
+                  ],
+                  "pixels": 1.4827290640888,
+                  "normalized": 0.0028959552032984375
+                }
+              ],
+              "max_normalized_error": 0.0028959552032984375,
+              "free_triangulated_point": [
+                0.11072491367254181,
+                1.650367164725019,
+                0.15102388335282227
+              ],
+              "free_triangulation_surface_distance": 0.005926363337263917,
+              "free_triangulation_surface_distance_relative": 0.0073489227982578694,
+              "free_projection_errors": [
+                {
+                  "role": "front",
+                  "pixels": 1.2636209160575638
+                },
+                {
+                  "role": "left",
+                  "pixels": 1.245350731169218
+                }
+              ]
+            },
+            "reserved_surface": [
+              {
+                "role": "front_left",
+                "pixels": 1.1352336063584458,
+                "predicted": [
+                  259.5520677612854,
+                  139.95687390478153
+                ],
+                "observed": [
+                  260,
+                  141
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixels": 9.030371441304636,
+                "predicted": [
+                  292.66352840509376,
+                  148.00596127148924
+                ],
+                "observed": [
+                  292,
+                  139
+                ]
+              }
+            ],
+            "reserved_surface_visible": true,
+            "classification": "reference_camera_or_annotation_disagreement"
+          },
+          "eye_minus_x": {
+            "training": [
+              {
+                "role": "front",
+                "pixel": [
+                  246,
+                  143
+                ]
+              },
+              {
+                "role": "right",
+                "pixel": [
+                  276,
+                  139
+                ]
+              }
+            ],
+            "validation": [
+              {
+                "role": "front_left",
+                "pixel": [
+                  240,
+                  141
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixel": [
+                  270,
+                  139
+                ]
+              }
+            ],
+            "training_roles": [
+              "front",
+              "right"
+            ],
+            "validation_roles": [
+              "front_left",
+              "front_right"
+            ],
+            "geometry_eligible": false,
+            "training_eligible": true,
+            "semantic_identity_source": "Explicit assisted annotation; not an automatic semantic detector.",
+            "free": {
+              "accepted": true,
+              "point": [
+                -0.04575839434916629,
+                1.6670189677973577,
+                0.16048940762319847
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    246,
+                    143
+                  ],
+                  "projected": [
+                    245.8860418128204,
+                    141.352860727666
+                  ],
+                  "pixels": 1.651076694430092,
+                  "normalized": 0.0032247591688087736
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    276,
+                    139
+                  ],
+                  "projected": [
+                    275.800298799373,
+                    140.66259434398168
+                  ],
+                  "pixels": 1.6745448701577785,
+                  "normalized": 0.003270595449526911
+                }
+              ],
+              "minimum_ray_angle_degrees": 101.73964988958676,
+              "condition_number": 1.6063384649451085,
+              "max_normalized_error": 0.003270595449526911,
+              "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+            },
+            "training_perturbation_max_prediction_pixels": 1.9564230085074386,
+            "reserved_free": [
+              {
+                "role": "front_left",
+                "observed": [
+                  240,
+                  141
+                ],
+                "predicted": [
+                  240.09634799651835,
+                  139.60597641080028
+                ],
+                "pixels": 1.3973491702786267
+              },
+              {
+                "role": "front_right",
+                "observed": [
+                  270,
+                  139
+                ],
+                "predicted": [
+                  271.4833406418011,
+                  146.0171781254893
+                ],
+                "pixels": 7.172244300389125
+              }
+            ],
+            "training_consistent": true,
+            "free_consistent": false,
+            "surface": {
+              "accepted": true,
+              "reason": "Surface/reprojection gates passed.",
+              "point": [
+                -0.06304856090355662,
+                1.6718951063943934,
+                0.14333512149073
+              ],
+              "face": 2327,
+              "barycentric": [
+                0.23162956182320812,
+                0.7683704381767926,
+                -6.661338147750939e-16
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    246,
+                    143
+                  ],
+                  "projected": [
+                    243.15103574008242,
+                    140.85026858584294
+                  ],
+                  "pixels": 3.569025428222869,
+                  "normalized": 0.006970752789497791
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    276,
+                    139
+                  ],
+                  "projected": [
+                    273.3332797220293,
+                    139.67465688802187
+                  ],
+                  "pixels": 2.7507378932743465,
+                  "normalized": 0.005372534947801458
+                }
+              ],
+              "max_normalized_error": 0.006970752789497791,
+              "free_triangulated_point": [
+                -0.04578463054876272,
+                1.667199811385654,
+                0.16052529038884272
+              ],
+              "free_triangulation_surface_distance": 0.0141877381444272,
+              "free_triangulation_surface_distance_relative": 0.017593351330603822,
+              "free_projection_errors": [
+                {
+                  "role": "front",
+                  "pixels": 1.6831806456610892
+                },
+                {
+                  "role": "right",
+                  "pixels": 1.642895727550042
+                }
+              ]
+            },
+            "reserved_surface": [
+              {
+                "role": "front_left",
+                "pixels": 1.6864774570123242,
+                "predicted": [
+                  240.35532561656177,
+                  139.35137938893578
+                ],
+                "observed": [
+                  240,
+                  141
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixels": 6.735038925974137,
+                "predicted": [
+                  267.06669598480227,
+                  145.0627120077414
+                ],
+                "observed": [
+                  270,
+                  139
+                ]
+              }
+            ],
+            "reserved_surface_visible": true,
+            "classification": "reference_camera_or_annotation_disagreement"
+          },
+          "nose_tip": {
+            "training": [
+              {
+                "role": "front",
+                "pixel": [
+                  260,
+                  151
+                ]
+              },
+              {
+                "role": "left",
+                "pixel": [
+                  227,
+                  154
+                ]
+              },
+              {
+                "role": "right",
+                "pixel": [
+                  287,
+                  151
+                ]
+              }
+            ],
+            "validation": [
+              {
+                "role": "front_left",
+                "pixel": [
+                  234,
+                  151
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixel": [
+                  298,
+                  151
+                ]
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "right"
+            ],
+            "validation_roles": [
+              "front_left",
+              "front_right"
+            ],
+            "geometry_eligible": false,
+            "training_eligible": true,
+            "semantic_identity_source": "Explicit assisted annotation; not an automatic semantic detector.",
+            "free": {
+              "accepted": true,
+              "point": [
+                0.03577152769408123,
+                1.5998353085428663,
+                0.22556822983216893
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    260,
+                    151
+                  ],
+                  "projected": [
+                    259.2507318877186,
+                    151.81823735722156
+                  ],
+                  "pixels": 1.1094661224366789,
+                  "normalized": 0.0021669260203841384
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    227,
+                    154
+                  ],
+                  "projected": [
+                    224.56182711583773,
+                    151.50685674429627
+                  ],
+                  "pixels": 3.4871837213609997,
+                  "normalized": 0.006810905705783203
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    287,
+                    151
+                  ],
+                  "projected": [
+                    284.5102903401608,
+                    152.56228964583687
+                  ],
+                  "pixels": 2.9392861595608126,
+                  "normalized": 0.005740793280392212
+                }
+              ],
+              "minimum_ray_angle_degrees": 82.29314120569272,
+              "condition_number": 1.7091790275435248,
+              "max_normalized_error": 0.006810905705783203,
+              "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+            },
+            "training_perturbation_max_prediction_pixels": 1.7871013172956984,
+            "reserved_free": [
+              {
+                "role": "front_left",
+                "observed": [
+                  234,
+                  151
+                ],
+                "predicted": [
+                  240.88474101661512,
+                  148.7023608043578
+                ],
+                "pixels": 7.258016584385434
+              },
+              {
+                "role": "front_right",
+                "observed": [
+                  298,
+                  151
+                ],
+                "predicted": [
+                  290.58834283481684,
+                  158.5988470827263
+                ],
+                "pixels": 10.6148546349382
+              }
+            ],
+            "training_consistent": true,
+            "free_consistent": false,
+            "surface": {
+              "accepted": false,
+              "reason": "Drawings and surface do not agree within the allowed residual.",
+              "point": [
+                0.02495300563967787,
+                1.4341323857710127,
+                0.17541435524682839
+              ],
+              "face": 3125,
+              "barycentric": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    260,
+                    151
+                  ],
+                  "projected": [
+                    257.83445441562856,
+                    181.24003182866488
+                  ],
+                  "pixels": 30.317472069363827,
+                  "normalized": 0.059213812635476225
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    227,
+                    154
+                  ],
+                  "projected": [
+                    232.6280579607511,
+                    179.09628339925075
+                  ],
+                  "pixels": 25.719612688862224,
+                  "normalized": 0.05023361853293403
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    287,
+                    151
+                  ],
+                  "projected": [
+                    276.47185619075464,
+                    180.08484050069129
+                  ],
+                  "pixels": 30.9316950556998,
+                  "normalized": 0.060413466905663675
+                }
+              ],
+              "max_normalized_error": 0.060413466905663675,
+              "free_triangulated_point": [
+                0.03535700449704981,
+                1.5998146907270019,
+                0.22555198675814098
+              ],
+              "free_triangulation_surface_distance": 0.011942177934800425,
+              "free_triangulation_surface_distance_relative": 0.014808768664937263,
+              "free_projection_errors": [
+                {
+                  "role": "front",
+                  "pixels": 1.162256950441107
+                },
+                {
+                  "role": "left",
+                  "pixels": 3.4756826635723908
+                },
+                {
+                  "role": "right",
+                  "pixels": 2.933451859080552
+                }
+              ]
+            },
+            "reserved_surface": [
+              {
+                "role": "front_left",
+                "pixels": 29.387646016972024,
+                "predicted": [
+                  246.0945477130244,
+                  177.78349592633919
+                ],
+                "observed": [
+                  234,
+                  151
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixels": 40.07475596087313,
+                "predicted": [
+                  283.29508751208783,
+                  188.27937250070582
+                ],
+                "observed": [
+                  298,
+                  151
+                ]
+              }
+            ],
+            "reserved_surface_visible": false,
+            "classification": "reference_camera_or_annotation_disagreement"
+          }
+        },
+        "registered": {
+          "eye_plus_x": {
+            "training": [
+              {
+                "role": "front",
+                "pixel": [
+                  273,
+                  143
+                ]
+              },
+              {
+                "role": "left",
+                "pixel": [
+                  238,
+                  142
+                ]
+              }
+            ],
+            "validation": [
+              {
+                "role": "front_left",
+                "pixel": [
+                  260,
+                  141
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixel": [
+                  292,
+                  139
+                ]
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left"
+            ],
+            "validation_roles": [
+              "front_left",
+              "front_right"
+            ],
+            "geometry_eligible": false,
+            "training_eligible": true,
+            "semantic_identity_source": "Explicit assisted annotation; not an automatic semantic detector.",
+            "free": {
+              "accepted": true,
+              "point": [
+                0.12490757043817671,
+                1.6366491809335133,
+                0.16564531676020536
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    273,
+                    143
+                  ],
+                  "projected": [
+                    272.6485847254831,
+                    144.60781940921467
+                  ],
+                  "pixels": 1.645775181430078,
+                  "normalized": 0.003214404651230621
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    238,
+                    142
+                  ],
+                  "projected": [
+                    237.88836962998704,
+                    140.35938447607367
+                  ],
+                  "pixels": 1.6444089019636485,
+                  "normalized": 0.003211736136647751
+                }
+              ],
+              "minimum_ray_angle_degrees": 82.51054120644082,
+              "condition_number": 1.535731995895073,
+              "max_normalized_error": 0.003214404651230621,
+              "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+            },
+            "training_perturbation_max_prediction_pixels": 1.729725458301264,
+            "reserved_free": [
+              {
+                "role": "front_left",
+                "observed": [
+                  260,
+                  141
+                ],
+                "predicted": [
+                  255.71168996874357,
+                  142.41795982541558
+                ],
+                "pixels": 4.5166594946561
+              },
+              {
+                "role": "front_right",
+                "observed": [
+                  292,
+                  139
+                ],
+                "predicted": [
+                  295.1090584358147,
+                  146.31537734723585
+                ],
+                "pixels": 7.948647060334352
+              }
+            ],
+            "training_consistent": true,
+            "free_consistent": false,
+            "surface": {
+              "accepted": true,
+              "reason": "Surface/reprojection gates passed.",
+              "point": [
+                0.12018904172637088,
+                1.6372904491502154,
+                0.14527163230355641
+              ],
+              "face": 4148,
+              "barycentric": [
+                0.5768938154488585,
+                0.03883974413352623,
+                0.38426644041761526
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    273,
+                    143
+                  ],
+                  "projected": [
+                    271.9738334898997,
+                    144.84417152855428
+                  ],
+                  "pixels": 2.1104469510465607,
+                  "normalized": 0.004121966701262814
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    238,
+                    142
+                  ],
+                  "projected": [
+                    241.16180673171544,
+                    140.51407212500482
+                  ],
+                  "pixels": 3.493566008881012,
+                  "normalized": 0.006823371111095726
+                }
+              ],
+              "max_normalized_error": 0.006823371111095726,
+              "free_triangulated_point": [
+                0.12488919209512844,
+                1.636492787958108,
+                0.16566032842018877
+              ],
+              "free_triangulation_surface_distance": 0.02059446492988842,
+              "free_triangulation_surface_distance_relative": 0.025537943630545793,
+              "free_projection_errors": [
+                {
+                  "role": "front",
+                  "pixels": 1.6715348764297995
+                },
+                {
+                  "role": "left",
+                  "pixels": 1.6186359449374574
+                }
+              ]
+            },
+            "reserved_surface": [
+              {
+                "role": "front_left",
+                "pixels": 2.879761999213292,
+                "predicted": [
+                  257.67411023769745,
+                  142.6980182524723
+                ],
+                "observed": [
+                  260,
+                  141
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixels": 7.068229116697679,
+                "predicted": [
+                  292.39778583260517,
+                  146.05702694323264
+                ],
+                "observed": [
+                  292,
+                  139
+                ]
+              }
+            ],
+            "reserved_surface_visible": true,
+            "classification": "reference_camera_or_annotation_disagreement"
+          },
+          "eye_minus_x": {
+            "training": [
+              {
+                "role": "front",
+                "pixel": [
+                  246,
+                  143
+                ]
+              },
+              {
+                "role": "right",
+                "pixel": [
+                  276,
+                  139
+                ]
+              }
+            ],
+            "validation": [
+              {
+                "role": "front_left",
+                "pixel": [
+                  240,
+                  141
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixel": [
+                  270,
+                  139
+                ]
+              }
+            ],
+            "training_roles": [
+              "front",
+              "right"
+            ],
+            "validation_roles": [
+              "front_left",
+              "front_right"
+            ],
+            "geometry_eligible": false,
+            "training_eligible": true,
+            "semantic_identity_source": "Explicit assisted annotation; not an automatic semantic detector.",
+            "free": {
+              "accepted": true,
+              "point": [
+                -0.038788216251994884,
+                1.6567078612000559,
+                0.1533123489041235
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    246,
+                    143
+                  ],
+                  "projected": [
+                    245.91185239220536,
+                    141.66028812556058
+                  ],
+                  "pixels": 1.342608620288836,
+                  "normalized": 0.002622282461501633
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    276,
+                    139
+                  ],
+                  "projected": [
+                    275.8467018628425,
+                    140.31388348536007
+                  ],
+                  "pixels": 1.3227963304900234,
+                  "normalized": 0.002583586582988327
+                }
+              ],
+              "minimum_ray_angle_degrees": 101.555242123961,
+              "condition_number": 1.6024716638271324,
+              "max_normalized_error": 0.002622282461501633,
+              "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+            },
+            "training_perturbation_max_prediction_pixels": 1.9179562373629984,
+            "reserved_free": [
+              {
+                "role": "front_left",
+                "observed": [
+                  240,
+                  141
+                ],
+                "predicted": [
+                  239.22732936841678,
+                  141.98675282760732
+                ],
+                "pixels": 1.2532761258805891
+              },
+              {
+                "role": "front_right",
+                "observed": [
+                  270,
+                  139
+                ],
+                "predicted": [
+                  271.2519685831048,
+                  143.67899902920993
+                ],
+                "pixels": 4.843599616858211
+              }
+            ],
+            "training_consistent": true,
+            "free_consistent": true,
+            "surface": {
+              "accepted": true,
+              "reason": "Surface/reprojection gates passed.",
+              "point": [
+                -0.0385145609793355,
+                1.6567163490872172,
+                0.14816484354686477
+              ],
+              "face": 2604,
+              "barycentric": [
+                0.026925651529470906,
+                0.2595160327527952,
+                0.7135583157177339
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    246,
+                    143
+                  ],
+                  "projected": [
+                    246.01450489575947,
+                    141.74749050395314
+                  ],
+                  "pixels": 1.2525934814170716,
+                  "normalized": 0.002446471643392718
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    276,
+                    139
+                  ],
+                  "projected": [
+                    274.99322475275926,
+                    140.31023334944092
+                  ],
+                  "pixels": 1.6523643146848173,
+                  "normalized": 0.0032272740521187837
+                }
+              ],
+              "max_normalized_error": 0.0032272740521187837,
+              "free_triangulated_point": [
+                -0.03880664985399165,
+                1.6568512268744395,
+                0.1533388341078577
+              ],
+              "free_triangulation_surface_distance": 0.005077494598660477,
+              "free_triangulation_surface_distance_relative": 0.006296292294382738,
+              "free_projection_errors": [
+                {
+                  "role": "front",
+                  "pixels": 1.366857307311712
+                },
+                {
+                  "role": "right",
+                  "pixels": 1.2981871613616403
+                }
+              ]
+            },
+            "reserved_surface": [
+              {
+                "role": "front_left",
+                "pixels": 1.0636097291008257,
+                "predicted": [
+                  239.88305395348127,
+                  142.0571609518146
+                ],
+                "observed": [
+                  240,
+                  141
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixels": 4.698257097688076,
+                "predicted": [
+                  270.7792648950358,
+                  143.63318097847917
+                ],
+                "observed": [
+                  270,
+                  139
+                ]
+              }
+            ],
+            "reserved_surface_visible": false,
+            "classification": "consistent_free_point"
+          },
+          "nose_tip": {
+            "training": [
+              {
+                "role": "front",
+                "pixel": [
+                  260,
+                  151
+                ]
+              },
+              {
+                "role": "left",
+                "pixel": [
+                  227,
+                  154
+                ]
+              },
+              {
+                "role": "right",
+                "pixel": [
+                  287,
+                  151
+                ]
+              }
+            ],
+            "validation": [
+              {
+                "role": "front_left",
+                "pixel": [
+                  234,
+                  151
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixel": [
+                  298,
+                  151
+                ]
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "right"
+            ],
+            "validation_roles": [
+              "front_left",
+              "front_right"
+            ],
+            "geometry_eligible": false,
+            "training_eligible": true,
+            "semantic_identity_source": "Explicit assisted annotation; not an automatic semantic detector.",
+            "free": {
+              "accepted": true,
+              "point": [
+                0.046990032287962655,
+                1.5856407251741576,
+                0.23071072104321086
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    260,
+                    151
+                  ],
+                  "projected": [
+                    259.31334431518746,
+                    152.15672426164602
+                  ],
+                  "pixels": 1.3451791876794335,
+                  "normalized": 0.0026273031009363935
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    227,
+                    154
+                  ],
+                  "projected": [
+                    226.3245569647694,
+                    151.09659580315684
+                  ],
+                  "pixels": 2.9809359644393494,
+                  "normalized": 0.005822140555545604
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    287,
+                    151
+                  ],
+                  "projected": [
+                    286.31859293485,
+                    152.64587724463718
+                  ],
+                  "pixels": 1.781355521183455,
+                  "normalized": 0.0034792100023114357
+                }
+              ],
+              "minimum_ray_angle_degrees": 82.55092991876086,
+              "condition_number": 1.7304461429090936,
+              "max_normalized_error": 0.005822140555545604,
+              "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+            },
+            "training_perturbation_max_prediction_pixels": 1.7509085278895369,
+            "reserved_free": [
+              {
+                "role": "front_left",
+                "observed": [
+                  234,
+                  151
+                ],
+                "predicted": [
+                  238.95764604450255,
+                  151.25176034636652
+                ],
+                "pixels": 4.964034405055469
+              },
+              {
+                "role": "front_right",
+                "observed": [
+                  298,
+                  151
+                ],
+                "predicted": [
+                  291.0379773933741,
+                  156.26326568792544
+                ],
+                "pixels": 8.727641404002771
+              }
+            ],
+            "training_consistent": true,
+            "free_consistent": false,
+            "surface": {
+              "accepted": false,
+              "reason": "Drawings and surface do not agree within the allowed residual.",
+              "point": [
+                -0.015858888126311782,
+                1.441954955691637,
+                0.17778232161947008
+              ],
+              "face": 2714,
+              "barycentric": [
+                3.0594949805057745e-17,
+                0.0,
+                1.0
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    260,
+                    151
+                  ],
+                  "projected": [
+                    249.4158750973011,
+                    176.74871639145218
+                  ],
+                  "pixels": 27.839182742375343,
+                  "normalized": 0.05437340379370184
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    227,
+                    154
+                  ],
+                  "projected": [
+                    234.04192346735246,
+                    176.08670219815676
+                  ],
+                  "pixels": 23.182128895123327,
+                  "normalized": 0.04527759549828775
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    287,
+                    151
+                  ],
+                  "projected": [
+                    279.194304296707,
+                    176.1662168743315
+                  ],
+                  "pixels": 26.348953625870877,
+                  "normalized": 0.051462800050529056
+                }
+              ],
+              "max_normalized_error": 0.05437340379370184,
+              "free_triangulated_point": [
+                0.0466375900434717,
+                1.5855525239695796,
+                0.23070584972580988
+              ],
+              "free_triangulation_surface_distance": 0.028123835375897337,
+              "free_triangulation_surface_distance_relative": 0.0348746580670842,
+              "free_projection_errors": [
+                {
+                  "role": "front",
+                  "pixels": 1.3888749129089668
+                },
+                {
+                  "role": "left",
+                  "pixels": 2.9561917576322334
+                },
+                {
+                  "role": "right",
+                  "pixels": 1.7903309522826576
+                }
+              ]
+            },
+            "reserved_surface": [
+              {
+                "role": "front_left",
+                "pixels": 25.830569288220612,
+                "predicted": [
+                  238.70985407154703,
+                  176.39755075550195
+                ],
+                "observed": [
+                  234,
+                  151
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixels": 36.713867054266416,
+                "predicted": [
+                  276.69875340920646,
+                  180.90259065292764
+                ],
+                "observed": [
+                  298,
+                  151
+                ]
+              }
+            ],
+            "reserved_surface_visible": true,
+            "classification": "reference_camera_or_annotation_disagreement"
+          }
+        }
+      },
+      "registration": {
+        "front": {
+          "parameters": [
+            -1.7305260560873665,
+            -1.286925627200006,
+            0.9577050288258314
+          ],
+          "iou_before": 0.8984896382156656,
+          "iou_after": 0.946258161727775,
+          "optimizer_success": true,
+          "uses_landmarks": false,
+          "uses_reserved_silhouettes": true,
+          "limitation": "Local focal/principal-point diagnostic on a head silhouette; not validated physical camera calibration or a production geometry correction."
+        },
+        "left": {
+          "parameters": [
+            1.4576880638556118,
+            -1.9269536269890661,
+            0.9775025878806005
+          ],
+          "iou_before": 0.852155790022144,
+          "iou_after": 0.8633799032778077,
+          "optimizer_success": true,
+          "uses_landmarks": false,
+          "uses_reserved_silhouettes": true,
+          "limitation": "Local focal/principal-point diagnostic on a head silhouette; not validated physical camera calibration or a production geometry correction."
+        },
+        "right": {
+          "parameters": [
+            1.888517151086285,
+            -2.0141927664587675,
+            0.9858359213500126
+          ],
+          "iou_before": 0.8607629060520285,
+          "iou_after": 0.8975650713685979,
+          "optimizer_success": true,
+          "uses_landmarks": false,
+          "uses_reserved_silhouettes": true,
+          "limitation": "Local focal/principal-point diagnostic on a head silhouette; not validated physical camera calibration or a production geometry correction."
+        },
+        "front_left": {
+          "parameters": [
+            -3.43549289805916,
+            0.8886609301257594,
+            0.9683281572999747
+          ],
+          "iou_before": 0.8608340343708689,
+          "iou_after": 0.9319236719958741,
+          "optimizer_success": true,
+          "uses_landmarks": false,
+          "uses_reserved_silhouettes": true,
+          "limitation": "Local focal/principal-point diagnostic on a head silhouette; not validated physical camera calibration or a production geometry correction."
+        },
+        "front_right": {
+          "parameters": [
+            0.08888051271882258,
+            -3.312267163841965,
+            0.9413943167441003
+          ],
+          "iou_before": 0.8212234982332155,
+          "iou_after": 0.9010071235568656,
+          "optimizer_success": true,
+          "uses_landmarks": false,
+          "uses_reserved_silhouettes": true,
+          "limitation": "Local focal/principal-point diagnostic on a head silhouette; not validated physical camera calibration or a production geometry correction."
+        }
+      },
+      "shape_trials": [
+        {
+          "strength": 0.25,
+          "quality": {
+            "max_displacement": 0.023720073699951248,
+            "moved_vertex_fraction": 0.29272667243702427,
+            "reversed_triangles": 0,
+            "collapsed_triangles": 0,
+            "existing_degenerate_triangles": 3,
+            "topology_preserved": true,
+            "accepted": true
+          },
+          "reserved": [
+            {
+              "label": "eye_plus_x",
+              "role": "front_left",
+              "before": 2.879761999213292,
+              "after": 3.2519257834316275
+            },
+            {
+              "label": "eye_plus_x",
+              "role": "front_right",
+              "before": 7.068229116697679,
+              "after": 7.201942885322462
+            },
+            {
+              "label": "eye_minus_x",
+              "role": "front_left",
+              "before": 1.0636097291008257,
+              "after": 1.0768166982065346
+            },
+            {
+              "label": "eye_minus_x",
+              "role": "front_right",
+              "before": 4.698257097688076,
+              "after": 4.730511352754713
+            },
+            {
+              "label": "nose_tip",
+              "role": "front_left",
+              "before": 25.830569288220612,
+              "after": 25.399300368445555
+            },
+            {
+              "label": "nose_tip",
+              "role": "front_right",
+              "before": 36.713867054266416,
+              "after": 36.21239323624426
+            }
+          ],
+          "accepted": false,
+          "median_before": 5.883243107192877,
+          "median_after": 5.966227119038588,
+          "global_promotion": false,
+          "reason": "Reserved anchor, visibility, local/global contour or mesh criterion failed.",
+          "global_silhouette_stable": true,
+          "regional_silhouette_stable": false,
+          "anchors_visible": false,
+          "outside_region_exact": true,
+          "limitation": "Transferred surface-anchor positions, not an automatic detector of existing mesh eye/nose relief. No self-intersection certification."
+        },
+        {
+          "strength": 0.5,
+          "quality": {
+            "max_displacement": 0.02418527036905299,
+            "moved_vertex_fraction": 0.29272667243702427,
+            "reversed_triangles": 0,
+            "collapsed_triangles": 0,
+            "existing_degenerate_triangles": 3,
+            "topology_preserved": true,
+            "accepted": true
+          },
+          "reserved": [
+            {
+              "label": "eye_plus_x",
+              "role": "front_left",
+              "before": 2.879761999213292,
+              "after": 3.6539649702380377
+            },
+            {
+              "label": "eye_plus_x",
+              "role": "front_right",
+              "before": 7.068229116697679,
+              "after": 7.39623093723077
+            },
+            {
+              "label": "eye_minus_x",
+              "role": "front_left",
+              "before": 1.0636097291008257,
+              "after": 1.1145173857001338
+            },
+            {
+              "label": "eye_minus_x",
+              "role": "front_right",
+              "before": 4.698257097688076,
+              "after": 4.765521857212995
+            },
+            {
+              "label": "nose_tip",
+              "role": "front_left",
+              "before": 25.830569288220612,
+              "after": 25.399300368445555
+            },
+            {
+              "label": "nose_tip",
+              "role": "front_right",
+              "before": 36.713867054266416,
+              "after": 36.21239323624426
+            }
+          ],
+          "accepted": false,
+          "median_before": 5.883243107192877,
+          "median_after": 6.080876397221883,
+          "global_promotion": false,
+          "reason": "Reserved anchor, visibility, local/global contour or mesh criterion failed.",
+          "global_silhouette_stable": true,
+          "regional_silhouette_stable": false,
+          "anchors_visible": false,
+          "outside_region_exact": true,
+          "limitation": "Transferred surface-anchor positions, not an automatic detector of existing mesh eye/nose relief. No self-intersection certification."
+        }
+      ],
+      "applied_to_final_model": false,
+      "painting_changed": false,
+      "proxy": {
+        "triangles": 7999,
+        "neck_y": 1.4271888732910156,
+        "method": "Connected upper component; 8k proxy used only for surface anchors, dense master remains the shape control."
+      },
+      "eligible_features": [
+        "eye_plus_x",
+        "eye_minus_x",
+        "nose_tip"
+      ],
+      "global_silhouette_metrics": {
+        "fixed": {
+          "front": {
+            "valid": true,
+            "iou": 0.9151576032362284,
+            "contour_pixels": 1.5878409431589415,
+            "thin_recall": 0.92,
+            "thin_samples": 175,
+            "reference_pixels": 34713,
+            "rendered_pixels": 35828,
+            "head_window": {
+              "valid": true,
+              "iou": 0.905665297607406,
+              "contour_pixels": 1.2658784732114152,
+              "thin_recall": 0.9204545454545454,
+              "thin_samples": 176,
+              "reference_pixels": 14133,
+              "rendered_pixels": 15098
+            }
+          },
+          "front_left": {
+            "valid": true,
+            "iou": 0.8470526052243581,
+            "contour_pixels": 3.2659634978945205,
+            "thin_recall": 0.9647887323943662,
+            "thin_samples": 142,
+            "reference_pixels": 32527,
+            "rendered_pixels": 33869,
+            "head_window": {
+              "valid": true,
+              "iou": 0.875314765356734,
+              "contour_pixels": 1.707176695020056,
+              "thin_recall": 0.9767441860465116,
+              "thin_samples": 86,
+              "reference_pixels": 11825,
+              "rendered_pixels": 12751
+            }
+          },
+          "left": {
+            "valid": true,
+            "iou": 0.8438613786304694,
+            "contour_pixels": 2.924006659384835,
+            "thin_recall": 0.024,
+            "thin_samples": 125,
+            "reference_pixels": 23843,
+            "rendered_pixels": 24787,
+            "head_window": {
+              "valid": true,
+              "iou": 0.7859329817996258,
+              "contour_pixels": 3.021571808908352,
+              "thin_recall": 0.024390243902439025,
+              "thin_samples": 123,
+              "reference_pixels": 10252,
+              "rendered_pixels": 10747
+            }
+          },
+          "back_left": {
+            "valid": true,
+            "iou": 0.8679619349722443,
+            "contour_pixels": 6.5999680924045725,
+            "thin_recall": 0.0,
+            "thin_samples": 129,
+            "reference_pixels": 31330,
+            "rendered_pixels": 29913,
+            "head_window": {
+              "valid": true,
+              "iou": 0.825654257279764,
+              "contour_pixels": 7.129088925599621,
+              "thin_recall": 0.021052631578947368,
+              "thin_samples": 95,
+              "reference_pixels": 12874,
+              "rendered_pixels": 11891
+            }
+          },
+          "back": {
+            "valid": true,
+            "iou": 0.9063851014299966,
+            "contour_pixels": 2.061889974002282,
+            "thin_recall": 0.8043478260869565,
+            "thin_samples": 92,
+            "reference_pixels": 33602,
+            "rendered_pixels": 35188,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8786139608293277,
+              "contour_pixels": 1.88155547500345,
+              "thin_recall": 0.8043478260869565,
+              "thin_samples": 92,
+              "reference_pixels": 12704,
+              "rendered_pixels": 13482
+            }
+          },
+          "back_right": {
+            "valid": true,
+            "iou": 0.7958294345675712,
+            "contour_pixels": 5.2478623549900405,
+            "thin_recall": 0.01639344262295082,
+            "thin_samples": 61,
+            "reference_pixels": 32375,
+            "rendered_pixels": 34798,
+            "head_window": {
+              "valid": true,
+              "iou": 0.7555467511885895,
+              "contour_pixels": 5.268411271839316,
+              "thin_recall": 0.0,
+              "thin_samples": 60,
+              "reference_pixels": 12943,
+              "rendered_pixels": 13643
+            }
+          },
+          "right": {
+            "valid": true,
+            "iou": 0.8222666370567769,
+            "contour_pixels": 2.735850244348317,
+            "thin_recall": 0.37579617834394907,
+            "thin_samples": 157,
+            "reference_pixels": 23937,
+            "rendered_pixels": 25297,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8138210680700544,
+              "contour_pixels": 2.011576080148438,
+              "thin_recall": 0.35526315789473684,
+              "thin_samples": 152,
+              "reference_pixels": 10284,
+              "rendered_pixels": 10740
+            }
+          },
+          "front_right": {
+            "valid": true,
+            "iou": 0.8295105161483416,
+            "contour_pixels": 6.26533169237533,
+            "thin_recall": 0.0,
+            "thin_samples": 127,
+            "reference_pixels": 33592,
+            "rendered_pixels": 33648,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8167228491865748,
+              "contour_pixels": 6.6036890818496055,
+              "thin_recall": 0.0,
+              "thin_samples": 127,
+              "reference_pixels": 12376,
+              "rendered_pixels": 12415
+            }
+          }
+        },
+        "registered": {
+          "front": {
+            "valid": true,
+            "iou": 0.8467217148794225,
+            "contour_pixels": 2.8225317732337336,
+            "thin_recall": 0.8057142857142857,
+            "thin_samples": 175,
+            "reference_pixels": 34713,
+            "rendered_pixels": 32829,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8941463736553817,
+              "contour_pixels": 1.3482344937550166,
+              "thin_recall": 0.7897727272727273,
+              "thin_samples": 176,
+              "reference_pixels": 14133,
+              "rendered_pixels": 14569
+            }
+          },
+          "front_left": {
+            "valid": true,
+            "iou": 0.822646967075972,
+            "contour_pixels": 3.507278057398386,
+            "thin_recall": 0.9014084507042254,
+            "thin_samples": 142,
+            "reference_pixels": 32527,
+            "rendered_pixels": 31745,
+            "head_window": {
+              "valid": true,
+              "iou": 0.9081266448680118,
+              "contour_pixels": 1.22822006542378,
+              "thin_recall": 0.9651162790697675,
+              "thin_samples": 86,
+              "reference_pixels": 11825,
+              "rendered_pixels": 12101
+            }
+          },
+          "left": {
+            "valid": true,
+            "iou": 0.8063350825157807,
+            "contour_pixels": 3.6502874956465754,
+            "thin_recall": 0.0,
+            "thin_samples": 125,
+            "reference_pixels": 23843,
+            "rendered_pixels": 23660,
+            "head_window": {
+              "valid": true,
+              "iou": 0.7416596814752724,
+              "contour_pixels": 3.6700930482858833,
+              "thin_recall": 0.0,
+              "thin_samples": 123,
+              "reference_pixels": 10252,
+              "rendered_pixels": 10526
+            }
+          },
+          "back_left": {
+            "valid": true,
+            "iou": 0.8679619349722443,
+            "contour_pixels": 6.5999680924045725,
+            "thin_recall": 0.0,
+            "thin_samples": 129,
+            "reference_pixels": 31330,
+            "rendered_pixels": 29913,
+            "head_window": {
+              "valid": true,
+              "iou": 0.825654257279764,
+              "contour_pixels": 7.129088925599621,
+              "thin_recall": 0.021052631578947368,
+              "thin_samples": 95,
+              "reference_pixels": 12874,
+              "rendered_pixels": 11891
+            }
+          },
+          "back": {
+            "valid": true,
+            "iou": 0.9063851014299966,
+            "contour_pixels": 2.061889974002282,
+            "thin_recall": 0.8043478260869565,
+            "thin_samples": 92,
+            "reference_pixels": 33602,
+            "rendered_pixels": 35188,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8786139608293277,
+              "contour_pixels": 1.88155547500345,
+              "thin_recall": 0.8043478260869565,
+              "thin_samples": 92,
+              "reference_pixels": 12704,
+              "rendered_pixels": 13482
+            }
+          },
+          "back_right": {
+            "valid": true,
+            "iou": 0.7958294345675712,
+            "contour_pixels": 5.2478623549900405,
+            "thin_recall": 0.01639344262295082,
+            "thin_samples": 61,
+            "reference_pixels": 32375,
+            "rendered_pixels": 34798,
+            "head_window": {
+              "valid": true,
+              "iou": 0.7555467511885895,
+              "contour_pixels": 5.268411271839316,
+              "thin_recall": 0.0,
+              "thin_samples": 60,
+              "reference_pixels": 12943,
+              "rendered_pixels": 13643
+            }
+          },
+          "right": {
+            "valid": true,
+            "iou": 0.8044586698425695,
+            "contour_pixels": 3.015842223610516,
+            "thin_recall": 0.4394904458598726,
+            "thin_samples": 157,
+            "reference_pixels": 23937,
+            "rendered_pixels": 24547,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8178897090751194,
+              "contour_pixels": 1.954128322673947,
+              "thin_recall": 0.42105263157894735,
+              "thin_samples": 152,
+              "reference_pixels": 10284,
+              "rendered_pixels": 10649
+            }
+          },
+          "front_right": {
+            "valid": true,
+            "iou": 0.7845504432249895,
+            "contour_pixels": 7.146171073959692,
+            "thin_recall": 0.0,
+            "thin_samples": 127,
+            "reference_pixels": 33592,
+            "rendered_pixels": 29822,
+            "head_window": {
+              "valid": true,
+              "iou": 0.84607783520827,
+              "contour_pixels": 6.499999174548103,
+              "thin_recall": 0.0,
+              "thin_samples": 127,
+              "reference_pixels": 12376,
+              "rendered_pixels": 11911
+            }
+          }
+        }
+      },
+      "source_unchanged": true
+    },
+    "cat": {
+      "source": "70563453-41f7-4c18-99b0-1822614d8890",
+      "tracks": {
+        "fixed": {
+          "eye_plus_x": {
+            "training": [
+              {
+                "role": "front",
+                "pixel": [
+                  280,
+                  159
+                ]
+              },
+              {
+                "role": "left",
+                "pixel": [
+                  229,
+                  161
+                ]
+              }
+            ],
+            "validation": [
+              {
+                "role": "front_left",
+                "pixel": [
+                  259,
+                  159
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixel": [
+                  296,
+                  157
+                ]
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left"
+            ],
+            "validation_roles": [
+              "front_left",
+              "front_right"
+            ],
+            "geometry_eligible": false,
+            "training_eligible": true,
+            "semantic_identity_source": "Explicit assisted annotation; not an automatic semantic detector.",
+            "free": {
+              "accepted": true,
+              "point": [
+                0.15846373031689825,
+                1.5693665060297364,
+                0.1970688061958841
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    280,
+                    159
+                  ],
+                  "projected": [
+                    279.96861071268904,
+                    156.25818073508538
+                  ],
+                  "pixels": 2.741998936691053,
+                  "normalized": 0.005355466673224713
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    229,
+                    161
+                  ],
+                  "projected": [
+                    229.3305454532843,
+                    163.8193934475344
+                  ],
+                  "pixels": 2.8387038783019967,
+                  "normalized": 0.005544343512308587
+                }
+              ],
+              "minimum_ray_angle_degrees": 95.63311747617227,
+              "condition_number": 1.5073677803234973,
+              "max_normalized_error": 0.005544343512308587,
+              "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+            },
+            "training_perturbation_max_prediction_pixels": 1.6456839167945205,
+            "reserved_free": [
+              {
+                "role": "front_left",
+                "observed": [
+                  259,
+                  159
+                ],
+                "predicted": [
+                  260.38234529074253,
+                  152.61355875441768
+                ],
+                "pixels": 6.534333193686491
+              },
+              {
+                "role": "front_right",
+                "observed": [
+                  296,
+                  157
+                ],
+                "predicted": [
+                  286.090467619381,
+                  155.16980616634743
+                ],
+                "pixels": 10.077124662882579
+              }
+            ],
+            "training_consistent": true,
+            "free_consistent": false,
+            "surface": {
+              "accepted": false,
+              "reason": "Drawings and surface do not agree within the allowed residual.",
+              "point": [
+                0.2941687497540471,
+                1.6105674153998515,
+                0.20900471189029185
+              ],
+              "face": 6742,
+              "barycentric": [
+                0.345950956938294,
+                3.5748616776223525e-17,
+                0.654049043061706
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    280,
+                    159
+                  ],
+                  "projected": [
+                    301.80073775592774,
+                    149.46723696001527
+                  ],
+                  "pixels": 23.793817219589467,
+                  "normalized": 0.04647229925701068
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    229,
+                    161
+                  ],
+                  "projected": [
+                    226.51058056594186,
+                    157.60129773635398
+                  ],
+                  "pixels": 4.212883358886034,
+                  "normalized": 0.008228287810324286
+                }
+              ],
+              "max_normalized_error": 0.04647229925701068,
+              "free_triangulated_point": [
+                0.15854535577765272,
+                1.5700968514703073,
+                0.19721297768046916
+              ],
+              "free_triangulation_surface_distance": 0.12902966539908786,
+              "free_triangulation_surface_distance_relative": 0.11375116276560375,
+              "free_projection_errors": [
+                {
+                  "role": "front",
+                  "pixels": 2.8616426063518094
+                },
+                {
+                  "role": "left",
+                  "pixels": 2.723196057802018
+                }
+              ]
+            },
+            "reserved_surface": [
+              {
+                "role": "front_left",
+                "pixels": 23.64024344585851,
+                "predicted": [
+                  276.4824677981845,
+                  143.08697295091537
+                ],
+                "observed": [
+                  259,
+                  159
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixels": 9.72044910131144,
+                "predicted": [
+                  303.54177559463284,
+                  150.8674025395933
+                ],
+                "observed": [
+                  296,
+                  157
+                ]
+              }
+            ],
+            "reserved_surface_visible": false,
+            "classification": "reference_camera_or_annotation_disagreement"
+          },
+          "eye_minus_x": {
+            "training": [
+              {
+                "role": "front",
+                "pixel": [
+                  230,
+                  159
+                ]
+              },
+              {
+                "role": "right",
+                "pixel": [
+                  296,
+                  158
+                ]
+              }
+            ],
+            "validation": [
+              {
+                "role": "front_left",
+                "pixel": [
+                  216,
+                  158
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixel": [
+                  256,
+                  157
+                ]
+              }
+            ],
+            "training_roles": [
+              "front",
+              "right"
+            ],
+            "validation_roles": [
+              "front_left",
+              "front_right"
+            ],
+            "geometry_eligible": false,
+            "training_eligible": true,
+            "semantic_identity_source": "Explicit assisted annotation; not an automatic semantic detector.",
+            "free": {
+              "accepted": true,
+              "point": [
+                -0.15599864636908287,
+                1.5601977280990187,
+                0.2508900531680509
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    230,
+                    159
+                  ],
+                  "projected": [
+                    229.54436431037342,
+                    156.59867425094862
+                  ],
+                  "pixels": 2.4441704594235363,
+                  "normalized": 0.004773770428561594
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    296,
+                    158
+                  ],
+                  "projected": [
+                    295.70267153970883,
+                    160.4958105696235
+                  ],
+                  "pixels": 2.5134586952531173,
+                  "normalized": 0.004909099014166245
+                }
+              ],
+              "minimum_ray_angle_degrees": 93.10910611855475,
+              "condition_number": 1.473269624315593,
+              "max_normalized_error": 0.004909099014166245,
+              "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+            },
+            "training_perturbation_max_prediction_pixels": 1.6849105711468038,
+            "reserved_free": [
+              {
+                "role": "front_left",
+                "observed": [
+                  216,
+                  158
+                ],
+                "predicted": [
+                  217.05073866032504,
+                  158.2942601063542
+                ],
+                "pixels": 1.091164855781762
+              },
+              {
+                "role": "front_right",
+                "observed": [
+                  256,
+                  157
+                ],
+                "predicted": [
+                  251.2261350693419,
+                  149.67830596237334
+                ],
+                "pixels": 8.740537166375134
+              }
+            ],
+            "training_consistent": true,
+            "free_consistent": false,
+            "surface": {
+              "accepted": false,
+              "reason": "Drawings and surface do not agree within the allowed residual.",
+              "point": [
+                -0.2150003532414801,
+                1.576668530605533,
+                0.3596342520415395
+              ],
+              "face": 1447,
+              "barycentric": [
+                0.2509620279844114,
+                0.589277746427567,
+                0.1597602255880215
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    230,
+                    159
+                  ],
+                  "projected": [
+                    219.44145164452084,
+                    151.71507452206322
+                  ],
+                  "pixels": 12.82782454643359,
+                  "normalized": 0.025054344817253105
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    296,
+                    158
+                  ],
+                  "projected": [
+                    313.6393787708942,
+                    156.17241543703167
+                  ],
+                  "pixels": 17.733802433710416,
+                  "normalized": 0.034636332878340656
+                }
+              ],
+              "max_normalized_error": 0.034636332878340656,
+              "free_triangulated_point": [
+                -0.15612866965558111,
+                1.5607054232562987,
+                0.2510090074035156
+              ],
+              "free_triangulation_surface_distance": 0.11585216337789758,
+              "free_triangulation_surface_distance_relative": 0.10213401896677092,
+              "free_projection_errors": [
+                {
+                  "role": "front",
+                  "pixels": 2.531527712782757
+                },
+                {
+                  "role": "right",
+                  "pixels": 2.428535354940973
+                }
+              ]
+            },
+            "reserved_surface": [
+              {
+                "role": "front_left",
+                "pixels": 17.916546771821377,
+                "predicted": [
+                  198.41869937751474,
+                  154.55028745419818
+                ],
+                "observed": [
+                  216,
+                  158
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixels": 14.239071652491639,
+                "predicted": [
+                  254.0387198795087,
+                  142.8966478518844
+                ],
+                "observed": [
+                  256,
+                  157
+                ]
+              }
+            ],
+            "reserved_surface_visible": true,
+            "classification": "reference_camera_or_annotation_disagreement"
+          },
+          "nose_tip": {
+            "training": [
+              {
+                "role": "front",
+                "pixel": [
+                  256,
+                  163
+                ]
+              },
+              {
+                "role": "left",
+                "pixel": [
+                  205,
+                  164
+                ]
+              },
+              {
+                "role": "right",
+                "pixel": [
+                  320,
+                  162
+                ]
+              }
+            ],
+            "validation": [
+              {
+                "role": "front_left",
+                "pixel": [
+                  235,
+                  162
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixel": [
+                  281,
+                  162
+                ]
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "right"
+            ],
+            "validation_roles": [
+              "front_left",
+              "front_right"
+            ],
+            "geometry_eligible": false,
+            "training_eligible": false,
+            "semantic_identity_source": "Explicit assisted annotation; not an automatic semantic detector.",
+            "free": {
+              "accepted": true,
+              "point": [
+                -0.004237248969777834,
+                1.5465508587815064,
+                0.3909937692813812
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    256,
+                    163
+                  ],
+                  "projected": [
+                    254.58816957187832,
+                    156.21491945273755
+                  ],
+                  "pixels": 6.930410030482293,
+                  "normalized": 0.013535957090785729
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    205,
+                    164
+                  ],
+                  "projected": [
+                    201.42322266023183,
+                    166.79201835381983
+                  ],
+                  "pixels": 4.537477562076297,
+                  "normalized": 0.008862260863430267
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    320,
+                    162
+                  ],
+                  "projected": [
+                    315.6566223394804,
+                    166.80937146450825
+                  ],
+                  "pixels": 6.480353646640501,
+                  "normalized": 0.012656940716094729
+                }
+              ],
+              "minimum_ray_angle_degrees": 92.77269157245013,
+              "condition_number": 1.6159367708914103,
+              "max_normalized_error": 0.013535957090785729,
+              "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+            },
+            "training_perturbation_max_prediction_pixels": 1.513034347809366,
+            "reserved_free": [
+              {
+                "role": "front_left",
+                "observed": [
+                  235,
+                  162
+                ],
+                "predicted": [
+                  219.4518261810299,
+                  155.1492699202687
+                ],
+                "pixels": 16.990533003123904
+              },
+              {
+                "role": "front_right",
+                "observed": [
+                  281,
+                  162
+                ],
+                "predicted": [
+                  285.3588478957506,
+                  151.22050162264935
+                ],
+                "pixels": 11.627430509170752
+              }
+            ],
+            "training_consistent": false,
+            "free_consistent": false,
+            "surface": {
+              "accepted": false,
+              "reason": "No surface is jointly visible in the selected views."
+            },
+            "classification": "reference_camera_or_annotation_disagreement"
+          }
+        },
+        "registered": {
+          "eye_plus_x": {
+            "training": [
+              {
+                "role": "front",
+                "pixel": [
+                  280,
+                  159
+                ]
+              },
+              {
+                "role": "left",
+                "pixel": [
+                  229,
+                  161
+                ]
+              }
+            ],
+            "validation": [
+              {
+                "role": "front_left",
+                "pixel": [
+                  259,
+                  159
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixel": [
+                  296,
+                  157
+                ]
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left"
+            ],
+            "validation_roles": [
+              "front_left",
+              "front_right"
+            ],
+            "geometry_eligible": false,
+            "training_eligible": true,
+            "semantic_identity_source": "Explicit assisted annotation; not an automatic semantic detector.",
+            "free": {
+              "accepted": true,
+              "point": [
+                0.15464764275944742,
+                1.5393805081590934,
+                0.22595162066383626
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    280,
+                    159
+                  ],
+                  "projected": [
+                    279.990644915189,
+                    158.4714785461783
+                  ],
+                  "pixels": 0.5286042420957479,
+                  "normalized": 0.0010324301603432575
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    229,
+                    161
+                  ],
+                  "projected": [
+                    229.06156250364904,
+                    161.55641468351638
+                  ],
+                  "pixels": 0.5598100051697642,
+                  "normalized": 0.0010933789163471957
+                }
+              ],
+              "minimum_ray_angle_degrees": 95.99867327624268,
+              "condition_number": 1.518644558426447,
+              "max_normalized_error": 0.0010933789163471957,
+              "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+            },
+            "training_perturbation_max_prediction_pixels": 1.583886992736134,
+            "reserved_free": [
+              {
+                "role": "front_left",
+                "observed": [
+                  259,
+                  159
+                ],
+                "predicted": [
+                  249.73604988293974,
+                  153.20128691904597
+                ],
+                "pixels": 10.929128289420351
+              },
+              {
+                "role": "front_right",
+                "observed": [
+                  296,
+                  157
+                ],
+                "predicted": [
+                  293.8028320485606,
+                  156.27198382914028
+                ],
+                "pixels": 2.314639183947593
+              }
+            ],
+            "training_consistent": true,
+            "free_consistent": false,
+            "surface": {
+              "accepted": false,
+              "reason": "Drawings and surface do not agree within the allowed residual.",
+              "point": [
+                0.188912509242372,
+                1.5689684405506394,
+                0.3738023863408079
+              ],
+              "face": 5385,
+              "barycentric": [
+                0.0843976882888567,
+                0.9156023117111434,
+                0.0
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    280,
+                    159
+                  ],
+                  "projected": [
+                    286.9639325711222,
+                    150.91608946987054
+                  ],
+                  "pixels": 10.669862525556484,
+                  "normalized": 0.020839575245227508
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    229,
+                    161
+                  ],
+                  "projected": [
+                    206.44873096390347,
+                    157.18099518493364
+                  ],
+                  "pixels": 22.87235302534276,
+                  "normalized": 0.04467256450262258
+                }
+              ],
+              "max_normalized_error": 0.04467256450262258,
+              "free_triangulated_point": [
+                0.15464771522694207,
+                1.5395322402827623,
+                0.22597042199949635
+              ],
+              "free_triangulation_surface_distance": 0.141151057203748,
+              "free_triangulation_surface_distance_relative": 0.12443725117676765,
+              "free_projection_errors": [
+                {
+                  "role": "front",
+                  "pixels": 0.5530636355245192
+                },
+                {
+                  "role": "left",
+                  "pixels": 0.536714579073579
+                }
+              ]
+            },
+            "reserved_surface": [
+              {
+                "role": "front_left",
+                "pixels": 24.650404824051883,
+                "predicted": [
+                  238.72568864514977,
+                  144.9787747655124
+                ],
+                "observed": [
+                  259,
+                  159
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixels": 18.02575420643024,
+                "predicted": [
+                  312.1942285079289,
+                  149.08325965162305
+                ],
+                "observed": [
+                  296,
+                  157
+                ]
+              }
+            ],
+            "reserved_surface_visible": true,
+            "classification": "reference_camera_or_annotation_disagreement"
+          },
+          "eye_minus_x": {
+            "training": [
+              {
+                "role": "front",
+                "pixel": [
+                  230,
+                  159
+                ]
+              },
+              {
+                "role": "right",
+                "pixel": [
+                  296,
+                  158
+                ]
+              }
+            ],
+            "validation": [
+              {
+                "role": "front_left",
+                "pixel": [
+                  216,
+                  158
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixel": [
+                  256,
+                  157
+                ]
+              }
+            ],
+            "training_roles": [
+              "front",
+              "right"
+            ],
+            "validation_roles": [
+              "front_left",
+              "front_right"
+            ],
+            "geometry_eligible": true,
+            "training_eligible": true,
+            "semantic_identity_source": "Explicit assisted annotation; not an automatic semantic detector.",
+            "free": {
+              "accepted": true,
+              "point": [
+                -0.15971225331628403,
+                1.5311694544008678,
+                0.2484305717879079
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    230,
+                    159
+                  ],
+                  "projected": [
+                    230.0491348781575,
+                    159.26857862264188
+                  ],
+                  "pixels": 0.2730361016271721,
+                  "normalized": 0.0005332736359905706
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    296,
+                    158
+                  ],
+                  "projected": [
+                    296.0322376481977,
+                    157.71345454163733
+                  ],
+                  "pixels": 0.28835319604538523,
+                  "normalized": 0.000563189836026143
+                }
+              ],
+              "minimum_ray_angle_degrees": 93.24312894565458,
+              "condition_number": 1.4855636087228692,
+              "max_normalized_error": 0.000563189836026143,
+              "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+            },
+            "training_perturbation_max_prediction_pixels": 1.6266305945197477,
+            "reserved_free": [
+              {
+                "role": "front_left",
+                "observed": [
+                  216,
+                  158
+                ],
+                "predicted": [
+                  211.7665186652024,
+                  158.87340151841923
+                ],
+                "pixels": 4.322637438469331
+              },
+              {
+                "role": "front_right",
+                "observed": [
+                  256,
+                  157
+                ],
+                "predicted": [
+                  257.72148064319714,
+                  151.81908437172143
+                ],
+                "pixels": 5.459430588645995
+              }
+            ],
+            "training_consistent": true,
+            "free_consistent": true,
+            "surface": {
+              "accepted": false,
+              "reason": "Drawings and surface do not agree within the allowed residual.",
+              "point": [
+                -0.1888829985178346,
+                1.5246740454023353,
+                0.39130068914643107
+              ],
+              "face": 1850,
+              "barycentric": [
+                0.39890402162139793,
+                0.601095978378602,
+                1.1102230246251565e-16
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    230,
+                    159
+                  ],
+                  "projected": [
+                    224.84173370934772,
+                    157.73826445920986
+                  ],
+                  "pixels": 5.310337814129399,
+                  "normalized": 0.010371753543221483
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    296,
+                    158
+                  ],
+                  "projected": [
+                    318.0502369655087,
+                    157.92548161467303
+                  ],
+                  "pixels": 22.050362881930948,
+                  "normalized": 0.04306711500377138
+                }
+              ],
+              "max_normalized_error": 0.04306711500377138,
+              "free_triangulated_point": [
+                -0.15970482707157252,
+                1.5311261487902088,
+                0.24842679134989057
+              ],
+              "free_triangulation_surface_distance": 0.1310167054357914,
+              "free_triangulation_surface_distance_relative": 0.11550291585228913,
+              "free_projection_errors": [
+                {
+                  "role": "front",
+                  "pixels": 0.2801414652185258
+                },
+                {
+                  "role": "right",
+                  "pixels": 0.28162530478285097
+                }
+              ]
+            },
+            "reserved_surface": [
+              {
+                "role": "front_left",
+                "pixels": 22.34643685098929,
+                "predicted": [
+                  193.65493477781195,
+                  157.75241132615957
+                ],
+                "observed": [
+                  216,
+                  158
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixels": 14.100229246690148,
+                "predicted": [
+                  267.5457316083044,
+                  148.90601788745383
+                ],
+                "observed": [
+                  256,
+                  157
+                ]
+              }
+            ],
+            "reserved_surface_visible": true,
+            "classification": "eligible_for_bounded_surface_trial"
+          },
+          "nose_tip": {
+            "training": [
+              {
+                "role": "front",
+                "pixel": [
+                  256,
+                  163
+                ]
+              },
+              {
+                "role": "left",
+                "pixel": [
+                  205,
+                  164
+                ]
+              },
+              {
+                "role": "right",
+                "pixel": [
+                  320,
+                  162
+                ]
+              }
+            ],
+            "validation": [
+              {
+                "role": "front_left",
+                "pixel": [
+                  235,
+                  162
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixel": [
+                  281,
+                  162
+                ]
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "right"
+            ],
+            "validation_roles": [
+              "front_left",
+              "front_right"
+            ],
+            "geometry_eligible": false,
+            "training_eligible": false,
+            "semantic_identity_source": "Explicit assisted annotation; not an automatic semantic detector.",
+            "free": {
+              "accepted": true,
+              "point": [
+                -0.004504156863176266,
+                1.511046134055647,
+                0.40959469839927004
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    256,
+                    163
+                  ],
+                  "projected": [
+                    255.33876474695555,
+                    159.73561611070863
+                  ],
+                  "pixels": 3.330680746714369,
+                  "normalized": 0.006505235833426502
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    205,
+                    164
+                  ],
+                  "projected": [
+                    203.5962906659268,
+                    165.10073771703586
+                  ],
+                  "pixels": 1.7838226975429843,
+                  "normalized": 0.003484028706138641
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    320,
+                    162
+                  ],
+                  "projected": [
+                    318.21905427450696,
+                    164.6559039375482
+                  ],
+                  "pixels": 3.197748176863835,
+                  "normalized": 0.006245601907937178
+                }
+              ],
+              "minimum_ray_angle_degrees": 93.13007971900637,
+              "condition_number": 1.5906999573124028,
+              "max_normalized_error": 0.006505235833426502,
+              "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+            },
+            "training_perturbation_max_prediction_pixels": 1.456869143748509,
+            "reserved_free": [
+              {
+                "role": "front_left",
+                "observed": [
+                  235,
+                  162
+                ],
+                "predicted": [
+                  212.1762884902397,
+                  156.66141047282227
+                ],
+                "pixels": 23.43975992241509
+              },
+              {
+                "role": "front_right",
+                "observed": [
+                  281,
+                  162
+                ],
+                "predicted": [
+                  292.65087164574686,
+                  153.8973603653045
+                ],
+                "pixels": 14.191391022567396
+              }
+            ],
+            "training_consistent": true,
+            "free_consistent": false,
+            "surface": {
+              "accepted": false,
+              "reason": "No surface is jointly visible in the selected views."
+            },
+            "classification": "reference_camera_or_annotation_disagreement"
+          }
+        }
+      },
+      "registration": {
+        "front": {
+          "parameters": [
+            0.734243530758569,
+            -1.8164771736049918,
+            0.9858359213500126
+          ],
+          "iou_before": 0.8699037525684006,
+          "iou_after": 0.9033161550526552,
+          "optimizer_success": true,
+          "uses_landmarks": false,
+          "uses_reserved_silhouettes": true,
+          "limitation": "Local focal/principal-point diagnostic on a head silhouette; not validated physical camera calibration or a production geometry correction."
+        },
+        "left": {
+          "parameters": [
+            3.4252105790887812,
+            -6.150770095533124,
+            0.9716468583283686
+          ],
+          "iou_before": 0.6419022572868727,
+          "iou_after": 0.7241008483689808,
+          "optimizer_success": true,
+          "uses_landmarks": false,
+          "uses_reserved_silhouettes": true,
+          "limitation": "Local focal/principal-point diagnostic on a head silhouette; not validated physical camera calibration or a production geometry correction."
+        },
+        "right": {
+          "parameters": [
+            1.647690468108911,
+            -6.199407674303582,
+            0.9581280103700051
+          ],
+          "iou_before": 0.5963247777888745,
+          "iou_after": 0.6927536231884058,
+          "optimizer_success": true,
+          "uses_landmarks": false,
+          "uses_reserved_silhouettes": true,
+          "limitation": "Local focal/principal-point diagnostic on a head silhouette; not validated physical camera calibration or a production geometry correction."
+        },
+        "front_left": {
+          "parameters": [
+            -6.64929529368077,
+            -2.9467133838971513,
+            0.9491744305931011
+          ],
+          "iou_before": 0.6682260479041916,
+          "iou_after": 0.7825533269659344,
+          "optimizer_success": true,
+          "uses_landmarks": false,
+          "uses_reserved_silhouettes": true,
+          "limitation": "Local focal/principal-point diagnostic on a head silhouette; not validated physical camera calibration or a production geometry correction."
+        },
+        "front_right": {
+          "parameters": [
+            6.597056924889932,
+            -1.8885438199983184,
+            0.9491744305931011
+          ],
+          "iou_before": 0.6705669710806698,
+          "iou_after": 0.7600596125186289,
+          "optimizer_success": true,
+          "uses_landmarks": false,
+          "uses_reserved_silhouettes": true,
+          "limitation": "Local focal/principal-point diagnostic on a head silhouette; not validated physical camera calibration or a production geometry correction."
+        }
+      },
+      "shape_trials": [],
+      "applied_to_final_model": false,
+      "painting_changed": false,
+      "proxy": {
+        "triangles": 7999,
+        "neck_y": 1.3613988161087036,
+        "method": "Connected upper component; 8k proxy used only for surface anchors, dense master remains the shape control."
+      },
+      "eligible_features": [
+        "eye_plus_x",
+        "eye_minus_x"
+      ],
+      "shape_trial_reason": "Insufficient training-consistent eye and muzzle surface controls; no shape trial.",
+      "global_silhouette_metrics": {
+        "fixed": {
+          "front": {
+            "valid": true,
+            "iou": 0.9221168730650154,
+            "contour_pixels": 3.178428621798937,
+            "thin_recall": 0.6818181818181818,
+            "thin_samples": 22,
+            "reference_pixels": 49478,
+            "rendered_pixels": 49857,
+            "head_window": {
+              "valid": true,
+              "iou": 0.9143280324290615,
+              "contour_pixels": 1.5640560903494851,
+              "thin_recall": 0.6818181818181818,
+              "thin_samples": 22,
+              "reference_pixels": 12369,
+              "rendered_pixels": 12188
+            }
+          },
+          "front_left": {
+            "valid": true,
+            "iou": 0.9025354886354312,
+            "contour_pixels": 4.793572977863999,
+            "thin_recall": null,
+            "thin_samples": 14,
+            "reference_pixels": 57917,
+            "rendered_pixels": 58014,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8445801960505753,
+              "contour_pixels": 3.5893829481079513,
+              "thin_recall": null,
+              "thin_samples": 14,
+              "reference_pixels": 12830,
+              "rendered_pixels": 13138
+            }
+          },
+          "left": {
+            "valid": true,
+            "iou": 0.9356546161601613,
+            "contour_pixels": 2.969165670898784,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 53946,
+            "rendered_pixels": 53568,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8853249281542598,
+              "contour_pixels": 2.3261419705810074,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 10221,
+              "rendered_pixels": 10116
+            }
+          },
+          "back_left": {
+            "valid": true,
+            "iou": 0.886205519123864,
+            "contour_pixels": 5.427932774113909,
+            "thin_recall": null,
+            "thin_samples": 15,
+            "reference_pixels": 56405,
+            "rendered_pixels": 56922
+          },
+          "back": {
+            "valid": true,
+            "iou": 0.9178341392557482,
+            "contour_pixels": 3.6060887155647317,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 50478,
+            "rendered_pixels": 49865
+          },
+          "back_right": {
+            "valid": true,
+            "iou": 0.9110610378421367,
+            "contour_pixels": 4.35643985694519,
+            "thin_recall": null,
+            "thin_samples": 10,
+            "reference_pixels": 57097,
+            "rendered_pixels": 58247
+          },
+          "right": {
+            "valid": true,
+            "iou": 0.9381422006505912,
+            "contour_pixels": 3.230998783561793,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 56069,
+            "rendered_pixels": 56539,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8900161608906446,
+              "contour_pixels": 2.4211441160808143,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 10780,
+              "rendered_pixels": 10271
+            }
+          },
+          "front_right": {
+            "valid": true,
+            "iou": 0.9054709141274239,
+            "contour_pixels": 4.6645993806448605,
+            "thin_recall": null,
+            "thin_samples": 9,
+            "reference_pixels": 57536,
+            "rendered_pixels": 58027,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8437996246571388,
+              "contour_pixels": 3.583115102871841,
+              "thin_recall": null,
+              "thin_samples": 10,
+              "reference_pixels": 12441,
+              "rendered_pixels": 13103
+            }
+          }
+        },
+        "registered": {
+          "front": {
+            "valid": true,
+            "iou": 0.9034502867139663,
+            "contour_pixels": 3.9307088931969005,
+            "thin_recall": 0.5454545454545454,
+            "thin_samples": 22,
+            "reference_pixels": 49478,
+            "rendered_pixels": 48445,
+            "head_window": {
+              "valid": true,
+              "iou": 0.9151369010578718,
+              "contour_pixels": 1.6367606670962098,
+              "thin_recall": 0.5454545454545454,
+              "thin_samples": 22,
+              "reference_pixels": 12369,
+              "rendered_pixels": 12252
+            }
+          },
+          "front_left": {
+            "valid": true,
+            "iou": 0.8244925664713089,
+            "contour_pixels": 8.574657382594033,
+            "thin_recall": null,
+            "thin_samples": 14,
+            "reference_pixels": 57917,
+            "rendered_pixels": 52286,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8627479160678356,
+              "contour_pixels": 3.1789962033933516,
+              "thin_recall": null,
+              "thin_samples": 14,
+              "reference_pixels": 12830,
+              "rendered_pixels": 13092
+            }
+          },
+          "left": {
+            "valid": true,
+            "iou": 0.8713126645532212,
+            "contour_pixels": 6.342138872245808,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 53946,
+            "rendered_pixels": 50535,
+            "head_window": {
+              "valid": true,
+              "iou": 0.9193203973632903,
+              "contour_pixels": 1.9595082540277315,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 10221,
+              "rendered_pixels": 10452
+            }
+          },
+          "back_left": {
+            "valid": true,
+            "iou": 0.886205519123864,
+            "contour_pixels": 5.427932774113909,
+            "thin_recall": null,
+            "thin_samples": 15,
+            "reference_pixels": 56405,
+            "rendered_pixels": 56922
+          },
+          "back": {
+            "valid": true,
+            "iou": 0.9178341392557482,
+            "contour_pixels": 3.6060887155647317,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 50478,
+            "rendered_pixels": 49865
+          },
+          "back_right": {
+            "valid": true,
+            "iou": 0.9110610378421367,
+            "contour_pixels": 4.35643985694519,
+            "thin_recall": null,
+            "thin_samples": 10,
+            "reference_pixels": 57097,
+            "rendered_pixels": 58247
+          },
+          "right": {
+            "valid": true,
+            "iou": 0.8421088539801123,
+            "contour_pixels": 8.385809720658484,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 56069,
+            "rendered_pixels": 51932,
+            "head_window": {
+              "valid": true,
+              "iou": 0.9062582986633619,
+              "contour_pixels": 2.1529467579624564,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 10780,
+              "rendered_pixels": 10755
+            }
+          },
+          "front_right": {
+            "valid": true,
+            "iou": 0.8248870131596437,
+            "contour_pixels": 8.912808957344456,
+            "thin_recall": null,
+            "thin_samples": 9,
+            "reference_pixels": 57536,
+            "rendered_pixels": 52293,
+            "head_window": {
+              "valid": true,
+              "iou": 0.849671772428884,
+              "contour_pixels": 3.5666730903690063,
+              "thin_recall": null,
+              "thin_samples": 10,
+              "reference_pixels": 12441,
+              "rendered_pixels": 12918
+            }
+          }
+        }
+      },
+      "source_unchanged": true
+    },
+    "capy": {
+      "source": "58e682a2-907f-4925-98d4-373c755b190e",
+      "tracks": {
+        "fixed": {
+          "eye_plus_x": {
+            "training": [
+              {
+                "role": "front",
+                "pixel": [
+                  289,
+                  128
+                ]
+              },
+              {
+                "role": "left",
+                "pixel": [
+                  221,
+                  130
+                ]
+              }
+            ],
+            "validation": [
+              {
+                "role": "front_left",
+                "pixel": [
+                  247,
+                  122
+                ]
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left"
+            ],
+            "validation_roles": [
+              "front_left"
+            ],
+            "geometry_eligible": false,
+            "training_eligible": true,
+            "semantic_identity_source": "Explicit assisted annotation; not an automatic semantic detector.",
+            "free": {
+              "accepted": true,
+              "point": [
+                0.17924936132761868,
+                1.6439207048115845,
+                0.1875390591954508
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    289,
+                    128
+                  ],
+                  "projected": [
+                    289.46553686270056,
+                    124.78106939410655
+                  ],
+                  "pixels": 3.2524204549981905,
+                  "normalized": 0.006352383701168341
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    221,
+                    130
+                  ],
+                  "projected": [
+                    221.57082876594487,
+                    133.3320762648969
+                  ],
+                  "pixels": 3.380617948706923,
+                  "normalized": 0.0066027694310682086
+                }
+              ],
+              "minimum_ray_angle_degrees": 94.59849951488123,
+              "condition_number": 1.506018596874342,
+              "max_normalized_error": 0.0066027694310682086,
+              "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+            },
+            "training_perturbation_max_prediction_pixels": 1.6296884656232438,
+            "reserved_free": [
+              {
+                "role": "front_left",
+                "observed": [
+                  247,
+                  122
+                ],
+                "predicted": [
+                  272.78494659824025,
+                  125.11058285104734
+                ],
+                "pixels": 25.97189243677348
+              }
+            ],
+            "training_consistent": true,
+            "free_consistent": false,
+            "surface": {
+              "accepted": false,
+              "reason": "Drawings and surface do not agree within the allowed residual.",
+              "point": [
+                0.256875192801345,
+                1.666961222049899,
+                0.26700519298503395
+              ],
+              "face": 6274,
+              "barycentric": [
+                3.8028255121204053e-16,
+                0.9210682296284236,
+                0.07893177037157606
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    289,
+                    128
+                  ],
+                  "projected": [
+                    305.0272621958637,
+                    117.89753780262825
+                  ],
+                  "pixels": 18.945523902607913,
+                  "normalized": 0.03700297637228108
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    221,
+                    130
+                  ],
+                  "projected": [
+                    206.17562441054298,
+                    127.1571161218401
+                  ],
+                  "pixels": 15.094505634898766,
+                  "normalized": 0.029481456318161653
+                }
+              ],
+              "max_normalized_error": 0.03700297637228108,
+              "free_triangulated_point": [
+                0.17942721408681792,
+                1.6446876294383823,
+                0.1877278299886121
+              ],
+              "free_triangulation_surface_distance": 0.08125088639730096,
+              "free_triangulation_surface_distance_relative": 0.06784968366458069,
+              "free_projection_errors": [
+                {
+                  "role": "front",
+                  "pixels": 3.4055146396930174
+                },
+                {
+                  "role": "left",
+                  "pixels": 3.2333745258187547
+                }
+              ]
+            },
+            "reserved_surface": [
+              {
+                "role": "front_left",
+                "pixels": 29.06997089467943,
+                "predicted": [
+                  275.39375073936725,
+                  115.7663713001021
+                ],
+                "observed": [
+                  247,
+                  122
+                ]
+              }
+            ],
+            "reserved_surface_visible": true,
+            "classification": "reference_camera_or_annotation_disagreement"
+          },
+          "eye_minus_x": {
+            "training": [
+              {
+                "role": "front",
+                "pixel": [
+                  228,
+                  128
+                ]
+              },
+              {
+                "role": "right",
+                "pixel": [
+                  287,
+                  128
+                ]
+              }
+            ],
+            "validation": [
+              {
+                "role": "front_right",
+                "pixel": [
+                  261,
+                  126
+                ]
+              }
+            ],
+            "training_roles": [
+              "front",
+              "right"
+            ],
+            "validation_roles": [
+              "front_right"
+            ],
+            "geometry_eligible": false,
+            "training_eligible": false,
+            "semantic_identity_source": "Explicit assisted annotation; not an automatic semantic detector.",
+            "free": {
+              "accepted": true,
+              "point": [
+                -0.1535109238436057,
+                1.654938804820037,
+                0.19578449128971526
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    228,
+                    128
+                  ],
+                  "projected": [
+                    227.24529532487173,
+                    122.45252455027851
+                  ],
+                  "pixels": 5.598576873806691,
+                  "normalized": 0.010934720456653692
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    287,
+                    128
+                  ],
+                  "projected": [
+                    285.9535959553833,
+                    133.85968219506657
+                  ],
+                  "pixels": 5.952380771739179,
+                  "normalized": 0.011625743694803084
+                }
+              ],
+              "minimum_ray_angle_degrees": 96.20540230243805,
+              "condition_number": 1.5357897216845842,
+              "max_normalized_error": 0.011625743694803084,
+              "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+            },
+            "training_perturbation_max_prediction_pixels": 1.5580736272399693,
+            "reserved_free": [
+              {
+                "role": "front_right",
+                "observed": [
+                  261,
+                  126
+                ],
+                "predicted": [
+                  244.50660703513032,
+                  126.62564175512047
+                ],
+                "pixels": 16.505254893498705
+              }
+            ],
+            "training_consistent": false,
+            "free_consistent": false,
+            "surface": {
+              "accepted": false,
+              "reason": "Drawings and surface do not agree within the allowed residual.",
+              "point": [
+                -0.18945599251484227,
+                1.7409695831029772,
+                0.22832952814889187
+              ],
+              "face": 1891,
+              "barycentric": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    228,
+                    128
+                  ],
+                  "projected": [
+                    220.19370723232,
+                    105.10587364928737
+                  ],
+                  "pixels": 24.188411029605213,
+                  "normalized": 0.04724299029219768
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    287,
+                    128
+                  ],
+                  "projected": [
+                    292.35756805392737,
+                    117.66311441694155
+                  ],
+                  "pixels": 11.642797731202954,
+                  "normalized": 0.02273983931875577
+                }
+              ],
+              "max_normalized_error": 0.04724299029219768,
+              "free_triangulated_point": [
+                -0.15400809806719373,
+                1.6571373480214782,
+                0.19632896637894687
+              ],
+              "free_triangulation_surface_distance": 0.08672656970387417,
+              "free_triangulation_surface_distance_relative": 0.0724222292289668,
+              "free_projection_errors": [
+                {
+                  "role": "front",
+                  "pixels": 6.038257331610123
+                },
+                {
+                  "role": "right",
+                  "pixels": 5.539051260667439
+                }
+              ]
+            },
+            "reserved_surface": [
+              {
+                "role": "front_right",
+                "pixels": 24.4043127058842,
+                "predicted": [
+                  243.5430947470338,
+                  108.9463511929106
+                ],
+                "observed": [
+                  261,
+                  126
+                ]
+              }
+            ],
+            "reserved_surface_visible": true,
+            "classification": "reference_camera_or_annotation_disagreement"
+          },
+          "nostril_plus_x": {
+            "training": [
+              {
+                "role": "front",
+                "pixel": [
+                  269,
+                  138
+                ]
+              },
+              {
+                "role": "left",
+                "pixel": [
+                  180,
+                  139
+                ]
+              }
+            ],
+            "validation": [
+              {
+                "role": "front_left",
+                "pixel": [
+                  211,
+                  133
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixel": [
+                  296,
+                  135
+                ]
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left"
+            ],
+            "validation_roles": [
+              "front_left",
+              "front_right"
+            ],
+            "geometry_eligible": false,
+            "training_eligible": false,
+            "semantic_identity_source": "Explicit assisted annotation; not an automatic semantic detector.",
+            "free": {
+              "accepted": true,
+              "point": [
+                0.07010217484026215,
+                1.5775580918157934,
+                0.42351823142641054
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    269,
+                    138
+                  ],
+                  "projected": [
+                    270.0089026630608,
+                    130.39743162767715
+                  ],
+                  "pixels": 7.669219676041027,
+                  "normalized": 0.01497894467976763
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    180,
+                    139
+                  ],
+                  "projected": [
+                    181.37285217516225,
+                    147.63882332096787
+                  ],
+                  "pixels": 8.74722764455951,
+                  "normalized": 0.017084428993280294
+                }
+              ],
+              "minimum_ray_angle_degrees": 96.48767802705353,
+              "condition_number": 1.5724709848047411,
+              "max_normalized_error": 0.017084428993280294,
+              "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+            },
+            "training_perturbation_max_prediction_pixels": 1.5864322110594669,
+            "reserved_free": [
+              {
+                "role": "front_left",
+                "observed": [
+                  211,
+                  133
+                ],
+                "predicted": [
+                  228.87489730002196,
+                  132.3917242794421
+                ],
+                "pixels": 17.885243997176904
+              },
+              {
+                "role": "front_right",
+                "observed": [
+                  296,
+                  135
+                ],
+                "predicted": [
+                  302.4615868758803,
+                  139.7910860862993
+                ],
+                "pixels": 8.044041946737918
+              }
+            ],
+            "training_consistent": false,
+            "free_consistent": false,
+            "surface": {
+              "accepted": false,
+              "reason": "Drawings and surface do not agree within the allowed residual.",
+              "point": [
+                0.11570154296882154,
+                1.5670618660739404,
+                0.5318020807234012
+              ],
+              "face": 4654,
+              "barycentric": [
+                0.5886603408032685,
+                0.4113396591967312,
+                3.3306690738754696e-16
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    269,
+                    138
+                  ],
+                  "projected": [
+                    279.8518484689757,
+                    129.1176782386478
+                  ],
+                  "pixels": 14.023489404060614,
+                  "normalized": 0.027389627742305887
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    180,
+                    139
+                  ],
+                  "projected": [
+                    161.32560977137655,
+                    148.59394979814397
+                  ],
+                  "pixels": 20.994683211237405,
+                  "normalized": 0.041005240646948056
+                }
+              ],
+              "max_normalized_error": 0.041005240646948056,
+              "free_triangulated_point": [
+                0.0712492074053871,
+                1.5838393512143638,
+                0.4250537203382321
+              ],
+              "free_triangulation_surface_distance": 0.1089626625240924,
+              "free_triangulation_surface_distance_relative": 0.09099078805564537,
+              "free_projection_errors": [
+                {
+                  "role": "front",
+                  "pixels": 8.99326170850434
+                },
+                {
+                  "role": "left",
+                  "pixels": 7.587574674008199
+                }
+              ]
+            },
+            "reserved_surface": [
+              {
+                "role": "front_left",
+                "pixels": 11.305240716361306,
+                "predicted": [
+                  221.7103916839763,
+                  129.38116349765772
+                ],
+                "observed": [
+                  211,
+                  133
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixels": 27.16352690718015,
+                "predicted": [
+                  322.75318826880175,
+                  139.70362748218312
+                ],
+                "observed": [
+                  296,
+                  135
+                ]
+              }
+            ],
+            "reserved_surface_visible": false,
+            "classification": "reference_camera_or_annotation_disagreement"
+          },
+          "nostril_minus_x": {
+            "training": [
+              {
+                "role": "front",
+                "pixel": [
+                  248,
+                  138
+                ]
+              },
+              {
+                "role": "right",
+                "pixel": [
+                  325,
+                  139
+                ]
+              }
+            ],
+            "validation": [
+              {
+                "role": "front_left",
+                "pixel": [
+                  195,
+                  132
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixel": [
+                  311,
+                  135
+                ]
+              }
+            ],
+            "training_roles": [
+              "front",
+              "right"
+            ],
+            "validation_roles": [
+              "front_left",
+              "front_right"
+            ],
+            "geometry_eligible": false,
+            "training_eligible": false,
+            "semantic_identity_source": "Explicit assisted annotation; not an automatic semantic detector.",
+            "free": {
+              "accepted": true,
+              "point": [
+                -0.045592355242560376,
+                1.5820005000376303,
+                0.42501405250714297
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    248,
+                    138
+                  ],
+                  "projected": [
+                    246.95690588254203,
+                    129.4603266718565
+                  ],
+                  "pixels": 8.603142791403661,
+                  "normalized": 0.016803013264460275
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    325,
+                    139
+                  ],
+                  "projected": [
+                    323.3775474868876,
+                    148.90211199270567
+                  ],
+                  "pixels": 10.034150391208529,
+                  "normalized": 0.019597949982829158
+                }
+              ],
+              "minimum_ray_angle_degrees": 97.87915556767189,
+              "condition_number": 1.6039945528156567,
+              "max_normalized_error": 0.019597949982829158,
+              "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+            },
+            "training_perturbation_max_prediction_pixels": 1.5380028295175672,
+            "reserved_free": [
+              {
+                "role": "front_left",
+                "observed": [
+                  195,
+                  132
+                ],
+                "predicted": [
+                  212.26089117988062,
+                  134.59196196229735
+                ],
+                "pixels": 17.454415806255927
+              },
+              {
+                "role": "front_right",
+                "observed": [
+                  311,
+                  135
+                ],
+                "predicted": [
+                  287.7555311288179,
+                  135.72772441535136
+                ],
+                "pixels": 23.255857669156224
+              }
+            ],
+            "training_consistent": false,
+            "free_consistent": false,
+            "surface": {
+              "accepted": false,
+              "reason": "Drawings and surface do not agree within the allowed residual.",
+              "point": [
+                -0.061479639182686986,
+                1.5672590684453012,
+                0.5619309604554326
+              ],
+              "face": 3017,
+              "barycentric": [
+                0.5459064677910691,
+                0.14227142473251125,
+                0.3118221074764196
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    248,
+                    138
+                  ],
+                  "projected": [
+                    243.33472268157706,
+                    128.0944799765625
+                  ],
+                  "pixels": 10.949161583998697,
+                  "normalized": 0.021385081218747454
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    325,
+                    139
+                  ],
+                  "projected": [
+                    347.12436409452323,
+                    151.2908625415364
+                  ],
+                  "pixels": 25.30914436724346,
+                  "normalized": 0.04943192259227238
+                }
+              ],
+              "max_normalized_error": 0.04943192259227238,
+              "free_triangulated_point": [
+                -0.047015319496328735,
+                1.5904277624192038,
+                0.42703246826282665
+              ],
+              "free_triangulation_surface_distance": 0.11999817947563504,
+              "free_triangulation_surface_distance_relative": 0.10020615009583302,
+              "free_projection_errors": [
+                {
+                  "role": "front",
+                  "pixels": 10.375699099753437
+                },
+                {
+                  "role": "right",
+                  "pixels": 8.516111170822908
+                }
+              ]
+            },
+            "reserved_surface": [
+              {
+                "role": "front_left",
+                "pixels": 3.011701800044432,
+                "predicted": [
+                  192.2472946176777,
+                  133.22186775492472
+                ],
+                "observed": [
+                  195,
+                  132
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixels": 6.940345213496528,
+                "predicted": [
+                  304.1884493269589,
+                  133.6691472241087
+                ],
+                "observed": [
+                  311,
+                  135
+                ]
+              }
+            ],
+            "reserved_surface_visible": true,
+            "classification": "reference_camera_or_annotation_disagreement"
+          }
+        },
+        "registered": {
+          "eye_plus_x": {
+            "training": [
+              {
+                "role": "front",
+                "pixel": [
+                  289,
+                  128
+                ]
+              },
+              {
+                "role": "left",
+                "pixel": [
+                  221,
+                  130
+                ]
+              }
+            ],
+            "validation": [
+              {
+                "role": "front_left",
+                "pixel": [
+                  247,
+                  122
+                ]
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left"
+            ],
+            "validation_roles": [
+              "front_left"
+            ],
+            "geometry_eligible": false,
+            "training_eligible": true,
+            "semantic_identity_source": "Explicit assisted annotation; not an automatic semantic detector.",
+            "free": {
+              "accepted": true,
+              "point": [
+                0.17875605040105716,
+                1.6099435509016422,
+                0.16881109991275628
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    289,
+                    128
+                  ],
+                  "projected": [
+                    289.18088518786635,
+                    126.65544356475989
+                  ],
+                  "pixels": 1.3566692517835848,
+                  "normalized": 0.002649744632389814
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    221,
+                    130
+                  ],
+                  "projected": [
+                    221.22381348209072,
+                    131.39174133461614
+                  ],
+                  "pixels": 1.4096227925387323,
+                  "normalized": 0.0027531695166772116
+                }
+              ],
+              "minimum_ray_angle_degrees": 94.47015292892463,
+              "condition_number": 1.5016925544611774,
+              "max_normalized_error": 0.0027531695166772116,
+              "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+            },
+            "training_perturbation_max_prediction_pixels": 1.6261402787521835,
+            "reserved_free": [
+              {
+                "role": "front_left",
+                "observed": [
+                  247,
+                  122
+                ],
+                "predicted": [
+                  265.95451615713097,
+                  123.86695937591789
+                ],
+                "pixels": 19.046239000450107
+              }
+            ],
+            "training_consistent": true,
+            "free_consistent": false,
+            "surface": {
+              "accepted": false,
+              "reason": "Drawings and surface do not agree within the allowed residual.",
+              "point": [
+                0.25938886899312824,
+                1.6471945548531035,
+                0.2884731480744816
+              ],
+              "face": 6397,
+              "barycentric": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    289,
+                    128
+                  ],
+                  "projected": [
+                    305.00174580044245,
+                    116.46659927769393
+                  ],
+                  "pixels": 19.724989249256076,
+                  "normalized": 0.038525369627453274
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    221,
+                    130
+                  ],
+                  "projected": [
+                    199.63887841981978,
+                    123.09788493349947
+                  ],
+                  "pixels": 22.448534641585294,
+                  "normalized": 0.04384479422184628
+                }
+              ],
+              "max_normalized_error": 0.04384479422184628,
+              "free_triangulated_point": [
+                0.1788054161355946,
+                1.6102138087526074,
+                0.16886509612318806
+              ],
+              "free_triangulation_surface_distance": 0.09763435689039932,
+              "free_triangulation_surface_distance_relative": 0.08153092875093142,
+              "free_projection_errors": [
+                {
+                  "role": "front",
+                  "pixels": 1.4069740110082556
+                },
+                {
+                  "role": "left",
+                  "pixels": 1.3612116371349543
+                }
+              ]
+            },
+            "reserved_surface": [
+              {
+                "role": "front_left",
+                "pixels": 20.579691226211388,
+                "predicted": [
+                  264.52421779222175,
+                  111.20993597159958
+                ],
+                "observed": [
+                  247,
+                  122
+                ]
+              }
+            ],
+            "reserved_surface_visible": true,
+            "classification": "reference_camera_or_annotation_disagreement"
+          },
+          "eye_minus_x": {
+            "training": [
+              {
+                "role": "front",
+                "pixel": [
+                  228,
+                  128
+                ]
+              },
+              {
+                "role": "right",
+                "pixel": [
+                  287,
+                  128
+                ]
+              }
+            ],
+            "validation": [
+              {
+                "role": "front_right",
+                "pixel": [
+                  261,
+                  126
+                ]
+              }
+            ],
+            "training_roles": [
+              "front",
+              "right"
+            ],
+            "validation_roles": [
+              "front_right"
+            ],
+            "geometry_eligible": false,
+            "training_eligible": true,
+            "semantic_identity_source": "Explicit assisted annotation; not an automatic semantic detector.",
+            "free": {
+              "accepted": true,
+              "point": [
+                -0.16857929888074782,
+                1.6191016881865292,
+                0.1781296010466923
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    228,
+                    128
+                  ],
+                  "projected": [
+                    227.5928388885853,
+                    124.7644155848666
+                  ],
+                  "pixels": 3.2611020649624893,
+                  "normalized": 0.006369339970629862
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    287,
+                    128
+                  ],
+                  "projected": [
+                    286.428993818578,
+                    131.40370493688337
+                  ],
+                  "pixels": 3.4512686589986514,
+                  "normalized": 0.006740759099606741
+                }
+              ],
+              "minimum_ray_angle_degrees": 96.35027359666181,
+              "condition_number": 1.5333662193304833,
+              "max_normalized_error": 0.006740759099606741,
+              "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+            },
+            "training_perturbation_max_prediction_pixels": 1.5524085564457744,
+            "reserved_free": [
+              {
+                "role": "front_right",
+                "observed": [
+                  261,
+                  126
+                ],
+                "predicted": [
+                  248.09668126751015,
+                  125.54934115227069
+                ],
+                "pixels": 12.911186146487866
+              }
+            ],
+            "training_consistent": true,
+            "free_consistent": false,
+            "surface": {
+              "accepted": false,
+              "reason": "Drawings and surface do not agree within the allowed residual.",
+              "point": [
+                -0.28887885410528835,
+                1.5593956644702929,
+                0.2611593203576007
+              ],
+              "face": 430,
+              "barycentric": [
+                0.0,
+                0.9999999999999997,
+                3.3306690738754696e-16
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    228,
+                    128
+                  ],
+                  "projected": [
+                    205.11511489737322,
+                    133.2924821255162
+                  ],
+                  "pixels": 23.488898084187294,
+                  "normalized": 0.04587675407067831
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    287,
+                    128
+                  ],
+                  "projected": [
+                    302.5525298726557,
+                    139.56458306700682
+                  ],
+                  "pixels": 19.380938237184225,
+                  "normalized": 0.03785339499450044
+                }
+              ],
+              "max_normalized_error": 0.04587675407067831,
+              "free_triangulated_point": [
+                -0.16879628687542658,
+                1.6201976232736133,
+                0.17836773500018402
+              ],
+              "free_triangulation_surface_distance": 0.09593977522731591,
+              "free_triangulation_surface_distance_relative": 0.08011584474530231,
+              "free_projection_errors": [
+                {
+                  "role": "front",
+                  "pixels": 3.46657807531434
+                },
+                {
+                  "role": "right",
+                  "pixels": 3.2571664320359828
+                }
+              ]
+            },
+            "reserved_surface": [
+              {
+                "role": "front_right",
+                "pixels": 19.726307029536045,
+                "predicted": [
+                  241.7259139975195,
+                  130.19961876752032
+                ],
+                "observed": [
+                  261,
+                  126
+                ]
+              }
+            ],
+            "reserved_surface_visible": true,
+            "classification": "reference_camera_or_annotation_disagreement"
+          },
+          "nostril_plus_x": {
+            "training": [
+              {
+                "role": "front",
+                "pixel": [
+                  269,
+                  138
+                ]
+              },
+              {
+                "role": "left",
+                "pixel": [
+                  180,
+                  139
+                ]
+              }
+            ],
+            "validation": [
+              {
+                "role": "front_left",
+                "pixel": [
+                  211,
+                  133
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixel": [
+                  296,
+                  135
+                ]
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left"
+            ],
+            "validation_roles": [
+              "front_left",
+              "front_right"
+            ],
+            "geometry_eligible": false,
+            "training_eligible": false,
+            "semantic_identity_source": "Explicit assisted annotation; not an automatic semantic detector.",
+            "free": {
+              "accepted": true,
+              "point": [
+                0.06378599075102097,
+                1.5412549740696406,
+                0.4180094278479496
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    269,
+                    138
+                  ],
+                  "projected": [
+                    269.6716386128954,
+                    132.494680046075
+                  ],
+                  "pixels": 5.546137955498123,
+                  "normalized": 0.010832300694332272
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    180,
+                    139
+                  ],
+                  "projected": [
+                    180.92895590436885,
+                    145.28590807609743
+                  ],
+                  "pixels": 6.354179680604619,
+                  "normalized": 0.012410507188680897
+                }
+              ],
+              "minimum_ray_angle_degrees": 96.45816902995698,
+              "condition_number": 1.572477976107126,
+              "max_normalized_error": 0.012410507188680897,
+              "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+            },
+            "training_perturbation_max_prediction_pixels": 1.5799782100420696,
+            "reserved_free": [
+              {
+                "role": "front_left",
+                "observed": [
+                  211,
+                  133
+                ],
+                "predicted": [
+                  222.12528344396273,
+                  131.11866219412838
+                ],
+                "pixels": 11.283233740746182
+              },
+              {
+                "role": "front_right",
+                "observed": [
+                  296,
+                  135
+                ],
+                "predicted": [
+                  305.22797250173153,
+                  137.95639733016532
+                ],
+                "pixels": 9.689982542116464
+              }
+            ],
+            "training_consistent": false,
+            "free_consistent": false,
+            "surface": {
+              "accepted": false,
+              "reason": "Drawings and surface do not agree within the allowed residual.",
+              "point": [
+                0.10103986591373475,
+                1.5248483157482704,
+                0.5397507521877034
+              ],
+              "face": 4542,
+              "barycentric": [
+                0.5878465711720715,
+                0.41215342882792894,
+                -4.440892098500626e-16
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    269,
+                    138
+                  ],
+                  "projected": [
+                    277.4458256168769,
+                    132.27941427219116
+                  ],
+                  "pixels": 10.200836799983827,
+                  "normalized": 0.019923509374968413
+                },
+                {
+                  "role": "left",
+                  "observed": [
+                    180,
+                    139
+                  ],
+                  "projected": [
+                    159.91012479766601,
+                    147.3991570082117
+                  ],
+                  "pixels": 21.77496094356877,
+                  "normalized": 0.04252922059290776
+                }
+              ],
+              "max_normalized_error": 0.04252922059290776,
+              "free_triangulated_point": [
+                0.06454707597152476,
+                1.5459437497050543,
+                0.41901660093903453
+              ],
+              "free_triangulation_surface_distance": 0.12284599497558817,
+              "free_triangulation_surface_distance_relative": 0.1025842580694751,
+              "free_projection_errors": [
+                {
+                  "role": "front",
+                  "pixels": 6.477115266231456
+                },
+                {
+                  "role": "left",
+                  "pixels": 5.542138242492703
+                }
+              ]
+            },
+            "reserved_surface": [
+              {
+                "role": "front_left",
+                "pixels": 3.930854049120778,
+                "predicted": [
+                  212.48547027364057,
+                  129.3606330740609
+                ],
+                "observed": [
+                  211,
+                  133
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixels": 29.310709814095514,
+                "predicted": [
+                  325.1127138119128,
+                  138.40111809729945
+                ],
+                "observed": [
+                  296,
+                  135
+                ]
+              }
+            ],
+            "reserved_surface_visible": true,
+            "classification": "reference_camera_or_annotation_disagreement"
+          },
+          "nostril_minus_x": {
+            "training": [
+              {
+                "role": "front",
+                "pixel": [
+                  248,
+                  138
+                ]
+              },
+              {
+                "role": "right",
+                "pixel": [
+                  325,
+                  139
+                ]
+              }
+            ],
+            "validation": [
+              {
+                "role": "front_left",
+                "pixel": [
+                  195,
+                  132
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixel": [
+                  311,
+                  135
+                ]
+              }
+            ],
+            "training_roles": [
+              "front",
+              "right"
+            ],
+            "validation_roles": [
+              "front_left",
+              "front_right"
+            ],
+            "geometry_eligible": false,
+            "training_eligible": false,
+            "semantic_identity_source": "Explicit assisted annotation; not an automatic semantic detector.",
+            "free": {
+              "accepted": true,
+              "point": [
+                -0.05409798645611473,
+                1.543950574436041,
+                0.4192569729058488
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    248,
+                    138
+                  ],
+                  "projected": [
+                    247.32641137962216,
+                    131.94573482109993
+                  ],
+                  "pixels": 6.091621170587054,
+                  "normalized": 0.01189769759880284
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    325,
+                    139
+                  ],
+                  "projected": [
+                    323.92981302754885,
+                    146.0259934147969
+                  ],
+                  "pixels": 7.107030576884651,
+                  "normalized": 0.013880919095477834
+                }
+              ],
+              "minimum_ray_angle_degrees": 98.1073604255541,
+              "condition_number": 1.604091129807532,
+              "max_normalized_error": 0.013880919095477834,
+              "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+            },
+            "training_perturbation_max_prediction_pixels": 1.5322148307339503,
+            "reserved_free": [
+              {
+                "role": "front_left",
+                "observed": [
+                  195,
+                  132
+                ],
+                "predicted": [
+                  206.12668338472798,
+                  133.4400174513215
+                ],
+                "pixels": 11.219480086175661
+              },
+              {
+                "role": "front_right",
+                "observed": [
+                  311,
+                  135
+                ],
+                "predicted": [
+                  291.029057152982,
+                  134.50698624983417
+                ],
+                "pixels": 19.977027325323277
+              }
+            ],
+            "training_consistent": false,
+            "free_consistent": false,
+            "surface": {
+              "accepted": false,
+              "reason": "Drawings and surface do not agree within the allowed residual.",
+              "point": [
+                -0.07699194260437599,
+                1.5220568173860063,
+                0.5525364297176223
+              ],
+              "face": 2763,
+              "barycentric": [
+                0.4116288619240649,
+                0.13326853498340738,
+                0.4551026030925277
+              ],
+              "errors": [
+                {
+                  "role": "front",
+                  "observed": [
+                    248,
+                    138
+                  ],
+                  "projected": [
+                    242.4507467059936,
+                    132.4641386989875
+                  ],
+                  "pixels": 7.838365420487145,
+                  "normalized": 0.015309307461888955
+                },
+                {
+                  "role": "right",
+                  "observed": [
+                    325,
+                    139
+                  ],
+                  "projected": [
+                    346.1101851229526,
+                    149.38444489630783
+                  ],
+                  "pixels": 23.526083646237915,
+                  "normalized": 0.04594938212155843
+                }
+              ],
+              "max_normalized_error": 0.04594938212155843,
+              "free_triangulated_point": [
+                -0.054996528204481,
+                1.5499347452809256,
+                0.42051879731177605
+              ],
+              "free_triangulation_surface_distance": 0.13010507962859647,
+              "free_triangulation_surface_distance_relative": 0.10864605775240616,
+              "free_projection_errors": [
+                {
+                  "role": "front",
+                  "pixels": 7.277725871103332
+                },
+                {
+                  "role": "right",
+                  "pixels": 6.09111805823456
+                }
+              ]
+            },
+            "reserved_surface": [
+              {
+                "role": "front_left",
+                "pixels": 8.525957123658536,
+                "predicted": [
+                  186.6891427605979,
+                  133.9030493479522
+                ],
+                "observed": [
+                  195,
+                  132
+                ]
+              },
+              {
+                "role": "front_right",
+                "pixels": 5.96299803217425,
+                "predicted": [
+                  305.1276540376145,
+                  133.96419189529692
+                ],
+                "observed": [
+                  311,
+                  135
+                ]
+              }
+            ],
+            "reserved_surface_visible": true,
+            "classification": "reference_camera_or_annotation_disagreement"
+          }
+        }
+      },
+      "registration": {
+        "front": {
+          "parameters": [
+            1.4490355550113083,
+            -4.5066173219134695,
+            0.9530545619863309
+          ],
+          "iou_before": 0.7927865441303971,
+          "iou_after": 0.8755483501811939,
+          "optimizer_success": true,
+          "uses_landmarks": false,
+          "uses_reserved_silhouettes": true,
+          "limitation": "Local focal/principal-point diagnostic on a head silhouette; not validated physical camera calibration or a production geometry correction."
+        },
+        "left": {
+          "parameters": [
+            -4.299334850184216,
+            -7.255819051974145,
+            0.9487268413459241
+          ],
+          "iou_before": 0.5940427400468384,
+          "iou_after": 0.6806342946347876,
+          "optimizer_success": true,
+          "uses_landmarks": false,
+          "uses_reserved_silhouettes": true,
+          "limitation": "Local focal/principal-point diagnostic on a head silhouette; not validated physical camera calibration or a production geometry correction."
+        },
+        "right": {
+          "parameters": [
+            3.952217842583358,
+            -7.681184020802349,
+            0.9491815457808919
+          ],
+          "iou_before": 0.5859247135842881,
+          "iou_after": 0.6840467580523085,
+          "optimizer_success": true,
+          "uses_landmarks": false,
+          "uses_reserved_silhouettes": true,
+          "limitation": "Local focal/principal-point diagnostic on a head silhouette; not validated physical camera calibration or a production geometry correction."
+        },
+        "front_left": {
+          "parameters": [
+            -7.215456268668685,
+            -7.286616399127976,
+            0.9491744305931011
+          ],
+          "iou_before": 0.5341901236292519,
+          "iou_after": 0.6645166491977748,
+          "optimizer_success": true,
+          "uses_landmarks": false,
+          "uses_reserved_silhouettes": true,
+          "limitation": "Local focal/principal-point diagnostic on a head silhouette; not validated physical camera calibration or a production geometry correction."
+        },
+        "front_right": {
+          "parameters": [
+            6.45149907306434,
+            -6.7655410651157215,
+            0.9424136002322695
+          ],
+          "iou_before": 0.5338798607080674,
+          "iou_after": 0.6527031564808596,
+          "optimizer_success": true,
+          "uses_landmarks": false,
+          "uses_reserved_silhouettes": true,
+          "limitation": "Local focal/principal-point diagnostic on a head silhouette; not validated physical camera calibration or a production geometry correction."
+        }
+      },
+      "shape_trials": [],
+      "applied_to_final_model": false,
+      "painting_changed": false,
+      "proxy": {
+        "triangles": 7999,
+        "neck_y": 1.3751413822174072,
+        "method": "Connected upper component; 8k proxy used only for surface anchors, dense master remains the shape control."
+      },
+      "eligible_features": [
+        "eye_plus_x",
+        "eye_minus_x"
+      ],
+      "shape_trial_reason": "Insufficient training-consistent eye and muzzle surface controls; no shape trial.",
+      "global_silhouette_metrics": {
+        "fixed": {
+          "front": {
+            "valid": true,
+            "iou": 0.9495836845763639,
+            "contour_pixels": 2.544800261177244,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 65675,
+            "rendered_pixels": 66150,
+            "head_window": {
+              "valid": true,
+              "iou": 0.9032050456944266,
+              "contour_pixels": 2.4595044718612824,
+              "thin_recall": null,
+              "thin_samples": 5,
+              "reference_pixels": 14933,
+              "rendered_pixels": 14639
+            }
+          },
+          "front_left": {
+            "valid": true,
+            "iou": 0.9091324365585969,
+            "contour_pixels": 5.365401792833118,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 78681,
+            "rendered_pixels": 80134,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8216916433832868,
+              "contour_pixels": 4.845859742223988,
+              "thin_recall": null,
+              "thin_samples": 1,
+              "reference_pixels": 14346,
+              "rendered_pixels": 14342
+            }
+          },
+          "left": {
+            "valid": true,
+            "iou": 0.9409028927632219,
+            "contour_pixels": 3.3438392118953657,
+            "thin_recall": 1.0,
+            "thin_samples": 32,
+            "reference_pixels": 79249,
+            "rendered_pixels": 80169,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8743885296598257,
+              "contour_pixels": 3.332291935725868,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 16339,
+              "rendered_pixels": 16997
+            }
+          },
+          "back_left": {
+            "valid": true,
+            "iou": 0.9020897832817337,
+            "contour_pixels": 5.627127986028759,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 77787,
+            "rendered_pixels": 79493,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8444460257596242,
+              "contour_pixels": 3.8433411819500565,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 13331,
+              "rendered_pixels": 12589
+            }
+          },
+          "back": {
+            "valid": true,
+            "iou": 0.9264590971930036,
+            "contour_pixels": 3.6829958977957515,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 64057,
+            "rendered_pixels": 64145
+          },
+          "back_right": {
+            "valid": true,
+            "iou": 0.9091535171447213,
+            "contour_pixels": 5.286296780199406,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 77986,
+            "rendered_pixels": 80027,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8825329715403546,
+              "contour_pixels": 3.9882763384536046,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 29522,
+              "rendered_pixels": 30143
+            }
+          },
+          "right": {
+            "valid": true,
+            "iou": 0.9264897888798561,
+            "contour_pixels": 4.3028164471457435,
+            "thin_recall": 1.0,
+            "thin_samples": 33,
+            "reference_pixels": 78345,
+            "rendered_pixels": 78059,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8663377829367382,
+              "contour_pixels": 3.719164192372903,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 15990,
+              "rendered_pixels": 16167
+            }
+          },
+          "front_right": {
+            "valid": true,
+            "iou": 0.9159621528631113,
+            "contour_pixels": 5.039895552098488,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 78110,
+            "rendered_pixels": 77811,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8310284640171858,
+              "contour_pixels": 4.558555670146968,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 13598,
+              "rendered_pixels": 13677
+            }
+          }
+        },
+        "registered": {
+          "front": {
+            "valid": true,
+            "iou": 0.8703304223633902,
+            "contour_pixels": 6.210117910670004,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 65675,
+            "rendered_pixels": 60043,
+            "head_window": {
+              "valid": true,
+              "iou": 0.9388090079443241,
+              "contour_pixels": 1.4870444634070892,
+              "thin_recall": null,
+              "thin_samples": 5,
+              "reference_pixels": 14933,
+              "rendered_pixels": 14597
+            }
+          },
+          "front_left": {
+            "valid": true,
+            "iou": 0.8134578630413617,
+            "contour_pixels": 11.442797527289006,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 78681,
+            "rendered_pixels": 72186,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8673003802281369,
+              "contour_pixels": 3.4812151253906296,
+              "thin_recall": null,
+              "thin_samples": 1,
+              "reference_pixels": 14346,
+              "rendered_pixels": 15120
+            }
+          },
+          "left": {
+            "valid": true,
+            "iou": 0.82667020532246,
+            "contour_pixels": 10.684117133155032,
+            "thin_recall": 0.84375,
+            "thin_samples": 32,
+            "reference_pixels": 79249,
+            "rendered_pixels": 72171,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8853947514118038,
+              "contour_pixels": 3.0575932117728195,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 16339,
+              "rendered_pixels": 17715
+            }
+          },
+          "back_left": {
+            "valid": true,
+            "iou": 0.9020897832817337,
+            "contour_pixels": 5.627127986028759,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 77787,
+            "rendered_pixels": 79493,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8444460257596242,
+              "contour_pixels": 3.8433411819500565,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 13331,
+              "rendered_pixels": 12589
+            }
+          },
+          "back": {
+            "valid": true,
+            "iou": 0.9264590971930036,
+            "contour_pixels": 3.6829958977957515,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 64057,
+            "rendered_pixels": 64145
+          },
+          "back_right": {
+            "valid": true,
+            "iou": 0.9091535171447213,
+            "contour_pixels": 5.286296780199406,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 77986,
+            "rendered_pixels": 80027,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8825329715403546,
+              "contour_pixels": 3.9882763384536046,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 29522,
+              "rendered_pixels": 30143
+            }
+          },
+          "right": {
+            "valid": true,
+            "iou": 0.8078330759596795,
+            "contour_pixels": 11.833322711734272,
+            "thin_recall": 1.0,
+            "thin_samples": 33,
+            "reference_pixels": 78345,
+            "rendered_pixels": 70333,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8913941480206541,
+              "contour_pixels": 3.013758269026106,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 15990,
+              "rendered_pixels": 16977
+            }
+          },
+          "front_right": {
+            "valid": true,
+            "iou": 0.8095811769333842,
+            "contour_pixels": 11.546531051739336,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 78110,
+            "rendered_pixels": 69094,
+            "head_window": {
+              "valid": true,
+              "iou": 0.8561698717948718,
+              "contour_pixels": 3.70779275038086,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 13598,
+              "rendered_pixels": 14200
+            }
+          }
+        }
+      },
+      "source_unchanged": true
+    },
+    "chest": {
+      "source": "ab425c5c-d447-4f1c-a1bb-5158c958e35c",
+      "tracks": {},
+      "registration": {},
+      "shape_trials": [],
+      "applied_to_final_model": false,
+      "painting_changed": false,
+      "reason": "No facial observations; no registration or shape trial.",
+      "source_unchanged": true
+    }
+  },
+  "measurements": {
+    "fisher": {
+      "fixed": {
+        "reserved_observations": 6,
+        "median_free_prediction_pixels": 7.215130442387279,
+        "validated_free_tracks": 0,
+        "validated_visible_surface_tracks": 0
+      },
+      "registered": {
+        "reserved_observations": 6,
+        "median_free_prediction_pixels": 4.90381701095684,
+        "validated_free_tracks": 1,
+        "validated_visible_surface_tracks": 0
+      }
+    },
+    "cat": {
+      "fixed": {
+        "reserved_observations": 6,
+        "median_free_prediction_pixels": 9.408830914628856,
+        "validated_free_tracks": 0,
+        "validated_visible_surface_tracks": 0
+      },
+      "registered": {
+        "reserved_observations": 6,
+        "median_free_prediction_pixels": 8.194279439033174,
+        "validated_free_tracks": 1,
+        "validated_visible_surface_tracks": 1
+      }
+    },
+    "capy": {
+      "fixed": {
+        "reserved_observations": 6,
+        "median_free_prediction_pixels": 17.669829901716415,
+        "validated_free_tracks": 0,
+        "validated_visible_surface_tracks": 0
+      },
+      "registered": {
+        "reserved_observations": 6,
+        "median_free_prediction_pixels": 12.097209943617024,
+        "validated_free_tracks": 0,
+        "validated_visible_surface_tracks": 0
+      }
+    },
+    "chest": {}
+  },
+  "report_sha256": {
+    "data\\experiments\\semantic-correspondences-v3\\fisher\\report.json": "8f7bfafb3f52d3aeb459b7910eb728fd89e18e2700c1443bc1e49600fdeb6c94",
+    "data\\experiments\\semantic-correspondences-v3\\cat\\report.json": "6a29a77ab631c56e3b5b181b22d60f632ce2fb5ca055817268b2cd25bf1e176d",
+    "data\\experiments\\semantic-correspondences-v3\\capy\\report.json": "6fe1fcb455261d82429dc04b17af0070458667ae821ccd04081d9d75ffc4f34c",
+    "data\\experiments\\semantic-correspondences-v3\\chest\\report.json": "b54d8c1348e8fbaa8bba87dd88b14f8ee3f1b3eedbd603d1c6065f3a880b4b1a"
+  },
+  "generated_artifact_sha256": {
+    "data\\experiments\\semantic-correspondences-v3\\fisher\\shape-0.25.glb": "d69bc58da1a51f4ebbb9039f9fa372936ccb168ac1c740b50cd1ad41cdb30898",
+    "data\\experiments\\semantic-correspondences-v3\\fisher\\shape-0.5.glb": "7effc3dd7e7e9310d320d38b61b7fef9178aa28399201a66a4939dadd346f7ae"
+  },
+  "publication_code_sha256": "b1acd34ae3cb9a760b340aaa5800144d3e13fca6f894dc688a57268c89c90956",
+  "applied_to_final_model": false,
+  "visual_review": "Actual renders inspected during development. Projection gains do not validate shape fidelity. No candidate promoted."
+}

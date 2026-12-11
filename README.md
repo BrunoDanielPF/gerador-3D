@@ -1,68 +1,68 @@
 # Forma Local · gerador 3D
 
-Transforme imagens de referência em modelos 3D estáticos, revise o resultado no navegador e exporte GLB para Godot 4. A reconstrução usa a GPU NVIDIA do próprio computador, com inferência local e sem chave de API.
+Protótipo de reconstrução de imagens em modelos 3D estáticos, com inspeção no navegador e exportação GLB para Godot 4. O processamento utiliza a GPU NVIDIA local, com inferência sem chave de API.
 
-**Estado: protótipo experimental em desenvolvimento.** A fidelidade de forma, profundidade e pintura ainda está sendo refinada. Os modelos exigem revisão antes de entrar em um jogo.
+**Estado: pesquisa aplicada e protótipo experimental.** O estudo avalia fidelidade de forma, profundidade, componentes e pintura. Os modelos exportados exigem revisão para uso em jogos.
 
-O [plano de evolução da reconstrução e da pintura](docs/PLANO-EVOLUCAO-RECONSTRUCAO.md) organiza as próximas explorações: comparação de motores, ajuste conjunto de forma/câmeras, aparência no mestre e revisão assistida, com métricas, controles e critérios de adoção. As estratégias estão planejadas; ainda não representam ganhos implementados.
+O [plano de pesquisa](docs/PLANO-EVOLUCAO-RECONSTRUCAO.md) organiza hipóteses, experimentos, controles e critérios de adoção. Resultados locais, variantes recusadas e estratégias pendentes são registrados separadamente; ganhos de projeção não equivalem a ganhos de geometria ou textura.
 
 ## Como uma referência vira um modelo
 
-O exemplo principal desta sequência é o **pescador**, com oito vistas. As imagens abaixo são recortes de entradas, diagnósticos e renderizações reais do protótipo. Não representam resultados ideais: preservam as limitações observadas durante os testes.
+A sequência utiliza o **pescador**, com oito vistas, como estudo principal. Os recortes documentam entradas, diagnósticos e renderizações reais, incluindo as limitações observadas no protótipo.
 
-### 1. Separar e conferir as vistas
+### 1. Separação e conferência das vistas
 
 A prancha é dividida em oito imagens, com remoção de fundo e conferência da ordem. No fluxo atual, quatro vistas cardinais condicionam a geometria; as demais também ajudam nos diagnósticos e refinamentos.
 
 ![Oito vistas recortadas e preparadas](docs/images/pipeline/01-referencias.webp)
 
-### 2. Inspecionar bordas e contornos
+### 2. Análise de bordas e contornos
 
 O limite do objeto e as bordas da imagem são destacados para inspeção. Esse mapa auxiliar não é um condicionamento neural extra nem uma garantia de reconstrução correta.
 
 ![Contornos e bordas observados nas referências](docs/images/pipeline/02-bordas.webp)
 
-### 3. Observar as cores da referência
+### 3. Caracterização das cores
 
 A paleta mostra cores medidas dos pixels do objeto. A pintura posterior ainda precisa respeitar a identidade das peças e a visibilidade entre vistas.
 
 ![Paletas medidas e referências correspondentes](docs/images/pipeline/03-paleta.webp)
 
-### 4. Reconstruir e conferir o volume sem pintura
+### 4. Reconstrução do volume sem pintura
 
 A superfície estimada pode ser explorada em 3D antes da textura. Isso ajuda a distinguir defeitos de forma de problemas introduzidos na pintura.
 
 ![Volume real reconstruído, com material cinza](docs/images/pipeline/04-volume.webp)
 
-### 5. Visualizar a profundidade relativa
+### 5. Profundidade relativa da superfície
 
 O mapa representa a profundidade da superfície reconstruída em relação à câmera. Não mede distâncias físicas reais a partir do desenho.
 
 ![Profundidade relativa calculada da malha](docs/images/pipeline/05-profundidade.webp)
 
-### 6. Identificar regiões e conferir alinhamentos
+### 6. Identificação de regiões e alinhamento
 
 Modelos locais propõem partes e máscaras. As regiões destacadas são hipóteses; podem confundir acessórios, outras faces ou o próprio veículo e precisam passar por verificações.
 
 ![Hipóteses de regiões da cabeça nas referências](docs/images/pipeline/06-regioes.webp)
 
-### 7. Aplicar a pintura na superfície
+### 7. Projeção da pintura na superfície
 
 As imagens são projetadas nas partes visíveis e exportadas como textura UV. Abaixo está a mesma malha cinza e pintada; as emendas ainda visíveis fazem parte do resultado real em desenvolvimento.
 
 ![Mesma geometria sem pintura e com textura UV](docs/images/pipeline/07-pintura.webp)
 
-### 8. Avaliar, tentar corrigir e comparar novamente
+### 8. Avaliação e comparação das variantes
 
-O ciclo experimental da cabeça separa mestre cinza, LOD cinza e pintura. Testa correções locais e recusa tentativas que piorem outras vistas ou apaguem marcas legítimas. No pescador, o ciclo se absteve de corrigir automaticamente o rosto: barba e olhos abertos estão fora do contrato conservador de olhos fechados. A última coluna mostra o controle mantido, sem fingir uma tentativa de correção.
+O ciclo experimental separa mestre cinza, LOD cinza e pintura, com rejeição de regressões entre vistas. O contrato automatizado de olhos fechados não cobre olhos abertos e barba do pescador; a última coluna registra a manutenção do controle nesse ensaio.
 
 ![Pescador: referência, volumes cinza, pintura atual e controle mantido](docs/images/pipeline/08-avaliacao.webp)
 
 Depois da revisão, o pacote disponibiliza GLBs, três níveis de detalhe, materiais e colisão para Godot. A animação permanece uma etapa futura. As imagens foram preparadas por [um script reproduzível](scripts/build_readme_images.py), com [fontes e hashes dos artefatos locais](docs/images/pipeline/sources.json).
 
-## Onde estamos perdendo qualidade — medição E00
+## Auditoria de qualidade: mestre, LOD e pintura
 
-Comparamos mestre denso, três LODs e pintura em **pescador, gato, capivara e baú**, nas oito vistas. Os controles originais foram preservados; esta rodada mede as perdas e não aplica uma nova correção.
+A auditoria E00 compara mestre denso, três LODs e pintura em **pescador, gato, capivara e baú**, nas oito vistas, com preservação dos controles originais.
 
 | Caso | Erro de contorno: mestre → LOD 0 | Erro RGB: LOD 0 → LOD 2 |
 | --- | ---: | ---: |
@@ -77,17 +77,36 @@ Referência → mestre cinza → LOD 0 cinza → LOD 0 com cor, sem luz adiciona
 
 ![Comparação real das etapas no pescador](docs/images/stage-quality/fisher-overview.webp)
 
-Veja [as medições, câmeras, controles e decisões](docs/AUDITORIA-MESTRE-LOD-PINTURA.md), a [comparação dos quatro modelos](docs/images/stage-quality/all-models.webp) e os detalhes do [gato](docs/images/stage-quality/cat-overview.webp), da [capivara](docs/images/stage-quality/capy-overview.webp) e do [baú](docs/images/stage-quality/chest-overview.webp). **246 testes Python e 30 JavaScript passaram.** A duplicação facial permanece pendente. A auditoria também identificou contatos não manifold nos dois LODs menores do gato, registrados para correção; os próximos experimentos serão orientados por estas medidas.
+[Relatório E00 e protocolo](docs/AUDITORIA-MESTRE-LOD-PINTURA.md) · [Comparação dos quatro modelos](docs/images/stage-quality/all-models.webp). A auditoria identificou contatos não manifold nos dois LODs menores do gato. A duplicação facial e a correção desses contatos permanecem pendentes.
 
-## Evolução recente: preservar componentes da cabeça
+## Estudo de componentes da cabeça
 
-O experimento agora diferencia o núcleo facial de uma cabeça com orelhas, chapéu e fruta, e exige evidência desses componentes na avaliação regional. Foram testados pescador, gato, capivara e baú, com três novas inferências locais. O baú permaneceu sem hipótese facial aceita.
+A distinção entre núcleo facial e cabeça com orelhas, chapéu e fruta recuperou componentes omitidos pela entrada regional anterior. O protocolo inclui quatro controles e três inferências locais. Na capivara, o suporte aos componentes passou de 2/13 para 13/13 observações nas oblíquas, sem comprovar fidelidade anatômica. O baú permaneceu sem hipótese facial aceita.
 
-![Pescador: referência, mestre cinza, regional anterior e nova candidata](docs/images/head-bundles/fisher-mobile.webp)
+![Pescador: referência, mestre cinza, regional anterior e candidata recusada](docs/images/head-bundles/fisher-mobile.webp)
 
-Na capivara, a nova entrada recuperou orelhas e fruta que a regional anterior omitia. O focinho e a estabilidade entre vistas continuam insuficientes. **Nenhuma candidata substituiu o mestre; esta rodada não modifica a pintura.** O próximo passo é validar correspondências internas antes de ajustar a forma e retomar a pintura oblíqua. [Comparações dos quatro casos, medidas e próximos critérios](docs/REGIOES-E-COMPONENTES.md). **271 testes Python e 30 JavaScript passaram.**
+**Decisão:** nenhuma candidata regional aprovada para substituir o mestre. O focinho e a estabilidade entre vistas permaneceram insuficientes. [Método, comparações e limites](docs/REGIOES-E-COMPONENTES.md).
 
-## O que já funciona
+## Estudo de correspondências faciais e forma
+
+O protocolo utiliza identidades explícitas de olhos, ponta do nariz e narinas, com 40 observações 2D assistidas por inspeção visual. Frente e laterais ajustam os pontos; as duas oblíquas avaliam as previsões. A análise distingue triangulação livre, encaixe na superfície e alteração da forma.
+
+| Controle | Erro mediano da previsão reservada: projeção fixa → registrada | Resultado |
+| --- | ---: | --- |
+| Pescador | 7,215 → 4,904 px | Melhora de projeção; focinho sem validação |
+| Gato | 9,409 → 8,194 px | Um olho validado; nariz com regressão |
+| Capivara | 17,670 → 12,097 px | Redução da mediana; correspondências insuficientes |
+| Baú | Não aplicável | Controle sem rosto preservado |
+
+O registro limitado utiliza silhuetas, incluindo as oblíquas, sem ajustar seus pontos faciais. **A redução da mediana é um resultado diagnóstico de projeção, não uma melhoria comprovada da geometria.** As anotações têm incerteza declarada de ±2 px e não constituem verdade anatômica independente.
+
+![Pescador: controle registrado e duas deformações de forma recusadas](docs/images/semantic-correspondences/fisher-shape-mobile.webp)
+
+Duas deformações limitadas do pescador preservaram topologia e região externa, mas pioraram a mediana das âncoras reservadas de 5,883 para 5,966/6,081 px e falharam no contorno local e na visibilidade. Gato e capivara não forneceram controles compatíveis de olho e focinho. **Nenhuma deformação, câmera ou textura experimental foi incorporada ao gerador padrão.**
+
+[Protocolo, critérios, comparações dos quatro controles e decisões técnicas](docs/CORRESPONDENCIAS-SEMANTICAS.md).
+
+## Funcionalidades disponíveis
 
 - Importação de PNG, JPG e WebP, com remoção local de fundo.
 - Reconstrução de uma imagem com TripoSR ou Hunyuan 2mini experimental.
@@ -191,15 +210,15 @@ Aumentar a densidade da malha não garante fidelidade. No controle do gato, pass
 
 A opção experimental **Preservar relevo nos LODs** transfere normais do mestre para os modelos leves e inclui os mapas no GLB. Ela exige faces suaves e não recupera silhuetas ou peças ausentes. Pescador e capivara foram importados no Godot com os três LODs e seus mapas. Ainda não há medição de desempenho em celulares físicos nem alegação de qualidade equivalente a serviços comerciais.
 
-A opção **Proteger pintura das rodas** exige correção das rodas e restringe as fontes por instância e por região de pneu/cubo. O estepe ainda não está coberto; áreas sem fonte válida usam cores estimadas. Veja [relevo e pintura por peça](docs/PRESERVACAO-RELEVO.md).
+A opção **Proteger pintura das rodas** exige correção das rodas e restringe as fontes por instância e por região de pneu/cubo. O estepe ainda não está coberto; áreas sem fonte válida usam cores estimadas. Documentação: [relevo e pintura por peça](docs/PRESERVACAO-RELEVO.md).
 
-A opção experimental **Preservar acessórios finos** usa espessura estimada para orientar a redução dos LODs. Melhorou a preservação da vara do pescador; os pesos não superaram a redução sem pesos no baú. Permanece desativada por padrão. Veja [comparações isoladas e limites](docs/ACESSORIOS-FINOS.md) e [o controle independente do baú](docs/TESTE-GENERALIZACAO-BAU.md).
+A opção experimental **Preservar acessórios finos** usa espessura estimada para orientar a redução dos LODs. Melhorou a preservação da vara do pescador; os pesos não superaram a redução sem pesos no baú. Permanece desativada por padrão. Documentação: [comparações isoladas e limites](docs/ACESSORIOS-FINOS.md) e [o controle independente do baú](docs/TESTE-GENERALIZACAO-BAU.md).
 
-A opção **Verificar oclusão por raios** impede que projeções ocultas atravessem superfícies próximas. É experimental e pode aumentar as regiões com cor estimada. Foi comparada no baú, pescador e capivara; o ganho visual foi discreto. Veja [resultados e o ensaio de câmeras recusado](docs/OCLUSAO-E-CALIBRACAO.md).
+A opção **Verificar oclusão por raios** impede que projeções ocultas atravessem superfícies próximas. É experimental e pode aumentar as regiões com cor estimada. Foi comparada no baú, pescador e capivara; o ganho visual foi discreto. Documentação: [resultados e o ensaio de câmeras recusado](docs/OCLUSAO-E-CALIBRACAO.md).
 
-**Completar pequenas falhas de cor** estima cores em lacunas locais com vizinhos concordantes, preservando regiões observadas e protegidas do rosto/rodas. Exige verificação por raios e fica desativada por padrão. O alinhamento por traços nas imagens originais foi testado nos três casos e recusado por falta de ganho consistente. Veja [comparações, limites e integração](docs/CORRESPONDENCIAS-E-LACUNAS.md).
+**Completar pequenas falhas de cor** estima cores em lacunas locais com vizinhos concordantes, preservando regiões observadas e protegidas do rosto/rodas. Exige verificação por raios e fica desativada por padrão. O alinhamento por traços nas imagens originais foi testado nos três casos e recusado por falta de ganho consistente. Documentação: [comparações, limites e integração](docs/CORRESPONDENCIAS-E-LACUNAS.md).
 
-A repetição com o pescador confirmou ganhos locais de definição e regressões de contorno no Standard. A troca de perfil não foi promovida ao padrão. Veja [a comparação com controles de resolução e silhueta](docs/PERFIS-GEOMETRIA-PESCADOR.md).
+O controle adicional com o pescador confirmou ganhos locais de definição e regressões de contorno no Standard. A troca de perfil não foi promovida ao padrão. Documentação: [a comparação com controles de resolução e silhueta](docs/PERFIS-GEOMETRIA-PESCADOR.md).
 
 ## Desenvolvimento e testes
 
@@ -211,7 +230,7 @@ npm run check
 ./.venv/Scripts/python.exe -m pip check
 ```
 
-A última verificação registrada passou em **188 testes Python e 30 JavaScript**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
+A validação atual registra **282 testes Python e 30 JavaScript aprovados**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
 
 Ensaios de geometria, sem pintura ou redução:
 
@@ -233,66 +252,39 @@ data/       Referências e resultados locais; ignorado pelo Git
 vendor/     Checkouts dos motores; instalado localmente e ignorado pelo Git
 ```
 
-O protótipo anterior de sprites permanece disponível no código; o foco atual é imagem para modelo 3D. Veja [o histórico de sprites](docs/SPRITES.md).
+O protótipo anterior de sprites permanece no código como [implementação histórica](docs/SPRITES.md); o foco atual é reconstrução 3D a partir de imagens.
 
 O [plano de implementação](docs/PLANO-IMPLEMENTACAO.md) registra o que foi implementado, o que passou nos testes e as pendências restantes. A capivara também foi avaliada com [câmeras fixas e recalibradas](docs/PERFIS-GEOMETRIA-CAPIVARA.md).
 
-## Evolução em andamento
+## Estratégias avaliadas
 
-1. Validar a geometria detalhada antes de escolher o orçamento para jogos.
-2. Comparar perfis com gato, capivara e pescador, registrando melhorias e regressões.
-3. Refinar separação de elementos, profundidade e proporções.
-4. Preservar relevo ao criar LODs e validar os materiais na engine.
-5. Refinar pintura por elemento e coerência entre vistas.
-6. Preparar peças e pivôs para animação, em uma etapa posterior.
+| Linha de pesquisa | Resultado observado | Situação e evidência |
+| --- | --- | --- |
+| Extração densa e perfil Standard | Ganhos locais de relevo, com regressões de proporção/contorno | Experimental; [extração](docs/EXTRACAO-DENSA.md), [pescador](docs/PERFIS-GEOMETRIA-PESCADOR.md), [capivara](docs/PERFIS-GEOMETRIA-CAPIVARA.md) |
+| Normais e acessórios finos nos LODs | Mapas importados no Godot; preservação da vara em teste local | Opções experimentais; [relevo](docs/PRESERVACAO-RELEVO.md), [acessórios](docs/ACESSORIOS-FINOS.md) |
+| Separação de carroceria e estepe | Limpeza parcial; emendas amplas persistem | [Componentes](docs/COMPONENTES-E-ESTEPE.md), [pipeline](docs/CARROCERIA-E-PIPELINE.md), [painéis](docs/ALINHAMENTO-CARROCERIA.md) |
+| Registro entre vistas | Ganho isolado de contorno no baú; regressões em outros controles | [Ensaio multiclasse](docs/CONTORNOS-ENTRE-MODELOS.md) |
+| Avaliação facial e identidade | Separação entre falhas de forma, pintura e correspondência | [Ciclo de avaliação](docs/CICLO-AVALIACAO-CABECA.md), [marcas faciais](docs/CORRESPONDENCIAS-FACIAIS.md) |
+| Escala compartilhada e pintura neural | Ganhos restritos de projeção; dois ensaios de pintura recusados | [Escala](docs/ESCALA-E-PINTURA-NEURAL.md), [pintura neural](docs/PINTURA-NEURAL.md) |
+| Bake e fontes por componente | Preservação de observações sem ganho reservado suficiente | [Bake 2K](docs/BAKE-2K-E-COMPOSICAO.md), [fontes](docs/FONTES-POR-COMPONENTE.md) |
+| Mestre regional e pintura oblíqua | Ajustes e transferências sem ganho estável para adoção | [Experimentos de forma e pintura](docs/MESTRE-E-OBLIQUAS.md) |
+| Completude da cabeça | Recuperação visual de orelhas/fruta na regional; forma recusada | [Máscaras e componentes](docs/REGIOES-E-COMPONENTES.md) |
+| Correspondências semânticas | Redução do erro mediano de previsão; deformações recusadas | [Estudo de olhos e focinho](docs/CORRESPONDENCIAS-SEMANTICAS.md) |
 
-Consulte [a progressão](docs/PROGRESSAO.md), [os ensaios de extração densa](docs/EXTRACAO-DENSA.md), [a comparação externa e a estratégia](docs/COMPARACAO-MESHY-E-GEOMETRIA.md) e [o refinamento do pescador](docs/EVOLUCAO-PESCADOR.md). Os relatórios podem mencionar caminhos em `data/`: são evidências locais, não arquivos distribuídos neste repositório.
+Os resultados são restritos aos controles e protocolos documentados. [Testes adicionais de pintura](docs/TESTE-CEGO-PINTURA.md), [baú](docs/TESTE-GENERALIZACAO-BAU.md) e [reconstrução lateral](docs/RECONSTRUCAO-LATERAL.md) complementam a avaliação. Pesos e artefatos completos em `data/` permanecem locais; imagens curadas, medições e hashes acompanham os relatórios.
 
-As mudanças passam a ser registradas com commits e push neste repositório. Variantes experimentais devem ficar identificadas e só substituir o fluxo padrão após comparação e verificação.
+## Prioridades de pesquisa
+
+1. Calibração conjunta de pontos e poses, com referência frontal fixada e verificação de visibilidade.
+2. Comparação de motores sob o mesmo protocolo de forma e correspondências.
+3. Aparência coerente no mestre, preservando identidade de peças, marcas e regiões oclusas.
+4. Correção topológica dos LODs menores do gato e validação dos materiais na engine.
+5. Separação de peças e pivôs para animação, após validação dos modelos estáticos.
+
+O [plano de evolução](docs/PLANO-EVOLUCAO-RECONSTRUCAO.md) define hipóteses e critérios de adoção. O [plano de implementação](docs/PLANO-IMPLEMENTACAO.md) e a [progressão histórica](docs/PROGRESSAO.md) registram a execução. Variantes experimentais permanecem identificadas e separadas do fluxo padrão.
 
 ## Componentes e licenças
 
-Este projeto integra modelos e bibliotecas de terceiros; não treinou um modelo fundacional próprio. Os pesos, ambientes virtuais, uploads, anexos pessoais e resultados gerados não são enviados ao Git.
+O projeto integra modelos e bibliotecas de terceiros; não treinou um modelo fundacional próprio. Pesos, ambientes virtuais, uploads, anexos pessoais e resultados completos não são enviados ao Git.
 
-Consulte [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) para fontes, avisos e links dos termos dos motores e pesos. O manifesto npm existente declara ISC, mas ainda não há arquivo LICENSE próprio na raiz. Essa declaração não substitui as licenças dos componentes externos.
-
-O refinamento experimental do estepe identifica componentes em três vistas e preserva geometria e atributos dos LODs. A limpeza é parcial; emendas amplas continuam pendentes. Veja [componentes, controles e próximos passos](docs/COMPONENTES-E-ESTEPE.md), [reconstrução lateral](docs/RECONSTRUCAO-LATERAL.md) e [ensaios de pintura em outros objetos](docs/TESTE-CEGO-PINTURA.md).
-
-A pipeline distingue etapas reutilizadas de novas execuções e oferece contornos, paleta e volume sem textura. A separação de painéis da carroceria foi testada; a nova pintura foi recusada por degradar desenhos do para-choque. Veja [diagnóstico, comparações e próxima hipótese](docs/CARROCERIA-E-PIPELINE.md).
-
-Janela e lanternas agora orientam um ensaio de alinhamento com vista reservada. Uma vista passou; a outra foi preservada. A pintura candidata protege marcas e contornos, mas emendas grandes permanecem. Veja [comparações, controles e limites](docs/ALINHAMENTO-CARROCERIA.md).
-
-A opção **Avaliar forma e pintura da cabeça** separa os diagnósticos e testa até cinco correções locais com rejeição de regressões entre vistas. As tentativas atuais não corrigiram a duplicação com segurança; os controles foram preservados. Veja [o ciclo, resultados e pendências](docs/CICLO-AVALIACAO-CABECA.md).
-
-A escala comum das vistas reduziu em 10,9% o erro projetado da cabeça da capivara, com pequena perda da silhueta global. Gato e pescador recusaram a mudança. O comparador disponibiliza a candidata cinza em uma revisão isolada; o padrão permanece preservado. A etapa seguinte concluiu dois ensaios de pintura neural na GPU, com um adaptador experimental, mas ambos foram recusados por perda de fidelidade. Consulte [execução, imagens e próximos passos](docs/PINTURA-NEURAL.md). Veja [medidas, eficiência e próximos testes](docs/ESCALA-E-PINTURA-NEURAL.md).
-
-A pintura neural experimental utiliza mapas de normais e posição da mesma malha. As cores abaixo representam orientação e coordenadas; não são a pintura final. Os ensaios permanecem separados do gerador padrão.
-
-![Mapas reais da superfície do pescador para orientar a pintura neural](docs/images/neural-paint/fisher-normals-position.webp)
-
-O bake em 2.048 px, quatro composições protegidas e um ensaio adicional com pescador foram avaliados em oito vistas. As alterações preservaram observações, mas não atingiram ganho suficiente para adoção. Veja [comparações, áreas editadas e próximos refinamentos](docs/BAKE-2K-E-COMPOSICAO.md).
-
-A seleção experimental de fontes por componente agora utiliza referências laterais e separa reconhecimento de contorno da permissão de copiar pintura. O teste alterou somente 63 texels, sem melhorar a região reservada; nenhuma variante foi promovida. Veja [máscaras, comparação real e próximos ajustes](docs/FONTES-POR-COMPONENTE.md).
-
-
-### Alinhamento conferido em diferentes modelos
-
-O novo ensaio ajusta posição/escala 3D com vistas de treinamento e mede os dois três quartos reservados. No baú, o erro de contorno caiu **30,9% à esquerda e 24,7% à direita** com um único ajuste. Capivara e pescador tiveram ganhos desiguais e foram recusados; o gato se absteve por identificação ambígua da cabeça. O estepe também não passou nos dois sentidos. Nenhuma textura ou GLB principal foi modificado, e a possível duplicação do olho continua pendente.
-
-Abaixo: **referência com contornos projetados**, vermelho antes e verde após o ajuste; não é um novo modelo final renderizado. Veja [método, outras imagens, recusas e próximos passos](docs/CONTORNOS-ENTRE-MODELOS.md).
-
-![Diagnóstico real de alinhamento do baú em dois ângulos reservados](docs/images/component-contours/chest.webp)
-
-
-As correspondências faciais agora separam ponto livre, ponto na superfície e conferência em outra vista. A capivara não passou no encaixe sobre a malha; gato, pescador e baú impediram aplicação indevida. Duas consultas neurais também confundiram olhos/sobrancelhas. Nenhuma remoção foi promovida. Veja [testes, imagens e limites](docs/CORRESPONDENCIAS-FACIAIS.md). A sequência principal deste README foi substituída pelo pescador, incluindo todas as oito etapas e mapas de normais/posição reais.
-
-
-### Pilotos seguintes: mestre, região facial e pintura oblíqua
-
-Testamos deformação do mestre e novas fontes de pintura nos quatro modelos, além de duas inferências locais de cabeça e transferências limitadas para o mestre. **Nenhuma variante foi promovida.** No pescador, a transferência segura reduziu menos de 1% do erro reservado da janela facial; a pintura oblíqua não apresentou ganho útil. Uma melhora numérica da máscara da capivara perdeu componentes, reforçando que o critério precisa verificar identidade e presença de elementos. O controle regional foi corrigido para evitar ganhos artificiais causados por recortes.
-
-Referência → mestre original → transferência de 25% → transferência de 50%, em um ensaio não aprovado:
-
-![Pescador: comparações reais das transferências limitadas](docs/images/master-obliques/fisher-transfer.webp)
-
-Veja [experimentos, regressões, outros modelos e próximas decisões](docs/MESTRE-E-OBLIQUAS.md). **258 testes Python passaram.** A aparência única no mestre e a correção da duplicação ainda estão pendentes.
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) reúne fontes, avisos e termos dos motores e pesos. O manifesto npm declara ISC; não há arquivo LICENSE próprio na raiz. Essa declaração não substitui as licenças dos componentes externos.

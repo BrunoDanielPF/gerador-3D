@@ -1,0 +1,266 @@
+{
+  "method": "Agent visual annotation of enlarged original reference crops, not automatic detection or user-confirmed ground truth.",
+  "uncertainty_pixels": 2,
+  "coordinate_system": "512x512 reference pixels; plus/minus X are identity hypotheses based on the frontal eye position and visible profile.",
+  "heldout_policy": "Front and lateral observations fit points; front_left/front_right are validation only. No candidate selection using held-out locations.",
+  "cases": {
+    "fisher": {
+      "source": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+      "views": {
+        "front": {
+          "reference_sha256": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3",
+          "points": {
+            "eye_plus_x": [
+              273,
+              143
+            ],
+            "eye_minus_x": [
+              246,
+              143
+            ],
+            "nose_tip": [
+              260,
+              151
+            ]
+          }
+        },
+        "left": {
+          "reference_sha256": "d390a02453b873845a9178ef91150558130b5e58b3a6cb91328d564134c1c09d",
+          "points": {
+            "eye_plus_x": [
+              238,
+              142
+            ],
+            "nose_tip": [
+              227,
+              154
+            ]
+          }
+        },
+        "right": {
+          "reference_sha256": "d9cbee255836b3488b97dc9f3e4db55bb330864e4fa66e2d5bf70dc15d025ab4",
+          "points": {
+            "eye_minus_x": [
+              276,
+              139
+            ],
+            "nose_tip": [
+              287,
+              151
+            ]
+          }
+        },
+        "front_left": {
+          "reference_sha256": "63d9b9cd10da939d63d4011501c5125d80e2eefdea8d749a7ebb867fcf406930",
+          "points": {
+            "eye_plus_x": [
+              260,
+              141
+            ],
+            "eye_minus_x": [
+              240,
+              141
+            ],
+            "nose_tip": [
+              234,
+              151
+            ]
+          }
+        },
+        "front_right": {
+          "reference_sha256": "28e1e327003fb321084e762611cae3cf428d90f7f8a1c67ce2260fd7e81aa102",
+          "points": {
+            "eye_minus_x": [
+              270,
+              139
+            ],
+            "eye_plus_x": [
+              292,
+              139
+            ],
+            "nose_tip": [
+              298,
+              151
+            ]
+          }
+        }
+      },
+      "face_present": true
+    },
+    "cat": {
+      "source": "70563453-41f7-4c18-99b0-1822614d8890",
+      "views": {
+        "front": {
+          "reference_sha256": "7f0ef93615364e50308300e75f377714734250f3d7ecb6473bf2177a65843d17",
+          "points": {
+            "eye_plus_x": [
+              280,
+              159
+            ],
+            "eye_minus_x": [
+              230,
+              159
+            ],
+            "nose_tip": [
+              256,
+              163
+            ]
+          }
+        },
+        "left": {
+          "reference_sha256": "434a6e957351bc723702389252a85b5cb3451c84ad9839f8fadb6a4e948a6f7c",
+          "points": {
+            "eye_plus_x": [
+              229,
+              161
+            ],
+            "nose_tip": [
+              205,
+              164
+            ]
+          }
+        },
+        "right": {
+          "reference_sha256": "c1ccfc0ad11f291ed059d252e00f3172e14a3987fb95a4555d7d5f5b6859bf32",
+          "points": {
+            "eye_minus_x": [
+              296,
+              158
+            ],
+            "nose_tip": [
+              320,
+              162
+            ]
+          }
+        },
+        "front_left": {
+          "reference_sha256": "d1500af5a4c4684d7554e05a2cbd3d260317990773e0bba5893a12d7158795ee",
+          "points": {
+            "eye_plus_x": [
+              259,
+              159
+            ],
+            "eye_minus_x": [
+              216,
+              158
+            ],
+            "nose_tip": [
+              235,
+              162
+            ]
+          }
+        },
+        "front_right": {
+          "reference_sha256": "2e832fccd63e709134825160146dcdbf963b889ba0cf75363c1a56e0f7c93e4f",
+          "points": {
+            "eye_minus_x": [
+              256,
+              157
+            ],
+            "eye_plus_x": [
+              296,
+              157
+            ],
+            "nose_tip": [
+              281,
+              162
+            ]
+          }
+        }
+      },
+      "face_present": true
+    },
+    "capy": {
+      "source": "58e682a2-907f-4925-98d4-373c755b190e",
+      "views": {
+        "front": {
+          "reference_sha256": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a",
+          "points": {
+            "eye_plus_x": [
+              289,
+              128
+            ],
+            "eye_minus_x": [
+              228,
+              128
+            ],
+            "nostril_plus_x": [
+              269,
+              138
+            ],
+            "nostril_minus_x": [
+              248,
+              138
+            ]
+          }
+        },
+        "left": {
+          "reference_sha256": "7e7d1a24f7cdf996061fb01ce02e5d39712b1c919c2fbdb026b2a9b2b1a55f7b",
+          "points": {
+            "eye_plus_x": [
+              221,
+              130
+            ],
+            "nostril_plus_x": [
+              180,
+              139
+            ]
+          }
+        },
+        "right": {
+          "reference_sha256": "7fe8ae98e17ac40bf9669f8b01c383fb1b47c69ceb30d958e700267d80b02a98",
+          "points": {
+            "eye_minus_x": [
+              287,
+              128
+            ],
+            "nostril_minus_x": [
+              325,
+              139
+            ]
+          }
+        },
+        "front_left": {
+          "reference_sha256": "96b10a5282e87b33f3fc19d643414ade197a86ddfde3c70b12987e86e748a7c5",
+          "points": {
+            "eye_plus_x": [
+              247,
+              122
+            ],
+            "nostril_plus_x": [
+              211,
+              133
+            ],
+            "nostril_minus_x": [
+              195,
+              132
+            ]
+          }
+        },
+        "front_right": {
+          "reference_sha256": "f13e979ad1732680a5b1bd3fa029c92984994067629fe851a298e691c0beed37",
+          "points": {
+            "eye_minus_x": [
+              261,
+              126
+            ],
+            "nostril_minus_x": [
+              311,
+              135
+            ],
+            "nostril_plus_x": [
+              296,
+              135
+            ]
+          }
+        }
+      },
+      "face_present": true
+    },
+    "chest": {
+      "source": "ab425c5c-d447-4f1c-a1bb-5158c958e35c",
+      "views": {},
+      "face_present": false
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "fisher-comparison.webp": {
+    "source": "data\\experiments\\semantic-correspondences-v3\\fisher\\comparison.jpg",
+    "source_sha256": "306d9128ae391f58b91c2a49cb2b3d7481e2d0df6c75330d7f5bfffb11c60279",
+    "published_sha256": "48a0ed69e94b80c1d2a7f1facd5f90cfdca0a9070bf370539cb59d3ab217a74e",
+    "description": "Actual reference annotations or renders; projection variants use the same geometry; shape trials are explicitly separate."
+  },
+  "fisher-correspondences.webp": {
+    "source": "data\\experiments\\semantic-correspondences-v3\\fisher\\correspondences.webp",
+    "source_sha256": "d3abcaf74e7ea169809f4256edf526d801df3addff47a98be30edd7b9cd73f4d",
+    "published_sha256": "25fdce6614e77fd04129cbd3ff5563c3c15bf6d94eae67feadd15585b4901bca",
+    "description": "Actual reference annotations or renders; projection variants use the same geometry; shape trials are explicitly separate."
+  },
+  "fisher-shape-comparison.webp": {
+    "source": "data\\experiments\\semantic-correspondences-v3\\fisher\\shape-comparison.jpg",
+    "source_sha256": "082712cd7a11163c8c3119868457e0293a014b455230f98082dc084a21b57f1d",
+    "published_sha256": "d936529ea595f5ebb74813d6a7b126eda0df18abcb31550fc0a1b99f3d6a1106",
+    "description": "Actual reference annotations or renders; projection variants use the same geometry; shape trials are explicitly separate."
+  },
+  "cat-comparison.webp": {
+    "source": "data\\experiments\\semantic-correspondences-v3\\cat\\comparison.jpg",
+    "source_sha256": "b5b72efce8d698cb49e7866464097e7c92076b3688ef60edc3d4f2a0bbf30c91",
+    "published_sha256": "eb4607ee7c7a48f62478064c158b5bb7d5e993c1cf73bd719acf3d08e2832ec9",
+    "description": "Actual reference annotations or renders; projection variants use the same geometry; shape trials are explicitly separate."
+  },
+  "cat-correspondences.webp": {
+    "source": "data\\experiments\\semantic-correspondences-v3\\cat\\correspondences.webp",
+    "source_sha256": "b8514c6966df52fecca345c3c302fb691ba1c08317ec5b80e08bbe656bc69af9",
+    "published_sha256": "4630f6e5f3cd38fe3ac35a075754bbe104184c0e158e6ce7ab4376dae715e0a6",
+    "description": "Actual reference annotations or renders; projection variants use the same geometry; shape trials are explicitly separate."
+  },
+  "capy-comparison.webp": {
+    "source": "data\\experiments\\semantic-correspondences-v3\\capy\\comparison.jpg",
+    "source_sha256": "639f459ef09919a450ad07dfc00894cb602975e070f5f9aaace1920d4731674f",
+    "published_sha256": "5efbae7a2a8f93ee050931824b65ebad0d3ee8fb940b5b786198cf67929db02c",
+    "description": "Actual reference annotations or renders; projection variants use the same geometry; shape trials are explicitly separate."
+  },
+  "capy-correspondences.webp": {
+    "source": "data\\experiments\\semantic-correspondences-v3\\capy\\correspondences.webp",
+    "source_sha256": "a4b89b97b3b551e59ec4eca02faf138c78f167ab69ff4cfa124342cdffde5228",
+    "published_sha256": "417b8a9d0705acd50c333bf540f494fbf82c44fa00726132c1db5830724ac17a",
+    "description": "Actual reference annotations or renders; projection variants use the same geometry; shape trials are explicitly separate."
+  },
+  "chest-comparison.webp": {
+    "source": "data\\experiments\\semantic-correspondences-v3\\chest\\comparison.jpg",
+    "source_sha256": "0a2e8e756d603ef9482a6bd9d11cdf0ebd04a77e1c597a4f7f13c82f85691fe2",
+    "published_sha256": "c0b7e3cc63333e5cefeb964055e9ae5563b9184ec2c5eedaa40606ab4e292840",
+    "description": "Actual reference annotations or renders; projection variants use the same geometry; shape trials are explicitly separate."
+  },
+  "fisher-shape-mobile.webp": {
+    "source": "data\\experiments\\semantic-correspondences-v3\\fisher\\shape-comparison.jpg",
+    "source_sha256": "082712cd7a11163c8c3119868457e0293a014b455230f98082dc084a21b57f1d",
+    "published_sha256": "81d1554786768283ba756f17067383f977c1ff9cb0a49fe953209f05bdaa3722",
+    "description": "First rendered reserved view, same crop and scale, rearranged for mobile."
+  },
+  "fisher-tracks-mobile.webp": {
+    "source": "data\\experiments\\semantic-correspondences-v3\\fisher\\correspondences.webp",
+    "source_sha256": "d3abcaf74e7ea169809f4256edf526d801df3addff47a98be30edd7b9cd73f4d",
+    "published_sha256": "34ed18ad66c6e87a10f0c4098692034c9fb994872245413d3f8edb466ef76cbf",
+    "description": "Reserved reference images with observed and predicted points, without geometric synthesis; rearranged for mobile."
+  }
+}
