@@ -1,0 +1,17 @@
+{
+  "chest.webp": {
+    "source": "data\\experiments\\component-contours-v2\\chest\\comparison.jpg",
+    "source_sha256": "f44081f9f49cd659aee657fd8a9873493d8b20f4543f7c03811ea3d7f2b7447d",
+    "description": "Reference image overlaid with actual 3D projected convex contours; joint fit, not edited or rendered textured GLB."
+  },
+  "capy.webp": {
+    "source": "data\\experiments\\component-contours-v2\\capy\\comparison.jpg",
+    "source_sha256": "2b4e759acd579d10da3b975992cd35bf74fac3cd9612003ee1c4dd20d0e92710",
+    "description": "Reference image overlaid with actual 3D projected convex contours; joint fit, not edited or rendered textured GLB."
+  },
+  "fisher.webp": {
+    "source": "data\\experiments\\component-contours-v2\\fisher\\comparison.jpg",
+    "source_sha256": "de99c25060405168778bbc6cf3de191c63ab90ae7fd1357645c2e46653f9e95c",
+    "description": "Reference image overlaid with actual 3D projected convex contours; joint fit, not edited or rendered textured GLB."
+  }
+}

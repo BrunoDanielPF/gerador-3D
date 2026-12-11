@@ -1,0 +1,889 @@
+{
+  "date": "2026-12-11",
+  "cases": {
+    "capy": {
+      "source": "58e682a2-907f-4925-98d4-373c755b190e",
+      "component": "head",
+      "identity_roles": [
+        "front",
+        "left",
+        "right"
+      ],
+      "folds": [
+        {
+          "accepted": false,
+          "training_roles": [
+            "front",
+            "left"
+          ],
+          "validation_roles": [
+            "front_left"
+          ],
+          "parameters": [
+            0.0013887356874314571,
+            -0.011576260284748858,
+            -0.007323272826200926,
+            0.9484506697097249
+          ],
+          "translation_limit": 0.03221195459365845,
+          "scale_limits": [
+            0.94,
+            1.06
+          ],
+          "views": {
+            "front": {
+              "before": {
+                "valid": true,
+                "iou": 0.737097485663873,
+                "chamfer_pixels": 5.656193403599652
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.8038740920096852,
+                "chamfer_pixels": 4.129483709094537
+              }
+            },
+            "left": {
+              "before": {
+                "valid": true,
+                "iou": 0.7121464226289518,
+                "chamfer_pixels": 6.5704440728724745
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.7591339648173207,
+                "chamfer_pixels": 5.391891385372652
+              }
+            },
+            "front_left": {
+              "before": {
+                "valid": true,
+                "iou": 0.6614832535885168,
+                "chamfer_pixels": 8.425955199685081
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.6387959866220736,
+                "chamfer_pixels": 9.033657112688214
+              }
+            }
+          },
+          "optimizer_success": true,
+          "interior_solution": true,
+          "evaluations": 364,
+          "applied_to_final_model": false,
+          "limitation": "Convex projected envelope and approximate masks; fixed cameras. No concavity, identity, depth ground truth or full visual approval.",
+          "source": "58e682a2-907f-4925-98d4-373c755b190e",
+          "component": "head"
+        },
+        {
+          "accepted": true,
+          "training_roles": [
+            "front",
+            "right"
+          ],
+          "validation_roles": [
+            "front_right"
+          ],
+          "parameters": [
+            0.00015153587895339223,
+            -0.006182335050192684,
+            0.0071810539116196875,
+            0.9423408568460772
+          ],
+          "translation_limit": 0.03221195459365845,
+          "scale_limits": [
+            0.94,
+            1.06
+          ],
+          "views": {
+            "front": {
+              "before": {
+                "valid": true,
+                "iou": 0.737097485663873,
+                "chamfer_pixels": 5.656193403599652
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.7835002384358608,
+                "chamfer_pixels": 4.579569186257347
+              }
+            },
+            "right": {
+              "before": {
+                "valid": true,
+                "iou": 0.7251612903225807,
+                "chamfer_pixels": 7.02816780800468
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.7833969465648855,
+                "chamfer_pixels": 5.137570485206486
+              }
+            },
+            "front_right": {
+              "before": {
+                "valid": true,
+                "iou": 0.6590257879656161,
+                "chamfer_pixels": 8.305030281520159
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.7066848567530696,
+                "chamfer_pixels": 6.681012013103926
+              }
+            }
+          },
+          "optimizer_success": true,
+          "interior_solution": true,
+          "evaluations": 224,
+          "applied_to_final_model": false,
+          "limitation": "Convex projected envelope and approximate masks; fixed cameras. No concavity, identity, depth ground truth or full visual approval.",
+          "source": "58e682a2-907f-4925-98d4-373c755b190e",
+          "component": "head"
+        },
+        {
+          "accepted": false,
+          "training_roles": [
+            "front",
+            "left",
+            "right"
+          ],
+          "validation_roles": [
+            "front_left",
+            "front_right"
+          ],
+          "parameters": [
+            0.0010768943305331598,
+            -0.00390080538819434,
+            -0.005384283783473894,
+            0.9450654254829638
+          ],
+          "translation_limit": 0.03221195459365845,
+          "scale_limits": [
+            0.94,
+            1.06
+          ],
+          "views": {
+            "front": {
+              "before": {
+                "valid": true,
+                "iou": 0.737097485663873,
+                "chamfer_pixels": 5.656193403599652
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.7835002384358608,
+                "chamfer_pixels": 4.579569186257347
+              }
+            },
+            "left": {
+              "before": {
+                "valid": true,
+                "iou": 0.7121464226289518,
+                "chamfer_pixels": 6.5704440728724745
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.7776757005052825,
+                "chamfer_pixels": 4.88810694517274
+              }
+            },
+            "right": {
+              "before": {
+                "valid": true,
+                "iou": 0.7251612903225807,
+                "chamfer_pixels": 7.02816780800468
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.7738598965679361,
+                "chamfer_pixels": 5.483647534692057
+              }
+            },
+            "front_left": {
+              "before": {
+                "valid": true,
+                "iou": 0.6614832535885168,
+                "chamfer_pixels": 8.425955199685081
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.6599743699273815,
+                "chamfer_pixels": 8.253088098971755
+              }
+            },
+            "front_right": {
+              "before": {
+                "valid": true,
+                "iou": 0.6590257879656161,
+                "chamfer_pixels": 8.305030281520159
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.6964366260712674,
+                "chamfer_pixels": 6.9528019758651185
+              }
+            }
+          },
+          "optimizer_success": true,
+          "interior_solution": true,
+          "evaluations": 234,
+          "applied_to_final_model": false,
+          "limitation": "Convex projected envelope and approximate masks; fixed cameras. No concavity, identity, depth ground truth or full visual approval.",
+          "source": "58e682a2-907f-4925-98d4-373c755b190e",
+          "component": "head"
+        }
+      ],
+      "seconds": 18.86,
+      "source_sha256": "75e59f6a1aa22f1c5f03b64ffca81675d2e78819dc8b17e3a082afdde56b0d2d",
+      "source_unchanged": true,
+      "reference_sha256": {
+        "front": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a",
+        "left": "7e7d1a24f7cdf996061fb01ce02e5d39712b1c919c2fbdb026b2a9b2b1a55f7b",
+        "right": "7fe8ae98e17ac40bf9669f8b01c383fb1b47c69ceb30d958e700267d80b02a98",
+        "front_left": "96b10a5282e87b33f3fc19d643414ade197a86ddfde3c70b12987e86e748a7c5",
+        "front_right": "f13e979ad1732680a5b1bd3fa029c92984994067629fe851a298e691c0beed37"
+      },
+      "applied_to_final_model": false,
+      "texture_changed": false,
+      "limitation": "Convex-envelope registration, no reconstructed depth or painted/edited GLB. Known development cases, not a blind test."
+    },
+    "cat": {
+      "source": "70563453-41f7-4c18-99b0-1822614d8890",
+      "accepted": false,
+      "reason": "Ambiguous or insufficient target-head identity.",
+      "head_face_fraction": 0.102125,
+      "head_box_relative_area": 1.0361372065346424
+    },
+    "fisher": {
+      "source": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+      "component": "head",
+      "identity_roles": [
+        "front",
+        "left",
+        "right"
+      ],
+      "folds": [
+        {
+          "accepted": false,
+          "training_roles": [
+            "front",
+            "left"
+          ],
+          "validation_roles": [
+            "front_left"
+          ],
+          "parameters": [
+            -0.0025608391406183786,
+            0.004395784757447695,
+            0.009605536223667954,
+            0.9669937679709343
+          ],
+          "translation_limit": 0.024262056946754457,
+          "scale_limits": [
+            0.94,
+            1.06
+          ],
+          "views": {
+            "front": {
+              "before": {
+                "valid": true,
+                "iou": 0.78099173553719,
+                "chamfer_pixels": 4.394136829219616
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.8346666666666667,
+                "chamfer_pixels": 3.4161722550562583
+              }
+            },
+            "left": {
+              "before": {
+                "valid": true,
+                "iou": 0.6702954898911353,
+                "chamfer_pixels": 7.246405135863089
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.6839266450916937,
+                "chamfer_pixels": 6.7515710844315615
+              }
+            },
+            "front_left": {
+              "before": {
+                "valid": true,
+                "iou": 0.6324701195219123,
+                "chamfer_pixels": 8.808273592402706
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.6411977284460506,
+                "chamfer_pixels": 8.578049727256639
+              }
+            }
+          },
+          "optimizer_success": true,
+          "interior_solution": true,
+          "evaluations": 345,
+          "applied_to_final_model": false,
+          "limitation": "Convex projected envelope and approximate masks; fixed cameras. No concavity, identity, depth ground truth or full visual approval.",
+          "source": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+          "component": "head"
+        },
+        {
+          "accepted": false,
+          "training_roles": [
+            "front",
+            "right"
+          ],
+          "validation_roles": [
+            "front_right"
+          ],
+          "parameters": [
+            0.001982863859451691,
+            0.0025522369921708947,
+            0.0001325455299514052,
+            0.9511518404059326
+          ],
+          "translation_limit": 0.024262056946754457,
+          "scale_limits": [
+            0.94,
+            1.06
+          ],
+          "views": {
+            "front": {
+              "before": {
+                "valid": true,
+                "iou": 0.78099173553719,
+                "chamfer_pixels": 4.394136829219616
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.8741845293569431,
+                "chamfer_pixels": 2.6284705333387985
+              }
+            },
+            "right": {
+              "before": {
+                "valid": true,
+                "iou": 0.5035460992907801,
+                "chamfer_pixels": 10.837962186587955
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.5080558539205156,
+                "chamfer_pixels": 9.895022534571941
+              }
+            },
+            "front_right": {
+              "before": {
+                "valid": true,
+                "iou": 0.6318161333934205,
+                "chamfer_pixels": 8.876568951745416
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.6368371212121212,
+                "chamfer_pixels": 8.581247200643666
+              }
+            }
+          },
+          "optimizer_success": true,
+          "interior_solution": true,
+          "evaluations": 259,
+          "applied_to_final_model": false,
+          "limitation": "Convex projected envelope and approximate masks; fixed cameras. No concavity, identity, depth ground truth or full visual approval.",
+          "source": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+          "component": "head"
+        },
+        {
+          "accepted": false,
+          "training_roles": [
+            "front",
+            "left",
+            "right"
+          ],
+          "validation_roles": [
+            "front_left",
+            "front_right"
+          ],
+          "parameters": [
+            0.004388824773474767,
+            0.014342986193877994,
+            0.014491955310051647,
+            0.9449609325437834
+          ],
+          "translation_limit": 0.024262056946754457,
+          "scale_limits": [
+            0.94,
+            1.06
+          ],
+          "views": {
+            "front": {
+              "before": {
+                "valid": true,
+                "iou": 0.78099173553719,
+                "chamfer_pixels": 4.394136829219616
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.831511839708561,
+                "chamfer_pixels": 3.565563219055599
+              }
+            },
+            "left": {
+              "before": {
+                "valid": true,
+                "iou": 0.6702954898911353,
+                "chamfer_pixels": 7.246405135863089
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.6865671641791045,
+                "chamfer_pixels": 6.620216955822014
+              }
+            },
+            "right": {
+              "before": {
+                "valid": true,
+                "iou": 0.5035460992907801,
+                "chamfer_pixels": 10.837962186587955
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.5459070796460177,
+                "chamfer_pixels": 9.354270827357624
+              }
+            },
+            "front_left": {
+              "before": {
+                "valid": true,
+                "iou": 0.6324701195219123,
+                "chamfer_pixels": 8.808273592402706
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.6442006269592476,
+                "chamfer_pixels": 8.547335159158646
+              }
+            },
+            "front_right": {
+              "before": {
+                "valid": true,
+                "iou": 0.6318161333934205,
+                "chamfer_pixels": 8.876568951745416
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.6699076324744774,
+                "chamfer_pixels": 7.7645476949298
+              }
+            }
+          },
+          "optimizer_success": true,
+          "interior_solution": true,
+          "evaluations": 213,
+          "applied_to_final_model": false,
+          "limitation": "Convex projected envelope and approximate masks; fixed cameras. No concavity, identity, depth ground truth or full visual approval.",
+          "source": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+          "component": "head"
+        }
+      ],
+      "seconds": 15.69,
+      "source_sha256": "aa373ce8f26bb3ed2d0937c5f1768e219eb71a98fb6d93eac7015e5c8256c81b",
+      "source_unchanged": true,
+      "reference_sha256": {
+        "front": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3",
+        "left": "d390a02453b873845a9178ef91150558130b5e58b3a6cb91328d564134c1c09d",
+        "right": "d9cbee255836b3488b97dc9f3e4db55bb330864e4fa66e2d5bf70dc15d025ab4",
+        "front_left": "63d9b9cd10da939d63d4011501c5125d80e2eefdea8d749a7ebb867fcf406930",
+        "front_right": "28e1e327003fb321084e762611cae3cf428d90f7f8a1c67ce2260fd7e81aa102"
+      },
+      "applied_to_final_model": false,
+      "texture_changed": false,
+      "limitation": "Convex-envelope registration, no reconstructed depth or painted/edited GLB. Known development cases, not a blind test."
+    },
+    "chest": {
+      "source": "ab425c5c-d447-4f1c-a1bb-5158c958e35c",
+      "component": "whole-chest",
+      "identity_roles": [],
+      "folds": [
+        {
+          "accepted": true,
+          "training_roles": [
+            "front",
+            "left"
+          ],
+          "validation_roles": [
+            "front_left"
+          ],
+          "parameters": [
+            0.00031203885255642205,
+            0.005019265653255251,
+            0.017379347185499546,
+            0.9561661069675081
+          ],
+          "translation_limit": 0.08000082731246948,
+          "scale_limits": [
+            0.94,
+            1.06
+          ],
+          "views": {
+            "front": {
+              "before": {
+                "valid": true,
+                "iou": 0.8840977394485823,
+                "chamfer_pixels": 5.052871821041794
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.9613188695403939,
+                "chamfer_pixels": 1.5508309510062601
+              }
+            },
+            "left": {
+              "before": {
+                "valid": true,
+                "iou": 0.8776663628076572,
+                "chamfer_pixels": 4.834134546726629
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.9260861018281895,
+                "chamfer_pixels": 2.5932951609381525
+              }
+            },
+            "front_left": {
+              "before": {
+                "valid": true,
+                "iou": 0.8905846153846154,
+                "chamfer_pixels": 5.3507345638823995
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.9117608836907083,
+                "chamfer_pixels": 4.051758298117624
+              }
+            }
+          },
+          "optimizer_success": true,
+          "interior_solution": true,
+          "evaluations": 356,
+          "applied_to_final_model": false,
+          "limitation": "Convex projected envelope and approximate masks; fixed cameras. No concavity, identity, depth ground truth or full visual approval.",
+          "source": "ab425c5c-d447-4f1c-a1bb-5158c958e35c",
+          "component": "whole-chest"
+        },
+        {
+          "accepted": true,
+          "training_roles": [
+            "front",
+            "right"
+          ],
+          "validation_roles": [
+            "front_right"
+          ],
+          "parameters": [
+            -0.0015755144413455418,
+            0.010461872300435961,
+            0.0009659268365777845,
+            0.9554563772229361
+          ],
+          "translation_limit": 0.08000082731246948,
+          "scale_limits": [
+            0.94,
+            1.06
+          ],
+          "views": {
+            "front": {
+              "before": {
+                "valid": true,
+                "iou": 0.8840977394485823,
+                "chamfer_pixels": 5.052871821041794
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.9611261969415463,
+                "chamfer_pixels": 1.551208265929503
+              }
+            },
+            "right": {
+              "before": {
+                "valid": true,
+                "iou": 0.8877532057238432,
+                "chamfer_pixels": 4.321631577757965
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.9207292905271502,
+                "chamfer_pixels": 2.743897745653835
+              }
+            },
+            "front_right": {
+              "before": {
+                "valid": true,
+                "iou": 0.8904856293359762,
+                "chamfer_pixels": 5.281894258577913
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.9189866737036548,
+                "chamfer_pixels": 3.623632378652646
+              }
+            }
+          },
+          "optimizer_success": true,
+          "interior_solution": true,
+          "evaluations": 229,
+          "applied_to_final_model": false,
+          "limitation": "Convex projected envelope and approximate masks; fixed cameras. No concavity, identity, depth ground truth or full visual approval.",
+          "source": "ab425c5c-d447-4f1c-a1bb-5158c958e35c",
+          "component": "whole-chest"
+        },
+        {
+          "accepted": true,
+          "training_roles": [
+            "front",
+            "left",
+            "right"
+          ],
+          "validation_roles": [
+            "front_left",
+            "front_right"
+          ],
+          "parameters": [
+            0.01755343148748318,
+            0.010154219107283492,
+            0.00694241510972644,
+            0.9574137479177606
+          ],
+          "translation_limit": 0.08000082731246948,
+          "scale_limits": [
+            0.94,
+            1.06
+          ],
+          "views": {
+            "front": {
+              "before": {
+                "valid": true,
+                "iou": 0.8840977394485823,
+                "chamfer_pixels": 5.052871821041794
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.9553215708594195,
+                "chamfer_pixels": 1.76038965636534
+              }
+            },
+            "left": {
+              "before": {
+                "valid": true,
+                "iou": 0.8776663628076572,
+                "chamfer_pixels": 4.834134546726629
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.9257086999022482,
+                "chamfer_pixels": 2.6499617845547814
+              }
+            },
+            "right": {
+              "before": {
+                "valid": true,
+                "iou": 0.8877532057238432,
+                "chamfer_pixels": 4.321631577757965
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.9266109785202864,
+                "chamfer_pixels": 2.520331639288586
+              }
+            },
+            "front_left": {
+              "before": {
+                "valid": true,
+                "iou": 0.8905846153846154,
+                "chamfer_pixels": 5.3507345638823995
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.92,
+                "chamfer_pixels": 3.698495654086261
+              }
+            },
+            "front_right": {
+              "before": {
+                "valid": true,
+                "iou": 0.8904856293359762,
+                "chamfer_pixels": 5.281894258577913
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.9107142857142857,
+                "chamfer_pixels": 3.9756283563781354
+              }
+            }
+          },
+          "optimizer_success": true,
+          "interior_solution": true,
+          "evaluations": 230,
+          "applied_to_final_model": false,
+          "limitation": "Convex projected envelope and approximate masks; fixed cameras. No concavity, identity, depth ground truth or full visual approval.",
+          "source": "ab425c5c-d447-4f1c-a1bb-5158c958e35c",
+          "component": "whole-chest"
+        }
+      ],
+      "seconds": 27.44,
+      "source_sha256": "ea79db67300f8a4beaabe1107bdf6d48bc359a26b5c07928f0f75f1887dbd6f7",
+      "source_unchanged": true,
+      "reference_sha256": {
+        "front": "ed91ea08fdee90d68f2b030eaa76385e962b12ba6d7ecf2d97c6dccf297dd642",
+        "left": "6d18609096d4db0f805fa3e2b3240ff71d203bb3aa68aeacf68e87e3304b2bdf",
+        "right": "80753dd12933d380e57d12b28f3822aa57c5f2ec9379c17eca1b3cd5d846593a",
+        "front_left": "8d007dae721f49370c2a6aac3bf38562730e7d24c2ac0e3aef9e0e30a7551f84",
+        "front_right": "3f98fd5df3115f3d139bb6c9ffb71a9525ec74e8d2e55b332d317ce2489c4d20"
+      },
+      "applied_to_final_model": false,
+      "texture_changed": false,
+      "limitation": "Convex-envelope registration, no reconstructed depth or painted/edited GLB. Known development cases, not a blind test."
+    },
+    "spare-prior": {
+      "folds": [
+        {
+          "accepted": true,
+          "training_roles": [
+            "back",
+            "back_left"
+          ],
+          "validation_roles": [
+            "back_right"
+          ],
+          "parameters": [
+            -0.0020116127153082513,
+            0.0023519776446751348,
+            -0.007224079393945304,
+            0.9538250839976273
+          ],
+          "translation_limit": 0.021229695248699745,
+          "scale_limits": [
+            0.94,
+            1.06
+          ],
+          "views": {
+            "back": {
+              "before": {
+                "valid": true,
+                "iou": 0.9149370534195305,
+                "chamfer_pixels": 2.665157081833086
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.9563953488372093,
+                "chamfer_pixels": 1.3252311128161989
+              }
+            },
+            "back_left": {
+              "before": {
+                "valid": true,
+                "iou": 0.8437141765380206,
+                "chamfer_pixels": 4.543333218404629
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.886652977412731,
+                "chamfer_pixels": 3.108100136208748
+              }
+            },
+            "back_right": {
+              "before": {
+                "valid": true,
+                "iou": 0.7813276535321264,
+                "chamfer_pixels": 6.749851823487095
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.810841546626232,
+                "chamfer_pixels": 5.568393778303206
+              }
+            }
+          },
+          "optimizer_success": true,
+          "interior_solution": true,
+          "evaluations": 393,
+          "applied_to_final_model": false,
+          "limitation": "Convex projected envelope and approximate masks; fixed cameras. No concavity, identity, depth ground truth or full visual approval."
+        },
+        {
+          "accepted": false,
+          "training_roles": [
+            "back",
+            "back_right"
+          ],
+          "validation_roles": [
+            "back_left"
+          ],
+          "parameters": [
+            -0.0015189539621063813,
+            0.009072730014006849,
+            0.0032084554419387983,
+            0.968475307681308
+          ],
+          "translation_limit": 0.02114400801244366,
+          "scale_limits": [
+            0.94,
+            1.06
+          ],
+          "views": {
+            "back": {
+              "before": {
+                "valid": true,
+                "iou": 0.917614615649776,
+                "chamfer_pixels": 2.5310787535567636
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.9642335766423358,
+                "chamfer_pixels": 1.1372385378255203
+              }
+            },
+            "back_right": {
+              "before": {
+                "valid": true,
+                "iou": 0.8458603586417398,
+                "chamfer_pixels": 4.481976865748313
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.827088212334114,
+                "chamfer_pixels": 4.933216668459585
+              }
+            },
+            "back_left": {
+              "before": {
+                "valid": true,
+                "iou": 0.8920892494929006,
+                "chamfer_pixels": 3.024782920525922
+              },
+              "after": {
+                "valid": true,
+                "iou": 0.8828451882845189,
+                "chamfer_pixels": 3.235685609297989
+              }
+            }
+          },
+          "optimizer_success": true,
+          "interior_solution": true,
+          "evaluations": 214,
+          "applied_to_final_model": false,
+          "limitation": "Convex projected envelope and approximate masks; fixed cameras. No concavity, identity, depth ground truth or full visual approval."
+        }
+      ],
+      "actual_mesh_changed": false,
+      "limitation": "Circular spare prior, not identified neural-mesh faces."
+    }
+  },
+  "applied_to_final_model": false,
+  "texture_changed": false,
+  "known_development_cases": true
+}

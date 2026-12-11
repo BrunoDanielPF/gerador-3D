@@ -244,3 +244,12 @@ A pintura neural experimental utiliza mapas de normais e posição da mesma malh
 O bake em 2.048 px, quatro composições protegidas e um ensaio adicional com pescador foram avaliados em oito vistas. As alterações preservaram observações, mas não atingiram ganho suficiente para adoção. Veja [comparações, áreas editadas e próximos refinamentos](docs/BAKE-2K-E-COMPOSICAO.md).
 
 A seleção experimental de fontes por componente agora utiliza referências laterais e separa reconhecimento de contorno da permissão de copiar pintura. O teste alterou somente 63 texels, sem melhorar a região reservada; nenhuma variante foi promovida. Veja [máscaras, comparação real e próximos ajustes](docs/FONTES-POR-COMPONENTE.md).
+
+
+### Alinhamento conferido em diferentes modelos
+
+O novo ensaio ajusta posição/escala 3D com vistas de treinamento e mede os dois três quartos reservados. No baú, o erro de contorno caiu **30,9% à esquerda e 24,7% à direita** com um único ajuste. Capivara e pescador tiveram ganhos desiguais e foram recusados; o gato se absteve por identificação ambígua da cabeça. O estepe também não passou nos dois sentidos. Nenhuma textura ou GLB principal foi modificado, e a possível duplicação do olho continua pendente.
+
+Abaixo: **referência com contornos projetados**, vermelho antes e verde após o ajuste; não é um novo modelo final renderizado. Veja [método, outras imagens, recusas e próximos passos](docs/CONTORNOS-ENTRE-MODELOS.md).
+
+![Diagnóstico real de alinhamento do baú em dois ângulos reservados](docs/images/component-contours/chest.webp)

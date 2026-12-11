@@ -292,3 +292,8 @@ Dois rebakes com imagens congeladas, quatro composições com proteção de pixe
 ### Fontes por componente e referências laterais — 11/12/2026
 
 Seleção experimental de fonte coerente por região, identificação com suporte independente e diagnósticos de abstenção implementados. Contornos protegidos podem contribuir para reconhecer a peça sem serem copiados como pintura. Quatro rodadas: só uma variante alterou 63 texels, sem ganho no recorte reservado; nenhuma promovida. Laterais da capivara aceitas, gato/pescador/baú se abstiveram. 207 testes Python e 30 JavaScript. Próxima prioridade: medir e ajustar contornos de carroceria/estepe por componente, distinguindo registro de erro de forma. [Comparações e limites](FONTES-POR-COMPONENTE.md).
+
+
+### Contornos entre modelos — 11/12/2026
+
+Registro limitado de translação/escala 3D implementado com validação local reservada e oito novos testes. Ajuste conjunto do baú reduziu erros de contorno em 30,9%/24,7%; capivara e pescador recusados por ganho insuficiente à esquerda, gato por identidade ambígua. Hipótese circular do estepe passa em um sentido e piora no inverso. Nenhum GLB/textura principal alterado; olho duplicado permanece pendente. 215 testes Python. Próximos passos: correspondências internas e identidade de cabeça/peças, além da revisão do alinhamento do baú antes de integrar uma prévia 3D. [Comparações e limites](CONTORNOS-ENTRE-MODELOS.md).
