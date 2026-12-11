@@ -242,3 +242,5 @@ A pintura neural experimental utiliza mapas de normais e posição da mesma malh
 ![Mapas reais para orientar a pintura neural](docs/images/neural-paint/normals-position.webp)
 
 O bake em 2.048 px, quatro composições protegidas e um ensaio adicional com pescador foram avaliados em oito vistas. As alterações preservaram observações, mas não atingiram ganho suficiente para adoção. Veja [comparações, áreas editadas e próximos refinamentos](docs/BAKE-2K-E-COMPOSICAO.md).
+
+A seleção experimental de fontes por componente agora utiliza referências laterais e separa reconhecimento de contorno da permissão de copiar pintura. O teste alterou somente 63 texels, sem melhorar a região reservada; nenhuma variante foi promovida. Veja [máscaras, comparação real e próximos ajustes](docs/FONTES-POR-COMPONENTE.md).

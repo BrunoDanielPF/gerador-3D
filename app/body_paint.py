@@ -43,7 +43,8 @@ def segment_body_panels(references, detections, spare_masks, output):
             if not cars:
                 reports[role]=dict(accepted=False,reason='No localized vehicle-body box.');continue
             car=max(cars,key=lambda d:d['score']);excluded=spare_masks[role].copy();negative=[]
-            yy,xx=np.nonzero(spare_masks[role]);negative.append([float(np.median(xx)),float(np.median(yy))])
+            yy,xx=np.nonzero(spare_masks[role])
+            if len(xx):negative.append([float(np.median(xx)),float(np.median(yy))])
             for d in raw:
                 if d['score']<.28 or not any(word in d['label'] for word in ('window','wheel','tail light')):continue
                 x0,y0,x1,y1=np.clip(np.rint(d['box']).astype(int),0,511)

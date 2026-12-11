@@ -109,3 +109,8 @@ Adaptador experimental de rasterização, pesos oficiais compatíveis e offload 
 ### Bake 2K, proteção e controle com pescador
 
 Dois rebakes com imagens congeladas, quatro composições com proteção de pixels observados e uma nova geração neural do pescador foram avaliados. A resolução não resolveu as marcas faciais; a composição neural não superou significativamente a mediana local. Pescador: ganho em uma vista traseira e regressão nas demais. Todos separados e recusados. Avaliação ampliada para oito vistas, diagnóstico 3D de regiões protegidas e 188 testes Python/30 JavaScript. Próxima prioridade: observações conflitantes e seleção da fonte por componente. [Resultados](BAKE-2K-E-COMPOSICAO.md).
+
+
+### Fontes por componente e referências laterais — 11/12/2026
+
+Seleção experimental de fonte coerente por região, identificação com suporte independente e diagnósticos de abstenção implementados. Contornos protegidos podem contribuir para reconhecer a peça sem serem copiados como pintura. Quatro rodadas: só uma variante alterou 63 texels, sem ganho no recorte reservado; nenhuma promovida. Laterais da capivara aceitas, gato/pescador/baú se abstiveram. 207 testes Python e 30 JavaScript. Próxima prioridade: medir e ajustar contornos de carroceria/estepe por componente, distinguindo registro de erro de forma. [Comparações e limites](FONTES-POR-COMPONENTE.md).

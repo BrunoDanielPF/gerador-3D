@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-11",
+  "source": "58e682a2-907f-4925-98d4-373c755b190e",
+  "source_sha256": "75e59f6a1aa22f1c5f03b64ffca81675d2e78819dc8b17e3a082afdde56b0d2d",
+  "edited_texels": 63,
+  "source_selection": {
+    "selected_samples": 63,
+    "regions": [
+      {
+        "patch": 879,
+        "component": 2,
+        "source": 1,
+        "samples": 50
+      },
+      {
+        "patch": 880,
+        "component": 2,
+        "source": 1,
+        "samples": 10
+      },
+      {
+        "patch": 881,
+        "component": 2,
+        "source": 1,
+        "samples": 3
+      }
+    ],
+    "eligible_samples": 614,
+    "decision_counts": {
+      "protected": 0,
+      "unknown_component": 467,
+      "insufficient_support": 84,
+      "component_disagreement": 0,
+      "color_disagreement": 0,
+      "chosen_source_unavailable": 0,
+      "selected": 63
+    },
+    "rejected_ambiguous": 551,
+    "minimum_support": 1,
+    "dominance": 0.9,
+    "limitation": "One source per connected normal/component patch; approximate masks and volume are not semantic proof."
+  },
+  "component_screen": {
+    "accepted": false,
+    "reasons": [
+      "back_left: regional gain below 2% and 0.001 absolute."
+    ],
+    "regional_absolute_gains": {
+      "back_left": 0.0
+    },
+    "limitation": "RGB screen on fixed projections, not semantic verification or final visual acceptance."
+  },
+  "regional_metrics": {
+    "control": {
+      "back_left": {
+        "rgb_mae": 0.14411464703574642,
+        "pixels": 12745
+      }
+    },
+    "neural": {
+      "back_left": {
+        "rgb_mae": 0.14411464703574642,
+        "pixels": 12745
+      }
+    }
+  },
+  "surface_metrics": {
+    "control": {
+      "front": {
+        "rgb_mae": 0.035896895306681165,
+        "pixels": 63614
+      },
+      "left": {
+        "rgb_mae": 0.04048433143964604,
+        "pixels": 77188
+      },
+      "right": {
+        "rgb_mae": 0.03814945653900759,
+        "pixels": 75081
+      },
+      "front_left": {
+        "rgb_mae": 0.19987707279284542,
+        "pixels": 75394
+      },
+      "front_right": {
+        "rgb_mae": 0.1957644500014191,
+        "pixels": 74381
+      },
+      "back": {
+        "rgb_mae": 0.02677331021408246,
+        "pixels": 60974
+      },
+      "back_left": {
+        "rgb_mae": 0.1676627344170986,
+        "pixels": 74655
+      },
+      "back_right": {
+        "rgb_mae": 0.17218036389499622,
+        "pixels": 75207
+      }
+    },
+    "neural": {
+      "front": {
+        "rgb_mae": 0.035896895306681165,
+        "pixels": 63614
+      },
+      "left": {
+        "rgb_mae": 0.04048433143964604,
+        "pixels": 77188
+      },
+      "right": {
+        "rgb_mae": 0.038154279217225355,
+        "pixels": 75081
+      },
+      "front_left": {
+        "rgb_mae": 0.19987707279284542,
+        "pixels": 75394
+      },
+      "front_right": {
+        "rgb_mae": 0.19576495965437796,
+        "pixels": 74381
+      },
+      "back": {
+        "rgb_mae": 0.026773910491367688,
+        "pixels": 60974
+      },
+      "back_left": {
+        "rgb_mae": 0.16766140367695753,
+        "pixels": 74655
+      },
+      "back_right": {
+        "rgb_mae": 0.17217739170608073,
+        "pixels": 75207
+      }
+    }
+  },
+  "geometry_and_uv_unchanged": true,
+  "protected_pixels_unchanged": true,
+  "unobserved_pixels_unchanged": true,
+  "lateral_contexts": {
+    "capy": {
+      "accepted": true,
+      "context": {
+        "left": true,
+        "right": true
+      }
+    },
+    "cat": {
+      "accepted": false,
+      "context": {
+        "left": true,
+        "right": false
+      }
+    },
+    "fisher": {
+      "accepted": false,
+      "context": {
+        "left": false,
+        "right": false
+      }
+    },
+    "chest": {
+      "accepted": false,
+      "context": {
+        "left": false,
+        "right": false
+      }
+    }
+  },
+  "applied_to_final_model": false,
+  "known_development_cases": true
+}

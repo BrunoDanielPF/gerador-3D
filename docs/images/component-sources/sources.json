@@ -1,0 +1,12 @@
+{
+  "comparison.webp": {
+    "source": "data\\experiments\\component-source-v4\\right-dominant\\comparison.jpg",
+    "source_sha256": "c5d556bf40e4f22e9453219df8c1227ed58c1840055f1443e0f29c5e4f89af34",
+    "description": "Real rasterized GLB comparison; cropped rear views."
+  },
+  "sources.webp": {
+    "source": "data\\experiments\\component-source-v4\\right-dominant\\controls.jpg",
+    "source_sha256": "662256091fb7cec1eb4dd0d4df7e27e362247c55cd97fb75e085b3d304b8a8f7",
+    "description": "Actual source images and experimental component masks."
+  }
+}

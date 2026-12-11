@@ -18,7 +18,7 @@ def main():
     baseline=load_paint_mesh(source/'model.glb');candidate=load_paint_mesh(out/'candidate.glb')
     unchanged=all(np.array_equal(a,b) for a,b in [(baseline.vertices,candidate.vertices),(baseline.faces,candidate.faces),(baseline.visual.uv,candidate.visual.uv)])
     if not unchanged:raise ValueError('Paint experiment changed geometry or UVs.')
-    roles=('front','left','right','front_left','front_right','back','back_left','back_right');metrics={};surface_metrics={};renders={};references={};matrices={}
+    roles=('front','left','right','front_left','front_right','back','back_left','back_right');metrics={};surface_metrics={};renders={};references={};matrices={};regional_metrics={}
     rotation=trimesh.transformations.rotation_matrix(np.pi/2,[1,0,0]);zup=baseline.copy();zup.apply_transform(rotation)
     for role in roles:
         references[role]=Image.open(source/'references'/f'{role}.png').convert('RGBA')
@@ -27,13 +27,19 @@ def main():
         else:
             _,matrix=fit_reference_camera(zup,references[role],color_weight=0,azimuth_hint=CANONICAL_AZIMUTHS[role]);matrices[role]=matrix@rotation
     for name,mesh in [('control',baseline),('neural',candidate)]:
-        renderer=SurfaceRenderer(mesh);metrics[name]={};surface_metrics[name]={};renders[name]={}
+        renderer=SurfaceRenderer(mesh);metrics[name]={};surface_metrics[name]={};renders[name]={};regional_metrics[name]={}
         try:
             for role in roles:
                 rgba=renderer.render(matrices[role],512);im=Image.fromarray(np.uint8(np.clip(rgba,0,1)*255));renders[name][role]=im
                 if role in masks:metrics[name][role]=head_image_metrics(references[role],im,masks[role],parts.get('landmarks',{}).get(role,{}).get('nose_box'))
                 ref=np.asarray(references[role]);region=(ref[:,:,3]>128)&(rgba[:,:,3]>.5)
                 surface_metrics[name][role]=dict(rgb_mae=float(np.abs(ref[:,:,:3].astype(float)/255-np.asarray(im)[:,:,:3]/255)[region].mean()),pixels=int(region.sum()))
+                validation=out/f'validation-{role}.png'
+                if validation.exists():
+                    heldout=np.asarray(Image.open(validation).convert('L'))>128
+                    if heldout.shape!=region.shape:raise ValueError('Validation mask dimensions differ from the reference.')
+                    selected=region&heldout
+                    regional_metrics[name][role]=dict(rgb_mae=float(np.abs(ref[:,:,:3].astype(float)/255-np.asarray(im)[:,:,:3]/255)[selected].mean()) if selected.any() else 0.,pixels=int(selected.sum()))
         finally:renderer.close()
     assessment=choose_head_repair(metrics['control'],metrics['neural'],geometry_unchanged=unchanged)
     # This is only a narrow facial screen: body patterns and seams still require review.
@@ -43,15 +49,20 @@ def main():
     if report.get('paint_method') in ('local','hybrid'):
         from app.neural_completion import assess_completion
         result['completion_screen']=assess_completion(report,surface_metrics,metrics)
+    if report.get('paint_method')=='component-source':
+        from app.component_sources import assess_component_repair
+        result['regional_metrics']=regional_metrics
+        result['component_screen']=assess_component_repair(report,surface_metrics,regional_metrics)
     (out/'evaluation.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
     canvas=Image.new('RGB',(1080,60+360*len(roles)),'#151923');draw=ImageDraw.Draw(canvas);font=ImageFont.truetype('C:/Windows/Fonts/segoeui.ttf',20)
-    for col,label in enumerate(('Referência','Projeção · controle','Pintura neural · teste')):draw.text((5+col*360,10),label,font=font,fill='white')
+    test_label='Componentes · teste' if report.get('paint_method')=='component-source' else 'Pintura neural · teste'
+    for col,label in enumerate(('Referência','Projeção · controle',test_label)):draw.text((5+col*360,10),label,font=font,fill='white')
     for row,role in enumerate(roles):
         for col,im in enumerate((references[role],renders['control'][role],renders['neural'][role])):
             tile=im.resize((350,350));bg=Image.new('RGB',tile.size,'#eee9df');bg.paste(tile,mask=tile.getchannel('A'));canvas.paste(bg,(5+col*360,60+row*360))
     canvas.save(out/'comparison.jpg',quality=95)
     zoom=Image.new('RGB',(1080,1140),'#151923');draw=ImageDraw.Draw(zoom)
-    for col,label in enumerate(('Referência','Projeção · controle','Pintura neural · teste')):draw.text((5+col*360,10),label,font=font,fill='white')
+    for col,label in enumerate(('Referência','Projeção · controle',test_label)):draw.text((5+col*360,10),label,font=font,fill='white')
     for row,role in enumerate(('front','front_left','front_right')):
         yy,xx=np.nonzero(np.asarray(masks[role])>128);center=np.array([(xx.min()+xx.max())/2,(yy.min()+yy.max())/2]);edge=max(np.ptp(xx),np.ptp(yy))*1.2
         crop=tuple(np.rint(np.r_[center-edge/2,center+edge/2]).astype(int))
