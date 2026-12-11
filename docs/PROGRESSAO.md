@@ -317,3 +317,10 @@ Concluída auditoria reproduzível de pescador/gato/capivara/baú: mestre, três
 ### Pilotos após E00: forma e fontes oblíquas — 11/12/2026
 
 Quatro modelos testados em deformação do mestre e pintura oblíqua; duas novas inferências regionais e quatro transferências de forma. Nenhuma variante promovida. Controle regional corrigido para remover viés de cortes por máscara. Ganho de transferência do pescador abaixo de 1%; máscara favorável da capivara omite componentes e não representa aprovação visual. 258 testes Python. Próxima prioridade: identidade/completude regional, correspondências confirmadas e benchmark de outro motor. [Relatório](MESTRE-E-OBLIQUAS.md).
+
+
+## Comparação controlada de motores e profundidade — 11/12/2026
+
+E01: oito inferências nativas, TripoSR/mini × pescador/gato/capivara/baú, mesma frente, resolução 256 e malha sem redução. Avaliação v3 corrige orientação das faces e fixa profundidade do centro; reutiliza as oito inferências originais por hash. Mini reduz a média reservada nos quatro casos, mas piora a frente e não passa nos critérios. Limpeza isolada sem ganho suficiente. Nenhum motor promovido.
+
+E02: oito transferências de profundidade ao longo dos raios, em duas intensidades. Frente idêntica ao controle, topologia/base preservadas. Gato melhora 16,8% na média reservada, com regressão por vista; pescador/capivara têm ganho insuficiente, baú também regride por vista. Nenhuma variante promovida. Próxima hipótese: três faixas suaves de altura ajustadas por frente/laterais/traseira, preservando as quatro oblíquas para avaliação. E03 e E05 permanecem pendentes. 309 testes Python, 32 JavaScript e sintaxe aprovados. [Resultados, imagens e limites](MOTORES-E-PROFUNDIDADE.md).

@@ -1,0 +1,42 @@
+{
+  "docs\\images\\single-view-study\\fisher-engines.webp": {
+    "source": "data\\experiments\\single-view-engines-v3\\fisher\\comparison.jpg",
+    "source_sha256": "0fdc9e5e7ac3afcbac667698d8fd59706e8a96499588ffc37877f7ca2eacec6d",
+    "published_sha256": "a96b67166f17e478eba9a0fee25a6a22280aef5e4f074d4095a4bd5bcc355058"
+  },
+  "docs\\images\\single-view-study\\cat-engines.webp": {
+    "source": "data\\experiments\\single-view-engines-v3\\cat\\comparison.jpg",
+    "source_sha256": "ee1763764891c98cfcd8b7ef3f9f184377ff2bff56f8c16b59fbacea79e8d205",
+    "published_sha256": "b5a3918f9aeee48352f3651f59c45bb6b7c2cae17876d110ea0a95c4acc393af"
+  },
+  "docs\\images\\single-view-study\\capy-engines.webp": {
+    "source": "data\\experiments\\single-view-engines-v3\\capy\\comparison.jpg",
+    "source_sha256": "71d1454de1f574115712187a90de04cf7fc48c5ae92f516dcbf8b9564fe3847d",
+    "published_sha256": "0b45a8a6edc29be1a9ba5f42355365d2c4d69e5213e64a25e85e04c570d22413"
+  },
+  "docs\\images\\single-view-study\\chest-engines.webp": {
+    "source": "data\\experiments\\single-view-engines-v3\\chest\\comparison.jpg",
+    "source_sha256": "05b4b3afb1471f52d5df674649338acffc804a789348425775e334c5d1b0cb8f",
+    "published_sha256": "057c8bb152c0b2c79009c6d348b8db0604b494d33671fa710faa087533764a25"
+  },
+  "docs\\images\\single-view-study\\fisher-depth.webp": {
+    "source": "data\\experiments\\projective-depth-v1\\fisher\\comparison.jpg",
+    "source_sha256": "d58741572acca2e87ac33d124b209b17d880a1b6297c15b70e089eedf9078953",
+    "published_sha256": "78c9d20a2f6a342e4f28c5a3547d8a055914c49e6a9ddf24b9d95b62c2fa38ea"
+  },
+  "docs\\images\\single-view-study\\cat-depth.webp": {
+    "source": "data\\experiments\\projective-depth-v1\\cat\\comparison.jpg",
+    "source_sha256": "0fd54578b7156870f1a9a6ec10d0a81b046f85e982e1375b8d22506a98263265",
+    "published_sha256": "72f12ad4f151ec9f7d0f7a2464eff81a349c5da4d57d20c3093bf64500224f60"
+  },
+  "docs\\images\\single-view-study\\capy-depth.webp": {
+    "source": "data\\experiments\\projective-depth-v1\\capy\\comparison.jpg",
+    "source_sha256": "ca23ac0bd13c0a1a28fd761966769fa340d50cde5abc68f5e7752a66e20c4046",
+    "published_sha256": "de44c6ba2800e6ddffb7ed70652e8c404bf65429a657d546118fca1b152b9c3b"
+  },
+  "docs\\images\\single-view-study\\chest-depth.webp": {
+    "source": "data\\experiments\\projective-depth-v1\\chest\\comparison.jpg",
+    "source_sha256": "5eb6a55acbb09f6238bd0ef8313326e441acb486407c216f46aacf6a2cb72b38",
+    "published_sha256": "786a970ba7cb3333565733e01f0e72188438e4e35d1ac6cd0178b120606ed194"
+  }
+}

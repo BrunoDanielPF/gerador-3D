@@ -1,0 +1,3956 @@
+{
+  "manifest": {
+    "status": "completed",
+    "conditioning_roles": [
+      "front"
+    ],
+    "placement_roles": [
+      "front"
+    ],
+    "reserved_roles": [
+      "front_left",
+      "left",
+      "back_left",
+      "back",
+      "back_right",
+      "right",
+      "front_right"
+    ],
+    "native_yaw_candidates": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "orientation_ambiguity_iou_margin": 0.01,
+    "seed": 12345,
+    "resolution": 256,
+    "offline": true,
+    "painted": false,
+    "polygon_reduction": false,
+    "placement_gauge": "Two screen-plane translations and uniform scale; center depth fixed. No frontal depth/scale ambiguity.",
+    "fragment_ablation": "Native output versus existing fragment filter; identical raw-trained transform, no cleanup refit.",
+    "known_development_cases": true,
+    "applied_to_production": false,
+    "input_sha256": {
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/metadata.json": "046f5982e5ca6bdb81790abc27dc198875826be52bd13c876e31ff27fbf13b22",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/model-high.glb": "07c98ecbe7316c36f99c33380b287529d1ad5dc2ceea91bc32632395ca751bc0",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/model.glb": "aa373ce8f26bb3ed2d0937c5f1768e219eb71a98fb6d93eac7015e5c8256c81b",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/model-lod1.glb": "71f1c92d78ce09adabb2a2ab212e846991d8c6018d88e902c5763ffa432a4e36",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/model-lod2.glb": "dd0b869bb704eec5e2d178bebfe2e2eaefc2af7ebab5768795d4735bd514b7ce",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/front.png": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/front_left.png": "63d9b9cd10da939d63d4011501c5125d80e2eefdea8d749a7ebb867fcf406930",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/left.png": "d390a02453b873845a9178ef91150558130b5e58b3a6cb91328d564134c1c09d",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/back_left.png": "37a34c3edb0ec506716b409715ca309715c23dc094622132b82c6c07eeebeae6",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/back.png": "3ae347db2fde9e1348a4584249e2a5e21373fcd42182082b5e33fe3160611ec9",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/back_right.png": "fd45bbf079ad1f2aefd757477a26b9298a4af821cf2d3411a5507634fa10d43e",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/right.png": "d9cbee255836b3488b97dc9f3e4db55bb330864e4fa66e2d5bf70dc15d025ab4",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/front_right.png": "28e1e327003fb321084e762611cae3cf428d90f7f8a1c67ce2260fd7e81aa102",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/parts.json": "72a3823745e5c0e76231efbf664ed1d975780fd3e3394663f2319814987d3076",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/regions.json": "2e81fef9bc110f3523750d0614f88fbe0604c1566195eca121dbd84e3a85b3b8",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-back.png": "31af02313d7a77fa4e8d34990638b1b9b28b5f158cae5742ccf3529731f71245",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-back_left.png": "ba2fe2e3e92912885e4311a503be7039f5dfbcf9be2c81dc7360a1b09bbbea5d",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-back_right.png": "928a853d164f8deb9bea5f34b9813ebe35f959849f105ed6af9b1edf78a4e1f6",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-front.png": "bae74323f060a012233e7c7dd97cbc4ffc9ff40784d539d6bf9c79564b593b9d",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-front_left.png": "0ac940cfab167023e5c53dde66e5f87aa1d6a41f35a8375ef14105c6d8165a65",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-front_right.png": "fd7af7d85d3d3a7c3838a85403e0ba93f297a69c06ee355921c4dc9af51882a3",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-left.png": "029012f0dc5f1eb1fa19c710c59b8f922bb6328ee290dc9f2c314d2d33a5ba56",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-right.png": "c7ea80b87eec7e91f0213bde6990fa1f9a1ac634fcaf65958f23f29e5360a0c2",
+      "data\\experiments\\stage-quality-v4\\fisher\\report.json": "29c9f2f53701742e8d5b136ff6ffff1637817d7c6ec447bd2c55529a354f541f",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/metadata.json": "67703c070669bbe7ad8da1fdd15b4218cb07f0db325374529b52d29a553f757a",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/model-high.glb": "4c97342b27a6a1c23f2be5449441dfac4aa282f67a19b891463735f2cc714f28",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/model.glb": "df55f4c4fa1b3881a4f51694a6c901db9ed0a43670a19d49432e53adbd172e93",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/model-lod1.glb": "de9d4fe09d6bb0de66821c14c670deb686fab2025b26a94a5516c9f349543c05",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/model-lod2.glb": "e21332eb5d6d87b7a2db86610c87d4a6a65d2b39e4b45937b7a5c73c2b98015d",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/front.png": "7f0ef93615364e50308300e75f377714734250f3d7ecb6473bf2177a65843d17",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/front_left.png": "d1500af5a4c4684d7554e05a2cbd3d260317990773e0bba5893a12d7158795ee",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/left.png": "434a6e957351bc723702389252a85b5cb3451c84ad9839f8fadb6a4e948a6f7c",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/back_left.png": "97dce873f823751a935b9462f2ef6d08c45fce36f84cefc66afaf56109b90fdc",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/back.png": "3a18dfca39d48bc31561e9d7ab665e0575c723e08e141f948369cf8ffebf5038",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/back_right.png": "c81e06d07cd286145f4ed8ff4f79e0e4fde448bd079a2f2783a99a53cb9f635d",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/right.png": "c1ccfc0ad11f291ed059d252e00f3172e14a3987fb95a4555d7d5f5b6859bf32",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/front_right.png": "2e832fccd63e709134825160146dcdbf963b889ba0cf75363c1a56e0f7c93e4f",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/parts.json": "614c37cabfd2a217782ad6ad8169e49268e9059844d555ecda3fa90876f645d8",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/regions.json": "061373836b56457cdfb6b3a6d86153b9579ba8c02e9225ddff4f4be26aa26512",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-back.png": "c85639f09124953036317d871bb119ed81ad755941d76e3a65b2a660af936da2",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-back_left.png": "e9f21dc9bc047a8f60f3f94b300a7e360c55f0a952472799e606ad62eb11ca23",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-front.png": "48780d02ca2a143f2ca9597e44572f6f4ecfa3ff229c51bbfdd03bf265f68aea",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-front_left.png": "2a40706d9687c05fe69d2b776f279cfb4bb3021003cce8ba290ad2f81b5aac1c",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-left.png": "7e42487bdc98587594e58303a7e99584f6058543fff479dca41af78505767918",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-right.png": "4a632a03547d4584a5be87c3d84d5442494ac7ebe624f7eedeeb291447891f8d",
+      "data\\experiments\\stage-quality-v4\\cat\\report.json": "27fcf4825d36de3528bafeaf99f4d7dc85df2c0f975f0a16e1f77e085c383448",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/metadata.json": "d28b2929306f75046e0c9fc98cd2ed37cf10d81d6e299c6d651206c28159b09c",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/model-high.glb": "2a050d84d54f341dd85f84e7d4c627feedb040e99044e7836ed260e7c6431535",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/model.glb": "75e59f6a1aa22f1c5f03b64ffca81675d2e78819dc8b17e3a082afdde56b0d2d",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/model-lod1.glb": "171534253cd43619e59ad4a574f66087d8ef4f9d2038754def2aeb1fb8c621e5",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/model-lod2.glb": "76db3454b8619b0ebf2a9c6500f89dfb89a26ff00a6a775f9eb0584e0aaee7c2",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/front.png": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/front_left.png": "96b10a5282e87b33f3fc19d643414ade197a86ddfde3c70b12987e86e748a7c5",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/left.png": "7e7d1a24f7cdf996061fb01ce02e5d39712b1c919c2fbdb026b2a9b2b1a55f7b",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/back_left.png": "e61f920341d0ceb4d8d26af4451e29e6acbc38bb23bf7f9b971e9c9302ba61ae",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/back.png": "f08b5644aa9a3105f9cad30f1e525f1202ab0ee3e0c6f4df9343f86f5cb2c690",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/back_right.png": "72a156d961017a4ee2f567d580cfdf153d97c79882f31e7e278d402f82671f18",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/right.png": "7fe8ae98e17ac40bf9669f8b01c383fb1b47c69ceb30d958e700267d80b02a98",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/front_right.png": "f13e979ad1732680a5b1bd3fa029c92984994067629fe851a298e691c0beed37",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/parts.json": "50e4c2b9f5cf95d68470826866a559bee5a8b581d8b4568ad9c5f23d775f1bf0",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/regions.json": "bd7be29a569f71f97314b032bce82ca747b0cedb60171953bfc47ad05bb7913a",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-back_left.png": "0d53b8aa84d599fd2fe9e6992b9d4e74aa6f1f0e2c231fa67a3186660a77461a",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-front.png": "5b2ac215240fb758ef67a029f06ba7e056b3c6055f7298b3b6bd88fd86e177fe",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-front_left.png": "52e92e61ff78ddacebc594cf578b2738360dad1cc83e51c4b9f8af5c7b6a1310",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-front_right.png": "64641c9b6657426b46caac4d457422c01555758c73d0ddc72815fd5dc599b475",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-left.png": "70a4ea65d19fbf9aea2e6699188f0b251856a460c9c256cef9c6e5a02ec57ecc",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-right.png": "090c40f356c8d41de2d354b5a1e41183b8955694833fc44e45da5baf10ce9a01",
+      "data\\experiments\\stage-quality-v4\\capy\\report.json": "76cc191d542e66706ddc995acf6b5fca5f602c2a151782291b727317d6c6b32b",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/metadata.json": "c73b1a46f1d82f25618d0faba9784499e2f8da2b7c6dfacb4adfcb7f6bf6a3aa",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/model-high.glb": "3261264c761b96334c638bfb19d5e5e779f498177160ee3f621af48983493b46",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/model.glb": "ea79db67300f8a4beaabe1107bdf6d48bc359a26b5c07928f0f75f1887dbd6f7",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/model-lod1.glb": "d10dc8c828610f2e847e587539f36932daac08ae03a96fd3f8127091126a94dc",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/model-lod2.glb": "62322710a709fe0d767aed27e2ab6ade7578c842d9ab4770438f3f03bf98a19e",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/front.png": "ed91ea08fdee90d68f2b030eaa76385e962b12ba6d7ecf2d97c6dccf297dd642",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/front_left.png": "8d007dae721f49370c2a6aac3bf38562730e7d24c2ac0e3aef9e0e30a7551f84",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/left.png": "6d18609096d4db0f805fa3e2b3240ff71d203bb3aa68aeacf68e87e3304b2bdf",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/back_left.png": "f3584f5a58079c79aa8eaed2d1db37e7bc4a1076ea57e1dd5ec627532115d3f6",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/back.png": "71b32c6491cecd535b5d8cb39ca61c7b179c2c31ebb222bca11298dc6fec7723",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/back_right.png": "50a4994afd7118c97b85f32b3bcd36130fa177a840c6b36cd309075c0d1f9582",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/right.png": "80753dd12933d380e57d12b28f3822aa57c5f2ec9379c17eca1b3cd5d846593a",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/front_right.png": "3f98fd5df3115f3d139bb6c9ffb71a9525ec74e8d2e55b332d317ce2489c4d20",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/parts.json": "c87951c2d68b37b5fe5dbb88d1958b4f3a15a5641dbe487fdd9b7baf5dcc9778",
+      "data\\experiments\\stage-quality-v4\\chest\\report.json": "1cd1abe1bd34d7f3ab09029a918769bf95a45dc88eac62ae4b7c5953b791ca93"
+    },
+    "native_reused_from": "data\\experiments\\single-view-engines-v1",
+    "normal_orientation": "Outward winding normalized on evaluation copies; native files retained unchanged.",
+    "code_sha256": {
+      "app/reconstruction_engines.py": "2b7b202ee48c74b3df3c8e2c05ee65e0143729f86b6c23570621f5a30b306166",
+      "app/master_benchmark.py": "5c398294628b0743472e4d12adcebddf7574e29d70d03f282a7443ae2ed91825",
+      "app/geometry.py": "34ec2574ea55903334bff74c69a3a362e960e3dfe5c8c05893303138984f4c7b",
+      "scripts/benchmark_single_view_engines.py": "2bd2e7890b4e0eab359f17f01d02f933f388ef585e76b45d32e2ff9e42763a75",
+      "scripts/experiment_regional_head.py": "9182e56f1c41893a40c43e15d033a052ce488dfbfa068784744e193e4eac8fa6"
+    },
+    "vendor_revisions": {
+      "TripoSR": "107cefdc244c39106fa830359024f6a2f1c78871",
+      "Hunyuan3D-2": "f8db63096c8282cb27354314d896feba5ba6ff8a"
+    },
+    "criteria": "5% and 0.2px reserved contour gain; no per-view IoU loss >0.005 or contour regression >5%; all seven reserved views valid. Numerical screen is not adoption.",
+    "limitations": [
+      "One image only for both engines; not directly ranked against four-view inference.",
+      "Native encoders/background processing differ.",
+      "Canonical yaw selected by frontal silhouette; near ties remain unconfirmed.",
+      "Frozen E00 cameras were previously prepared on these drawing sets; not an unseen dataset."
+    ],
+    "source_unchanged": true
+  },
+  "results": {
+    "fisher": {
+      "source": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+      "conditioning_sha256": "3c7ab3659cff254bd0ee83f287e8c79bd076c846311bb58e3d0f0f04a0e91192",
+      "engines": {
+        "triposr-single": {
+          "status": "completed",
+          "conditioning_sha256": "3c7ab3659cff254bd0ee83f287e8c79bd076c846311bb58e3d0f0f04a0e91192",
+          "new_inference_executed": false,
+          "inference_reused_from": "data\\experiments\\single-view-engines-v1\\fisher\\triposr-single\\native.glb",
+          "reused_native_sha256": "265ae7515db56bed67803a2a0a3d9c6dbf77a3ec853f27fdc848bc8ccd40640d",
+          "stats": {
+            "engine": "TripoSR",
+            "weights_revision": "5b521936b01fbe1890f6f9baed0254ab6351c04a",
+            "native_up": "Z",
+            "background": "gray 128",
+            "extraction": "CPU marching cubes; density/color evaluation on CUDA",
+            "density_threshold": 25.0,
+            "steps": null,
+            "adapter": "triposr-single",
+            "resolution": 256,
+            "seed": 12345,
+            "seconds": 12.09,
+            "peak_torch_allocated_mb": 2521.4,
+            "coordinate_system": "Y-up",
+            "conditioning_roles": [
+              "front"
+            ],
+            "native_triangles": 78600,
+            "fragment_cleanup": false,
+            "polygon_reduction": false,
+            "textured": false,
+            "limitation": "Same frontal image information; native encoder/background processing differs. Native output may already include engine-internal processing; yaw is not assumed semantically confirmed."
+          },
+          "native": {
+            "triangles": 78600,
+            "vertices": 39296,
+            "bounds": [
+              [
+                -0.07737255096435547,
+                -0.5003960132598877,
+                -0.2675893306732178
+              ],
+              [
+                0.28303802013397217,
+                0.5146769285202026,
+                0.24517548084259033
+              ]
+            ],
+            "closed_after_exact_weld": true,
+            "winding_consistent": true,
+            "base_color_texture": false,
+            "normal_map": false
+          },
+          "native_sha256": "265ae7515db56bed67803a2a0a3d9c6dbf77a3ec853f27fdc848bc8ccd40640d",
+          "winding_normalization": {
+            "changed_face_winding": 78600,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "cleaned_winding_normalization": {
+            "changed_face_winding": 78600,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "cleanup": {
+            "raw_triangles": 78600,
+            "cleaned_triangles": 78600,
+            "removed_triangles": 0,
+            "threshold_faces": 78.60000000000001,
+            "refitted": false
+          },
+          "orientation_candidates": [
+            {
+              "yaw": 0,
+              "front_iou_proxy": 0.5379868877747782,
+              "placement": {
+                "parameters": [
+                  0.03787810527749527,
+                  -0.022928692959321678,
+                  1.1224503200641989
+                ],
+                "optimizer_success": true,
+                "evaluations": 105,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  2.211565837024097,
+                  0.0,
+                  0.0,
+                  -0.18953444286282545
+                ],
+                [
+                  0.0,
+                  2.211565837024097,
+                  0.0,
+                  0.9613130652016354
+                ],
+                [
+                  0.0,
+                  0.0,
+                  2.211565837024097,
+                  0.023857270443729196
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 90,
+              "front_iou_proxy": 0.8070766638584668,
+              "placement": {
+                "parameters": [
+                  0.03249572624046086,
+                  -0.0253060217553904,
+                  1.031242327984682
+                ],
+                "optimizer_success": true,
+                "evaluations": 88,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  1.244154547058459e-16,
+                  0.0,
+                  2.031858570037807,
+                  0.055291515571669496
+                ],
+                [
+                  0.0,
+                  2.031858570037807,
+                  0.0,
+                  0.9602223864112718
+                ],
+                [
+                  -2.031858570037807,
+                  0.0,
+                  1.244154547058459e-16,
+                  0.20844914283240995
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 180,
+              "front_iou_proxy": 0.5269509251810137,
+              "placement": {
+                "parameters": [
+                  0.0032384091831255636,
+                  -0.05362815425128676,
+                  1.1000054758449482
+                ],
+                "optimizer_success": true,
+                "evaluations": 248,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  -2.1673427210381853,
+                  0.0,
+                  2.654229325974729e-16,
+                  0.22627192904712126
+                ],
+                [
+                  0.0,
+                  2.1673427210381853,
+                  0.0,
+                  0.9309740302752234
+                ],
+                [
+                  -2.654229325974729e-16,
+                  0.0,
+                  -2.1673427210381853,
+                  -0.021587369897864948
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 270,
+              "front_iou_proxy": 0.9331538806639749,
+              "placement": {
+                "parameters": [
+                  0.023994771966162926,
+                  0.0016479464444961699,
+                  0.9975175412904881
+                ],
+                "optimizer_success": true,
+                "evaluations": 89,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  -3.610400633551873e-16,
+                  0.0,
+                  -1.9654105635821282,
+                  0.0019243821618755742
+                ],
+                [
+                  0.0,
+                  1.9654105635821282,
+                  0.0,
+                  0.9876116186129896
+                ],
+                [
+                  1.9654105635821282,
+                  0.0,
+                  -3.610400633551873e-16,
+                  -0.2035666846781902
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            }
+          ],
+          "chosen_yaw": 270,
+          "orientation_iou_margin": 0.1260772168055081,
+          "orientation_unconfirmed": false,
+          "transform": [
+            [
+              -3.610400633551873e-16,
+              0.0,
+              -1.9654105635821282,
+              0.0019243821618755742
+            ],
+            [
+              0.0,
+              1.9654105635821282,
+              0.0,
+              0.9876116186129896
+            ],
+            [
+              1.9654105635821282,
+              0.0,
+              -3.610400633551873e-16,
+              -0.2035666846781902
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "metrics": {
+            "native": {
+              "front": {
+                "valid": true,
+                "iou": 0.9226394580580413,
+                "contour_pixels": 1.48965868366832,
+                "thin_recall": 0.9828571428571429,
+                "thin_samples": 175,
+                "reference_pixels": 34713,
+                "rendered_pixels": 34254
+              },
+              "front_left": {
+                "valid": true,
+                "iou": 0.7712100518983884,
+                "contour_pixels": 5.146938471149416,
+                "thin_recall": 0.44366197183098594,
+                "thin_samples": 142,
+                "reference_pixels": 32527,
+                "rendered_pixels": 32317
+              },
+              "left": {
+                "valid": true,
+                "iou": 0.645348425893173,
+                "contour_pixels": 8.383380121155009,
+                "thin_recall": 0.0,
+                "thin_samples": 125,
+                "reference_pixels": 23843,
+                "rendered_pixels": 22671
+              },
+              "back_left": {
+                "valid": true,
+                "iou": 0.7385178514365395,
+                "contour_pixels": 10.436226470680941,
+                "thin_recall": 0.0,
+                "thin_samples": 129,
+                "reference_pixels": 31330,
+                "rendered_pixels": 28515
+              },
+              "back": {
+                "valid": true,
+                "iou": 0.8525967841335649,
+                "contour_pixels": 3.2329746745150354,
+                "thin_recall": 0.7282608695652174,
+                "thin_samples": 92,
+                "reference_pixels": 33602,
+                "rendered_pixels": 32532
+              },
+              "back_right": {
+                "valid": true,
+                "iou": 0.7090193176713089,
+                "contour_pixels": 6.837468565229306,
+                "thin_recall": 0.01639344262295082,
+                "thin_samples": 61,
+                "reference_pixels": 32375,
+                "rendered_pixels": 32296
+              },
+              "right": {
+                "valid": true,
+                "iou": 0.644387915113078,
+                "contour_pixels": 6.981900564678619,
+                "thin_recall": 0.06369426751592357,
+                "thin_samples": 157,
+                "reference_pixels": 23937,
+                "rendered_pixels": 23252
+              },
+              "front_right": {
+                "valid": true,
+                "iou": 0.7565806484976987,
+                "contour_pixels": 7.309870085195582,
+                "thin_recall": 0.0,
+                "thin_samples": 127,
+                "reference_pixels": 33592,
+                "rendered_pixels": 34342
+              }
+            },
+            "cleaned": {
+              "front": {
+                "valid": true,
+                "iou": 0.9226394580580413,
+                "contour_pixels": 1.48965868366832,
+                "thin_recall": 0.9828571428571429,
+                "thin_samples": 175,
+                "reference_pixels": 34713,
+                "rendered_pixels": 34254
+              },
+              "front_left": {
+                "valid": true,
+                "iou": 0.7712100518983884,
+                "contour_pixels": 5.146938471149416,
+                "thin_recall": 0.44366197183098594,
+                "thin_samples": 142,
+                "reference_pixels": 32527,
+                "rendered_pixels": 32317
+              },
+              "left": {
+                "valid": true,
+                "iou": 0.645348425893173,
+                "contour_pixels": 8.383380121155009,
+                "thin_recall": 0.0,
+                "thin_samples": 125,
+                "reference_pixels": 23843,
+                "rendered_pixels": 22671
+              },
+              "back_left": {
+                "valid": true,
+                "iou": 0.7385178514365395,
+                "contour_pixels": 10.436226470680941,
+                "thin_recall": 0.0,
+                "thin_samples": 129,
+                "reference_pixels": 31330,
+                "rendered_pixels": 28515
+              },
+              "back": {
+                "valid": true,
+                "iou": 0.8525967841335649,
+                "contour_pixels": 3.2329746745150354,
+                "thin_recall": 0.7282608695652174,
+                "thin_samples": 92,
+                "reference_pixels": 33602,
+                "rendered_pixels": 32532
+              },
+              "back_right": {
+                "valid": true,
+                "iou": 0.7090193176713089,
+                "contour_pixels": 6.837468565229306,
+                "thin_recall": 0.01639344262295082,
+                "thin_samples": 61,
+                "reference_pixels": 32375,
+                "rendered_pixels": 32296
+              },
+              "right": {
+                "valid": true,
+                "iou": 0.644387915113078,
+                "contour_pixels": 6.981900564678619,
+                "thin_recall": 0.06369426751592357,
+                "thin_samples": 157,
+                "reference_pixels": 23937,
+                "rendered_pixels": 23252
+              },
+              "front_right": {
+                "valid": true,
+                "iou": 0.7565806484976987,
+                "contour_pixels": 7.309870085195582,
+                "thin_recall": 0.0,
+                "thin_samples": 127,
+                "reference_pixels": 33592,
+                "rendered_pixels": 34342
+              }
+            }
+          },
+          "raw_reserved": {
+            "expected_views": 7,
+            "valid_views": 7,
+            "complete": true,
+            "mean_contour_pixels": 6.904108421800559,
+            "mean_iou": 0.7310944278062502,
+            "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+          },
+          "cleanup_screen": {
+            "accepted": false,
+            "before": {
+              "expected_views": 7,
+              "valid_views": 7,
+              "complete": true,
+              "mean_contour_pixels": 6.904108421800559,
+              "mean_iou": 0.7310944278062502,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "after": {
+              "expected_views": 7,
+              "valid_views": 7,
+              "complete": true,
+              "mean_contour_pixels": 6.904108421800559,
+              "mean_iou": 0.7310944278062502,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "absolute_gain_pixels": 0.0,
+            "all_views_stable": true,
+            "global_promotion": false
+          }
+        },
+        "hunyuan-mini-single": {
+          "status": "completed",
+          "conditioning_sha256": "3c7ab3659cff254bd0ee83f287e8c79bd076c846311bb58e3d0f0f04a0e91192",
+          "new_inference_executed": false,
+          "inference_reused_from": "data\\experiments\\single-view-engines-v1\\fisher\\hunyuan-mini-single\\native.glb",
+          "reused_native_sha256": "0591c8b9c9828188d555dd156fa83d6ce6412bfc5ac2ae61b89fddfa3b046174",
+          "stats": {
+            "engine": "Hunyuan3D-2mini Turbo",
+            "shape_steps": 5,
+            "shape_resolution": 256,
+            "shape_seconds": 76.8,
+            "seed": 12345,
+            "weights_revision": "f90a0f7df7d5e6f71109cf333f6a95a0ae3194a6",
+            "weights_subfolder": "hunyuan3d-dit-v2-mini-turbo",
+            "conditioning_views": [
+              "single image"
+            ],
+            "native_up": "Y",
+            "background": "native Hunyuan processor",
+            "steps": 5,
+            "adapter": "hunyuan-mini-single",
+            "resolution": 256,
+            "seconds": 77.59,
+            "peak_torch_allocated_mb": 2467.77,
+            "coordinate_system": "Y-up",
+            "conditioning_roles": [
+              "front"
+            ],
+            "native_triangles": 256230,
+            "fragment_cleanup": false,
+            "polygon_reduction": false,
+            "textured": false,
+            "limitation": "Same frontal image information; native encoder/background processing differs. Native output may already include engine-internal processing; yaw is not assumed semantically confirmed."
+          },
+          "native": {
+            "triangles": 256230,
+            "vertices": 128127,
+            "bounds": [
+              [
+                -0.502406895160675,
+                -0.9999749660491943,
+                -0.48035815358161926
+              ],
+              [
+                0.49931758642196655,
+                0.992653489112854,
+                0.4697265326976776
+              ]
+            ],
+            "closed_after_exact_weld": true,
+            "winding_consistent": true,
+            "base_color_texture": false,
+            "normal_map": false
+          },
+          "native_sha256": "0591c8b9c9828188d555dd156fa83d6ce6412bfc5ac2ae61b89fddfa3b046174",
+          "winding_normalization": {
+            "changed_face_winding": 0,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "cleaned_winding_normalization": {
+            "changed_face_winding": 0,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "cleanup": {
+            "raw_triangles": 256230,
+            "cleaned_triangles": 255642,
+            "removed_triangles": 588,
+            "threshold_faces": 256.23,
+            "refitted": false
+          },
+          "orientation_candidates": [
+            {
+              "yaw": 0,
+              "front_iou_proxy": 0.9136343708899606,
+              "placement": {
+                "parameters": [
+                  0.022193284829339504,
+                  0.0022150148117100546,
+                  0.9894894043985746
+                ],
+                "optimizer_success": true,
+                "evaluations": 184,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  0.9931499290148452,
+                  0.0,
+                  0.0,
+                  0.023684368420991943
+                ],
+                [
+                  0.0,
+                  0.9931499290148452,
+                  0.0,
+                  1.0058474551710177
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.9931499290148452,
+                  0.003893545674431849
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 90,
+              "front_iou_proxy": 0.5294117647058824,
+              "placement": {
+                "parameters": [
+                  0.03142432793277257,
+                  0.033707739586978,
+                  1.014346215682779
+                ],
+                "optimizer_success": true,
+                "evaluations": 103,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  6.23405654498758e-17,
+                  0.0,
+                  1.0180986957754634,
+                  0.03668140522726072
+                ],
+                [
+                  0.0,
+                  1.0180986957754634,
+                  0.0,
+                  1.037385703956754
+                ],
+                [
+                  -1.0180986957754634,
+                  0.0,
+                  6.23405654498758e-17,
+                  -0.005180491171881839
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 180,
+              "front_iou_proxy": 0.8135946622185154,
+              "placement": {
+                "parameters": [
+                  0.025139533862684037,
+                  0.0005310458965315077,
+                  0.9812774669475808
+                ],
+                "optimizer_success": true,
+                "evaluations": 131,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  -0.9849076122600883,
+                  0.0,
+                  1.2061639548101795e-16,
+                  0.02357558174214943
+                ],
+                [
+                  0.0,
+                  0.9849076122600883,
+                  0.0,
+                  1.004135762661733
+                ],
+                [
+                  -1.2061639548101795e-16,
+                  0.0,
+                  -0.9849076122600883,
+                  -0.006698937557741919
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 270,
+              "front_iou_proxy": 0.5208247422680412,
+              "placement": {
+                "parameters": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "optimizer_success": true,
+                "evaluations": 94,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  -1.84376590022312e-16,
+                  0.0,
+                  -1.0036994075934502,
+                  -0.00533547579148525
+                ],
+                [
+                  0.0,
+                  1.0036994075934502,
+                  0.0,
+                  1.0036742810318569
+                ],
+                [
+                  1.0036994075934502,
+                  0.0,
+                  -1.84376590022312e-16,
+                  0.0015503686754574932
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            }
+          ],
+          "chosen_yaw": 0,
+          "orientation_iou_margin": 0.10003970867144518,
+          "orientation_unconfirmed": false,
+          "transform": [
+            [
+              0.9931499290148452,
+              0.0,
+              0.0,
+              0.023684368420991943
+            ],
+            [
+              0.0,
+              0.9931499290148452,
+              0.0,
+              1.0058474551710177
+            ],
+            [
+              0.0,
+              0.0,
+              0.9931499290148452,
+              0.003893545674431849
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "metrics": {
+            "native": {
+              "front": {
+                "valid": true,
+                "iou": 0.9014225986859966,
+                "contour_pixels": 1.9054668067240788,
+                "thin_recall": 0.8971428571428571,
+                "thin_samples": 175,
+                "reference_pixels": 34713,
+                "rendered_pixels": 35324
+              },
+              "front_left": {
+                "valid": true,
+                "iou": 0.7865606319385141,
+                "contour_pixels": 5.8829160189291,
+                "thin_recall": 0.43661971830985913,
+                "thin_samples": 142,
+                "reference_pixels": 32527,
+                "rendered_pixels": 34419
+              },
+              "left": {
+                "valid": true,
+                "iou": 0.7448470920982853,
+                "contour_pixels": 5.345869174044683,
+                "thin_recall": 0.216,
+                "thin_samples": 125,
+                "reference_pixels": 23843,
+                "rendered_pixels": 25510
+              },
+              "back_left": {
+                "valid": true,
+                "iou": 0.8005595293031841,
+                "contour_pixels": 8.759627819444574,
+                "thin_recall": 0.0,
+                "thin_samples": 129,
+                "reference_pixels": 31330,
+                "rendered_pixels": 31099
+              },
+              "back": {
+                "valid": true,
+                "iou": 0.843810380879278,
+                "contour_pixels": 3.791314663450115,
+                "thin_recall": 0.42391304347826086,
+                "thin_samples": 92,
+                "reference_pixels": 33602,
+                "rendered_pixels": 36059
+              },
+              "back_right": {
+                "valid": true,
+                "iou": 0.780878257021631,
+                "contour_pixels": 6.580163344356947,
+                "thin_recall": 0.01639344262295082,
+                "thin_samples": 61,
+                "reference_pixels": 32375,
+                "rendered_pixels": 36041
+              },
+              "right": {
+                "valid": true,
+                "iou": 0.7202562217788512,
+                "contour_pixels": 5.199918496112968,
+                "thin_recall": 0.5796178343949044,
+                "thin_samples": 157,
+                "reference_pixels": 23937,
+                "rendered_pixels": 25209
+              },
+              "front_right": {
+                "valid": true,
+                "iou": 0.8087649402390438,
+                "contour_pixels": 7.016135982343082,
+                "thin_recall": 0.0,
+                "thin_samples": 127,
+                "reference_pixels": 33592,
+                "rendered_pixels": 34508
+              }
+            },
+            "cleaned": {
+              "front": {
+                "valid": true,
+                "iou": 0.9010914422241529,
+                "contour_pixels": 1.887781115357476,
+                "thin_recall": 0.8971428571428571,
+                "thin_samples": 175,
+                "reference_pixels": 34713,
+                "rendered_pixels": 35308
+              },
+              "front_left": {
+                "valid": true,
+                "iou": 0.7867994553173311,
+                "contour_pixels": 5.882310083169557,
+                "thin_recall": 0.43661971830985913,
+                "thin_samples": 142,
+                "reference_pixels": 32527,
+                "rendered_pixels": 34394
+              },
+              "left": {
+                "valid": true,
+                "iou": 0.745663102740211,
+                "contour_pixels": 5.39152377087612,
+                "thin_recall": 0.216,
+                "thin_samples": 125,
+                "reference_pixels": 23843,
+                "rendered_pixels": 25465
+              },
+              "back_left": {
+                "valid": true,
+                "iou": 0.8005595293031841,
+                "contour_pixels": 8.759627819444574,
+                "thin_recall": 0.0,
+                "thin_samples": 129,
+                "reference_pixels": 31330,
+                "rendered_pixels": 31099
+              },
+              "back": {
+                "valid": true,
+                "iou": 0.8440818920994783,
+                "contour_pixels": 3.8067016174519503,
+                "thin_recall": 0.42391304347826086,
+                "thin_samples": 92,
+                "reference_pixels": 33602,
+                "rendered_pixels": 36025
+              },
+              "back_right": {
+                "valid": true,
+                "iou": 0.780878257021631,
+                "contour_pixels": 6.580163344356947,
+                "thin_recall": 0.01639344262295082,
+                "thin_samples": 61,
+                "reference_pixels": 32375,
+                "rendered_pixels": 36041
+              },
+              "right": {
+                "valid": true,
+                "iou": 0.7217894736842105,
+                "contour_pixels": 5.21729083044878,
+                "thin_recall": 0.5796178343949044,
+                "thin_samples": 157,
+                "reference_pixels": 23937,
+                "rendered_pixels": 25134
+              },
+              "front_right": {
+                "valid": true,
+                "iou": 0.8095605242868157,
+                "contour_pixels": 6.9884265033065045,
+                "thin_recall": 0.0,
+                "thin_samples": 127,
+                "reference_pixels": 33592,
+                "rendered_pixels": 34471
+              }
+            }
+          },
+          "raw_reserved": {
+            "expected_views": 7,
+            "valid_views": 7,
+            "complete": true,
+            "mean_contour_pixels": 6.082277928383067,
+            "mean_iou": 0.7836681504655411,
+            "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+          },
+          "cleanup_screen": {
+            "accepted": false,
+            "before": {
+              "expected_views": 7,
+              "valid_views": 7,
+              "complete": true,
+              "mean_contour_pixels": 6.082277928383067,
+              "mean_iou": 0.7836681504655411,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "after": {
+              "expected_views": 7,
+              "valid_views": 7,
+              "complete": true,
+              "mean_contour_pixels": 6.0894348527220625,
+              "mean_iou": 0.7841903192075518,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "absolute_gain_pixels": -0.007156924338995729,
+            "all_views_stable": true,
+            "global_promotion": false
+          }
+        }
+      },
+      "production_changed": false,
+      "architecture_comparison": {
+        "accepted": false,
+        "before": {
+          "expected_views": 7,
+          "valid_views": 7,
+          "complete": true,
+          "mean_contour_pixels": 6.904108421800559,
+          "mean_iou": 0.7310944278062502,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "after": {
+          "expected_views": 7,
+          "valid_views": 7,
+          "complete": true,
+          "mean_contour_pixels": 6.082277928383067,
+          "mean_iou": 0.7836681504655411,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "absolute_gain_pixels": 0.821830493417492,
+        "all_views_stable": false,
+        "global_promotion": false,
+        "orientation_margin_passed": true,
+        "semantic_orientation_confirmed": false,
+        "observed_front_preserved": false,
+        "candidate_for_further_seeds": false
+      },
+      "source_unchanged": true
+    },
+    "cat": {
+      "source": "70563453-41f7-4c18-99b0-1822614d8890",
+      "conditioning_sha256": "00a6f85081d172c52eac96a3ba56cfd460570c2f4348883159cdb295df8ec4cd",
+      "engines": {
+        "triposr-single": {
+          "status": "completed",
+          "conditioning_sha256": "00a6f85081d172c52eac96a3ba56cfd460570c2f4348883159cdb295df8ec4cd",
+          "new_inference_executed": false,
+          "inference_reused_from": "data\\experiments\\single-view-engines-v1\\cat\\triposr-single\\native.glb",
+          "reused_native_sha256": "9f708bc4aab6fbd56a11ec40519e786b79a7983169c4b8d9076bff32f95597a1",
+          "stats": {
+            "engine": "TripoSR",
+            "weights_revision": "5b521936b01fbe1890f6f9baed0254ab6351c04a",
+            "native_up": "Z",
+            "background": "gray 128",
+            "extraction": "CPU marching cubes; density/color evaluation on CUDA",
+            "density_threshold": 25.0,
+            "steps": null,
+            "adapter": "triposr-single",
+            "resolution": 256,
+            "seed": 12345,
+            "seconds": 6.77,
+            "peak_torch_allocated_mb": 2523.91,
+            "coordinate_system": "Y-up",
+            "conditioning_roles": [
+              "front"
+            ],
+            "native_triangles": 102648,
+            "fragment_cleanup": false,
+            "polygon_reduction": false,
+            "textured": false,
+            "limitation": "Same frontal image information; native encoder/background processing differs. Native output may already include engine-internal processing; yaw is not assumed semantically confirmed."
+          },
+          "native": {
+            "triangles": 102648,
+            "vertices": 51330,
+            "bounds": [
+              [
+                -0.15123224258422852,
+                -0.48687681555747986,
+                -0.35448217391967773
+              ],
+              [
+                0.2962985038757324,
+                0.5077465772628784,
+                0.35373592376708984
+              ]
+            ],
+            "closed_after_exact_weld": true,
+            "winding_consistent": true,
+            "base_color_texture": false,
+            "normal_map": false
+          },
+          "native_sha256": "9f708bc4aab6fbd56a11ec40519e786b79a7983169c4b8d9076bff32f95597a1",
+          "winding_normalization": {
+            "changed_face_winding": 102640,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "cleaned_winding_normalization": {
+            "changed_face_winding": 102632,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "cleanup": {
+            "raw_triangles": 102648,
+            "cleaned_triangles": 102632,
+            "removed_triangles": 16,
+            "threshold_faces": 102.648,
+            "refitted": false
+          },
+          "orientation_candidates": [
+            {
+              "yaw": 0,
+              "front_iou_proxy": 0.7234104893055963,
+              "placement": {
+                "parameters": [
+                  0.10696474814702485,
+                  0.10950505539317446,
+                  1.1720229848022288
+                ],
+                "optimizer_success": true,
+                "evaluations": 241,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  2.3567171117478654,
+                  0.0,
+                  0.0,
+                  -0.06394349245075052
+                ],
+                [
+                  0.0,
+                  2.3567171117478654,
+                  0.0,
+                  1.084881316923188
+                ],
+                [
+                  0.0,
+                  0.0,
+                  2.3567171117478654,
+                  0.0005242302522267564
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 90,
+              "front_iou_proxy": 0.8689305927911826,
+              "placement": {
+                "parameters": [
+                  0.010543639753460688,
+                  -0.05233873789272288,
+                  1.0897383503918197
+                ],
+                "optimizer_success": true,
+                "evaluations": 178,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  1.3417586921329273e-16,
+                  0.0,
+                  2.191258235545321,
+                  0.011332053694396611
+                ],
+                [
+                  0.0,
+                  2.191258235545321,
+                  0.0,
+                  0.9248108833746768
+                ],
+                [
+                  -2.191258235545321,
+                  0.0,
+                  1.3417586921329273e-16,
+                  0.160421877166475
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 180,
+              "front_iou_proxy": 0.7180395630351344,
+              "placement": {
+                "parameters": [
+                  -0.10809084915140091,
+                  0.12025669649122053,
+                  1.1640222927633044
+                ],
+                "optimizer_success": true,
+                "evaluations": 194,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  -2.34062922944653,
+                  0.0,
+                  2.866444093832429e-16,
+                  0.06176842752193072
+                ],
+                [
+                  0.0,
+                  2.34062922944653,
+                  0.0,
+                  1.0957977230606148
+                ],
+                [
+                  -2.866444093832429e-16,
+                  0.0,
+                  -2.34062922944653,
+                  -0.006066955466275567
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 270,
+              "front_iou_proxy": 0.971190781049936,
+              "placement": {
+                "parameters": [
+                  0.007337313688927018,
+                  -0.02962976974390758,
+                  1.02055488661154
+                ],
+                "optimizer_success": true,
+                "evaluations": 133,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  -3.769726162479507e-16,
+                  0.0,
+                  -2.052143341848516,
+                  0.006554766933525584
+                ],
+                [
+                  0.0,
+                  2.052143341848516,
+                  0.0,
+                  0.9489649299076122
+                ],
+                [
+                  2.052143341848516,
+                  0.0,
+                  -3.769726162479507e-16,
+                  -0.1479796572083561
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            }
+          ],
+          "chosen_yaw": 270,
+          "orientation_iou_margin": 0.10226018825875338,
+          "orientation_unconfirmed": false,
+          "transform": [
+            [
+              -3.769726162479507e-16,
+              0.0,
+              -2.052143341848516,
+              0.006554766933525584
+            ],
+            [
+              0.0,
+              2.052143341848516,
+              0.0,
+              0.9489649299076122
+            ],
+            [
+              2.052143341848516,
+              0.0,
+              -3.769726162479507e-16,
+              -0.1479796572083561
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "metrics": {
+            "native": {
+              "front": {
+                "valid": true,
+                "iou": 0.968259671816984,
+                "contour_pixels": 1.2913090024519072,
+                "thin_recall": 0.9545454545454546,
+                "thin_samples": 22,
+                "reference_pixels": 49478,
+                "rendered_pixels": 49120
+              },
+              "front_left": {
+                "valid": true,
+                "iou": 0.755562201950717,
+                "contour_pixels": 12.718681971131447,
+                "thin_recall": null,
+                "thin_samples": 14,
+                "reference_pixels": 57917,
+                "rendered_pixels": 47738
+              },
+              "left": {
+                "valid": true,
+                "iou": 0.5114195267647953,
+                "contour_pixels": 26.064512644425864,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 53946,
+                "rendered_pixels": 30562
+              },
+              "back_left": {
+                "valid": true,
+                "iou": 0.7640319547250548,
+                "contour_pixels": 11.92913448948577,
+                "thin_recall": null,
+                "thin_samples": 15,
+                "reference_pixels": 56405,
+                "rendered_pixels": 45833
+              },
+              "back": {
+                "valid": true,
+                "iou": 0.8282255593012565,
+                "contour_pixels": 7.830170430272404,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 50478,
+                "rendered_pixels": 44970
+              },
+              "back_right": {
+                "valid": true,
+                "iou": 0.7786224332911955,
+                "contour_pixels": 11.484481424661428,
+                "thin_recall": null,
+                "thin_samples": 10,
+                "reference_pixels": 57097,
+                "rendered_pixels": 47020
+              },
+              "right": {
+                "valid": true,
+                "iou": 0.5278043939497639,
+                "contour_pixels": 26.056656511403617,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 56069,
+                "rendered_pixels": 33222
+              },
+              "front_right": {
+                "valid": true,
+                "iou": 0.7815759561380048,
+                "contour_pixels": 11.538718314950328,
+                "thin_recall": null,
+                "thin_samples": 9,
+                "reference_pixels": 57536,
+                "rendered_pixels": 49045
+              }
+            },
+            "cleaned": {
+              "front": {
+                "valid": true,
+                "iou": 0.968259671816984,
+                "contour_pixels": 1.2913090024519072,
+                "thin_recall": 0.9545454545454546,
+                "thin_samples": 22,
+                "reference_pixels": 49478,
+                "rendered_pixels": 49120
+              },
+              "front_left": {
+                "valid": true,
+                "iou": 0.755562201950717,
+                "contour_pixels": 12.718681971131447,
+                "thin_recall": null,
+                "thin_samples": 14,
+                "reference_pixels": 57917,
+                "rendered_pixels": 47738
+              },
+              "left": {
+                "valid": true,
+                "iou": 0.5114195267647953,
+                "contour_pixels": 26.064512644425864,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 53946,
+                "rendered_pixels": 30562
+              },
+              "back_left": {
+                "valid": true,
+                "iou": 0.7640319547250548,
+                "contour_pixels": 11.92913448948577,
+                "thin_recall": null,
+                "thin_samples": 15,
+                "reference_pixels": 56405,
+                "rendered_pixels": 45833
+              },
+              "back": {
+                "valid": true,
+                "iou": 0.8282255593012565,
+                "contour_pixels": 7.830170430272404,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 50478,
+                "rendered_pixels": 44970
+              },
+              "back_right": {
+                "valid": true,
+                "iou": 0.7786224332911955,
+                "contour_pixels": 11.484481424661428,
+                "thin_recall": null,
+                "thin_samples": 10,
+                "reference_pixels": 57097,
+                "rendered_pixels": 47020
+              },
+              "right": {
+                "valid": true,
+                "iou": 0.5278043939497639,
+                "contour_pixels": 26.056656511403617,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 56069,
+                "rendered_pixels": 33222
+              },
+              "front_right": {
+                "valid": true,
+                "iou": 0.7815759561380048,
+                "contour_pixels": 11.538718314950328,
+                "thin_recall": null,
+                "thin_samples": 9,
+                "reference_pixels": 57536,
+                "rendered_pixels": 49045
+              }
+            }
+          },
+          "raw_reserved": {
+            "expected_views": 7,
+            "valid_views": 7,
+            "complete": true,
+            "mean_contour_pixels": 15.374622255190122,
+            "mean_iou": 0.7067488608743983,
+            "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+          },
+          "cleanup_screen": {
+            "accepted": false,
+            "before": {
+              "expected_views": 7,
+              "valid_views": 7,
+              "complete": true,
+              "mean_contour_pixels": 15.374622255190122,
+              "mean_iou": 0.7067488608743983,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "after": {
+              "expected_views": 7,
+              "valid_views": 7,
+              "complete": true,
+              "mean_contour_pixels": 15.374622255190122,
+              "mean_iou": 0.7067488608743983,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "absolute_gain_pixels": 0.0,
+            "all_views_stable": true,
+            "global_promotion": false
+          }
+        },
+        "hunyuan-mini-single": {
+          "status": "completed",
+          "conditioning_sha256": "00a6f85081d172c52eac96a3ba56cfd460570c2f4348883159cdb295df8ec4cd",
+          "new_inference_executed": false,
+          "inference_reused_from": "data\\experiments\\single-view-engines-v1\\cat\\hunyuan-mini-single\\native.glb",
+          "reused_native_sha256": "5555e5083ee6ade66629da61da59ab8828686c6d0633ec38b59eeace9de4efde",
+          "stats": {
+            "engine": "Hunyuan3D-2mini Turbo",
+            "shape_steps": 5,
+            "shape_resolution": 256,
+            "shape_seconds": 73.9,
+            "seed": 12345,
+            "weights_revision": "f90a0f7df7d5e6f71109cf333f6a95a0ae3194a6",
+            "weights_subfolder": "hunyuan3d-dit-v2-mini-turbo",
+            "conditioning_views": [
+              "single image"
+            ],
+            "native_up": "Y",
+            "background": "native Hunyuan processor",
+            "steps": 5,
+            "adapter": "hunyuan-mini-single",
+            "resolution": 256,
+            "seconds": 74.19,
+            "peak_torch_allocated_mb": 2467.77,
+            "coordinate_system": "Y-up",
+            "conditioning_roles": [
+              "front"
+            ],
+            "native_triangles": 687238,
+            "fragment_cleanup": false,
+            "polygon_reduction": false,
+            "textured": false,
+            "limitation": "Same frontal image information; native encoder/background processing differs. Native output may already include engine-internal processing; yaw is not assumed semantically confirmed."
+          },
+          "native": {
+            "triangles": 687238,
+            "vertices": 343561,
+            "bounds": [
+              [
+                -0.7580296397209167,
+                -0.9976658225059509,
+                -0.9865000247955322
+              ],
+              [
+                0.7503032088279724,
+                0.992344319820404,
+                0.9859689474105835
+              ]
+            ],
+            "closed_after_exact_weld": true,
+            "winding_consistent": true,
+            "base_color_texture": false,
+            "normal_map": false
+          },
+          "native_sha256": "5555e5083ee6ade66629da61da59ab8828686c6d0633ec38b59eeace9de4efde",
+          "winding_normalization": {
+            "changed_face_winding": 5570,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "cleaned_winding_normalization": {
+            "changed_face_winding": 2232,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "cleanup": {
+            "raw_triangles": 687238,
+            "cleaned_triangles": 683764,
+            "removed_triangles": 3474,
+            "threshold_faces": 687.238,
+            "refitted": false
+          },
+          "orientation_candidates": [
+            {
+              "yaw": 0,
+              "front_iou_proxy": 0.9501105146826649,
+              "placement": {
+                "parameters": [
+                  0.004124320023617599,
+                  0.0015430230415276374,
+                  0.9684285425534038
+                ],
+                "optimizer_success": true,
+                "evaluations": 329,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  0.9732900571263368,
+                  0.0,
+                  0.0,
+                  0.007884204159295721
+                ],
+                [
+                  0.0,
+                  0.9732900571263368,
+                  0.0,
+                  1.0041322595221964
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.9732900571263368,
+                  0.00030917745147957844
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 90,
+              "front_iou_proxy": 0.6710097719869706,
+              "placement": {
+                "parameters": [
+                  0.05022672031110237,
+                  -0.05699843270442536,
+                  0.932405641098847
+                ],
+                "optimizer_success": true,
+                "evaluations": 126,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  5.737998815140593e-17,
+                  0.0,
+                  0.9370863205841246,
+                  0.050434966733761084
+                ],
+                [
+                  0.0,
+                  0.9370863205841246,
+                  0.0,
+                  0.9455114087503911
+                ],
+                [
+                  -0.9370863205841246,
+                  0.0,
+                  5.737998815140593e-17,
+                  -0.0011799483833376053
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 180,
+              "front_iou_proxy": 0.8812704066488573,
+              "placement": {
+                "parameters": [
+                  -0.0044410716620038645,
+                  0.0029426736063078063,
+                  0.9831207994320458
+                ],
+                "optimizer_success": true,
+                "evaluations": 186,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  -0.9880560691844125,
+                  0.0,
+                  1.2100197025048065e-16,
+                  -0.008255630647833537
+                ],
+                [
+                  0.0,
+                  0.9880560691844125,
+                  0.0,
+                  1.0055707939005842
+                ],
+                [
+                  -1.2100197025048065e-16,
+                  0.0,
+                  -0.9880560691844125,
+                  -0.00042770514779898937
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 270,
+              "front_iou_proxy": 0.666108319374651,
+              "placement": {
+                "parameters": [
+                  -0.041578874744518025,
+                  -0.0854053589218504,
+                  0.9042824713112034
+                ],
+                "optimizer_success": true,
+                "evaluations": 153,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  -1.669478879220771e-16,
+                  0.0,
+                  -0.9088219723886253,
+                  -0.04185451716219765
+                ],
+                [
+                  0.0,
+                  0.9088219723886253,
+                  0.0,
+                  0.9170374953185702
+                ],
+                [
+                  0.9088219723886253,
+                  0.0,
+                  -1.669478879220771e-16,
+                  0.004679103414465901
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            }
+          ],
+          "chosen_yaw": 0,
+          "orientation_iou_margin": 0.06884010803380769,
+          "orientation_unconfirmed": false,
+          "transform": [
+            [
+              0.9732900571263368,
+              0.0,
+              0.0,
+              0.007884204159295721
+            ],
+            [
+              0.0,
+              0.9732900571263368,
+              0.0,
+              1.0041322595221964
+            ],
+            [
+              0.0,
+              0.0,
+              0.9732900571263368,
+              0.00030917745147957844
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "metrics": {
+            "native": {
+              "front": {
+                "valid": true,
+                "iou": 0.948921925765482,
+                "contour_pixels": 2.080807670388987,
+                "thin_recall": 1.0,
+                "thin_samples": 22,
+                "reference_pixels": 49478,
+                "rendered_pixels": 49498
+              },
+              "front_left": {
+                "valid": true,
+                "iou": 0.8441833590138675,
+                "contour_pixels": 7.498990174955374,
+                "thin_recall": null,
+                "thin_samples": 14,
+                "reference_pixels": 57917,
+                "rendered_pixels": 56983
+              },
+              "left": {
+                "valid": true,
+                "iou": 0.7924775255743465,
+                "contour_pixels": 10.90698068758044,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 53946,
+                "rendered_pixels": 50136
+              },
+              "back_left": {
+                "valid": true,
+                "iou": 0.8110134271099744,
+                "contour_pixels": 10.348387179679374,
+                "thin_recall": null,
+                "thin_samples": 15,
+                "reference_pixels": 56405,
+                "rendered_pixels": 56892
+              },
+              "back": {
+                "valid": true,
+                "iou": 0.8471957478005865,
+                "contour_pixels": 7.411470931783494,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 50478,
+                "rendered_pixels": 50305
+              },
+              "back_right": {
+                "valid": true,
+                "iou": 0.832197276641721,
+                "contour_pixels": 8.729983855142587,
+                "thin_recall": null,
+                "thin_samples": 10,
+                "reference_pixels": 57097,
+                "rendered_pixels": 58216
+              },
+              "right": {
+                "valid": true,
+                "iou": 0.7888563049853372,
+                "contour_pixels": 10.821485900399761,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 56069,
+                "rendered_pixels": 53121
+              },
+              "front_right": {
+                "valid": true,
+                "iou": 0.8609683746413578,
+                "contour_pixels": 6.8331616293004664,
+                "thin_recall": null,
+                "thin_samples": 9,
+                "reference_pixels": 57536,
+                "rendered_pixels": 57269
+              }
+            },
+            "cleaned": {
+              "front": {
+                "valid": true,
+                "iou": 0.948921925765482,
+                "contour_pixels": 2.080807670388987,
+                "thin_recall": 1.0,
+                "thin_samples": 22,
+                "reference_pixels": 49478,
+                "rendered_pixels": 49498
+              },
+              "front_left": {
+                "valid": true,
+                "iou": 0.8441833590138675,
+                "contour_pixels": 7.498990174955374,
+                "thin_recall": null,
+                "thin_samples": 14,
+                "reference_pixels": 57917,
+                "rendered_pixels": 56983
+              },
+              "left": {
+                "valid": true,
+                "iou": 0.7924775255743465,
+                "contour_pixels": 10.90698068758044,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 53946,
+                "rendered_pixels": 50136
+              },
+              "back_left": {
+                "valid": true,
+                "iou": 0.8112338710966854,
+                "contour_pixels": 10.271836945918027,
+                "thin_recall": null,
+                "thin_samples": 15,
+                "reference_pixels": 56405,
+                "rendered_pixels": 56875
+              },
+              "back": {
+                "valid": true,
+                "iou": 0.8471957478005865,
+                "contour_pixels": 7.411470931783494,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 50478,
+                "rendered_pixels": 50305
+              },
+              "back_right": {
+                "valid": true,
+                "iou": 0.832197276641721,
+                "contour_pixels": 8.729983855142587,
+                "thin_recall": null,
+                "thin_samples": 10,
+                "reference_pixels": 57097,
+                "rendered_pixels": 58216
+              },
+              "right": {
+                "valid": true,
+                "iou": 0.7888950783144374,
+                "contour_pixels": 10.82225130490179,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 56069,
+                "rendered_pixels": 53118
+              },
+              "front_right": {
+                "valid": true,
+                "iou": 0.8611917308471828,
+                "contour_pixels": 6.825177456802718,
+                "thin_recall": null,
+                "thin_samples": 9,
+                "reference_pixels": 57536,
+                "rendered_pixels": 57253
+              }
+            }
+          },
+          "raw_reserved": {
+            "expected_views": 7,
+            "valid_views": 7,
+            "complete": true,
+            "mean_contour_pixels": 8.93578005126307,
+            "mean_iou": 0.8252702879667416,
+            "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+          },
+          "cleanup_screen": {
+            "accepted": false,
+            "before": {
+              "expected_views": 7,
+              "valid_views": 7,
+              "complete": true,
+              "mean_contour_pixels": 8.93578005126307,
+              "mean_iou": 0.8252702879667416,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "after": {
+              "expected_views": 7,
+              "valid_views": 7,
+              "complete": true,
+              "mean_contour_pixels": 8.923813051012061,
+              "mean_iou": 0.8253392270412611,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "absolute_gain_pixels": 0.011967000251008386,
+            "all_views_stable": true,
+            "global_promotion": false
+          }
+        }
+      },
+      "production_changed": false,
+      "architecture_comparison": {
+        "accepted": true,
+        "before": {
+          "expected_views": 7,
+          "valid_views": 7,
+          "complete": true,
+          "mean_contour_pixels": 15.374622255190122,
+          "mean_iou": 0.7067488608743983,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "after": {
+          "expected_views": 7,
+          "valid_views": 7,
+          "complete": true,
+          "mean_contour_pixels": 8.93578005126307,
+          "mean_iou": 0.8252702879667416,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "absolute_gain_pixels": 6.438842203927052,
+        "all_views_stable": true,
+        "global_promotion": false,
+        "orientation_margin_passed": true,
+        "semantic_orientation_confirmed": false,
+        "observed_front_preserved": false,
+        "candidate_for_further_seeds": false
+      },
+      "source_unchanged": true
+    },
+    "capy": {
+      "source": "58e682a2-907f-4925-98d4-373c755b190e",
+      "conditioning_sha256": "53ccea4b48194985232c5efb5de9e385fe749c6f5579d607766661fbc9d80a43",
+      "engines": {
+        "triposr-single": {
+          "status": "completed",
+          "conditioning_sha256": "53ccea4b48194985232c5efb5de9e385fe749c6f5579d607766661fbc9d80a43",
+          "new_inference_executed": false,
+          "inference_reused_from": "data\\experiments\\single-view-engines-v1\\capy\\triposr-single\\native.glb",
+          "reused_native_sha256": "c211011e5a5008808b02e0ba33fda2fe1350ec01e8c898573a555fb99af72a61",
+          "stats": {
+            "engine": "TripoSR",
+            "weights_revision": "5b521936b01fbe1890f6f9baed0254ab6351c04a",
+            "native_up": "Z",
+            "background": "gray 128",
+            "extraction": "CPU marching cubes; density/color evaluation on CUDA",
+            "density_threshold": 25.0,
+            "steps": null,
+            "adapter": "triposr-single",
+            "resolution": 256,
+            "seed": 12345,
+            "seconds": 6.73,
+            "peak_torch_allocated_mb": 2523.91,
+            "coordinate_system": "Y-up",
+            "conditioning_roles": [
+              "front"
+            ],
+            "native_triangles": 129212,
+            "fragment_cleanup": false,
+            "polygon_reduction": false,
+            "textured": false,
+            "limitation": "Same frontal image information; native encoder/background processing differs. Native output may already include engine-internal processing; yaw is not assumed semantically confirmed."
+          },
+          "native": {
+            "triangles": 129212,
+            "vertices": 64610,
+            "bounds": [
+              [
+                -0.33018267154693604,
+                -0.5015087127685547,
+                -0.3237384557723999
+              ],
+              [
+                0.35771286487579346,
+                0.5053989887237549,
+                0.32350248098373413
+              ]
+            ],
+            "closed_after_exact_weld": true,
+            "winding_consistent": true,
+            "base_color_texture": false,
+            "normal_map": false
+          },
+          "native_sha256": "c211011e5a5008808b02e0ba33fda2fe1350ec01e8c898573a555fb99af72a61",
+          "winding_normalization": {
+            "changed_face_winding": 129204,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "cleaned_winding_normalization": {
+            "changed_face_winding": 129204,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "cleanup": {
+            "raw_triangles": 129212,
+            "cleaned_triangles": 129204,
+            "removed_triangles": 8,
+            "threshold_faces": 129.212,
+            "refitted": false
+          },
+          "orientation_candidates": [
+            {
+              "yaw": 0,
+              "front_iou_proxy": 0.8504398826979472,
+              "placement": {
+                "parameters": [
+                  -0.04729435922325975,
+                  -0.028952564728870915,
+                  1.0202086925440854
+                ],
+                "optimizer_success": true,
+                "evaluations": 142,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  2.0264194841931644,
+                  0.0,
+                  0.0,
+                  -0.07518860538873581
+                ],
+                [
+                  0.0,
+                  2.0264194841931644,
+                  0.0,
+                  0.9671136373461982
+                ],
+                [
+                  0.0,
+                  0.0,
+                  2.0264194841931644,
+                  0.0008863876072054696
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 90,
+              "front_iou_proxy": 0.9256470588235294,
+              "placement": {
+                "parameters": [
+                  0.003935949330288708,
+                  0.03396509898221323,
+                  1.082292884510481
+                ],
+                "optimizer_success": true,
+                "evaluations": 228,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  1.3163336766531223e-16,
+                  0.0,
+                  2.149736034209382,
+                  0.004190052798546796
+                ],
+                [
+                  0.0,
+                  2.149736034209382,
+                  0.0,
+                  1.0297743361014646
+                ],
+                [
+                  -2.149736034209382,
+                  0.0,
+                  1.3163336766531223e-16,
+                  0.028801859980910817
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 180,
+              "front_iou_proxy": 0.832741003998223,
+              "placement": {
+                "parameters": [
+                  0.0549697039489983,
+                  -0.02361415320239397,
+                  1.0209553914465053
+                ],
+                "optimizer_success": true,
+                "evaluations": 95,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  -2.027902636822374,
+                  0.0,
+                  2.4834644731669977e-16,
+                  0.08288364892423847
+                ],
+                [
+                  0.0,
+                  2.027902636822374,
+                  0.0,
+                  0.9724477132757819
+                ],
+                [
+                  -2.4834644731669977e-16,
+                  0.0,
+                  -2.027902636822374,
+                  0.0003433063810060744
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 270,
+              "front_iou_proxy": 0.9636711281070746,
+              "placement": {
+                "parameters": [
+                  -0.004373906277000066,
+                  -0.045969401846927695,
+                  1.0218659975377375
+                ],
+                "optimizer_success": true,
+                "evaluations": 184,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  -3.728519270993972e-16,
+                  0.0,
+                  -2.0297113549201353,
+                  -0.004614011692829522
+                ],
+                [
+                  0.0,
+                  2.0297113549201353,
+                  0.0,
+                  0.9500950212420917
+                ],
+                [
+                  2.0297113549201353,
+                  0.0,
+                  -3.728519270993972e-16,
+                  -0.026870131249849327
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            }
+          ],
+          "chosen_yaw": 270,
+          "orientation_iou_margin": 0.03802406928354518,
+          "orientation_unconfirmed": false,
+          "transform": [
+            [
+              -3.728519270993972e-16,
+              0.0,
+              -2.0297113549201353,
+              -0.004614011692829522
+            ],
+            [
+              0.0,
+              2.0297113549201353,
+              0.0,
+              0.9500950212420917
+            ],
+            [
+              2.0297113549201353,
+              0.0,
+              -3.728519270993972e-16,
+              -0.026870131249849327
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "metrics": {
+            "native": {
+              "front": {
+                "valid": true,
+                "iou": 0.9683698296836983,
+                "contour_pixels": 1.6217416540153167,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 65675,
+                "rendered_pixels": 65383
+              },
+              "front_left": {
+                "valid": true,
+                "iou": 0.8139590999577728,
+                "contour_pixels": 11.838795142901299,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 78681,
+                "rendered_pixels": 71669
+              },
+              "left": {
+                "valid": true,
+                "iou": 0.6839556655547187,
+                "contour_pixels": 20.67229851295821,
+                "thin_recall": 0.125,
+                "thin_samples": 32,
+                "reference_pixels": 79249,
+                "rendered_pixels": 61592
+              },
+              "back_left": {
+                "valid": true,
+                "iou": 0.75568351511821,
+                "contour_pixels": 16.5589914790638,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 77787,
+                "rendered_pixels": 69176
+              },
+              "back": {
+                "valid": true,
+                "iou": 0.832470329468909,
+                "contour_pixels": 8.859164557891646,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 64057,
+                "rendered_pixels": 55913
+              },
+              "back_right": {
+                "valid": true,
+                "iou": 0.7656294877932025,
+                "contour_pixels": 15.960436534782804,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 77986,
+                "rendered_pixels": 69550
+              },
+              "right": {
+                "valid": true,
+                "iou": 0.6740640023308891,
+                "contour_pixels": 21.033836748696395,
+                "thin_recall": 0.42424242424242425,
+                "thin_samples": 33,
+                "reference_pixels": 78345,
+                "rendered_pixels": 59551
+              },
+              "front_right": {
+                "valid": true,
+                "iou": 0.7974953143636054,
+                "contour_pixels": 13.210037637240593,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 78110,
+                "rendered_pixels": 69583
+              }
+            },
+            "cleaned": {
+              "front": {
+                "valid": true,
+                "iou": 0.9683698296836983,
+                "contour_pixels": 1.6217416540153167,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 65675,
+                "rendered_pixels": 65383
+              },
+              "front_left": {
+                "valid": true,
+                "iou": 0.8139590999577728,
+                "contour_pixels": 11.838795142901299,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 78681,
+                "rendered_pixels": 71669
+              },
+              "left": {
+                "valid": true,
+                "iou": 0.6839556655547187,
+                "contour_pixels": 20.67229851295821,
+                "thin_recall": 0.125,
+                "thin_samples": 32,
+                "reference_pixels": 79249,
+                "rendered_pixels": 61592
+              },
+              "back_left": {
+                "valid": true,
+                "iou": 0.75568351511821,
+                "contour_pixels": 16.5589914790638,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 77787,
+                "rendered_pixels": 69176
+              },
+              "back": {
+                "valid": true,
+                "iou": 0.832470329468909,
+                "contour_pixels": 8.859164557891646,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 64057,
+                "rendered_pixels": 55913
+              },
+              "back_right": {
+                "valid": true,
+                "iou": 0.7656294877932025,
+                "contour_pixels": 15.960436534782804,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 77986,
+                "rendered_pixels": 69550
+              },
+              "right": {
+                "valid": true,
+                "iou": 0.6740640023308891,
+                "contour_pixels": 21.033836748696395,
+                "thin_recall": 0.42424242424242425,
+                "thin_samples": 33,
+                "reference_pixels": 78345,
+                "rendered_pixels": 59551
+              },
+              "front_right": {
+                "valid": true,
+                "iou": 0.7974953143636054,
+                "contour_pixels": 13.210037637240593,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 78110,
+                "rendered_pixels": 69583
+              }
+            }
+          },
+          "raw_reserved": {
+            "expected_views": 7,
+            "valid_views": 7,
+            "complete": true,
+            "mean_contour_pixels": 15.44765151621925,
+            "mean_iou": 0.7604653449410438,
+            "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+          },
+          "cleanup_screen": {
+            "accepted": false,
+            "before": {
+              "expected_views": 7,
+              "valid_views": 7,
+              "complete": true,
+              "mean_contour_pixels": 15.44765151621925,
+              "mean_iou": 0.7604653449410438,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "after": {
+              "expected_views": 7,
+              "valid_views": 7,
+              "complete": true,
+              "mean_contour_pixels": 15.44765151621925,
+              "mean_iou": 0.7604653449410438,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "absolute_gain_pixels": 0.0,
+            "all_views_stable": true,
+            "global_promotion": false
+          }
+        },
+        "hunyuan-mini-single": {
+          "status": "completed",
+          "conditioning_sha256": "53ccea4b48194985232c5efb5de9e385fe749c6f5579d607766661fbc9d80a43",
+          "new_inference_executed": false,
+          "inference_reused_from": "data\\experiments\\single-view-engines-v1\\capy\\hunyuan-mini-single\\native.glb",
+          "reused_native_sha256": "21264519e2a3cdeb4c614d76af335d063a819c535ea0c14bdd8609506cdb7963",
+          "stats": {
+            "engine": "Hunyuan3D-2mini Turbo",
+            "shape_steps": 5,
+            "shape_resolution": 256,
+            "shape_seconds": 73.6,
+            "seed": 12345,
+            "weights_revision": "f90a0f7df7d5e6f71109cf333f6a95a0ae3194a6",
+            "weights_subfolder": "hunyuan3d-dit-v2-mini-turbo",
+            "conditioning_views": [
+              "single image"
+            ],
+            "native_up": "Y",
+            "background": "native Hunyuan processor",
+            "steps": 5,
+            "adapter": "hunyuan-mini-single",
+            "resolution": 256,
+            "seconds": 73.95,
+            "peak_torch_allocated_mb": 2467.77,
+            "coordinate_system": "Y-up",
+            "conditioning_roles": [
+              "front"
+            ],
+            "native_triangles": 549650,
+            "fragment_cleanup": false,
+            "polygon_reduction": false,
+            "textured": false,
+            "limitation": "Same frontal image information; native encoder/background processing differs. Native output may already include engine-internal processing; yaw is not assumed semantically confirmed."
+          },
+          "native": {
+            "triangles": 549650,
+            "vertices": 274698,
+            "bounds": [
+              [
+                -0.7162581086158752,
+                -0.9997335076332092,
+                -0.7763978838920593
+              ],
+              [
+                0.7080790400505066,
+                0.9940785765647888,
+                0.7663570642471313
+              ]
+            ],
+            "closed_after_exact_weld": false,
+            "winding_consistent": true,
+            "base_color_texture": false,
+            "normal_map": false
+          },
+          "native_sha256": "21264519e2a3cdeb4c614d76af335d063a819c535ea0c14bdd8609506cdb7963",
+          "winding_normalization": {
+            "changed_face_winding": 0,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "cleaned_winding_normalization": {
+            "changed_face_winding": 0,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "cleanup": {
+            "raw_triangles": 549650,
+            "cleaned_triangles": 549476,
+            "removed_triangles": 174,
+            "threshold_faces": 549.65,
+            "refitted": false
+          },
+          "orientation_candidates": [
+            {
+              "yaw": 0,
+              "front_iou_proxy": 0.9337209302325581,
+              "placement": {
+                "parameters": [
+                  -0.003363008543127153,
+                  -0.01106995788218092,
+                  1.0001013241597076
+                ],
+                "optimizer_success": true,
+                "evaluations": 132,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  1.0032051988108939,
+                  0.0,
+                  0.0,
+                  0.0007394833818076493
+                ],
+                [
+                  0.0,
+                  1.0032051988108939,
+                  0.0,
+                  0.9917695783924632
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0032051988108939,
+                  0.005292589850529308
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 90,
+              "front_iou_proxy": 0.8192904656319291,
+              "placement": {
+                "parameters": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "optimizer_success": true,
+                "evaluations": 40,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  6.142237820972791e-17,
+                  0.0,
+                  1.0031035601855582,
+                  0.005035990966504174
+                ],
+                [
+                  0.0,
+                  1.0031035601855582,
+                  0.0,
+                  1.0028362407436682
+                ],
+                [
+                  -1.0031035601855582,
+                  0.0,
+                  6.142237820972791e-17,
+                  -0.004102226398461541
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 180,
+              "front_iou_proxy": 0.8928,
+              "placement": {
+                "parameters": [
+                  0.004447714109530357,
+                  -0.020544609510802586,
+                  1.008448458286123
+                ],
+                "optimizer_success": true,
+                "evaluations": 149,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  -1.0115782387704475,
+                  0.0,
+                  1.2388260521973455e-16,
+                  0.0003105497785293081
+                ],
+                [
+                  0.0,
+                  1.0115782387704475,
+                  0.0,
+                  0.9823211758883569
+                ],
+                [
+                  -1.2388260521973455e-16,
+                  0.0,
+                  -1.0115782387704475,
+                  -0.004597022982528237
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 270,
+              "front_iou_proxy": 0.8043001316366828,
+              "placement": {
+                "parameters": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "optimizer_success": true,
+                "evaluations": 50,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  -1.8426713462918374e-16,
+                  0.0,
+                  -1.0031035601855582,
+                  -0.005035990966504174
+                ],
+                [
+                  0.0,
+                  1.0031035601855582,
+                  0.0,
+                  1.0028362407436682
+                ],
+                [
+                  1.0031035601855582,
+                  0.0,
+                  -1.8426713462918374e-16,
+                  0.004102226398461652
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            }
+          ],
+          "chosen_yaw": 0,
+          "orientation_iou_margin": 0.04092093023255805,
+          "orientation_unconfirmed": false,
+          "transform": [
+            [
+              1.0032051988108939,
+              0.0,
+              0.0,
+              0.0007394833818076493
+            ],
+            [
+              0.0,
+              1.0032051988108939,
+              0.0,
+              0.9917695783924632
+            ],
+            [
+              0.0,
+              0.0,
+              1.0032051988108939,
+              0.005292589850529308
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "metrics": {
+            "native": {
+              "front": {
+                "valid": true,
+                "iou": 0.9264124436977711,
+                "contour_pixels": 3.820349586333545,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 65675,
+                "rendered_pixels": 67338
+              },
+              "front_left": {
+                "valid": true,
+                "iou": 0.8514781705552876,
+                "contour_pixels": 8.953182655612327,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 78681,
+                "rendered_pixels": 71061
+              },
+              "left": {
+                "valid": true,
+                "iou": 0.7181262329832988,
+                "contour_pixels": 18.066565391067407,
+                "thin_recall": 0.0,
+                "thin_samples": 32,
+                "reference_pixels": 79249,
+                "rendered_pixels": 60969
+              },
+              "back_left": {
+                "valid": true,
+                "iou": 0.8270869876720113,
+                "contour_pixels": 11.124592912316444,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 77787,
+                "rendered_pixels": 70123
+              },
+              "back": {
+                "valid": true,
+                "iou": 0.8975087053337917,
+                "contour_pixels": 5.3903445872004685,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 64057,
+                "rendered_pixels": 62911
+              },
+              "back_right": {
+                "valid": true,
+                "iou": 0.8326687850421426,
+                "contour_pixels": 10.837556396810477,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 77986,
+                "rendered_pixels": 71393
+              },
+              "right": {
+                "valid": true,
+                "iou": 0.712823188837949,
+                "contour_pixels": 18.250965069653518,
+                "thin_recall": 0.0,
+                "thin_samples": 33,
+                "reference_pixels": 78345,
+                "rendered_pixels": 59515
+              },
+              "front_right": {
+                "valid": true,
+                "iou": 0.8344838839240888,
+                "contour_pixels": 10.363056829013718,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 78110,
+                "rendered_pixels": 68047
+              }
+            },
+            "cleaned": {
+              "front": {
+                "valid": true,
+                "iou": 0.9264124436977711,
+                "contour_pixels": 3.820349586333545,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 65675,
+                "rendered_pixels": 67338
+              },
+              "front_left": {
+                "valid": true,
+                "iou": 0.8514781705552876,
+                "contour_pixels": 8.953182655612327,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 78681,
+                "rendered_pixels": 71061
+              },
+              "left": {
+                "valid": true,
+                "iou": 0.7181262329832988,
+                "contour_pixels": 18.066565391067407,
+                "thin_recall": 0.0,
+                "thin_samples": 32,
+                "reference_pixels": 79249,
+                "rendered_pixels": 60969
+              },
+              "back_left": {
+                "valid": true,
+                "iou": 0.8270869876720113,
+                "contour_pixels": 11.124592912316444,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 77787,
+                "rendered_pixels": 70123
+              },
+              "back": {
+                "valid": true,
+                "iou": 0.8975087053337917,
+                "contour_pixels": 5.3903445872004685,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 64057,
+                "rendered_pixels": 62911
+              },
+              "back_right": {
+                "valid": true,
+                "iou": 0.8326687850421426,
+                "contour_pixels": 10.837556396810477,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 77986,
+                "rendered_pixels": 71393
+              },
+              "right": {
+                "valid": true,
+                "iou": 0.712823188837949,
+                "contour_pixels": 18.250965069653518,
+                "thin_recall": 0.0,
+                "thin_samples": 33,
+                "reference_pixels": 78345,
+                "rendered_pixels": 59515
+              },
+              "front_right": {
+                "valid": true,
+                "iou": 0.8344838839240888,
+                "contour_pixels": 10.363056829013718,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 78110,
+                "rendered_pixels": 68047
+              }
+            }
+          },
+          "raw_reserved": {
+            "expected_views": 7,
+            "valid_views": 7,
+            "complete": true,
+            "mean_contour_pixels": 11.855180548810623,
+            "mean_iou": 0.8105965649069385,
+            "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+          },
+          "cleanup_screen": {
+            "accepted": false,
+            "before": {
+              "expected_views": 7,
+              "valid_views": 7,
+              "complete": true,
+              "mean_contour_pixels": 11.855180548810623,
+              "mean_iou": 0.8105965649069385,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "after": {
+              "expected_views": 7,
+              "valid_views": 7,
+              "complete": true,
+              "mean_contour_pixels": 11.855180548810623,
+              "mean_iou": 0.8105965649069385,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "absolute_gain_pixels": 0.0,
+            "all_views_stable": true,
+            "global_promotion": false
+          }
+        }
+      },
+      "production_changed": false,
+      "architecture_comparison": {
+        "accepted": true,
+        "before": {
+          "expected_views": 7,
+          "valid_views": 7,
+          "complete": true,
+          "mean_contour_pixels": 15.44765151621925,
+          "mean_iou": 0.7604653449410438,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "after": {
+          "expected_views": 7,
+          "valid_views": 7,
+          "complete": true,
+          "mean_contour_pixels": 11.855180548810623,
+          "mean_iou": 0.8105965649069385,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "absolute_gain_pixels": 3.5924709674086266,
+        "all_views_stable": true,
+        "global_promotion": false,
+        "orientation_margin_passed": true,
+        "semantic_orientation_confirmed": false,
+        "observed_front_preserved": false,
+        "candidate_for_further_seeds": false
+      },
+      "source_unchanged": true
+    },
+    "chest": {
+      "source": "ab425c5c-d447-4f1c-a1bb-5158c958e35c",
+      "conditioning_sha256": "692098bf7281e215070f78a0e2d9cd1772c81017aca73ec87cd41f360ded0c6c",
+      "engines": {
+        "triposr-single": {
+          "status": "completed",
+          "conditioning_sha256": "692098bf7281e215070f78a0e2d9cd1772c81017aca73ec87cd41f360ded0c6c",
+          "new_inference_executed": false,
+          "inference_reused_from": "data\\experiments\\single-view-engines-v1\\chest\\triposr-single\\native.glb",
+          "reused_native_sha256": "23fff69318fdf57baa65dd8e02f22c69f463f6a58815460dfce58206604e62f1",
+          "stats": {
+            "engine": "TripoSR",
+            "weights_revision": "5b521936b01fbe1890f6f9baed0254ab6351c04a",
+            "native_up": "Z",
+            "background": "gray 128",
+            "extraction": "CPU marching cubes; density/color evaluation on CUDA",
+            "density_threshold": 25.0,
+            "steps": null,
+            "adapter": "triposr-single",
+            "resolution": 256,
+            "seed": 12345,
+            "seconds": 6.66,
+            "peak_torch_allocated_mb": 2523.91,
+            "coordinate_system": "Y-up",
+            "conditioning_roles": [
+              "front"
+            ],
+            "native_triangles": 133888,
+            "fragment_cleanup": false,
+            "polygon_reduction": false,
+            "textured": false,
+            "limitation": "Same frontal image information; native encoder/background processing differs. Native output may already include engine-internal processing; yaw is not assumed semantically confirmed."
+          },
+          "native": {
+            "triangles": 133888,
+            "vertices": 66940,
+            "bounds": [
+              [
+                -0.25276196002960205,
+                -0.2998027205467224,
+                -0.49997687339782715
+              ],
+              [
+                0.24940752983093262,
+                0.2963378429412842,
+                0.5081197023391724
+              ]
+            ],
+            "closed_after_exact_weld": true,
+            "winding_consistent": true,
+            "base_color_texture": false,
+            "normal_map": false
+          },
+          "native_sha256": "23fff69318fdf57baa65dd8e02f22c69f463f6a58815460dfce58206604e62f1",
+          "winding_normalization": {
+            "changed_face_winding": 133888,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "cleaned_winding_normalization": {
+            "changed_face_winding": 133888,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "cleanup": {
+            "raw_triangles": 133888,
+            "cleaned_triangles": 133888,
+            "removed_triangles": 0,
+            "threshold_faces": 133.888,
+            "refitted": false
+          },
+          "orientation_candidates": [
+            {
+              "yaw": 0,
+              "front_iou_proxy": 0.5415368639667705,
+              "placement": {
+                "parameters": [
+                  -0.26562269089291046,
+                  0.014089086944474291,
+                  1.0745772959723625
+                ],
+                "optimizer_success": true,
+                "evaluations": 110,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  2.1318935543189603,
+                  0.0,
+                  0.0,
+                  -0.26168000377161243
+                ],
+                [
+                  0.0,
+                  2.1318935543189603,
+                  0.0,
+                  0.6192576109804504
+                ],
+                [
+                  0.0,
+                  0.0,
+                  2.1318935543189603,
+                  0.00532878028469067
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 90,
+              "front_iou_proxy": 0.95830920671685,
+              "placement": {
+                "parameters": [
+                  0.08843043948617345,
+                  -0.014591666236466704,
+                  0.9607117307250053
+                ],
+                "optimizer_success": true,
+                "evaluations": 162,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  1.167083168669184e-16,
+                  0.0,
+                  1.905991457262213,
+                  0.08050819639302681
+                ],
+                [
+                  0.0,
+                  1.905991457262213,
+                  0.0,
+                  0.5902857809785391
+                ],
+                [
+                  -1.905991457262213,
+                  0.0,
+                  1.167083168669184e-16,
+                  -0.008686763011046813
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 180,
+              "front_iou_proxy": 0.549662487945998,
+              "placement": {
+                "parameters": [
+                  0.2614459600770308,
+                  -0.21673738777662038,
+                  1.1483822531780186
+                ],
+                "optimizer_success": true,
+                "evaluations": 274,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  -2.278317932661281,
+                  0.0,
+                  2.7901347636736523e-16,
+                  0.25644455887230966
+                ],
+                [
+                  0.0,
+                  2.278317932661281,
+                  0.0,
+                  0.38949191229519986
+                ],
+                [
+                  -2.7901347636736523e-16,
+                  0.0,
+                  -2.278317932661281,
+                  -0.02144275116256901
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 270,
+              "front_iou_proxy": 0.9905604719764012,
+              "placement": {
+                "parameters": [
+                  -0.005827972493218829,
+                  -0.028442151349154808,
+                  0.9552880771257353
+                ],
+                "optimizer_success": true,
+                "evaluations": 188,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  -3.481483364013148e-16,
+                  0.0,
+                  -1.8952312707288843,
+                  0.0017802959058267204
+                ],
+                [
+                  0.0,
+                  1.8952312707288843,
+                  0.0,
+                  0.576465083921987
+                ],
+                [
+                  1.8952312707288843,
+                  0.0,
+                  -3.481483364013148e-16,
+                  0.0010866469763869172
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            }
+          ],
+          "chosen_yaw": 270,
+          "orientation_iou_margin": 0.03225126525955113,
+          "orientation_unconfirmed": false,
+          "transform": [
+            [
+              -3.481483364013148e-16,
+              0.0,
+              -1.8952312707288843,
+              0.0017802959058267204
+            ],
+            [
+              0.0,
+              1.8952312707288843,
+              0.0,
+              0.576465083921987
+            ],
+            [
+              1.8952312707288843,
+              0.0,
+              -3.481483364013148e-16,
+              0.0010866469763869172
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "metrics": {
+            "native": {
+              "front": {
+                "valid": true,
+                "iou": 0.9768985369073374,
+                "contour_pixels": 0.883907869775657,
+                "thin_recall": null,
+                "thin_samples": 1,
+                "reference_pixels": 26901,
+                "rendered_pixels": 27011
+              },
+              "front_left": {
+                "valid": true,
+                "iou": 0.8574858069748581,
+                "contour_pixels": 6.300330214939269,
+                "thin_recall": 0.6730769230769231,
+                "thin_samples": 52,
+                "reference_pixels": 29040,
+                "rendered_pixels": 28217
+              },
+              "left": {
+                "valid": true,
+                "iou": 0.8750314940791132,
+                "contour_pixels": 4.586658296911128,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 19607,
+                "rendered_pixels": 17603
+              },
+              "back_left": {
+                "valid": true,
+                "iou": 0.8462472116520142,
+                "contour_pixels": 6.528875164910053,
+                "thin_recall": 0.7272727272727273,
+                "thin_samples": 44,
+                "reference_pixels": 28885,
+                "rendered_pixels": 27396
+              },
+              "back": {
+                "valid": true,
+                "iou": 0.9775123497751235,
+                "contour_pixels": 0.8349183494086998,
+                "thin_recall": null,
+                "thin_samples": 1,
+                "reference_pixels": 26729,
+                "rendered_pixels": 26913
+              },
+              "back_right": {
+                "valid": true,
+                "iou": 0.8527261401265532,
+                "contour_pixels": 6.095470301353226,
+                "thin_recall": 0.6705882352941176,
+                "thin_samples": 85,
+                "reference_pixels": 28805,
+                "rendered_pixels": 27705
+              },
+              "right": {
+                "valid": true,
+                "iou": 0.8661950480040425,
+                "contour_pixels": 4.908662472535614,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 19641,
+                "rendered_pixels": 17291
+              },
+              "front_right": {
+                "valid": true,
+                "iou": 0.8493547023828875,
+                "contour_pixels": 6.32048927308856,
+                "thin_recall": 0.509090909090909,
+                "thin_samples": 55,
+                "reference_pixels": 28908,
+                "rendered_pixels": 27980
+              }
+            },
+            "cleaned": {
+              "front": {
+                "valid": true,
+                "iou": 0.9768985369073374,
+                "contour_pixels": 0.883907869775657,
+                "thin_recall": null,
+                "thin_samples": 1,
+                "reference_pixels": 26901,
+                "rendered_pixels": 27011
+              },
+              "front_left": {
+                "valid": true,
+                "iou": 0.8574858069748581,
+                "contour_pixels": 6.300330214939269,
+                "thin_recall": 0.6730769230769231,
+                "thin_samples": 52,
+                "reference_pixels": 29040,
+                "rendered_pixels": 28217
+              },
+              "left": {
+                "valid": true,
+                "iou": 0.8750314940791132,
+                "contour_pixels": 4.586658296911128,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 19607,
+                "rendered_pixels": 17603
+              },
+              "back_left": {
+                "valid": true,
+                "iou": 0.8462472116520142,
+                "contour_pixels": 6.528875164910053,
+                "thin_recall": 0.7272727272727273,
+                "thin_samples": 44,
+                "reference_pixels": 28885,
+                "rendered_pixels": 27396
+              },
+              "back": {
+                "valid": true,
+                "iou": 0.9775123497751235,
+                "contour_pixels": 0.8349183494086998,
+                "thin_recall": null,
+                "thin_samples": 1,
+                "reference_pixels": 26729,
+                "rendered_pixels": 26913
+              },
+              "back_right": {
+                "valid": true,
+                "iou": 0.8527261401265532,
+                "contour_pixels": 6.095470301353226,
+                "thin_recall": 0.6705882352941176,
+                "thin_samples": 85,
+                "reference_pixels": 28805,
+                "rendered_pixels": 27705
+              },
+              "right": {
+                "valid": true,
+                "iou": 0.8661950480040425,
+                "contour_pixels": 4.908662472535614,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 19641,
+                "rendered_pixels": 17291
+              },
+              "front_right": {
+                "valid": true,
+                "iou": 0.8493547023828875,
+                "contour_pixels": 6.32048927308856,
+                "thin_recall": 0.509090909090909,
+                "thin_samples": 55,
+                "reference_pixels": 28908,
+                "rendered_pixels": 27980
+              }
+            }
+          },
+          "raw_reserved": {
+            "expected_views": 7,
+            "valid_views": 7,
+            "complete": true,
+            "mean_contour_pixels": 5.082200581878078,
+            "mean_iou": 0.8749361075706561,
+            "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+          },
+          "cleanup_screen": {
+            "accepted": false,
+            "before": {
+              "expected_views": 7,
+              "valid_views": 7,
+              "complete": true,
+              "mean_contour_pixels": 5.082200581878078,
+              "mean_iou": 0.8749361075706561,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "after": {
+              "expected_views": 7,
+              "valid_views": 7,
+              "complete": true,
+              "mean_contour_pixels": 5.082200581878078,
+              "mean_iou": 0.8749361075706561,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "absolute_gain_pixels": 0.0,
+            "all_views_stable": true,
+            "global_promotion": false
+          }
+        },
+        "hunyuan-mini-single": {
+          "status": "completed",
+          "conditioning_sha256": "692098bf7281e215070f78a0e2d9cd1772c81017aca73ec87cd41f360ded0c6c",
+          "new_inference_executed": false,
+          "inference_reused_from": "data\\experiments\\single-view-engines-v1\\chest\\hunyuan-mini-single\\native.glb",
+          "reused_native_sha256": "2f7cf035463ab1e069cfc9f4a1e1889017eddba56c0d1d0ebab7c7f9dfae5561",
+          "stats": {
+            "engine": "Hunyuan3D-2mini Turbo",
+            "shape_steps": 5,
+            "shape_resolution": 256,
+            "shape_seconds": 73.7,
+            "seed": 12345,
+            "weights_revision": "f90a0f7df7d5e6f71109cf333f6a95a0ae3194a6",
+            "weights_subfolder": "hunyuan3d-dit-v2-mini-turbo",
+            "conditioning_views": [
+              "single image"
+            ],
+            "native_up": "Y",
+            "background": "native Hunyuan processor",
+            "steps": 5,
+            "adapter": "hunyuan-mini-single",
+            "resolution": 256,
+            "seconds": 74.0,
+            "peak_torch_allocated_mb": 2467.77,
+            "coordinate_system": "Y-up",
+            "conditioning_roles": [
+              "front"
+            ],
+            "native_triangles": 421204,
+            "fragment_cleanup": false,
+            "polygon_reduction": false,
+            "textured": false,
+            "limitation": "Same frontal image information; native encoder/background processing differs. Native output may already include engine-internal processing; yaw is not assumed semantically confirmed."
+          },
+          "native": {
+            "triangles": 421204,
+            "vertices": 210590,
+            "bounds": [
+              [
+                -0.9997739195823669,
+                -0.5967124700546265,
+                -0.5839882493019104
+              ],
+              [
+                0.9936074614524841,
+                0.5852763652801514,
+                0.5729449987411499
+              ]
+            ],
+            "closed_after_exact_weld": false,
+            "winding_consistent": true,
+            "base_color_texture": false,
+            "normal_map": false
+          },
+          "native_sha256": "2f7cf035463ab1e069cfc9f4a1e1889017eddba56c0d1d0ebab7c7f9dfae5561",
+          "winding_normalization": {
+            "changed_face_winding": 0,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "cleaned_winding_normalization": {
+            "changed_face_winding": 0,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "cleanup": {
+            "raw_triangles": 421204,
+            "cleaned_triangles": 421192,
+            "removed_triangles": 12,
+            "threshold_faces": 421.204,
+            "refitted": false
+          },
+          "orientation_candidates": [
+            {
+              "yaw": 0,
+              "front_iou_proxy": 0.935831913685406,
+              "placement": {
+                "parameters": [
+                  -0.02094813548681009,
+                  0.015853617434755465,
+                  0.9794631367228572
+                ],
+                "optimizer_success": true,
+                "evaluations": 214,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  0.9827152456038044,
+                  0.0,
+                  0.0,
+                  -0.017829743448900853
+                ],
+                [
+                  0.0,
+                  0.9827152456038044,
+                  0.0,
+                  0.6229418137763738
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.9827152456038044,
+                  0.007761290607288992
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 90,
+              "front_iou_proxy": 0.6480496453900709,
+              "placement": {
+                "parameters": [
+                  0.12048928736787635,
+                  0.1631514235501718,
+                  1.2832149056368358
+                ],
+                "optimizer_success": true,
+                "evaluations": 155,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  7.8835141220718e-17,
+                  0.0,
+                  1.2874755607185044,
+                  0.12811612176236908
+                ],
+                [
+                  0.0,
+                  1.2874755607185044,
+                  0.0,
+                  0.7714672158023685
+                ],
+                [
+                  -1.2874755607185044,
+                  0.0,
+                  7.8835141220718e-17,
+                  0.003825040723351771
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 180,
+              "front_iou_proxy": 0.9357541899441341,
+              "placement": {
+                "parameters": [
+                  0.029117711332592083,
+                  0.018528208503327682,
+                  0.9857599258765473
+                ],
+                "optimizer_success": true,
+                "evaluations": 154,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  -0.989032941969987,
+                  0.0,
+                  1.2112160266348345e-16,
+                  0.026109085661741322
+                ],
+                [
+                  0.0,
+                  0.989032941969987,
+                  0.0,
+                  0.6256431778244125
+                ],
+                [
+                  -1.2112160266348345e-16,
+                  0.0,
+                  -0.989032941969987,
+                  -0.005321546380989315
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "yaw": 270,
+              "front_iou_proxy": 0.626278118609407,
+              "placement": {
+                "parameters": [
+                  -0.10888391880349234,
+                  0.024090420868633496,
+                  1.1141819556915329
+                ],
+                "optimizer_success": true,
+                "evaluations": 109,
+                "training_roles": [
+                  "front"
+                ],
+                "camera_changed": false,
+                "center_depth_fixed": true
+              },
+              "transform": [
+                [
+                  -2.0535147644406307e-16,
+                  0.0,
+                  -1.1178813711133517,
+                  -0.11483205265023685
+                ],
+                [
+                  0.0,
+                  1.1178813711133517,
+                  0.0,
+                  0.6319227035002852
+                ],
+                [
+                  1.1178813711133517,
+                  0.0,
+                  -2.0535147644406307e-16,
+                  0.010717555171195934
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ]
+            }
+          ],
+          "chosen_yaw": 0,
+          "orientation_iou_margin": 7.772374127190673e-05,
+          "orientation_unconfirmed": true,
+          "transform": [
+            [
+              0.9827152456038044,
+              0.0,
+              0.0,
+              -0.017829743448900853
+            ],
+            [
+              0.0,
+              0.9827152456038044,
+              0.0,
+              0.6229418137763738
+            ],
+            [
+              0.0,
+              0.0,
+              0.9827152456038044,
+              0.007761290607288992
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "metrics": {
+            "native": {
+              "front": {
+                "valid": true,
+                "iou": 0.9321116496267733,
+                "contour_pixels": 2.6978427629098354,
+                "thin_recall": null,
+                "thin_samples": 1,
+                "reference_pixels": 26901,
+                "rendered_pixels": 27714
+              },
+              "front_left": {
+                "valid": true,
+                "iou": 0.9191045367496533,
+                "contour_pixels": 3.723580378414871,
+                "thin_recall": 0.46153846153846156,
+                "thin_samples": 52,
+                "reference_pixels": 29040,
+                "rendered_pixels": 29082
+              },
+              "left": {
+                "valid": true,
+                "iou": 0.8965971138845554,
+                "contour_pixels": 3.7386210798827304,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 19607,
+                "rendered_pixels": 19296
+              },
+              "back_left": {
+                "valid": true,
+                "iou": 0.9106221497287041,
+                "contour_pixels": 3.7586361134439854,
+                "thin_recall": 0.5909090909090909,
+                "thin_samples": 44,
+                "reference_pixels": 28885,
+                "rendered_pixels": 28512
+              },
+              "back": {
+                "valid": true,
+                "iou": 0.9269146453574711,
+                "contour_pixels": 2.8918697399430657,
+                "thin_recall": null,
+                "thin_samples": 1,
+                "reference_pixels": 26729,
+                "rendered_pixels": 27768
+              },
+              "back_right": {
+                "valid": true,
+                "iou": 0.9151942293693336,
+                "contour_pixels": 3.535031019423484,
+                "thin_recall": 0.5647058823529412,
+                "thin_samples": 85,
+                "reference_pixels": 28805,
+                "rendered_pixels": 29076
+              },
+              "right": {
+                "valid": true,
+                "iou": 0.9063234142521535,
+                "contour_pixels": 3.288928312221825,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 19641,
+                "rendered_pixels": 19309
+              },
+              "front_right": {
+                "valid": true,
+                "iou": 0.9221291113245669,
+                "contour_pixels": 3.339969900732281,
+                "thin_recall": 0.41818181818181815,
+                "thin_samples": 55,
+                "reference_pixels": 28908,
+                "rendered_pixels": 29123
+              }
+            },
+            "cleaned": {
+              "front": {
+                "valid": true,
+                "iou": 0.9321116496267733,
+                "contour_pixels": 2.6978427629098354,
+                "thin_recall": null,
+                "thin_samples": 1,
+                "reference_pixels": 26901,
+                "rendered_pixels": 27714
+              },
+              "front_left": {
+                "valid": true,
+                "iou": 0.9191045367496533,
+                "contour_pixels": 3.723580378414871,
+                "thin_recall": 0.46153846153846156,
+                "thin_samples": 52,
+                "reference_pixels": 29040,
+                "rendered_pixels": 29082
+              },
+              "left": {
+                "valid": true,
+                "iou": 0.8965971138845554,
+                "contour_pixels": 3.7386210798827304,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 19607,
+                "rendered_pixels": 19296
+              },
+              "back_left": {
+                "valid": true,
+                "iou": 0.9106221497287041,
+                "contour_pixels": 3.7586361134439854,
+                "thin_recall": 0.5909090909090909,
+                "thin_samples": 44,
+                "reference_pixels": 28885,
+                "rendered_pixels": 28512
+              },
+              "back": {
+                "valid": true,
+                "iou": 0.9269146453574711,
+                "contour_pixels": 2.8918697399430657,
+                "thin_recall": null,
+                "thin_samples": 1,
+                "reference_pixels": 26729,
+                "rendered_pixels": 27768
+              },
+              "back_right": {
+                "valid": true,
+                "iou": 0.9151942293693336,
+                "contour_pixels": 3.535031019423484,
+                "thin_recall": 0.5647058823529412,
+                "thin_samples": 85,
+                "reference_pixels": 28805,
+                "rendered_pixels": 29076
+              },
+              "right": {
+                "valid": true,
+                "iou": 0.9063234142521535,
+                "contour_pixels": 3.288928312221825,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 19641,
+                "rendered_pixels": 19309
+              },
+              "front_right": {
+                "valid": true,
+                "iou": 0.9221291113245669,
+                "contour_pixels": 3.339969900732281,
+                "thin_recall": 0.41818181818181815,
+                "thin_samples": 55,
+                "reference_pixels": 28908,
+                "rendered_pixels": 29123
+              }
+            }
+          },
+          "raw_reserved": {
+            "expected_views": 7,
+            "valid_views": 7,
+            "complete": true,
+            "mean_contour_pixels": 3.4680909348660345,
+            "mean_iou": 0.9138407429523482,
+            "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+          },
+          "cleanup_screen": {
+            "accepted": false,
+            "before": {
+              "expected_views": 7,
+              "valid_views": 7,
+              "complete": true,
+              "mean_contour_pixels": 3.4680909348660345,
+              "mean_iou": 0.9138407429523482,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "after": {
+              "expected_views": 7,
+              "valid_views": 7,
+              "complete": true,
+              "mean_contour_pixels": 3.4680909348660345,
+              "mean_iou": 0.9138407429523482,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "absolute_gain_pixels": 0.0,
+            "all_views_stable": true,
+            "global_promotion": false
+          }
+        }
+      },
+      "production_changed": false,
+      "architecture_comparison": {
+        "accepted": false,
+        "before": {
+          "expected_views": 7,
+          "valid_views": 7,
+          "complete": true,
+          "mean_contour_pixels": 5.082200581878078,
+          "mean_iou": 0.8749361075706561,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "after": {
+          "expected_views": 7,
+          "valid_views": 7,
+          "complete": true,
+          "mean_contour_pixels": 3.4680909348660345,
+          "mean_iou": 0.9138407429523482,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "absolute_gain_pixels": 1.614109647012044,
+        "all_views_stable": false,
+        "global_promotion": false,
+        "orientation_margin_passed": false,
+        "semantic_orientation_confirmed": false,
+        "observed_front_preserved": false,
+        "candidate_for_further_seeds": false
+      },
+      "source_unchanged": true
+    }
+  }
+}

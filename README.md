@@ -12,6 +12,16 @@ A geração preserva a malha densa reconstruída. **Otimizar para jogos** é uma
 
 A auditoria preservou os 224.166/490.578/497.708/373.196 triângulos dos mestres de pescador/gato/capivara/baú, sem deslocamento de vértices. O pescador também foi exportado com UV de 1.024 px, mantendo todos os triângulos. [Auditoria, limites e comportamento dos modos](docs/MALHA-DENSA-E-PERFIS.md).
 
+## Comparação de motores e profundidade
+
+O estudo E01 comparou TripoSR e Hunyuan mini com a mesma imagem frontal, sem redução da malha, nos quatro controles. O mini aproximou melhor o contorno médio das vistas reservadas, mas piorou a frente em todos os casos; nenhuma substituição foi aprovada.
+
+Em E02, um campo de profundidade preservou a projeção frontal e reduziu o erro médio reservado do gato em 16,8%. Regressões por ângulo impediram sua adoção. O ganho é geométrico localizado e não comprova recuperação de detalhes ou correção da pintura.
+
+![Comparação real do gato: referência, controle e profundidade em duas intensidades](docs/images/single-view-study/cat-depth.webp)
+
+[Protocolo, comparação dos quatro objetos e decisões](docs/MOTORES-E-PROFUNDIDADE.md). Próxima hipótese: profundidade por faixas suaves ajustada pelas vistas cardinais, com as oblíquas reservadas. 309 testes Python e 32 JavaScript aprovados nesta rodada.
+
 ## Como uma referência vira um modelo
 
 A sequência utiliza o **pescador**, com oito vistas, como estudo principal. Os recortes documentam entradas, diagnósticos e renderizações reais, incluindo as limitações observadas no protótipo.

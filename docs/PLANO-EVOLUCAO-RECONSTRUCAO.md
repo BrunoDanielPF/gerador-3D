@@ -230,3 +230,10 @@ Adotada exportação densa por padrão na interface e API. O orçamento de triâ
 E01 recebeu uma comparação de perfis da mesma família: três novas inferências regionais Standard, contra Turbo reutilizado com os mesmos recortes, seed e resolução. O erro médio reservado mudou de 6,145 para 6,094 px no pescador, 6,917 para 6,868 px no gato e 10,989 para 10,106 px na capivara. Standard não foi adotado: houve regressões por vista e suporte incompleto a componentes. Âncoras de olhos/focinho também foram avaliadas, sem trilhas conjuntamente consistentes e visíveis; não constituem detecção semântica do relevo da malha. O baú não recebeu inferência facial e permaneceu controle da exportação.
 
 Próxima prioridade: outra arquitetura, quando viável no ambiente, e ablações que separem efeitos de pré-processamento, limpeza de fragmentos e modelo. A comparação Standard não é uma mudança de arquitetura nem demonstra que aumentar passos resolva o problema. [Resultados, imagens e modos de exportação](MALHA-DENSA-E-PERFIS.md). 297 testes Python e 32 JavaScript aprovados.
+
+
+## Comparação controlada de motores e profundidade — 11/12/2026
+
+E01: oito inferências nativas, TripoSR/mini × pescador/gato/capivara/baú, mesma frente, resolução 256 e malha sem redução. Avaliação v3 corrige orientação das faces e fixa profundidade do centro; reutiliza as oito inferências originais por hash. Mini reduz a média reservada nos quatro casos, mas piora a frente e não passa nos critérios. Limpeza isolada sem ganho suficiente. Nenhum motor promovido.
+
+E02: oito transferências de profundidade ao longo dos raios, em duas intensidades. Frente idêntica ao controle, topologia/base preservadas. Gato melhora 16,8% na média reservada, com regressão por vista; pescador/capivara têm ganho insuficiente, baú também regride por vista. Nenhuma variante promovida. Próxima hipótese: três faixas suaves de altura ajustadas por frente/laterais/traseira, preservando as quatro oblíquas para avaliação. E03 e E05 permanecem pendentes. 309 testes Python, 32 JavaScript e sintaxe aprovados. [Resultados, imagens e limites](MOTORES-E-PROFUNDIDADE.md).
