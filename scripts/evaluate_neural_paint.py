@@ -55,7 +55,7 @@ def main():
         result['component_screen']=assess_component_repair(report,surface_metrics,regional_metrics)
     (out/'evaluation.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
     canvas=Image.new('RGB',(1080,60+360*len(roles)),'#151923');draw=ImageDraw.Draw(canvas);font=ImageFont.truetype('C:/Windows/Fonts/segoeui.ttf',20)
-    test_label='Componentes · teste' if report.get('paint_method')=='component-source' else 'Pintura neural · teste'
+    test_label={'component-source':'Componentes · teste','facial-observed':'Consenso facial · teste'}.get(report.get('paint_method'),'Pintura neural · teste')
     for col,label in enumerate(('Referência','Projeção · controle',test_label)):draw.text((5+col*360,10),label,font=font,fill='white')
     for row,role in enumerate(roles):
         for col,im in enumerate((references[role],renders['control'][role],renders['neural'][role])):

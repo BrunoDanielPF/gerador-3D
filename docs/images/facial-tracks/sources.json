@@ -1,0 +1,12 @@
+{
+  "capy-detector.webp": {
+    "file": "data/experiments/facial-neural-v1/capy.jpg",
+    "sha256": "2932c0b12fab87d1c490911a8fc6f5c474ca9b0606fbfea48d8dfca902ca8bf1",
+    "description": "Actual local neural detector on enlarged input crops; boxes include incorrect hypotheses, not 3D renders."
+  },
+  "fisher-detector.webp": {
+    "file": "data/experiments/facial-neural-v1/fisher.jpg",
+    "sha256": "59bbe2ced65c2a4134587084528f9ba0f15ac3003d4c395d792a5194bdd769f2",
+    "description": "Actual local neural detector on enlarged input crops; boxes include incorrect hypotheses, not 3D renders."
+  }
+}

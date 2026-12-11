@@ -119,3 +119,8 @@ Seleção experimental de fonte coerente por região, identificação com suport
 ### Contornos entre modelos — 11/12/2026
 
 Registro limitado de translação/escala 3D implementado com validação local reservada e oito novos testes. Ajuste conjunto do baú reduziu erros de contorno em 30,9%/24,7%; capivara e pescador recusados por ganho insuficiente à esquerda, gato por identidade ambígua. Hipótese circular do estepe passa em um sentido e piora no inverso. Nenhum GLB/textura principal alterado; olho duplicado permanece pendente. 215 testes Python. Próximos passos: correspondências internas e identidade de cabeça/peças, além da revisão do alinhamento do baú antes de integrar uma prévia 3D. [Comparações e limites](CONTORNOS-ENTRE-MODELOS.md).
+
+
+### Correspondências faciais e galeria do pescador — 11/12/2026
+
+Associação em superfície com validação reservada e limpeza por cores observadas implementadas. Na capivara, pontos livres podem encaixar em 3–4 px, mas a superfície visível exige erros de 9–36 px nas associações investigadas. Nenhuma passou; ensaio independente com 1.092 texels suspeitos alterou zero. Gato/pescador/baú impediram pintura indevida. Duas consultas neurais em recortes detectaram regiões, mas confundiram olhos e sobrancelhas, sem promoção. README substituído por oito etapas reais do pescador e mapas da mesma superfície; abstenção facial identificada como controle mantido. Próximo passo: identidade semântica/pontos anatômicos antes de ajustar forma/câmera. [Evidências](CORRESPONDENCIAS-FACIAIS.md).

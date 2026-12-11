@@ -1,0 +1,4332 @@
+{
+  "date": "2026-12-11",
+  "tracks": {
+    "capy": {
+      "source": "58e682a2-907f-4925-98d4-373c755b190e",
+      "source_sha256": "75e59f6a1aa22f1c5f03b64ffca81675d2e78819dc8b17e3a082afdde56b0d2d",
+      "tracks": {
+        "left": {
+          "accepted": false,
+          "training_roles": [
+            "front",
+            "left"
+          ],
+          "validation_role": "front_left",
+          "limitation": "Dark-mark identity hypotheses, not a semantic eye detector. Held-out marks never choose the training association.",
+          "training_attempts": [
+            {
+              "training_indices": [
+                0,
+                0
+              ],
+              "surface": {
+                "accepted": false,
+                "reason": "Drawings and surface do not agree within the allowed residual.",
+                "point": [
+                  0.0775711983442313,
+                  1.6915345191955566,
+                  0.4892935454845421
+                ],
+                "face": 202,
+                "barycentric": [
+                  0.0,
+                  1.951563910473908e-14,
+                  0.9999999999999805
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      226.82857142857142,
+                      126.65714285714286
+                    ],
+                    "projected": [
+                      271.8213641099576,
+                      105.08296306692714
+                    ],
+                    "pixels": 49.89786194708896,
+                    "normalized": 0.09745676161540813
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      221.3469387755102,
+                      128.40816326530611
+                    ],
+                    "projected": [
+                      169.6098720692548,
+                      127.39239025907993
+                    ],
+                    "pixels": 51.747037269467896,
+                    "normalized": 0.10106843216692948
+                  }
+                ],
+                "max_normalized_error": 0.10106843216692948,
+                "free_triangulated_point": [
+                  -0.14929442408406274,
+                  1.6756243251575211,
+                  0.20041078749617722
+                ],
+                "free_triangulation_surface_distance": 0.09467181500633397,
+                "free_triangulation_surface_distance_relative": 0.11756109332771997,
+                "free_projection_errors": [
+                  {
+                    "role": "front",
+                    "pixels": 8.32531056269429
+                  },
+                  {
+                    "role": "left",
+                    "pixels": 7.099889663859437
+                  }
+                ]
+              },
+              "free": {
+                "accepted": true,
+                "point": [
+                  -0.1502896255779368,
+                  1.6698200750909553,
+                  0.1991066297116265
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      226.82857142857142,
+                      126.65714285714286
+                    ],
+                    "projected": [
+                      227.82169101747678,
+                      119.54874296346227
+                    ],
+                    "pixels": 7.177439346058292,
+                    "normalized": 0.014018436222770101
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      221.3469387755102,
+                      128.40816326530611
+                    ],
+                    "projected": [
+                      222.67738120419045,
+                      136.41314143176635
+                    ],
+                    "pixels": 8.11478604163644,
+                    "normalized": 0.015849191487571173
+                  }
+                ],
+                "minimum_ray_angle_degrees": 89.60316772995237,
+                "condition_number": 1.5323911994227841,
+                "max_normalized_error": 0.015849191487571173,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              }
+            },
+            {
+              "training_indices": [
+                1,
+                0
+              ],
+              "surface": {
+                "accepted": false,
+                "reason": "Drawings and surface do not agree within the allowed residual.",
+                "point": [
+                  0.20015774667263028,
+                  1.6842877864837646,
+                  0.38457450270652765
+                ],
+                "face": 256,
+                "barycentric": [
+                  2.004387328304955e-16,
+                  0.0,
+                  0.9999999999999998
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      288.7142857142857,
+                      126.85714285714286
+                    ],
+                    "projected": [
+                      295.49888084166315,
+                      110.46301648940842
+                    ],
+                    "pixels": 17.74255084264039,
+                    "normalized": 0.03465341961453201
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      221.3469387755102,
+                      128.40816326530611
+                    ],
+                    "projected": [
+                      185.68642747687588,
+                      125.50210226071445
+                    ],
+                    "pixels": 35.778726313864716,
+                    "normalized": 0.06988032483176702
+                  }
+                ],
+                "max_normalized_error": 0.06988032483176702,
+                "free_triangulated_point": [
+                  0.17822419456539634,
+                  1.6524032264307262,
+                  0.1856099708645037
+                ],
+                "free_triangulation_surface_distance": 0.09409898247846585,
+                "free_triangulation_surface_distance_relative": 0.11684976421392457,
+                "free_projection_errors": [
+                  {
+                    "role": "front",
+                    "pixels": 3.648376719493038
+                  },
+                  {
+                    "role": "left",
+                    "pixels": 3.4608847609713345
+                  }
+                ]
+              },
+              "free": {
+                "accepted": true,
+                "point": [
+                  0.17802701015163946,
+                  1.6515780302714975,
+                  0.18540165840603878
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      288.7142857142857,
+                      126.85714285714286
+                    ],
+                    "projected": [
+                      289.2194183588845,
+                      123.41065896217131
+                    ],
+                    "pixels": 3.483304498165161,
+                    "normalized": 0.00680332909797883
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      221.3469387755102,
+                      128.40816326530611
+                    ],
+                    "projected": [
+                      221.96512552093753,
+                      131.97466772035256
+                    ],
+                    "pixels": 3.619683533140451,
+                    "normalized": 0.0070696944006649436
+                  }
+                ],
+                "minimum_ray_angle_degrees": 94.51273548924634,
+                "condition_number": 1.5053437587781766,
+                "max_normalized_error": 0.0070696944006649436,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              }
+            }
+          ],
+          "reason": "No jointly visible surface association within training tolerance."
+        },
+        "right": {
+          "accepted": false,
+          "training_roles": [
+            "front",
+            "right"
+          ],
+          "validation_role": "front_right",
+          "limitation": "Dark-mark identity hypotheses, not a semantic eye detector. Held-out marks never choose the training association.",
+          "training_attempts": [
+            {
+              "training_indices": [
+                0,
+                0
+              ],
+              "surface": {
+                "accepted": false,
+                "reason": "Drawings and surface do not agree within the allowed residual.",
+                "point": [
+                  -0.2037365138530731,
+                  1.6338049173355103,
+                  0.45517754554748535
+                ],
+                "face": 67,
+                "barycentric": [
+                  0.0,
+                  7.580006045464092e-17,
+                  0.9999999999999999
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      226.82857142857142,
+                      126.65714285714286
+                    ],
+                    "projected": [
+                      215.07977033302237,
+                      118.05103679760506
+                    ],
+                    "pixels": 14.563632400290382,
+                    "normalized": 0.028444594531817153
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      287.3191489361702,
+                      127.68085106382979
+                    ],
+                    "projected": [
+                      332.838184242264,
+                      136.84464182881925
+                    ],
+                    "pixels": 46.43229088018291,
+                    "normalized": 0.09068806812535725
+                  }
+                ],
+                "max_normalized_error": 0.09068806812535725,
+                "free_triangulated_point": [
+                  -0.1597899483104574,
+                  1.6610141205523452,
+                  0.19802335064729001
+                ],
+                "free_triangulation_surface_distance": 0.10511918987562197,
+                "free_triangulation_surface_distance_relative": 0.1305343822834231,
+                "free_projection_errors": [
+                  {
+                    "role": "front",
+                    "pixels": 5.472785959640742
+                  },
+                  {
+                    "role": "right",
+                    "pixels": 5.039841138715838
+                  }
+                ]
+              },
+              "free": {
+                "accepted": true,
+                "point": [
+                  -0.15936076614165506,
+                  1.6590838024472274,
+                  0.19755301897163102
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      226.82857142857142,
+                      126.65714285714286
+                    ],
+                    "projected": [
+                      226.13564189538948,
+                      121.61773183545478
+                    ],
+                    "pixels": 5.086827575558961,
+                    "normalized": 0.009935210108513596
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      287.3191489361702,
+                      127.68085106382979
+                    ],
+                    "projected": [
+                      286.36135452703525,
+                      132.99832745666924
+                    ],
+                    "pixels": 5.403047780519352,
+                    "normalized": 0.01055282769632686
+                  }
+                ],
+                "minimum_ray_angle_degrees": 96.3040658826002,
+                "condition_number": 1.537075775326303,
+                "max_normalized_error": 0.01055282769632686,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              }
+            },
+            {
+              "training_indices": [
+                0,
+                1
+              ],
+              "surface": {
+                "accepted": false,
+                "reason": "Drawings and surface do not agree within the allowed residual.",
+                "point": [
+                  -0.1835115853731227,
+                  1.6090023757756815,
+                  0.47666461190370985
+                ],
+                "face": 67,
+                "barycentric": [
+                  0.20956309462749262,
+                  0.2391258511106211,
+                  0.5513110542618863
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      226.82857142857142,
+                      126.65714285714286
+                    ],
+                    "projected": [
+                      218.93077584995248,
+                      122.34133693683407
+                    ],
+                    "pixels": 9.00007531876402,
+                    "normalized": 0.017578272106960977
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      325.6666666666667,
+                      138.33333333333334
+                    ],
+                    "projected": [
+                      336.0300425752448,
+                      141.70992468870597
+                    ],
+                    "pixels": 10.899583909657952,
+                    "normalized": 0.021288249823550688
+                  }
+                ],
+                "max_normalized_error": 0.021288249823550688,
+                "free_triangulated_point": [
+                  -0.1491838188869346,
+                  1.6143491180249498,
+                  0.41992107392788836
+                ],
+                "free_triangulation_surface_distance": 0.06255565651317802,
+                "free_triangulation_surface_distance_relative": 0.07768005053067263,
+                "free_projection_errors": [
+                  {
+                    "role": "front",
+                    "pixels": 3.5383290638952265
+                  },
+                  {
+                    "role": "right",
+                    "pixels": 3.081064797982007
+                  }
+                ]
+              },
+              "free": {
+                "accepted": true,
+                "point": [
+                  -0.1488327638353721,
+                  1.6121269291166593,
+                  0.41948450332070764
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      226.82857142857142,
+                      126.65714285714286
+                    ],
+                    "projected": [
+                      226.41880087833644,
+                      123.61051040204727
+                    ],
+                    "pixels": 3.07406591020454,
+                    "normalized": 0.006004034980868242
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      325.6666666666667,
+                      138.33333333333334
+                    ],
+                    "projected": [
+                      325.0586067939905,
+                      141.76988589593108
+                    ],
+                    "pixels": 3.489932710562776,
+                    "normalized": 0.006816274825317922
+                  }
+                ],
+                "minimum_ray_angle_degrees": 99.48361833617233,
+                "condition_number": 1.610183833110535,
+                "max_normalized_error": 0.006816274825317922,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              }
+            },
+            {
+              "training_indices": [
+                1,
+                0
+              ],
+              "surface": {
+                "accepted": false,
+                "reason": "Drawings and surface do not agree within the allowed residual.",
+                "point": [
+                  -0.10317146781374772,
+                  1.6647967829819517,
+                  0.5160713014373983
+                ],
+                "face": 69,
+                "barycentric": [
+                  0.0,
+                  0.8380846083669412,
+                  0.1619153916330588
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      288.7142857142857,
+                      126.85714285714286
+                    ],
+                    "projected": [
+                      234.9487996470351,
+                      109.53179637072486
+                    ],
+                    "pixels": 56.488008664867614,
+                    "normalized": 0.11032814192356956
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      287.3191489361702,
+                      127.68085106382979
+                    ],
+                    "projected": [
+                      340.62268203031334,
+                      133.50812263224438
+                    ],
+                    "pixels": 53.62111276587296,
+                    "normalized": 0.10472873587084562
+                  }
+                ],
+                "max_normalized_error": 0.11032814192356956,
+                "free_triangulated_point": [
+                  0.16628101487064348,
+                  1.6802509274377477,
+                  0.22509646755568055
+                ],
+                "free_triangulation_surface_distance": 0.10501485044292608,
+                "free_triangulation_surface_distance_relative": 0.1304048161841136,
+                "free_projection_errors": [
+                  {
+                    "role": "front",
+                    "pixels": 10.203131000699846
+                  },
+                  {
+                    "role": "right",
+                    "pixels": 8.437927484759324
+                  }
+                ]
+              },
+              "free": {
+                "accepted": true,
+                "point": [
+                  0.16763628452086596,
+                  1.671864115480386,
+                  0.223202983031327
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      288.7142857142857,
+                      126.85714285714286
+                    ],
+                    "projected": [
+                      287.61049957781177,
+                      118.39353744922327
+                    ],
+                    "pixels": 8.535277402406894,
+                    "normalized": 0.016670463676575965
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      287.3191489361702,
+                      127.68085106382979
+                    ],
+                    "projected": [
+                      285.63889808558633,
+                      137.4152083054533
+                    ],
+                    "pixels": 9.878307234968739,
+                    "normalized": 0.01929356881829832
+                  }
+                ],
+                "minimum_ray_angle_degrees": 91.39479628088729,
+                "condition_number": 1.5541068558546753,
+                "max_normalized_error": 0.01929356881829832,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              }
+            },
+            {
+              "training_indices": [
+                1,
+                1
+              ],
+              "surface": {
+                "accepted": false,
+                "reason": "Drawings and surface do not agree within the allowed residual.",
+                "point": [
+                  -0.15507582691069122,
+                  1.673029364191311,
+                  0.46388158131735535
+                ],
+                "face": 56,
+                "barycentric": [
+                  0.0,
+                  0.3988707951539546,
+                  0.6011292048460454
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      288.7142857142857,
+                      126.85714285714286
+                    ],
+                    "projected": [
+                      224.78236245789404,
+                      109.8054115503755
+                    ],
+                    "pixels": 66.1668523644532,
+                    "normalized": 0.12923213352432267
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      325.6666666666667,
+                      138.33333333333334
+                    ],
+                    "projected": [
+                      333.04855762364383,
+                      130.88877585943249
+                    ],
+                    "pixels": 10.483975871915868,
+                    "normalized": 0.02047651537483568
+                  }
+                ],
+                "max_normalized_error": 0.12923213352432267,
+                "free_triangulated_point": [
+                  0.15698537013231162,
+                  1.6285211410688083,
+                  0.4623016595882154
+                ],
+                "free_triangulation_surface_distance": 0.015380234818762762,
+                "free_triangulation_surface_distance_relative": 0.019098791132396122,
+                "free_projection_errors": [
+                  {
+                    "role": "front",
+                    "pixels": 8.043027881704015
+                  },
+                  {
+                    "role": "right",
+                    "pixels": 6.30240984974711
+                  }
+                ]
+              },
+              "free": {
+                "accepted": true,
+                "point": [
+                  0.15825350669011312,
+                  1.6200777369620314,
+                  0.46056611385103113
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      288.7142857142857,
+                      126.85714285714286
+                    ],
+                    "projected": [
+                      287.9237667870817,
+                      120.64757928522702
+                    ],
+                    "pixels": 6.25968049727236,
+                    "normalized": 0.012225938471235077
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      325.6666666666667,
+                      138.33333333333334
+                    ],
+                    "projected": [
+                      324.3740011474901,
+                      145.96797538611858
+                    ],
+                    "pixels": 7.7433031335874265,
+                    "normalized": 0.015123638932787942
+                  }
+                ],
+                "minimum_ray_angle_degrees": 94.57280045959467,
+                "condition_number": 1.6245947689373397,
+                "max_normalized_error": 0.015123638932787942,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              }
+            }
+          ],
+          "reason": "No jointly visible surface association within training tolerance."
+        }
+      },
+      "paint_attempted": false,
+      "applied_to_final_model": false,
+      "geometry_changed": false,
+      "uv_changed": false,
+      "reference_contract": {
+        "accepted": true,
+        "reason": "Narrow closed-eye reference contract passed.",
+        "reference_counts": {
+          "front": 2,
+          "front_left": 1,
+          "front_right": 1
+        },
+        "head_object_area": 0.137595246673915,
+        "limitation": "One prominent target head with closed-eye appearance only; vehicle faces, open eyes and beards require another evaluator."
+      },
+      "reference_sha256": {
+        "front": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a",
+        "left": "7e7d1a24f7cdf996061fb01ce02e5d39712b1c919c2fbdb026b2a9b2b1a55f7b",
+        "right": "7fe8ae98e17ac40bf9669f8b01c383fb1b47c69ceb30d958e700267d80b02a98",
+        "front_left": "96b10a5282e87b33f3fc19d643414ade197a86ddfde3c70b12987e86e748a7c5",
+        "front_right": "f13e979ad1732680a5b1bd3fa029c92984994067629fe851a298e691c0beed37"
+      },
+      "features": {
+        "front": [
+          {
+            "box": [
+              219.3,
+              122.3,
+              235.7,
+              132.7
+            ],
+            "center": [
+              226.82857142857142,
+              126.65714285714286
+            ],
+            "dark_pixels": 35,
+            "aspect": 2.2,
+            "contrast": 0.4763404145113034,
+            "method": "dark connected component inside predicted head mask"
+          },
+          {
+            "box": [
+              281.3,
+              122.3,
+              297.7,
+              132.7
+            ],
+            "center": [
+              288.7142857142857,
+              126.85714285714286
+            ],
+            "dark_pixels": 35,
+            "aspect": 2.2,
+            "contrast": 0.4601107297379045,
+            "method": "dark connected component inside predicted head mask"
+          }
+        ],
+        "left": [
+          {
+            "box": [
+              210.875,
+              122.875,
+              232.125,
+              135.125
+            ],
+            "center": [
+              221.3469387755102,
+              128.40816326530611
+            ],
+            "dark_pixels": 49,
+            "aspect": 2.5,
+            "contrast": 0.4646491930105375,
+            "method": "dark connected component inside predicted head mask"
+          }
+        ],
+        "right": [
+          {
+            "box": [
+              276.9,
+              121.9,
+              299.1,
+              134.1
+            ],
+            "center": [
+              287.3191489361702,
+              127.68085106382979
+            ],
+            "dark_pixels": 47,
+            "aspect": 2.6666666666666665,
+            "contrast": 0.48031768105193207,
+            "method": "dark connected component inside predicted head mask"
+          },
+          {
+            "box": [
+              319.9,
+              132.9,
+              332.1,
+              145.1
+            ],
+            "center": [
+              325.6666666666667,
+              138.33333333333334
+            ],
+            "dark_pixels": 27,
+            "aspect": 1.0,
+            "contrast": 0.30647542967804403,
+            "method": "dark connected component inside predicted head mask"
+          }
+        ],
+        "front_left": [
+          {
+            "box": [
+              237.175,
+              117.175,
+              257.825,
+              127.825
+            ],
+            "center": [
+              247.04651162790697,
+              121.83720930232558
+            ],
+            "dark_pixels": 43,
+            "aspect": 3.0,
+            "contrast": 0.47868379910103576,
+            "method": "dark connected component inside predicted head mask"
+          }
+        ],
+        "front_right": [
+          {
+            "box": [
+              251.25,
+              119.25,
+              271.75,
+              129.75
+            ],
+            "center": [
+              261.20454545454544,
+              123.68181818181819
+            ],
+            "dark_pixels": 44,
+            "aspect": 3.0,
+            "contrast": 0.4745515377868319,
+            "method": "dark connected component inside predicted head mask"
+          }
+        ]
+      },
+      "baseline_paint": {
+        "front": {
+          "valid": true,
+          "rgb_mae": 0.021174892095202864,
+          "edge_chamfer_pixels": 1.8809772282528365,
+          "dark_feature_count": 2,
+          "reference_dark_feature_count": 2,
+          "features": [
+            {
+              "box": [
+                219.3,
+                122.3,
+                235.7,
+                132.7
+              ],
+              "center": [
+                227.0,
+                126.54545454545455
+              ],
+              "dark_pixels": 33,
+              "aspect": 2.2,
+              "contrast": 0.4388497076476616,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                281.3,
+                122.3,
+                297.7,
+                132.7
+              ],
+              "center": [
+                288.7741935483871,
+                126.61290322580645
+              ],
+              "dark_pixels": 31,
+              "aspect": 2.2,
+              "contrast": 0.42762242013201157,
+              "method": "dark connected component inside predicted head mask"
+            }
+          ],
+          "reference_features": [
+            {
+              "box": [
+                219.3,
+                122.3,
+                235.7,
+                132.7
+              ],
+              "center": [
+                226.82857142857142,
+                126.65714285714286
+              ],
+              "dark_pixels": 35,
+              "aspect": 2.2,
+              "contrast": 0.4763404145113034,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                281.3,
+                122.3,
+                297.7,
+                132.7
+              ],
+              "center": [
+                288.7142857142857,
+                126.85714285714286
+              ],
+              "dark_pixels": 35,
+              "aspect": 2.2,
+              "contrast": 0.4601107297379045,
+              "method": "dark connected component inside predicted head mask"
+            }
+          ],
+          "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+        },
+        "left": {
+          "valid": true,
+          "rgb_mae": 0.08808193611144495,
+          "edge_chamfer_pixels": 7.934828335801246,
+          "dark_feature_count": 3,
+          "reference_dark_feature_count": 1,
+          "features": [
+            {
+              "box": [
+                213.875,
+                102.875,
+                235.125,
+                114.125
+              ],
+              "center": [
+                225.68,
+                108.32
+              ],
+              "dark_pixels": 25,
+              "aspect": 3.0,
+              "contrast": 0.2665148019992311,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                227.875,
+                101.875,
+                255.125,
+                118.125
+              ],
+              "center": [
+                242.2578125,
+                109.59375
+              ],
+              "dark_pixels": 128,
+              "aspect": 2.1,
+              "contrast": 0.12153211031887501,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                240.875,
+                110.875,
+                268.125,
+                136.125
+              ],
+              "center": [
+                254.93478260869566,
+                122.84782608695652
+              ],
+              "dark_pixels": 92,
+              "aspect": 1.105263157894737,
+              "contrast": 0.23219429436041622,
+              "method": "dark connected component inside predicted head mask"
+            }
+          ],
+          "reference_features": [
+            {
+              "box": [
+                210.875,
+                122.875,
+                232.125,
+                135.125
+              ],
+              "center": [
+                221.3469387755102,
+                128.40816326530611
+              ],
+              "dark_pixels": 49,
+              "aspect": 2.5,
+              "contrast": 0.4646491930105375,
+              "method": "dark connected component inside predicted head mask"
+            }
+          ],
+          "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+        },
+        "right": {
+          "valid": true,
+          "rgb_mae": 0.08745678648896739,
+          "edge_chamfer_pixels": 8.991033327262105,
+          "dark_feature_count": 2,
+          "reference_dark_feature_count": 2,
+          "features": [
+            {
+              "box": [
+                238.9,
+                108.9,
+                268.1,
+                137.1
+              ],
+              "center": [
+                252.2183908045977,
+                124.26436781609195
+              ],
+              "dark_pixels": 87,
+              "aspect": 1.0454545454545454,
+              "contrast": 0.28944728400778696,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                315.9,
+                126.9,
+                332.1,
+                137.1
+              ],
+              "center": [
+                322.7083333333333,
+                131.08333333333334
+              ],
+              "dark_pixels": 24,
+              "aspect": 2.5,
+              "contrast": 0.4733877995642701,
+              "method": "dark connected component inside predicted head mask"
+            }
+          ],
+          "reference_features": [
+            {
+              "box": [
+                276.9,
+                121.9,
+                299.1,
+                134.1
+              ],
+              "center": [
+                287.3191489361702,
+                127.68085106382979
+              ],
+              "dark_pixels": 47,
+              "aspect": 2.6666666666666665,
+              "contrast": 0.48031768105193207,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                319.9,
+                132.9,
+                332.1,
+                145.1
+              ],
+              "center": [
+                325.6666666666667,
+                138.33333333333334
+              ],
+              "dark_pixels": 27,
+              "aspect": 1.0,
+              "contrast": 0.30647542967804403,
+              "method": "dark connected component inside predicted head mask"
+            }
+          ],
+          "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+        },
+        "front_left": {
+          "valid": true,
+          "rgb_mae": 0.06804792892284398,
+          "edge_chamfer_pixels": 4.13612325857449,
+          "dark_feature_count": 3,
+          "reference_dark_feature_count": 1,
+          "features": [
+            {
+              "box": [
+                212.175,
+                95.175,
+                246.825,
+                109.825
+              ],
+              "center": [
+                230.84782608695653,
+                101.58695652173913
+              ],
+              "dark_pixels": 92,
+              "aspect": 3.2222222222222223,
+              "contrast": 0.36498979682370675,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                224.175,
+                121.175,
+                244.825,
+                131.825
+              ],
+              "center": [
+                233.6829268292683,
+                125.6829268292683
+              ],
+              "dark_pixels": 41,
+              "aspect": 3.0,
+              "contrast": 0.4187468141929059,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                244.175,
+                110.175,
+                264.825,
+                121.825
+              ],
+              "center": [
+                254.3783783783784,
+                114.89189189189189
+              ],
+              "dark_pixels": 37,
+              "aspect": 2.5,
+              "contrast": 0.44435978302549317,
+              "method": "dark connected component inside predicted head mask"
+            }
+          ],
+          "reference_features": [
+            {
+              "box": [
+                237.175,
+                117.175,
+                257.825,
+                127.825
+              ],
+              "center": [
+                247.04651162790697,
+                121.83720930232558
+              ],
+              "dark_pixels": 43,
+              "aspect": 3.0,
+              "contrast": 0.47868379910103576,
+              "method": "dark connected component inside predicted head mask"
+            }
+          ],
+          "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+        },
+        "front_right": {
+          "valid": true,
+          "rgb_mae": 0.07477731295711318,
+          "edge_chamfer_pixels": 3.7735419383307294,
+          "dark_feature_count": 2,
+          "reference_dark_feature_count": 1,
+          "features": [
+            {
+              "box": [
+                253.25,
+                112.25,
+                273.75,
+                122.75
+              ],
+              "center": [
+                262.65625,
+                116.25
+              ],
+              "dark_pixels": 32,
+              "aspect": 3.0,
+              "contrast": 0.46120592269829724,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                264.25,
+                99.25,
+                293.75,
+                112.75
+              ],
+              "center": [
+                275.8636363636364,
+                104.65151515151516
+              ],
+              "dark_pixels": 66,
+              "aspect": 3.0,
+              "contrast": 0.36526804158623727,
+              "method": "dark connected component inside predicted head mask"
+            }
+          ],
+          "reference_features": [
+            {
+              "box": [
+                251.25,
+                119.25,
+                271.75,
+                129.75
+              ],
+              "center": [
+                261.20454545454544,
+                123.68181818181819
+              ],
+              "dark_pixels": 44,
+              "aspect": 3.0,
+              "contrast": 0.4745515377868319,
+              "method": "dark connected component inside predicted head mask"
+            }
+          ],
+          "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+        }
+      },
+      "muzzle": {
+        "method": "Protected image regions, not a triangulated center.",
+        "boxes": {
+          "front": [
+            229.52343022823334,
+            124.05908071994781,
+            287.8171441555023,
+            177.99593472480774
+          ],
+          "left": null,
+          "right": null,
+          "front_left": [
+            185.19966614246368,
+            118.73054349422455,
+            231.86366340517998,
+            171.87680280208588
+          ],
+          "front_right": [
+            277.89386010169983,
+            121.10764682292938,
+            319.66286063194275,
+            172.72064793109894
+          ]
+        },
+        "limitation": "Muzzle-box centers move with viewpoint and are not fixed anatomical landmarks. Missing boxes protect the lower half of the head mask."
+      },
+      "reason": "Independent eye tracks did not both pass; duplicate removal refused.",
+      "source_unchanged": true
+    },
+    "cat": {
+      "source": "70563453-41f7-4c18-99b0-1822614d8890",
+      "source_sha256": "df55f4c4fa1b3881a4f51694a6c901db9ed0a43670a19d49432e53adbd172e93",
+      "tracks": {},
+      "paint_attempted": false,
+      "applied_to_final_model": false,
+      "geometry_changed": false,
+      "uv_changed": false,
+      "reference_contract": {
+        "accepted": false,
+        "reason": "Five accepted head masks are required."
+      },
+      "reference_sha256": {
+        "front": "7f0ef93615364e50308300e75f377714734250f3d7ecb6473bf2177a65843d17",
+        "left": "434a6e957351bc723702389252a85b5cb3451c84ad9839f8fadb6a4e948a6f7c",
+        "right": "c1ccfc0ad11f291ed059d252e00f3172e14a3987fb95a4555d7d5f5b6859bf32",
+        "front_left": "d1500af5a4c4684d7554e05a2cbd3d260317990773e0bba5893a12d7158795ee",
+        "front_right": "2e832fccd63e709134825160146dcdbf963b889ba0cf75363c1a56e0f7c93e4f"
+      },
+      "reason": "Head identity not supported; no automatic facial paint.",
+      "source_unchanged": true
+    },
+    "fisher": {
+      "source": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+      "source_sha256": "aa373ce8f26bb3ed2d0937c5f1768e219eb71a98fb6d93eac7015e5c8256c81b",
+      "tracks": {
+        "left": {
+          "accepted": false,
+          "training_roles": [
+            "front",
+            "left"
+          ],
+          "validation_role": "front_left",
+          "limitation": "Dark-mark identity hypotheses, not a semantic eye detector. Held-out marks never choose the training association.",
+          "reason": "Missing or excessive feature candidates."
+        },
+        "right": {
+          "accepted": false,
+          "training_roles": [
+            "front",
+            "right"
+          ],
+          "validation_role": "front_right",
+          "limitation": "Dark-mark identity hypotheses, not a semantic eye detector. Held-out marks never choose the training association.",
+          "reason": "Missing or excessive feature candidates."
+        }
+      },
+      "paint_attempted": false,
+      "applied_to_final_model": false,
+      "geometry_changed": false,
+      "uv_changed": false,
+      "reference_contract": {
+        "accepted": false,
+        "reason": "Unsupported/ambiguous facial marks: no automatic eye repair.",
+        "reference_counts": {
+          "front": 5,
+          "front_left": 3,
+          "front_right": 3
+        },
+        "head_object_area": 0.08426724694874461,
+        "limitation": "One prominent target head with closed-eye appearance only; vehicle faces, open eyes and beards require another evaluator."
+      },
+      "reference_sha256": {
+        "front": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3",
+        "left": "d390a02453b873845a9178ef91150558130b5e58b3a6cb91328d564134c1c09d",
+        "right": "d9cbee255836b3488b97dc9f3e4db55bb330864e4fa66e2d5bf70dc15d025ab4",
+        "front_left": "63d9b9cd10da939d63d4011501c5125d80e2eefdea8d749a7ebb867fcf406930",
+        "front_right": "28e1e327003fb321084e762611cae3cf428d90f7f8a1c67ce2260fd7e81aa102"
+      },
+      "features": {
+        "front": [
+          {
+            "box": [
+              235.0,
+              126.0,
+              254.0,
+              138.0
+            ],
+            "center": [
+              243.91954022988506,
+              131.1264367816092
+            ],
+            "dark_pixels": 87,
+            "aspect": 1.875,
+            "contrast": 0.34489519945909397,
+            "method": "dark connected component inside predicted head mask"
+          },
+          {
+            "box": [
+              252.0,
+              152.0,
+              268.0,
+              158.0
+            ],
+            "center": [
+              259.6842105263158,
+              154.3684210526316
+            ],
+            "dark_pixels": 19,
+            "aspect": 6.0,
+            "contrast": 0.22412108703130365,
+            "method": "dark connected component inside predicted head mask"
+          },
+          {
+            "box": [
+              266.0,
+              126.0,
+              285.0,
+              138.0
+            ],
+            "center": [
+              274.81176470588235,
+              131.0235294117647
+            ],
+            "dark_pixels": 85,
+            "aspect": 1.875,
+            "contrast": 0.3134048354523239,
+            "method": "dark connected component inside predicted head mask"
+          },
+          {
+            "box": [
+              268.0,
+              152.0,
+              275.0,
+              157.0
+            ],
+            "center": [
+              271.0,
+              154.0
+            ],
+            "dark_pixels": 3,
+            "aspect": 3.0,
+            "contrast": 0.2526143790849672,
+            "method": "dark connected component inside predicted head mask"
+          },
+          {
+            "box": [
+              272.0,
+              153.0,
+              278.0,
+              158.0
+            ],
+            "center": [
+              274.5,
+              155.0
+            ],
+            "dark_pixels": 2,
+            "aspect": 2.0,
+            "contrast": 0.21120793996610976,
+            "method": "dark connected component inside predicted head mask"
+          }
+        ],
+        "left": [
+          {
+            "box": [
+              235.2,
+              125.2,
+              248.8,
+              138.8
+            ],
+            "center": [
+              241.13636363636363,
+              131.29545454545453
+            ],
+            "dark_pixels": 44,
+            "aspect": 1.0,
+            "contrast": 0.3334699940582293,
+            "method": "dark connected component inside predicted head mask"
+          },
+          {
+            "box": [
+              273.2,
+              124.2,
+              283.8,
+              132.8
+            ],
+            "center": [
+              278.0,
+              127.8
+            ],
+            "dark_pixels": 5,
+            "aspect": 1.6666666666666667,
+            "contrast": 0.2162371615312791,
+            "method": "dark connected component inside predicted head mask"
+          }
+        ],
+        "right": [
+          {
+            "box": [
+              217.2,
+              119.2,
+              225.8,
+              126.8
+            ],
+            "center": [
+              221.0,
+              122.33333333333333
+            ],
+            "dark_pixels": 3,
+            "aspect": 1.5,
+            "contrast": 0.1471974648445236,
+            "method": "dark connected component inside predicted head mask"
+          },
+          {
+            "box": [
+              219.2,
+              127.2,
+              232.8,
+              136.8
+            ],
+            "center": [
+              225.5,
+              131.75
+            ],
+            "dark_pixels": 8,
+            "aspect": 2.0,
+            "contrast": 0.20101065117404981,
+            "method": "dark connected component inside predicted head mask"
+          }
+        ],
+        "front_left": [
+          {
+            "box": [
+              253.05,
+              123.05,
+              273.95,
+              136.95
+            ],
+            "center": [
+              262.5348837209302,
+              129.38372093023256
+            ],
+            "dark_pixels": 86,
+            "aspect": 1.875,
+            "contrast": 0.31666465748733785,
+            "method": "dark connected component inside predicted head mask"
+          },
+          {
+            "box": [
+              296.05,
+              120.05,
+              309.95,
+              131.95
+            ],
+            "center": [
+              302.1,
+              126.0
+            ],
+            "dark_pixels": 10,
+            "aspect": 1.3333333333333333,
+            "contrast": 0.14541451668386646,
+            "method": "dark connected component inside predicted head mask"
+          },
+          {
+            "box": [
+              298.05,
+              117.05,
+              309.95,
+              127.95
+            ],
+            "center": [
+              303.3,
+              122.0
+            ],
+            "dark_pixels": 10,
+            "aspect": 1.2,
+            "contrast": 0.11233560090702946,
+            "method": "dark connected component inside predicted head mask"
+          }
+        ],
+        "front_right": [
+          {
+            "box": [
+              254.075,
+              113.075,
+              280.925,
+              123.925
+            ],
+            "center": [
+              267.8333333333333,
+              117.8
+            ],
+            "dark_pixels": 30,
+            "aspect": 4.2,
+            "contrast": 0.09498229847494549,
+            "method": "dark connected component inside predicted head mask"
+          },
+          {
+            "box": [
+              257.075,
+              121.075,
+              277.925,
+              135.925
+            ],
+            "center": [
+              266.80898876404495,
+              127.49438202247191
+            ],
+            "dark_pixels": 89,
+            "aspect": 1.6666666666666667,
+            "contrast": 0.3322373993292698,
+            "method": "dark connected component inside predicted head mask"
+          },
+          {
+            "box": [
+              276.075,
+              113.075,
+              304.925,
+              141.925
+            ],
+            "center": [
+              293.9157303370786,
+              124.70224719101124
+            ],
+            "dark_pixels": 178,
+            "aspect": 1.0,
+            "contrast": 0.1768942240323602,
+            "method": "dark connected component inside predicted head mask"
+          }
+        ]
+      },
+      "baseline_paint": {
+        "front": {
+          "valid": true,
+          "rgb_mae": 0.05017346191794774,
+          "edge_chamfer_pixels": 0.5562558460369487,
+          "dark_feature_count": 5,
+          "reference_dark_feature_count": 5,
+          "features": [
+            {
+              "box": [
+                223.0,
+                145.0,
+                232.0,
+                153.0
+              ],
+              "center": [
+                227.7,
+                147.8
+              ],
+              "dark_pixels": 10,
+              "aspect": 1.25,
+              "contrast": 0.3574753917631311,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                235.0,
+                125.0,
+                254.0,
+                138.0
+              ],
+              "center": [
+                243.7439024390244,
+                130.85365853658536
+              ],
+              "dark_pixels": 82,
+              "aspect": 1.6666666666666667,
+              "contrast": 0.32321837858901464,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                252.0,
+                152.0,
+                268.0,
+                158.0
+              ],
+              "center": [
+                259.8333333333333,
+                154.33333333333334
+              ],
+              "dark_pixels": 18,
+              "aspect": 6.0,
+              "contrast": 0.1988525780682643,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                266.0,
+                126.0,
+                285.0,
+                137.0
+              ],
+              "center": [
+                275.0,
+                130.77777777777777
+              ],
+              "dark_pixels": 81,
+              "aspect": 2.142857142857143,
+              "contrast": 0.31875425067146196,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                268.0,
+                152.0,
+                274.0,
+                157.0
+              ],
+              "center": [
+                270.5,
+                154.0
+              ],
+              "dark_pixels": 2,
+              "aspect": 2.0,
+              "contrast": 0.21600096828854976,
+              "method": "dark connected component inside predicted head mask"
+            }
+          ],
+          "reference_features": [
+            {
+              "box": [
+                235.0,
+                126.0,
+                254.0,
+                138.0
+              ],
+              "center": [
+                243.91954022988506,
+                131.1264367816092
+              ],
+              "dark_pixels": 87,
+              "aspect": 1.875,
+              "contrast": 0.34489519945909397,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                252.0,
+                152.0,
+                268.0,
+                158.0
+              ],
+              "center": [
+                259.6842105263158,
+                154.3684210526316
+              ],
+              "dark_pixels": 19,
+              "aspect": 6.0,
+              "contrast": 0.22412108703130365,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                266.0,
+                126.0,
+                285.0,
+                138.0
+              ],
+              "center": [
+                274.81176470588235,
+                131.0235294117647
+              ],
+              "dark_pixels": 85,
+              "aspect": 1.875,
+              "contrast": 0.3134048354523239,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                268.0,
+                152.0,
+                275.0,
+                157.0
+              ],
+              "center": [
+                271.0,
+                154.0
+              ],
+              "dark_pixels": 3,
+              "aspect": 3.0,
+              "contrast": 0.2526143790849672,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                272.0,
+                153.0,
+                278.0,
+                158.0
+              ],
+              "center": [
+                274.5,
+                155.0
+              ],
+              "dark_pixels": 2,
+              "aspect": 2.0,
+              "contrast": 0.21120793996610976,
+              "method": "dark connected component inside predicted head mask"
+            }
+          ],
+          "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+        },
+        "left": {
+          "valid": true,
+          "rgb_mae": 0.06484348125214998,
+          "edge_chamfer_pixels": 1.0370418759201492,
+          "dark_feature_count": 2,
+          "reference_dark_feature_count": 2,
+          "features": [
+            {
+              "box": [
+                225.2,
+                115.2,
+                283.8,
+                140.8
+              ],
+              "center": [
+                251.84375,
+                124.63541666666667
+              ],
+              "dark_pixels": 96,
+              "aspect": 2.65,
+              "contrast": 0.24236401300046437,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                234.2,
+                121.2,
+                246.8,
+                133.8
+              ],
+              "center": [
+                239.63333333333333,
+                127.03333333333333
+              ],
+              "dark_pixels": 30,
+              "aspect": 1.0,
+              "contrast": 0.31272481406355646,
+              "method": "dark connected component inside predicted head mask"
+            }
+          ],
+          "reference_features": [
+            {
+              "box": [
+                235.2,
+                125.2,
+                248.8,
+                138.8
+              ],
+              "center": [
+                241.13636363636363,
+                131.29545454545453
+              ],
+              "dark_pixels": 44,
+              "aspect": 1.0,
+              "contrast": 0.3334699940582293,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                273.2,
+                124.2,
+                283.8,
+                132.8
+              ],
+              "center": [
+                278.0,
+                127.8
+              ],
+              "dark_pixels": 5,
+              "aspect": 1.6666666666666667,
+              "contrast": 0.2162371615312791,
+              "method": "dark connected component inside predicted head mask"
+            }
+          ],
+          "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+        },
+        "right": {
+          "valid": true,
+          "rgb_mae": 0.03406379053271473,
+          "edge_chamfer_pixels": 0.8966663997459747,
+          "dark_feature_count": 1,
+          "reference_dark_feature_count": 2,
+          "features": [
+            {
+              "box": [
+                267.2,
+                124.2,
+                276.8,
+                131.8
+              ],
+              "center": [
+                271.5,
+                127.5
+              ],
+              "dark_pixels": 4,
+              "aspect": 2.0,
+              "contrast": 0.18002904865649963,
+              "method": "dark connected component inside predicted head mask"
+            }
+          ],
+          "reference_features": [
+            {
+              "box": [
+                217.2,
+                119.2,
+                225.8,
+                126.8
+              ],
+              "center": [
+                221.0,
+                122.33333333333333
+              ],
+              "dark_pixels": 3,
+              "aspect": 1.5,
+              "contrast": 0.1471974648445236,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                219.2,
+                127.2,
+                232.8,
+                136.8
+              ],
+              "center": [
+                225.5,
+                131.75
+              ],
+              "dark_pixels": 8,
+              "aspect": 2.0,
+              "contrast": 0.20101065117404981,
+              "method": "dark connected component inside predicted head mask"
+            }
+          ],
+          "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+        },
+        "front_left": {
+          "valid": true,
+          "rgb_mae": 0.16115221561326304,
+          "edge_chamfer_pixels": 1.760379820885868,
+          "dark_feature_count": 1,
+          "reference_dark_feature_count": 3,
+          "features": [
+            {
+              "box": [
+                252.05,
+                120.05,
+                271.95,
+                132.95
+              ],
+              "center": [
+                261.5,
+                126.22058823529412
+              ],
+              "dark_pixels": 68,
+              "aspect": 2.0,
+              "contrast": 0.3097025835267537,
+              "method": "dark connected component inside predicted head mask"
+            }
+          ],
+          "reference_features": [
+            {
+              "box": [
+                253.05,
+                123.05,
+                273.95,
+                136.95
+              ],
+              "center": [
+                262.5348837209302,
+                129.38372093023256
+              ],
+              "dark_pixels": 86,
+              "aspect": 1.875,
+              "contrast": 0.31666465748733785,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                296.05,
+                120.05,
+                309.95,
+                131.95
+              ],
+              "center": [
+                302.1,
+                126.0
+              ],
+              "dark_pixels": 10,
+              "aspect": 1.3333333333333333,
+              "contrast": 0.14541451668386646,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                298.05,
+                117.05,
+                309.95,
+                127.95
+              ],
+              "center": [
+                303.3,
+                122.0
+              ],
+              "dark_pixels": 10,
+              "aspect": 1.2,
+              "contrast": 0.11233560090702946,
+              "method": "dark connected component inside predicted head mask"
+            }
+          ],
+          "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+        },
+        "front_right": {
+          "valid": true,
+          "rgb_mae": 0.18914570448641502,
+          "edge_chamfer_pixels": 2.0140289794080353,
+          "dark_feature_count": 3,
+          "reference_dark_feature_count": 3,
+          "features": [
+            {
+              "box": [
+                257.075,
+                128.075,
+                279.925,
+                141.925
+              ],
+              "center": [
+                268.3258426966292,
+                134.2134831460674
+              ],
+              "dark_pixels": 89,
+              "aspect": 2.125,
+              "contrast": 0.32215912904568217,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                287.075,
+                121.075,
+                313.925,
+                147.925
+              ],
+              "center": [
+                300.5054945054945,
+                132.66483516483515
+              ],
+              "dark_pixels": 182,
+              "aspect": 1.0,
+              "contrast": 0.18214190204177685,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                289.075,
+                103.075,
+                303.925,
+                110.925
+              ],
+              "center": [
+                295.2857142857143,
+                106.64285714285714
+              ],
+              "dark_pixels": 14,
+              "aspect": 4.5,
+              "contrast": 0.26206843521722406,
+              "method": "dark connected component inside predicted head mask"
+            }
+          ],
+          "reference_features": [
+            {
+              "box": [
+                254.075,
+                113.075,
+                280.925,
+                123.925
+              ],
+              "center": [
+                267.8333333333333,
+                117.8
+              ],
+              "dark_pixels": 30,
+              "aspect": 4.2,
+              "contrast": 0.09498229847494549,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                257.075,
+                121.075,
+                277.925,
+                135.925
+              ],
+              "center": [
+                266.80898876404495,
+                127.49438202247191
+              ],
+              "dark_pixels": 89,
+              "aspect": 1.6666666666666667,
+              "contrast": 0.3322373993292698,
+              "method": "dark connected component inside predicted head mask"
+            },
+            {
+              "box": [
+                276.075,
+                113.075,
+                304.925,
+                141.925
+              ],
+              "center": [
+                293.9157303370786,
+                124.70224719101124
+              ],
+              "dark_pixels": 178,
+              "aspect": 1.0,
+              "contrast": 0.1768942240323602,
+              "method": "dark connected component inside predicted head mask"
+            }
+          ],
+          "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+        }
+      },
+      "muzzle": {
+        "method": "Protected image regions, not a triangulated center.",
+        "boxes": {
+          "front": [
+            236.911865234375,
+            152.7043685913086,
+            283.10764050483704,
+            180.94837188720703
+          ],
+          "left": null,
+          "right": null,
+          "front_left": [
+            230.59714582562447,
+            150.35490703582764,
+            284.45192217826843,
+            181.28189992904663
+          ],
+          "front_right": [
+            248.14226335287094,
+            148.19766676425934,
+            302.1899781227112,
+            180.10450685024261
+          ]
+        },
+        "limitation": "Muzzle-box centers move with viewpoint and are not fixed anatomical landmarks. Missing boxes protect the lower half of the head mask."
+      },
+      "reason": "Diagnostic tracks only: closed-eye paint contract unsupported; open eyes or beard require semantic evidence.",
+      "source_unchanged": true
+    },
+    "chest": {
+      "source": "ab425c5c-d447-4f1c-a1bb-5158c958e35c",
+      "source_sha256": "ea79db67300f8a4beaabe1107bdf6d48bc359a26b5c07928f0f75f1887dbd6f7",
+      "tracks": {},
+      "paint_attempted": false,
+      "applied_to_final_model": false,
+      "geometry_changed": false,
+      "uv_changed": false,
+      "reason": "No accepted target-head evidence; non-face control unchanged.",
+      "source_unchanged": true
+    }
+  },
+  "observed_color_trial": {
+    "capy": {
+      "source": "58e682a2-907f-4925-98d4-373c755b190e",
+      "paint_attempted": true,
+      "edited_texels": 0,
+      "paint_stats": {
+        "eligible_samples": 57932,
+        "suspected_samples": 1092,
+        "protected_by_feature_or_muzzle": 23167,
+        "replaced_samples": 0,
+        "estimated_colors": false,
+        "geometry_changed": false,
+        "limitation": "Only observed agreeing light colors; expected features and muzzle veto removal. Other anatomy and unknown marks remain outside this narrow experiment."
+      },
+      "source_unchanged": true,
+      "reason": "Observed-only isolated trial; failed tracks prohibit automatic promotion."
+    },
+    "cat": {
+      "source": "70563453-41f7-4c18-99b0-1822614d8890",
+      "paint_attempted": false,
+      "edited_texels": 0,
+      "paint_stats": null,
+      "source_unchanged": true,
+      "reason": "Head identity not supported; no automatic facial paint."
+    },
+    "fisher": {
+      "source": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+      "paint_attempted": false,
+      "edited_texels": 0,
+      "paint_stats": null,
+      "source_unchanged": true,
+      "reason": "Diagnostic tracks only: closed-eye paint contract unsupported; open eyes or beard require semantic evidence."
+    },
+    "chest": {
+      "source": "ab425c5c-d447-4f1c-a1bb-5158c958e35c",
+      "paint_attempted": false,
+      "edited_texels": 0,
+      "paint_stats": null,
+      "source_unchanged": true,
+      "reason": "No accepted target-head evidence; non-face control unchanged."
+    }
+  },
+  "neural_detections": [
+    {
+      "prompt": "an eye. a nose. a mouth.",
+      "model": "IDEA-Research/grounding-dino-tiny",
+      "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+      "seconds": 6.327999999979511,
+      "cases": {
+        "capy": {
+          "source": "58e682a2-907f-4925-98d4-373c755b190e",
+          "views": {
+            "front": {
+              "crop": [
+                187,
+                50,
+                330,
+                193
+              ],
+              "head_box": [
+                201.005615234375,
+                59.00714111328125,
+                316.15704345703125,
+                183.75184631347656
+              ],
+              "head_score": 0.38896748423576355,
+              "crop_identity_confirmed": true,
+              "detections": [
+                {
+                  "label": "a mouth",
+                  "score": 0.49747154116630554,
+                  "box": [
+                    247.20351195335388,
+                    160.5926810503006,
+                    269.91706097126007,
+                    167.69117546081543
+                  ],
+                  "crop_box": [
+                    215.5538330078125,
+                    395.96820068359375,
+                    296.87786865234375,
+                    421.3837890625
+                  ]
+                },
+                {
+                  "label": "a nose",
+                  "score": 0.3462885022163391,
+                  "box": [
+                    229.5779937505722,
+                    124.243856549263,
+                    287.6217621564865,
+                    177.86270260810852
+                  ],
+                  "crop_box": [
+                    152.44708251953125,
+                    265.82415771484375,
+                    360.26812744140625,
+                    457.8021240234375
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.32644739747047424,
+                  "box": [
+                    283.07739198207855,
+                    123.3559672832489,
+                    295.8786976337433,
+                    131.1283097267151
+                  ],
+                  "crop_box": [
+                    343.99737548828125,
+                    262.6451416015625,
+                    389.8314208984375,
+                    290.473388671875
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.3215298652648926,
+                  "box": [
+                    220.63878053426743,
+                    123.24365359544754,
+                    234.06229054927826,
+                    130.93079549074173
+                  ],
+                  "crop_box": [
+                    120.44094848632812,
+                    262.2430114746094,
+                    168.50274658203125,
+                    289.7662048339844
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.26566872000694275,
+                  "box": [
+                    247.05458998680115,
+                    141.085062623024,
+                    270.0509305000305,
+                    168.11751914024353
+                  ],
+                  "crop_box": [
+                    215.0206298828125,
+                    326.12274169921875,
+                    297.357177734375,
+                    422.9102783203125
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.3706316649913788,
+                  "box": [
+                    193.67547488212585,
+                    59.35598078370094,
+                    329.9502911567688,
+                    192.957945227623
+                  ],
+                  "crop_box": [
+                    23.9010009765625,
+                    33.49833679199219,
+                    511.822021484375,
+                    511.84942626953125
+                  ]
+                },
+                {
+                  "label": "a nose",
+                  "score": 0.29772478342056274,
+                  "box": [
+                    241.27925685048103,
+                    129.25619047880173,
+                    275.1666625738144,
+                    168.16171330213547
+                  ],
+                  "crop_box": [
+                    194.34251403808594,
+                    283.7704162597656,
+                    315.67364501953125,
+                    423.0685119628906
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.26363664865493774,
+                  "box": [
+                    218.99272060394287,
+                    121.344387114048,
+                    235.491743683815,
+                    132.69593673944473
+                  ],
+                  "crop_box": [
+                    114.54736328125,
+                    255.44284057617188,
+                    173.62078857421875,
+                    296.0861511230469
+                  ]
+                },
+                {
+                  "label": "an",
+                  "score": 0.25266945362091064,
+                  "box": [
+                    281.62462717294693,
+                    121.35535255074501,
+                    297.3529586195946,
+                    133.0896611213684
+                  ],
+                  "crop_box": [
+                    338.7958679199219,
+                    255.4821014404297,
+                    395.1098937988281,
+                    297.495849609375
+                  ]
+                },
+                {
+                  "label": "a",
+                  "score": 0.2500808835029602,
+                  "box": [
+                    243.81112205982208,
+                    157.67376106977463,
+                    273.3175481557846,
+                    170.31579726934433
+                  ],
+                  "crop_box": [
+                    203.40765380859375,
+                    385.5172424316406,
+                    309.05303955078125,
+                    430.7810363769531
+                  ]
+                }
+              ],
+              "reference_sha256": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a",
+              "accepted_for_automatic_repair": false
+            },
+            "front_left": {
+              "crop": [
+                173,
+                48,
+                313,
+                188
+              ],
+              "head_box": [
+                182.5204315185547,
+                57.395355224609375,
+                303.56719970703125,
+                178.53746032714844
+              ],
+              "head_score": 0.3825184404850006,
+              "crop_identity_confirmed": true,
+              "detections": [
+                {
+                  "label": "a mouth",
+                  "score": 0.41654685139656067,
+                  "box": [
+                    194.28310561180115,
+                    135.31559991836548,
+                    214.82161390781403,
+                    162.71941471099854
+                  ],
+                  "crop_box": [
+                    77.83535766601562,
+                    319.32562255859375,
+                    152.94761657714844,
+                    419.5452880859375
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.4130898714065552,
+                  "box": [
+                    238.66339790821075,
+                    117.95098352432251,
+                    255.8154218196869,
+                    126.84442806243896
+                  ],
+                  "crop_box": [
+                    240.1404266357422,
+                    255.82073974609375,
+                    302.8678283691406,
+                    288.3453369140625
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.30204471945762634,
+                  "box": [
+                    236.78754138946533,
+                    115.71222233772278,
+                    257.9237060546875,
+                    129.07476115226746
+                  ],
+                  "crop_box": [
+                    233.2801513671875,
+                    247.63327026367188,
+                    310.578125,
+                    296.5019836425781
+                  ]
+                },
+                {
+                  "label": "a nose",
+                  "score": 0.3440797030925751,
+                  "box": [
+                    184.6193413734436,
+                    118.88263034820557,
+                    231.75313878059387,
+                    172.212806224823
+                  ],
+                  "crop_box": [
+                    42.49359130859375,
+                    259.2279052734375,
+                    214.86862182617188,
+                    454.26397705078125
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.3312082588672638,
+                  "box": [
+                    183.6922423839569,
+                    57.56027805805206,
+                    312.93842482566833,
+                    187.94429111480713
+                  ],
+                  "crop_box": [
+                    39.103057861328125,
+                    34.96330261230469,
+                    511.7748107910156,
+                    511.7962646484375
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.27390256524086,
+                  "box": [
+                    194.50971293449402,
+                    154.8253254890442,
+                    214.718390583992,
+                    162.32494640350342
+                  ],
+                  "crop_box": [
+                    78.66409301757812,
+                    390.67547607421875,
+                    152.5701141357422,
+                    418.1026611328125
+                  ]
+                }
+              ],
+              "reference_sha256": "96b10a5282e87b33f3fc19d643414ade197a86ddfde3c70b12987e86e748a7c5",
+              "accepted_for_automatic_repair": false
+            },
+            "front_right": {
+              "crop": [
+                195,
+                52,
+                331,
+                188
+              ],
+              "head_box": [
+                204.28924560546875,
+                61.03584289550781,
+                322.14398193359375,
+                178.73878479003906
+              ],
+              "head_score": 0.32721513509750366,
+              "crop_identity_confirmed": true,
+              "detections": [
+                {
+                  "label": "an eye",
+                  "score": 0.43819093704223633,
+                  "box": [
+                    253.33700299263,
+                    119.900625705719,
+                    270.2217607498169,
+                    128.41897821426392
+                  ],
+                  "crop_box": [
+                    219.6216583251953,
+                    255.62588500976562,
+                    283.18780517578125,
+                    287.6949768066406
+                  ]
+                },
+                {
+                  "label": "an eye a mouth",
+                  "score": 0.2674503028392792,
+                  "box": [
+                    195.01474523544312,
+                    61.165627002716064,
+                    321.4528694152832,
+                    187.90552186965942
+                  ],
+                  "crop_box": [
+                    0.055511474609375,
+                    34.505889892578125,
+                    476.057861328125,
+                    511.6443176269531
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.2776276171207428,
+                  "box": [
+                    292.26813316345215,
+                    136.93955183029175,
+                    311.1518268585205,
+                    164.27039289474487
+                  ],
+                  "crop_box": [
+                    366.1859130859375,
+                    319.7724304199219,
+                    437.2774658203125,
+                    422.6650085449219
+                  ]
+                },
+                {
+                  "label": "a nose",
+                  "score": 0.32798707485198975,
+                  "box": [
+                    277.91655254364014,
+                    121.23254442214966,
+                    319.9417543411255,
+                    173.48980474472046
+                  ],
+                  "crop_box": [
+                    312.15643310546875,
+                    260.6401672363281,
+                    470.36895751953125,
+                    457.3733825683594
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.28640440106391907,
+                  "box": [
+                    251.25137901306152,
+                    117.55419588088989,
+                    272.37270879745483,
+                    130.6294503211975
+                  ],
+                  "crop_box": [
+                    211.7698974609375,
+                    246.79226684570312,
+                    291.2854919433594,
+                    296.0167541503906
+                  ]
+                }
+              ],
+              "reference_sha256": "f13e979ad1732680a5b1bd3fa029c92984994067629fe851a298e691c0beed37",
+              "accepted_for_automatic_repair": false
+            }
+          }
+        },
+        "cat": {
+          "source": "70563453-41f7-4c18-99b0-1822614d8890",
+          "views": {
+            "front": {
+              "crop": [
+                184,
+                74,
+                326,
+                216
+              ],
+              "head_box": [
+                193.5613250732422,
+                90.89463806152344,
+                317.1352233886719,
+                198.88499450683594
+              ],
+              "head_score": 0.21255476772785187,
+              "crop_identity_confirmed": false,
+              "detections": [
+                {
+                  "label": "a nose",
+                  "score": 0.5441678166389465,
+                  "box": [
+                    251.09822845458984,
+                    159.49445259571075,
+                    260.3746016025543,
+                    165.7359904050827
+                  ],
+                  "crop_box": [
+                    241.931640625,
+                    308.2616882324219,
+                    275.37884521484375,
+                    330.7663879394531
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.5062505602836609,
+                  "box": [
+                    243.87153548002243,
+                    159.07782757282257,
+                    267.58447265625,
+                    170.9285513162613
+                  ],
+                  "crop_box": [
+                    215.8748321533203,
+                    306.7594909667969,
+                    301.375,
+                    349.4888610839844
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.3770896792411804,
+                  "box": [
+                    219.02449190616608,
+                    153.11094200611115,
+                    241.685316324234,
+                    165.05040085315704
+                  ],
+                  "crop_box": [
+                    126.28549194335938,
+                    285.2450866699219,
+                    207.99212646484375,
+                    328.2944030761719
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.3139714002609253,
+                  "box": [
+                    184.01397383213043,
+                    90.66505169868469,
+                    326.0138130187988,
+                    215.9677357673645
+                  ],
+                  "crop_box": [
+                    0.050384521484375,
+                    60.08807373046875,
+                    512.0498046875,
+                    511.8836669921875
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.3389339745044708,
+                  "box": [
+                    269.5667678117752,
+                    153.1820468902588,
+                    291.7965363264084,
+                    165.06904673576355
+                  ],
+                  "crop_box": [
+                    308.5224304199219,
+                    285.50146484375,
+                    388.6748352050781,
+                    328.36163330078125
+                  ]
+                }
+              ],
+              "reference_sha256": "7f0ef93615364e50308300e75f377714734250f3d7ecb6473bf2177a65843d17",
+              "accepted_for_automatic_repair": false
+            },
+            "front_left": {
+              "crop": [
+                180,
+                76,
+                316,
+                211
+              ],
+              "head_box": [
+                189.22097778320312,
+                89.90335083007812,
+                306.8193054199219,
+                196.90716552734375
+              ],
+              "head_score": 0.2622314691543579,
+              "crop_identity_confirmed": true,
+              "detections": [
+                {
+                  "label": "a nose",
+                  "score": 0.43283092975616455,
+                  "box": [
+                    228.9819495677948,
+                    158.8578406572342,
+                    237.5641143321991,
+                    165.14035737514496
+                  ],
+                  "crop_box": [
+                    184.4026336669922,
+                    314.24603271484375,
+                    216.7119598388672,
+                    338.07305908203125
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.33534112572669983,
+                  "box": [
+                    247.47188711166382,
+                    152.48604661226273,
+                    269.92569494247437,
+                    163.81787008047104
+                  ],
+                  "crop_box": [
+                    254.01181030273438,
+                    290.0804138183594,
+                    338.5437927246094,
+                    333.0574035644531
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.3448222875595093,
+                  "box": [
+                    223.40276670455933,
+                    158.24130004644394,
+                    244.88368892669678,
+                    169.7342330813408
+                  ],
+                  "crop_box": [
+                    163.39865112304688,
+                    311.9077453613281,
+                    244.26800537109375,
+                    355.4957580566406
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.28862252831459045,
+                  "box": [
+                    188.572279214859,
+                    90.11307170987129,
+                    315.98803520202637,
+                    210.92407202720642
+                  ],
+                  "crop_box": [
+                    32.27210998535156,
+                    53.52513122558594,
+                    511.9549560546875,
+                    511.7120361328125
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.2885879874229431,
+                  "box": [
+                    232.46987462043762,
+                    162.86842441558838,
+                    244.74449276924133,
+                    169.09302151203156
+                  ],
+                  "crop_box": [
+                    197.5336456298828,
+                    329.45654296875,
+                    243.7439727783203,
+                    353.06390380859375
+                  ]
+                },
+                {
+                  "label": "an",
+                  "score": 0.25070732831954956,
+                  "box": [
+                    253.19251155853271,
+                    204.2811951637268,
+                    281.0613794326782,
+                    211.00457048416138
+                  ],
+                  "crop_box": [
+                    275.54827880859375,
+                    486.518310546875,
+                    380.46636962890625,
+                    512.017333984375
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.28096774220466614,
+                  "box": [
+                    206.97513151168823,
+                    153.60665208101273,
+                    223.73185539245605,
+                    163.60724157094955
+                  ],
+                  "crop_box": [
+                    101.55343627929688,
+                    294.3304138183594,
+                    164.6375732421875,
+                    332.2585754394531
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.26058125495910645,
+                  "box": [
+                    223.2189700603485,
+                    162.26763105392456,
+                    244.76424765586853,
+                    169.19664597511292
+                  ],
+                  "crop_box": [
+                    162.7067108154297,
+                    327.177978515625,
+                    243.81834411621094,
+                    353.4569091796875
+                  ]
+                }
+              ],
+              "reference_sha256": "d1500af5a4c4684d7554e05a2cbd3d260317990773e0bba5893a12d7158795ee",
+              "accepted_for_automatic_repair": false
+            },
+            "front_right": {
+              "accepted": false,
+              "reason": "No unique localized crop hypothesis."
+            }
+          }
+        },
+        "fisher": {
+          "source": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+          "views": {
+            "front": {
+              "crop": [
+                215,
+                107,
+                302,
+                195
+              ],
+              "head_box": [
+                220.74685668945312,
+                118.55604553222656,
+                296.4425964355469,
+                183.4666290283203
+              ],
+              "head_score": 0.33222103118896484,
+              "crop_identity_confirmed": true,
+              "detections": [
+                {
+                  "label": "an eye",
+                  "score": 0.28626319766044617,
+                  "box": [
+                    236.27505311369896,
+                    126.97511601448059,
+                    252.3373062312603,
+                    136.17617201805115
+                  ],
+                  "crop_box": [
+                    125.20491027832031,
+                    116.21885681152344,
+                    219.73219299316406,
+                    169.7522735595703
+                  ]
+                },
+                {
+                  "label": "an eye a",
+                  "score": 0.3402707576751709,
+                  "box": [
+                    215.00846809148788,
+                    107.03124046325684,
+                    302.0084629058838,
+                    184.33981084823608
+                  ],
+                  "crop_box": [
+                    0.049835205078125,
+                    0.1817626953125,
+                    512.0498046875,
+                    449.9770812988281
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.27601996064186096,
+                  "box": [
+                    266.89449739456177,
+                    126.14118158817291,
+                    283.6039139032364,
+                    136.29104733467102
+                  ],
+                  "crop_box": [
+                    305.402099609375,
+                    111.36687469482422,
+                    403.73797607421875,
+                    170.42063903808594
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.2849961817264557,
+                  "box": [
+                    241.86380422115326,
+                    156.60378694534302,
+                    278.02941024303436,
+                    172.32189416885376
+                  ],
+                  "crop_box": [
+                    158.09503173828125,
+                    288.6038513183594,
+                    370.93170166015625,
+                    380.0546569824219
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.2551102936267853,
+                  "box": [
+                    237.73798462748528,
+                    152.7490463256836,
+                    281.4934663772583,
+                    172.79685306549072
+                  ],
+                  "crop_box": [
+                    133.81434631347656,
+                    266.17626953125,
+                    391.31787109375,
+                    382.81805419921875
+                  ]
+                },
+                {
+                  "label": "a",
+                  "score": 0.25216224789619446,
+                  "box": [
+                    244.86413252353668,
+                    159.82251453399658,
+                    274.83606338500977,
+                    169.81997680664062
+                  ],
+                  "crop_box": [
+                    175.75213623046875,
+                    307.33099365234375,
+                    352.138671875,
+                    365.498046875
+                  ]
+                }
+              ],
+              "reference_sha256": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3",
+              "accepted_for_automatic_repair": false
+            },
+            "front_left": {
+              "crop": [
+                200,
+                63,
+                341,
+                205
+              ],
+              "head_box": [
+                208.75576782226562,
+                84.75975036621094,
+                331.7900695800781,
+                183.19654846191406
+              ],
+              "head_score": 0.5136195421218872,
+              "crop_identity_confirmed": true,
+              "detections": [
+                {
+                  "label": "a mouth",
+                  "score": 0.3654101490974426,
+                  "box": [
+                    231.98354345560074,
+                    151.74239099025726,
+                    259.98532742261887,
+                    168.54807817935944
+                  ],
+                  "crop_box": [
+                    116.13882446289062,
+                    319.9725646972656,
+                    217.81906127929688,
+                    380.5677185058594
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.33769720792770386,
+                  "box": [
+                    255.61153465509415,
+                    135.03337800502777,
+                    263.6528686285019,
+                    146.66035115718842
+                  ],
+                  "crop_box": [
+                    201.93692016601562,
+                    259.7259826660156,
+                    231.13665771484375,
+                    301.6485900878906
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.292080819606781,
+                  "box": [
+                    254.67892289161682,
+                    124.89336109161377,
+                    270.98921167850494,
+                    135.0338773727417
+                  ],
+                  "crop_box": [
+                    198.5504150390625,
+                    223.164794921875,
+                    257.77642822265625,
+                    259.727783203125
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.2726377546787262,
+                  "box": [
+                    236.46433919668198,
+                    135.05578184127808,
+                    243.11974430084229,
+                    146.62997436523438
+                  ],
+                  "crop_box": [
+                    132.40951538085938,
+                    259.8067626953125,
+                    156.57666015625,
+                    301.5390625
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.33716607093811035,
+                  "box": [
+                    234.32371243834496,
+                    157.15192294120789,
+                    258.0707667171955,
+                    168.02083897590637
+                  ],
+                  "crop_box": [
+                    124.63645935058594,
+                    339.47735595703125,
+                    210.8668975830078,
+                    378.66668701171875
+                  ]
+                },
+                {
+                  "label": "an",
+                  "score": 0.25169533491134644,
+                  "box": [
+                    253.4325508773327,
+                    133.13588225841522,
+                    266.35569801926613,
+                    148.8824189901352
+                  ],
+                  "crop_box": [
+                    194.0245819091797,
+                    252.88430786132812,
+                    240.95118713378906,
+                    309.6605529785156
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.29853901267051697,
+                  "box": [
+                    230.60316349565983,
+                    149.36649250984192,
+                    265.43386471271515,
+                    169.52661037445068
+                  ],
+                  "crop_box": [
+                    111.12638092041016,
+                    311.40594482421875,
+                    237.60382080078125,
+                    384.095947265625
+                  ]
+                }
+              ],
+              "reference_sha256": "63d9b9cd10da939d63d4011501c5125d80e2eefdea8d749a7ebb867fcf406930",
+              "accepted_for_automatic_repair": false
+            },
+            "front_right": {
+              "crop": [
+                192,
+                63,
+                332,
+                202
+              ],
+              "head_box": [
+                201.46713256835938,
+                83.57172393798828,
+                322.5390930175781,
+                181.93466186523438
+              ],
+              "head_score": 0.5453559756278992,
+              "crop_identity_confirmed": true,
+              "detections": [
+                {
+                  "label": "a mouth",
+                  "score": 0.49776968359947205,
+                  "box": [
+                    266.5849597454071,
+                    148.3709659576416,
+                    300.7096393108368,
+                    167.375634431839
+                  ],
+                  "crop_box": [
+                    272.7678527832031,
+                    314.4599609375,
+                    397.5666809082031,
+                    384.4627685546875
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.31728407740592957,
+                  "box": [
+                    266.11542296409607,
+                    133.2822242975235,
+                    273.84150099754333,
+                    144.423290848732
+                  ],
+                  "crop_box": [
+                    271.0506896972656,
+                    258.88128662109375,
+                    299.3060607910156,
+                    299.91888427734375
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.28783556818962097,
+                  "box": [
+                    258.43720984458923,
+                    122.80375841259956,
+                    275.74998927116394,
+                    133.1969711780548
+                  ],
+                  "crop_box": [
+                    242.97036743164062,
+                    220.2843475341797,
+                    306.2856750488281,
+                    258.5672607421875
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.2734062373638153,
+                  "box": [
+                    264.5811171531677,
+                    132.08849421143532,
+                    275.525493144989,
+                    145.54212826490402
+                  ],
+                  "crop_box": [
+                    265.43951416015625,
+                    254.48423767089844,
+                    305.46466064453125,
+                    304.0400695800781
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.3000894784927368,
+                  "box": [
+                    271.4567334651947,
+                    154.4001013636589,
+                    297.248144865036,
+                    166.51431280374527
+                  ],
+                  "crop_box": [
+                    290.5846252441406,
+                    336.6679992675781,
+                    384.9075012207031,
+                    381.2901306152344
+                  ]
+                }
+              ],
+              "reference_sha256": "28e1e327003fb321084e762611cae3cf428d90f7f8a1c67ce2260fd7e81aa102",
+              "accepted_for_automatic_repair": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "prompt": "an eye. an eyebrow. a nose. a mouth.",
+      "model": "IDEA-Research/grounding-dino-tiny",
+      "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+      "seconds": 4.827999999979511,
+      "cases": {
+        "capy": {
+          "source": "58e682a2-907f-4925-98d4-373c755b190e",
+          "views": {
+            "front": {
+              "crop": [
+                187,
+                50,
+                330,
+                193
+              ],
+              "head_box": [
+                201.005615234375,
+                59.00714111328125,
+                316.15704345703125,
+                183.75184631347656
+              ],
+              "head_score": 0.38896748423576355,
+              "crop_identity_confirmed": true,
+              "detections": [
+                {
+                  "label": "a mouth",
+                  "score": 0.4952232241630554,
+                  "box": [
+                    247.25377908349037,
+                    160.70012784004211,
+                    269.95282542705536,
+                    167.6730375289917
+                  ],
+                  "crop_box": [
+                    215.7338104248047,
+                    396.3529052734375,
+                    297.00592041015625,
+                    421.31884765625
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.2915395200252533,
+                  "box": [
+                    247.1547108590603,
+                    141.04715877771378,
+                    270.1694918870926,
+                    168.0804165005684
+                  ],
+                  "crop_box": [
+                    215.3791046142578,
+                    325.9870300292969,
+                    297.78167724609375,
+                    422.7774353027344
+                  ]
+                },
+                {
+                  "label": "an eyebrow",
+                  "score": 0.3866945207118988,
+                  "box": [
+                    240.73261725902557,
+                    58.7273214943707,
+                    282.2629579305649,
+                    75.41265951097012
+                  ],
+                  "crop_box": [
+                    192.38531494140625,
+                    31.247472763061523,
+                    341.08135986328125,
+                    90.98798370361328
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.3385871648788452,
+                  "box": [
+                    283.1227879524231,
+                    123.38409471511841,
+                    295.8680944442749,
+                    131.10296094417572
+                  ],
+                  "crop_box": [
+                    344.159912109375,
+                    262.745849609375,
+                    389.79345703125,
+                    290.38262939453125
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.3407798409461975,
+                  "box": [
+                    220.64179784059525,
+                    123.30812507867813,
+                    234.0274807214737,
+                    130.87087553739548
+                  ],
+                  "crop_box": [
+                    120.45175170898438,
+                    262.4738464355469,
+                    168.37811279296875,
+                    289.5516662597656
+                  ]
+                },
+                {
+                  "label": "a nose",
+                  "score": 0.2853485941886902,
+                  "box": [
+                    242.26221683621407,
+                    132.59979206323624,
+                    274.9700006842613,
+                    143.06082719564438
+                  ],
+                  "crop_box": [
+                    197.86192321777344,
+                    295.7419128417969,
+                    314.9695129394531,
+                    333.1968078613281
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.28161266446113586,
+                  "box": [
+                    219.00647321343422,
+                    121.50288945436478,
+                    235.47707054018974,
+                    132.576045691967
+                  ],
+                  "crop_box": [
+                    114.59660339355469,
+                    256.0103454589844,
+                    173.56825256347656,
+                    295.6568908691406
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.29703715443611145,
+                  "box": [
+                    193.7333151102066,
+                    59.22204306721687,
+                    329.95041048526764,
+                    192.93051671981812
+                  ],
+                  "crop_box": [
+                    24.10809326171875,
+                    33.01878356933594,
+                    511.82244873046875,
+                    511.751220703125
+                  ]
+                },
+                {
+                  "label": "a nose",
+                  "score": 0.2864150404930115,
+                  "box": [
+                    229.16267943382263,
+                    124.0648552775383,
+                    287.89405274391174,
+                    178.24055629968643
+                  ],
+                  "crop_box": [
+                    150.9600830078125,
+                    265.1832580566406,
+                    361.2430419921875,
+                    459.1549987792969
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.26559802889823914,
+                  "box": [
+                    281.64158886671066,
+                    121.4624200463295,
+                    297.409861266613,
+                    133.12118941545486
+                  ],
+                  "crop_box": [
+                    338.8565979003906,
+                    255.86544799804688,
+                    395.3136291503906,
+                    297.6087341308594
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.2629826068878174,
+                  "box": [
+                    243.74388471245766,
+                    157.69285362958908,
+                    273.5698341727257,
+                    170.53814035654068
+                  ],
+                  "crop_box": [
+                    203.1669158935547,
+                    385.5856018066406,
+                    309.9563293457031,
+                    431.5771179199219
+                  ]
+                }
+              ],
+              "reference_sha256": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a",
+              "accepted_for_automatic_repair": false
+            },
+            "front_left": {
+              "crop": [
+                173,
+                48,
+                313,
+                188
+              ],
+              "head_box": [
+                182.5204315185547,
+                57.395355224609375,
+                303.56719970703125,
+                178.53746032714844
+              ],
+              "head_score": 0.3825184404850006,
+              "crop_identity_confirmed": true,
+              "detections": [
+                {
+                  "label": "a mouth",
+                  "score": 0.40868955850601196,
+                  "box": [
+                    194.2174791097641,
+                    135.04320549964905,
+                    214.78923666477203,
+                    162.83646512031555
+                  ],
+                  "crop_box": [
+                    77.59535217285156,
+                    318.3294372558594,
+                    152.82920837402344,
+                    419.9733581542969
+                  ]
+                },
+                {
+                  "label": "an eyebrow",
+                  "score": 0.3755631148815155,
+                  "box": [
+                    237.6652066707611,
+                    56.95241618156433,
+                    278.18223881721497,
+                    73.67811816930771
+                  ],
+                  "crop_box": [
+                    236.48989868164062,
+                    32.740264892578125,
+                    384.6664733886719,
+                    93.9085464477539
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.417705774307251,
+                  "box": [
+                    238.83175122737885,
+                    118.20530343055725,
+                    255.63068795204163,
+                    126.56892943382263
+                  ],
+                  "crop_box": [
+                    240.75611877441406,
+                    256.7508239746094,
+                    302.1922302246094,
+                    287.3377990722656
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.33271273970603943,
+                  "box": [
+                    237.09882605075836,
+                    116.16047191619873,
+                    257.4386649131775,
+                    128.60346364974976
+                  ],
+                  "crop_box": [
+                    234.41856384277344,
+                    249.2725830078125,
+                    308.80426025390625,
+                    294.77838134765625
+                  ]
+                },
+                {
+                  "label": "an eyebrow",
+                  "score": 0.27858859300613403,
+                  "box": [
+                    238.48387944698334,
+                    61.30762058496475,
+                    255.4516201019287,
+                    72.20479506254196
+                  ],
+                  "crop_box": [
+                    239.48390197753906,
+                    48.667869567871094,
+                    301.537353515625,
+                    88.52039337158203
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.33713674545288086,
+                  "box": [
+                    194.49291098117828,
+                    154.83575630187988,
+                    214.81422472000122,
+                    162.42806959152222
+                  ],
+                  "crop_box": [
+                    78.60264587402344,
+                    390.713623046875,
+                    152.92059326171875,
+                    418.47979736328125
+                  ]
+                },
+                {
+                  "label": "nose",
+                  "score": 0.2529679536819458,
+                  "box": [
+                    206.40506196022034,
+                    127.98615980148315,
+                    216.43634963035583,
+                    136.5984230041504
+                  ],
+                  "crop_box": [
+                    122.16708374023438,
+                    292.52081298828125,
+                    158.85293579101562,
+                    324.01708984375
+                  ]
+                },
+                {
+                  "label": "a nose",
+                  "score": 0.2603128254413605,
+                  "box": [
+                    184.6404303908348,
+                    118.96860527992249,
+                    231.92603993415833,
+                    172.5654594898224
+                  ],
+                  "crop_box": [
+                    42.570716857910156,
+                    259.5423278808594,
+                    215.50094604492188,
+                    455.5536804199219
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.28040748834609985,
+                  "box": [
+                    183.75733482837677,
+                    57.346354603767395,
+                    312.9636507034302,
+                    187.87643241882324
+                  ],
+                  "crop_box": [
+                    39.34111022949219,
+                    34.18095397949219,
+                    511.8670654296875,
+                    511.548095703125
+                  ]
+                }
+              ],
+              "reference_sha256": "96b10a5282e87b33f3fc19d643414ade197a86ddfde3c70b12987e86e748a7c5",
+              "accepted_for_automatic_repair": false
+            },
+            "front_right": {
+              "crop": [
+                195,
+                52,
+                331,
+                188
+              ],
+              "head_box": [
+                204.28924560546875,
+                61.03584289550781,
+                322.14398193359375,
+                178.73878479003906
+              ],
+              "head_score": 0.32721513509750366,
+              "crop_identity_confirmed": true,
+              "detections": [
+                {
+                  "label": "an eye",
+                  "score": 0.42354530096054077,
+                  "box": [
+                    253.42823457717896,
+                    120.0408878326416,
+                    270.1034665107727,
+                    128.2459020614624
+                  ],
+                  "crop_box": [
+                    219.96511840820312,
+                    256.1539306640625,
+                    282.7424621582031,
+                    287.04339599609375
+                  ]
+                },
+                {
+                  "label": "an eyebrow",
+                  "score": 0.40657028555870056,
+                  "box": [
+                    229.24920988082886,
+                    60.34239560365677,
+                    269.1319103240967,
+                    77.0875346660614
+                  ],
+                  "crop_box": [
+                    128.93820190429688,
+                    31.406665802001953,
+                    279.0848388671875,
+                    94.44718933105469
+                  ]
+                },
+                {
+                  "label": "nose",
+                  "score": 0.2501625418663025,
+                  "box": [
+                    231.22811126708984,
+                    73.65510284900665,
+                    279.4862756729126,
+                    101.07124376296997
+                  ],
+                  "crop_box": [
+                    136.38818359375,
+                    81.52509307861328,
+                    318.06597900390625,
+                    184.73880004882812
+                  ]
+                },
+                {
+                  "label": "a",
+                  "score": 0.2524529993534088,
+                  "box": [
+                    292.5149841308594,
+                    136.83153629302979,
+                    311.0711860656738,
+                    164.22083950042725
+                  ],
+                  "crop_box": [
+                    367.115234375,
+                    319.36578369140625,
+                    436.973876953125,
+                    422.47845458984375
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.31420668959617615,
+                  "box": [
+                    251.56691002845764,
+                    117.92647862434387,
+                    271.94974994659424,
+                    130.36970233917236
+                  ],
+                  "crop_box": [
+                    212.95777893066406,
+                    248.1938018798828,
+                    289.69317626953125,
+                    295.03887939453125
+                  ]
+                },
+                {
+                  "label": "a nose",
+                  "score": 0.2730961740016937,
+                  "box": [
+                    277.84221839904785,
+                    121.2660961151123,
+                    319.92987060546875,
+                    173.69408988952637
+                  ],
+                  "crop_box": [
+                    311.8765869140625,
+                    260.7664794921875,
+                    470.32421875,
+                    458.1424560546875
+                  ]
+                }
+              ],
+              "reference_sha256": "f13e979ad1732680a5b1bd3fa029c92984994067629fe851a298e691c0beed37",
+              "accepted_for_automatic_repair": false
+            }
+          }
+        },
+        "cat": {
+          "source": "70563453-41f7-4c18-99b0-1822614d8890",
+          "views": {
+            "front": {
+              "crop": [
+                184,
+                74,
+                326,
+                216
+              ],
+              "head_box": [
+                193.5613250732422,
+                90.89463806152344,
+                317.1352233886719,
+                198.88499450683594
+              ],
+              "head_score": 0.21255476772785187,
+              "crop_identity_confirmed": false,
+              "detections": [
+                {
+                  "label": "a mouth",
+                  "score": 0.5635027289390564,
+                  "box": [
+                    243.79082834720612,
+                    159.1764738559723,
+                    267.72951781749725,
+                    170.91474676132202
+                  ],
+                  "crop_box": [
+                    215.58383178710938,
+                    307.11517333984375,
+                    301.8979797363281,
+                    349.4390869140625
+                  ]
+                },
+                {
+                  "label": "a nose",
+                  "score": 0.6236231327056885,
+                  "box": [
+                    251.0690619945526,
+                    159.4645413160324,
+                    260.4354736804962,
+                    165.7359904050827
+                  ],
+                  "crop_box": [
+                    241.82647705078125,
+                    308.1538391113281,
+                    275.59832763671875,
+                    330.7663879394531
+                  ]
+                },
+                {
+                  "label": "an eyebrow",
+                  "score": 0.371147096157074,
+                  "box": [
+                    243.00699031352997,
+                    89.84379282593727,
+                    279.6441775560379,
+                    109.13249710202217
+                  ],
+                  "crop_box": [
+                    212.75759887695312,
+                    57.126914978027344,
+                    344.8578796386719,
+                    126.67491912841797
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.35753610730171204,
+                  "box": [
+                    219.07654464244843,
+                    153.2320852279663,
+                    241.65735173225403,
+                    164.6727180480957
+                  ],
+                  "crop_box": [
+                    126.47317504882812,
+                    285.681884765625,
+                    207.89129638671875,
+                    326.9326171875
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.36302655935287476,
+                  "box": [
+                    269.62078416347504,
+                    153.26712560653687,
+                    291.8231636285782,
+                    164.8574333190918
+                  ],
+                  "crop_box": [
+                    308.7171936035156,
+                    285.8082275390625,
+                    388.7708435058594,
+                    327.5986328125
+                  ]
+                }
+              ],
+              "reference_sha256": "7f0ef93615364e50308300e75f377714734250f3d7ecb6473bf2177a65843d17",
+              "accepted_for_automatic_repair": false
+            },
+            "front_left": {
+              "crop": [
+                180,
+                76,
+                316,
+                211
+              ],
+              "head_box": [
+                189.22097778320312,
+                89.90335083007812,
+                306.8193054199219,
+                196.90716552734375
+              ],
+              "head_score": 0.2622314691543579,
+              "crop_identity_confirmed": true,
+              "detections": [
+                {
+                  "label": "a nose",
+                  "score": 0.5039692521095276,
+                  "box": [
+                    228.94969487190247,
+                    158.81533032655716,
+                    237.60434556007385,
+                    165.10850077867508
+                  ],
+                  "crop_box": [
+                    184.2812042236328,
+                    314.0848083496094,
+                    216.86341857910156,
+                    337.9522399902344
+                  ]
+                },
+                {
+                  "label": "an eyebrow",
+                  "score": 0.36899590492248535,
+                  "box": [
+                    244.4760184288025,
+                    89.09610579162836,
+                    278.6872992515564,
+                    108.04747453331947
+                  ],
+                  "crop_box": [
+                    242.73324584960938,
+                    49.66819381713867,
+                    371.5286560058594,
+                    121.54301452636719
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.3860110938549042,
+                  "box": [
+                    223.31246328353882,
+                    158.45480924844742,
+                    244.91236066818237,
+                    169.70468586683273
+                  ],
+                  "crop_box": [
+                    163.05868530273438,
+                    312.7174987792969,
+                    244.37594604492188,
+                    355.3836975097656
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.33021247386932373,
+                  "box": [
+                    247.50793147087097,
+                    152.68470174074173,
+                    269.83839082717896,
+                    163.48372584581375
+                  ],
+                  "crop_box": [
+                    254.1475067138672,
+                    290.8338317871094,
+                    338.2151184082031,
+                    331.7901306152344
+                  ]
+                },
+                {
+                  "label": "an eyebrow",
+                  "score": 0.3271668553352356,
+                  "box": [
+                    222.64265751838684,
+                    126.33644393086433,
+                    261.32795810699463,
+                    151.83274096250534
+                  ],
+                  "crop_box": [
+                    160.5370635986328,
+                    190.90562438964844,
+                    306.17584228515625,
+                    287.6026916503906
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.3028394281864166,
+                  "box": [
+                    207.07773411273956,
+                    153.76465564966202,
+                    223.64560914039612,
+                    163.31745034456253
+                  ],
+                  "crop_box": [
+                    101.93970489501953,
+                    294.9296569824219,
+                    164.31288146972656,
+                    331.1595153808594
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.29143837094306946,
+                  "box": [
+                    232.58227562904358,
+                    163.00345486402512,
+                    244.7635748386383,
+                    169.1169119477272
+                  ],
+                  "crop_box": [
+                    197.95680236816406,
+                    329.9686584472656,
+                    243.81581115722656,
+                    353.1545104980469
+                  ]
+                },
+                {
+                  "label": "an",
+                  "score": 0.2551024556159973,
+                  "box": [
+                    253.01564168930054,
+                    204.1915718317032,
+                    281.10094594955444,
+                    211.0099617242813
+                  ],
+                  "crop_box": [
+                    274.8824157714844,
+                    486.17840576171875,
+                    380.6153259277344,
+                    512.0377807617188
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.278452605009079,
+                  "box": [
+                    223.4091341495514,
+                    162.52606457471848,
+                    244.6832582950592,
+                    169.18426221609116
+                  ],
+                  "crop_box": [
+                    163.42262268066406,
+                    328.1581115722656,
+                    243.51344299316406,
+                    353.4099426269531
+                  ]
+                }
+              ],
+              "reference_sha256": "d1500af5a4c4684d7554e05a2cbd3d260317990773e0bba5893a12d7158795ee",
+              "accepted_for_automatic_repair": false
+            },
+            "front_right": {
+              "accepted": false,
+              "reason": "No unique localized crop hypothesis."
+            }
+          }
+        },
+        "fisher": {
+          "source": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+          "views": {
+            "front": {
+              "crop": [
+                215,
+                107,
+                302,
+                195
+              ],
+              "head_box": [
+                220.74685668945312,
+                118.55604553222656,
+                296.4425964355469,
+                183.4666290283203
+              ],
+              "head_score": 0.33222103118896484,
+              "crop_identity_confirmed": true,
+              "detections": [
+                {
+                  "label": "an eye",
+                  "score": 0.32581627368927,
+                  "box": [
+                    236.29256230592728,
+                    127.13089084625244,
+                    252.3223898410797,
+                    136.0857367515564
+                  ],
+                  "crop_box": [
+                    125.30795288085938,
+                    117.12518310546875,
+                    219.6444091796875,
+                    169.22610473632812
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.28668394684791565,
+                  "box": [
+                    267.0909747481346,
+                    126.49888122081757,
+                    283.3465990424156,
+                    136.0258810520172
+                  ],
+                  "crop_box": [
+                    306.5583801269531,
+                    113.44803619384766,
+                    402.2236633300781,
+                    168.8778533935547
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.2946312725543976,
+                  "box": [
+                    215.01295882463455,
+                    107.03231573104858,
+                    302.01296401023865,
+                    184.32704401016235
+                  ],
+                  "crop_box": [
+                    0.076263427734375,
+                    0.188018798828125,
+                    512.0762939453125,
+                    449.9028015136719
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.2658914029598236,
+                  "box": [
+                    241.05356395244598,
+                    155.78658866882324,
+                    278.5085496902466,
+                    172.80767917633057
+                  ],
+                  "crop_box": [
+                    153.32672119140625,
+                    283.8492431640625,
+                    373.75146484375,
+                    382.88104248046875
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.2993727922439575,
+                  "box": [
+                    243.81664308905602,
+                    158.41620588302612,
+                    276.1090565919876,
+                    170.79383897781372
+                  ],
+                  "crop_box": [
+                    169.5876007080078,
+                    299.1488342285156,
+                    359.63031005859375,
+                    371.1641540527344
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.2686648964881897,
+                  "box": [
+                    237.46967628598213,
+                    152.67031574249268,
+                    281.4302020072937,
+                    172.90114879608154
+                  ],
+                  "crop_box": [
+                    132.23533630371094,
+                    265.71820068359375,
+                    390.945556640625,
+                    383.42486572265625
+                  ]
+                }
+              ],
+              "reference_sha256": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3",
+              "accepted_for_automatic_repair": false
+            },
+            "front_left": {
+              "crop": [
+                200,
+                63,
+                341,
+                205
+              ],
+              "head_box": [
+                208.75576782226562,
+                84.75975036621094,
+                331.7900695800781,
+                183.19654846191406
+              ],
+              "head_score": 0.5136195421218872,
+              "crop_identity_confirmed": true,
+              "detections": [
+                {
+                  "label": "a mouth",
+                  "score": 0.3669271171092987,
+                  "box": [
+                    231.74577237665653,
+                    151.53120923042297,
+                    260.58560132980347,
+                    168.7131826877594
+                  ],
+                  "crop_box": [
+                    115.27542877197266,
+                    319.21112060546875,
+                    219.998779296875,
+                    381.16302490234375
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.31923407316207886,
+                  "box": [
+                    255.68374821543694,
+                    135.10380578041077,
+                    263.65571346879005,
+                    146.58911085128784
+                  ],
+                  "crop_box": [
+                    202.1991424560547,
+                    259.97991943359375,
+                    231.14698791503906,
+                    301.3917236328125
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.31263983249664307,
+                  "box": [
+                    254.59485512971878,
+                    124.79031360149384,
+                    271.1663565635681,
+                    135.1136153936386
+                  ],
+                  "crop_box": [
+                    198.24514770507812,
+                    222.79324340820312,
+                    258.419677734375,
+                    260.0152893066406
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.2599906921386719,
+                  "box": [
+                    236.4086484014988,
+                    135.0974578857422,
+                    243.19504222273827,
+                    146.61049056053162
+                  ],
+                  "crop_box": [
+                    132.20729064941406,
+                    259.95703125,
+                    156.85008239746094,
+                    301.46881103515625
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.349927693605423,
+                  "box": [
+                    234.30785781145096,
+                    157.14868128299713,
+                    258.1521157026291,
+                    167.98382651805878
+                  ],
+                  "crop_box": [
+                    124.57888793945312,
+                    339.4656677246094,
+                    211.16229248046875,
+                    378.5332336425781
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.25971463322639465,
+                  "box": [
+                    234.6881545484066,
+                    124.53090476989746,
+                    245.5132466852665,
+                    133.44193542003632
+                  ],
+                  "crop_box": [
+                    125.95982360839844,
+                    221.85791015625,
+                    165.26795959472656,
+                    253.98782348632812
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.2733171582221985,
+                  "box": [
+                    254.36296492815018,
+                    133.9025598168373,
+                    265.29673248529434,
+                    147.74507093429565
+                  ],
+                  "crop_box": [
+                    197.40310668945312,
+                    255.64866638183594,
+                    237.10586547851562,
+                    305.5596923828125
+                  ]
+                },
+                {
+                  "label": "a nose",
+                  "score": 0.2617835998535156,
+                  "box": [
+                    243.1989165842533,
+                    139.53716695308685,
+                    253.61673012375832,
+                    150.34218084812164
+                  ],
+                  "crop_box": [
+                    156.86415100097656,
+                    275.9649963378906,
+                    194.69337463378906,
+                    314.9239196777344
+                  ]
+                },
+                {
+                  "label": "an eyebrow",
+                  "score": 0.2547236382961273,
+                  "box": [
+                    231.0774576216936,
+                    149.2302666902542,
+                    267.44808727502823,
+                    161.6608155965805
+                  ],
+                  "crop_box": [
+                    112.84864044189453,
+                    310.9147644042969,
+                    244.91787719726562,
+                    355.7347717285156
+                  ]
+                },
+                {
+                  "label": "an",
+                  "score": 0.25542300939559937,
+                  "box": [
+                    232.08272206783295,
+                    149.26871800422668,
+                    265.9088984131813,
+                    157.7706480026245
+                  ],
+                  "crop_box": [
+                    116.49896240234375,
+                    311.05340576171875,
+                    239.32876586914062,
+                    341.708251953125
+                  ]
+                },
+                {
+                  "label": "mouth",
+                  "score": 0.25178268551826477,
+                  "box": [
+                    229.71352268755436,
+                    148.62932419776917,
+                    267.10563910007477,
+                    169.88331127166748
+                  ],
+                  "crop_box": [
+                    107.89591217041016,
+                    308.74798583984375,
+                    243.67437744140625,
+                    385.382080078125
+                  ]
+                }
+              ],
+              "reference_sha256": "63d9b9cd10da939d63d4011501c5125d80e2eefdea8d749a7ebb867fcf406930",
+              "accepted_for_automatic_repair": false
+            },
+            "front_right": {
+              "crop": [
+                192,
+                63,
+                332,
+                202
+              ],
+              "head_box": [
+                201.46713256835938,
+                83.57172393798828,
+                322.5390930175781,
+                181.93466186523438
+              ],
+              "head_score": 0.5453559756278992,
+              "crop_identity_confirmed": true,
+              "detections": [
+                {
+                  "label": "a mouth",
+                  "score": 0.45550647377967834,
+                  "box": [
+                    266.16722655296326,
+                    148.46655052900314,
+                    300.8293182849884,
+                    167.37541073560715
+                  ],
+                  "crop_box": [
+                    271.2401428222656,
+                    314.8120422363281,
+                    398.0043640136719,
+                    384.4619445800781
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.32128408551216125,
+                  "box": [
+                    265.89931321144104,
+                    133.1640464067459,
+                    274.1527397632599,
+                    144.4914767742157
+                  ],
+                  "crop_box": [
+                    270.2603454589844,
+                    258.44598388671875,
+                    300.4443054199219,
+                    300.1700439453125
+                  ]
+                },
+                {
+                  "label": "an eye",
+                  "score": 0.3142169415950775,
+                  "box": [
+                    258.1564373970032,
+                    122.56035619974136,
+                    276.0789270401001,
+                    133.35440361499786
+                  ],
+                  "crop_box": [
+                    241.94354248046875,
+                    219.38778686523438,
+                    307.4886474609375,
+                    259.14715576171875
+                  ]
+                },
+                {
+                  "label": "eye",
+                  "score": 0.25195616483688354,
+                  "box": [
+                    285.3460533618927,
+                    121.88714239001274,
+                    297.80074429512024,
+                    132.15464201569557
+                  ],
+                  "crop_box": [
+                    341.3798522949219,
+                    216.9080352783203,
+                    386.9284362792969,
+                    254.72789001464844
+                  ]
+                },
+                {
+                  "label": "a nose",
+                  "score": 0.29984089732170105,
+                  "box": [
+                    228.13885700702667,
+                    140.81996709108353,
+                    247.94870626926422,
+                    166.63915187120438
+                  ],
+                  "crop_box": [
+                    132.1649627685547,
+                    286.6462097167969,
+                    204.61241149902344,
+                    381.7499694824219
+                  ]
+                },
+                {
+                  "label": "a mouth",
+                  "score": 0.304938405752182,
+                  "box": [
+                    271.3698823451996,
+                    154.52503156661987,
+                    297.2938401699066,
+                    166.47483456134796
+                  ],
+                  "crop_box": [
+                    290.2669982910156,
+                    337.128173828125,
+                    385.0746154785156,
+                    381.14471435546875
+                  ]
+                }
+              ],
+              "reference_sha256": "28e1e327003fb321084e762611cae3cf428d90f7f8a1c67ce2260fd7e81aa102",
+              "accepted_for_automatic_repair": false
+            }
+          }
+        }
+      }
+    }
+  ],
+  "applied_to_final_model": false,
+  "known_development_cases": true
+}
