@@ -1,82 +1,86 @@
 {
   "01-referencias.webp": [
     {
-      "file": "data/models/cf282af0-1b92-48a2-a662-81a77c083314/references/front.png",
-      "sha256": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a"
+      "file": "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/front.png",
+      "sha256": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3"
     },
     {
-      "file": "data/models/cf282af0-1b92-48a2-a662-81a77c083314/references/front_left.png",
-      "sha256": "96b10a5282e87b33f3fc19d643414ade197a86ddfde3c70b12987e86e748a7c5"
+      "file": "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/front_left.png",
+      "sha256": "63d9b9cd10da939d63d4011501c5125d80e2eefdea8d749a7ebb867fcf406930"
     },
     {
-      "file": "data/models/cf282af0-1b92-48a2-a662-81a77c083314/references/left.png",
-      "sha256": "7e7d1a24f7cdf996061fb01ce02e5d39712b1c919c2fbdb026b2a9b2b1a55f7b"
+      "file": "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/left.png",
+      "sha256": "d390a02453b873845a9178ef91150558130b5e58b3a6cb91328d564134c1c09d"
     },
     {
-      "file": "data/models/cf282af0-1b92-48a2-a662-81a77c083314/references/back_left.png",
-      "sha256": "e61f920341d0ceb4d8d26af4451e29e6acbc38bb23bf7f9b971e9c9302ba61ae"
+      "file": "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/back_left.png",
+      "sha256": "37a34c3edb0ec506716b409715ca309715c23dc094622132b82c6c07eeebeae6"
     },
     {
-      "file": "data/models/cf282af0-1b92-48a2-a662-81a77c083314/references/back.png",
-      "sha256": "f08b5644aa9a3105f9cad30f1e525f1202ab0ee3e0c6f4df9343f86f5cb2c690"
+      "file": "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/back.png",
+      "sha256": "3ae347db2fde9e1348a4584249e2a5e21373fcd42182082b5e33fe3160611ec9"
     },
     {
-      "file": "data/models/cf282af0-1b92-48a2-a662-81a77c083314/references/back_right.png",
-      "sha256": "72a156d961017a4ee2f567d580cfdf153d97c79882f31e7e278d402f82671f18"
+      "file": "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/back_right.png",
+      "sha256": "fd45bbf079ad1f2aefd757477a26b9298a4af821cf2d3411a5507634fa10d43e"
     },
     {
-      "file": "data/models/cf282af0-1b92-48a2-a662-81a77c083314/references/right.png",
-      "sha256": "7fe8ae98e17ac40bf9669f8b01c383fb1b47c69ceb30d958e700267d80b02a98"
+      "file": "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/right.png",
+      "sha256": "d9cbee255836b3488b97dc9f3e4db55bb330864e4fa66e2d5bf70dc15d025ab4"
     },
     {
-      "file": "data/models/cf282af0-1b92-48a2-a662-81a77c083314/references/front_right.png",
-      "sha256": "f13e979ad1732680a5b1bd3fa029c92984994067629fe851a298e691c0beed37"
+      "file": "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/front_right.png",
+      "sha256": "28e1e327003fb321084e762611cae3cf428d90f7f8a1c67ce2260fd7e81aa102"
     }
   ],
   "02-bordas.webp": [
     {
-      "file": "data/models/cf282af0-1b92-48a2-a662-81a77c083314/process/contours-colors.png",
-      "sha256": "c9bfa0cc0e1d84e37b2716ba44ac67eb3ed4db1e79f278070378fee2d7f8b07a"
+      "file": "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/process/contours-colors.png",
+      "sha256": "4587b5aff88020798c615496e871ea9a16e0561ce23c229e99cc7bb16f0bfd2b"
     }
   ],
   "03-paleta.webp": [
     {
-      "file": "data/models/cf282af0-1b92-48a2-a662-81a77c083314/process/contours-colors.png",
-      "sha256": "c9bfa0cc0e1d84e37b2716ba44ac67eb3ed4db1e79f278070378fee2d7f8b07a"
+      "file": "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/process/contours-colors.png",
+      "sha256": "4587b5aff88020798c615496e871ea9a16e0561ce23c229e99cc7bb16f0bfd2b"
     }
   ],
   "04-volume.webp": [
     {
-      "file": "data/models/cf282af0-1b92-48a2-a662-81a77c083314/process/volume-depth.png",
-      "sha256": "ac946252d91a27571e4b102055ebcd8c561e6894db0cd7748d7ef9d6ab33d234"
+      "file": "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/process/volume-depth.png",
+      "sha256": "57fa5551c0282eee34e620d3fc8072317f6fae9c4daa16083900dc26ee81305d"
     }
   ],
   "05-profundidade.webp": [
     {
-      "file": "data/models/cf282af0-1b92-48a2-a662-81a77c083314/process/volume-depth.png",
-      "sha256": "ac946252d91a27571e4b102055ebcd8c561e6894db0cd7748d7ef9d6ab33d234"
+      "file": "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/process/volume-depth.png",
+      "sha256": "57fa5551c0282eee34e620d3fc8072317f6fae9c4daa16083900dc26ee81305d"
     }
   ],
   "06-regioes.webp": [
     {
-      "file": "data/models/cf282af0-1b92-48a2-a662-81a77c083314/diagnostics/regions/region-masks.png",
-      "sha256": "d9671cf20100dd85e386cbdd20ac1773ed115a825be1f82a17b2857c74189777"
+      "file": "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/region-masks.png",
+      "sha256": "aa0af73f8b68387333b7c0e73ee6e3915fc421fbd5018183f38ea77e7bc13df7"
     }
   ],
   "07-pintura.webp": [
     {
-      "file": "data/models/cf282af0-1b92-48a2-a662-81a77c083314/model.glb",
-      "sha256": "4b70a6cd3457ec7a5aa7a07bc04b3f2e9e702a118c75a55bf53f936e39c7e6b3"
+      "file": "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/model.glb",
+      "sha256": "aa373ce8f26bb3ed2d0937c5f1768e219eb71a98fb6d93eac7015e5c8256c81b"
     },
     {
-      "file": "data/models/cf282af0-1b92-48a2-a662-81a77c083314/metadata.json",
-      "sha256": "18b13c793cb25fa3c1a3203a604f6be82b0fc117bdff498c3fd153b26b4a8b11"
+      "file": "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/metadata.json",
+      "sha256": "046f5982e5ca6bdb81790abc27dc198875826be52bd13c876e31ff27fbf13b22"
     }
   ],
   "08-avaliacao.webp": [
     {
-      "file": "data/experiments/head-cycle-v4/capy/comparison.jpg",
-      "sha256": "daf1abb0c1b748fa7be0cb7d58a9c48270fb72e31518fe9755f20cc2bed26dcd"
+      "file": "data/experiments/head-cycle-v4/fisher/comparison.jpg",
+      "sha256": "aa58a2b9a08e1530c15c45e271c17303210faf91ee772002b6309ea0ea38bbc6"
+    },
+    {
+      "file": "data/experiments/head-cycle-v4/fisher/report.json",
+      "sha256": "d7c794655c24e8b45dfadbb1d2a4b78f3db1aac4a18a0ff0c2489c16940ecadf"
     }
   ]
 }

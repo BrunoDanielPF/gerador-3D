@@ -6,7 +6,7 @@ Transforme imagens de referência em modelos 3D estáticos, revise o resultado n
 
 ## Como uma referência vira um modelo
 
-As imagens abaixo são recortes de entradas, diagnósticos e renderizações reais do protótipo. Não representam resultados ideais: preservam as limitações observadas durante os testes.
+O exemplo principal desta sequência é o **pescador**, com oito vistas. As imagens abaixo são recortes de entradas, diagnósticos e renderizações reais do protótipo. Não representam resultados ideais: preservam as limitações observadas durante os testes.
 
 ### 1. Separar e conferir as vistas
 
@@ -52,9 +52,9 @@ As imagens são projetadas nas partes visíveis e exportadas como textura UV. Ab
 
 ### 8. Avaliar, tentar corrigir e comparar novamente
 
-O ciclo experimental da cabeça separa mestre cinza, LOD cinza e pintura. Testa correções locais e recusa tentativas que piorem outras vistas ou apaguem marcas legítimas. Na comparação abaixo, o ensaio exibido foi recusado: a duplicação ainda não foi resolvida com segurança.
+O ciclo experimental da cabeça separa mestre cinza, LOD cinza e pintura. Testa correções locais e recusa tentativas que piorem outras vistas ou apaguem marcas legítimas. No pescador, o ciclo se absteve de corrigir automaticamente o rosto: barba e olhos abertos estão fora do contrato conservador de olhos fechados. A última coluna mostra o controle mantido, sem fingir uma tentativa de correção.
 
-![Referência, volumes cinza, pintura anterior e tentativa não aprovada](docs/images/pipeline/08-avaliacao.webp)
+![Pescador: referência, volumes cinza, pintura atual e controle mantido](docs/images/pipeline/08-avaliacao.webp)
 
 Depois da revisão, o pacote disponibiliza GLBs, três níveis de detalhe, materiais e colisão para Godot. A animação permanece uma etapa futura. As imagens foram preparadas por [um script reproduzível](scripts/build_readme_images.py), com [fontes e hashes dos artefatos locais](docs/images/pipeline/sources.json).
 
@@ -239,7 +239,7 @@ A escala comum das vistas reduziu em 10,9% o erro projetado da cabeça da capiva
 
 A pintura neural experimental utiliza mapas de normais e posição da mesma malha. As cores abaixo representam orientação e coordenadas; não são a pintura final. Os ensaios permanecem separados do gerador padrão.
 
-![Mapas reais para orientar a pintura neural](docs/images/neural-paint/normals-position.webp)
+![Mapas reais da superfície do pescador para orientar a pintura neural](docs/images/neural-paint/fisher-normals-position.webp)
 
 O bake em 2.048 px, quatro composições protegidas e um ensaio adicional com pescador foram avaliados em oito vistas. As alterações preservaram observações, mas não atingiram ganho suficiente para adoção. Veja [comparações, áreas editadas e próximos refinamentos](docs/BAKE-2K-E-COMPOSICAO.md).
 
@@ -253,3 +253,6 @@ O novo ensaio ajusta posição/escala 3D com vistas de treinamento e mede os doi
 Abaixo: **referência com contornos projetados**, vermelho antes e verde após o ajuste; não é um novo modelo final renderizado. Veja [método, outras imagens, recusas e próximos passos](docs/CONTORNOS-ENTRE-MODELOS.md).
 
 ![Diagnóstico real de alinhamento do baú em dois ângulos reservados](docs/images/component-contours/chest.webp)
+
+
+As correspondências faciais agora separam ponto livre, ponto na superfície e conferência em outra vista. A capivara não passou no encaixe sobre a malha; gato, pescador e baú impediram aplicação indevida. Duas consultas neurais também confundiram olhos/sobrancelhas. Nenhuma remoção foi promovida. Veja [testes, imagens e limites](docs/CORRESPONDENCIAS-FACIAIS.md). A sequência principal deste README foi substituída pelo pescador, incluindo todas as oito etapas e mapas de normais/posição reais.

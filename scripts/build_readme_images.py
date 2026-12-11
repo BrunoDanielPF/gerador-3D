@@ -7,9 +7,18 @@ from PIL import Image,ImageDraw,ImageFont
 from app.asset_attributes import load_paint_mesh
 from app.texturing import SurfaceRenderer,pose_matrix
 
+
+def comparison_report(job,path,comparison=None):
+    report=json.loads(Path(path).read_text(encoding='utf-8'))
+    if report.get('job')!=Path(job).name:raise ValueError('Head comparison report belongs to another model.')
+    if comparison is not None and Path(comparison).resolve().parent!=Path(path).resolve().parent:raise ValueError('Comparison image and report must belong to the same experiment.')
+    return report
+
+
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('job',type=Path);p.add_argument('--head-comparison',type=Path,required=True);p.add_argument('--output',type=Path,default=ROOT/'docs/images/pipeline');args=p.parse_args()
-    folder=args.job;out=args.output;out.mkdir(parents=True,exist_ok=True);sources={};font=ImageFont.truetype('C:/Windows/Fonts/segoeui.ttf',18)
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('job',type=Path);p.add_argument('--head-comparison',type=Path,required=True);p.add_argument('--head-report',type=Path);p.add_argument('--output',type=Path,default=ROOT/'docs/images/pipeline');args=p.parse_args()
+    folder=args.job;head_report=comparison_report(folder,args.head_report,args.head_comparison) if args.head_report else None
+    out=args.output;out.mkdir(parents=True,exist_ok=True);sources={};font=ImageFont.truetype('C:/Windows/Fonts/segoeui.ttf',18)
     def save(image,name,source):
         image.convert('RGB').save(out/name,'WEBP',quality=86,method=6)
         paths=[source] if isinstance(source,Path) else source
@@ -33,7 +42,13 @@ def main():
         finally:renderer.close()
         canvas.paste(im,(col*512,0),im.getchannel('A'))
     save(canvas,'07-pintura.webp',[folder/'model.glb',folder/'metadata.json'])
-    im=Image.open(args.head_comparison);save(im.crop((0,0,1300,900)),'08-avaliacao.webp',args.head_comparison)
+    im=Image.open(args.head_comparison).crop((0,0,1300,900));comparison_sources=[args.head_comparison]
+    if args.head_report:
+        comparison_sources.append(args.head_report)
+        if not head_report.get('attempts'):
+            painter=ImageDraw.Draw(im);painter.rectangle((0,0,1300,32),fill='#151923')
+            for col,label in enumerate(('Referência','Mestre cinza','LOD cinza','Pintura atual','Controle mantido')):painter.text((col*260+4,10),label,font=font,fill='white')
+    save(im,'08-avaliacao.webp',comparison_sources)
     (out/'sources.json').write_text(json.dumps(sources,indent=2),encoding='utf-8');print(json.dumps({f.name:f.stat().st_size for f in out.glob('*.webp')}),flush=True)
 
 if __name__=='__main__':main()

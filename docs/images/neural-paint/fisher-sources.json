@@ -1,0 +1,14 @@
+{
+  "source": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+  "files": [
+    {
+      "file": "data/experiments/neural-paint-fisher-2k-v1/normal-0.png",
+      "sha256": "1b24160f9cd2e7361ca7a70e2a842bc00979c1c45f49d672b100f4ef9d6f528b"
+    },
+    {
+      "file": "data/experiments/neural-paint-fisher-2k-v1/position-0.png",
+      "sha256": "f2a64d35b2f7f7d4e5a658e4df3abe0c6f9f196cfaedc0a52d085ec632e6c9b0"
+    }
+  ],
+  "description": "Actual cached geometric conditioning maps from the fisher neural-paint experiment; not generated texture."
+}
