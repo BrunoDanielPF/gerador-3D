@@ -101,3 +101,7 @@ Concluída a infraestrutura de avaliação separada de forma/pintura, tentativas
 ### Escala das referências e pintura neural
 
 Comparação pareada de escala original/comum em três personagens, com nova inferência e medidas separadas da pintura. Capivara: melhora parcial de 10,9% no erro da cabeça, disponibilizada como prévia cinza separada no navegador. Gato e pescador recusados; padrão preservado. Pré-teste da pintura neural encontrou `custom_rasterizer` ausente: qualidade e VRAM da pintura ainda não medidas. 169 testes Python e 30 JavaScript. Próximos passos: correspondências 3D em vistas reservadas e preparação do renderizador da pintura neural. [Resultados](ESCALA-E-PINTURA-NEURAL.md).
+
+### Pintura neural executada, sem promoção
+
+Adaptador experimental de rasterização, pesos oficiais compatíveis e offload por componente permitiram gerar e aplicar texturas na RTX 3050 de 6 GB. Ensaios com uma e quatro referências concluídos, mas recusados por regressão facial e perda de detalhes. Controles preservados e diagnósticos navegáveis. Próxima hipótese: síntese apenas em regiões incertas, preservando observações e estampas. 172 testes Python e 30 JavaScript. [Relatório e imagens](PINTURA-NEURAL.md).

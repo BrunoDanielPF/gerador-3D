@@ -279,3 +279,7 @@ Implementado ciclo experimental com avaliações separadas de forma e pintura, c
 ### Proporções: ganho local, sem promoção global
 
 Inferências pareadas com escala comum das referências: erro da cabeça da capivara caiu 10,9%, mas a silhueta do conjunto perdeu até 0,93 ponto percentual. Candidata cinza disponível em comparação isolada; pintura e LODs atuais preservados. Gato e pescador recusados. Pintura neural: importação disponível, renderizador nativo ausente; nenhuma inferência de textura executada. 169 testes Python e 30 JavaScript. [Método, eficiência e limites](ESCALA-E-PINTURA-NEURAL.md).
+
+### Pintura neural executada, sem promoção
+
+Adaptador experimental de rasterização, pesos oficiais compatíveis e offload por componente permitiram gerar e aplicar texturas na RTX 3050 de 6 GB. Ensaios com uma e quatro referências concluídos, mas recusados por regressão facial e perda de detalhes. Controles preservados e diagnósticos navegáveis. Próxima hipótese: síntese apenas em regiões incertas, preservando observações e estampas. 172 testes Python e 30 JavaScript. [Relatório e imagens](PINTURA-NEURAL.md).

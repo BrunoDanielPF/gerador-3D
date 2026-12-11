@@ -1,0 +1,1712 @@
+{
+  "date": "2026-12-10",
+  "weights_revision": "9cd649ba6913f7a852e3286bad86bfa9a2d83dcf",
+  "unet_sha256": "24e7f1aea8a7c94cee627eb06f5265f19eeff4e19568636c5eaef050cc19ba3d",
+  "experiments": {
+    "single": {
+      "run": {
+        "experimental": true,
+        "source": "58e682a2-907f-4925-98d4-373c755b190e",
+        "raster_backend": "experimental OpenGL adapter",
+        "render_size": 512,
+        "texture_size": 1024,
+        "shape_changed": false,
+        "uv_changed": false,
+        "applied_to_final_model": false,
+        "neural_inference_completed": true,
+        "source_sha256": "75e59f6a1aa22f1c5f03b64ffca81675d2e78819dc8b17e3a082afdde56b0d2d",
+        "conditioning_views": [
+          "front"
+        ],
+        "multiview_steps": 30,
+        "offload": "component CPU (delight: sequential)",
+        "full_visual_acceptance": false,
+        "reference_sha256": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a",
+        "controls_rendered": true,
+        "delight_reused_from": "neural-paint-pilot-v4",
+        "delight_completed": true,
+        "neural_paint_seconds": 17.12,
+        "candidate_written": true,
+        "peak_allocated_mb": 4190.54345703125,
+        "peak_reserved_mb": 4380.0,
+        "seconds": 35.77,
+        "source_unchanged": true
+      },
+      "evaluation": {
+        "metrics": {
+          "control": {
+            "front": {
+              "valid": true,
+              "rgb_mae": 0.021174892095202864,
+              "edge_chamfer_pixels": 1.8809772282528365,
+              "dark_feature_count": 2,
+              "reference_dark_feature_count": 2,
+              "features": [
+                {
+                  "box": [
+                    219.3,
+                    122.3,
+                    235.7,
+                    132.7
+                  ],
+                  "center": [
+                    227.0,
+                    126.54545454545455
+                  ],
+                  "dark_pixels": 33,
+                  "aspect": 2.2,
+                  "contrast": 0.4388497076476616,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    281.3,
+                    122.3,
+                    297.7,
+                    132.7
+                  ],
+                  "center": [
+                    288.7741935483871,
+                    126.61290322580645
+                  ],
+                  "dark_pixels": 31,
+                  "aspect": 2.2,
+                  "contrast": 0.42762242013201157,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "reference_features": [
+                {
+                  "box": [
+                    219.3,
+                    122.3,
+                    235.7,
+                    132.7
+                  ],
+                  "center": [
+                    226.82857142857142,
+                    126.65714285714286
+                  ],
+                  "dark_pixels": 35,
+                  "aspect": 2.2,
+                  "contrast": 0.4763404145113034,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    281.3,
+                    122.3,
+                    297.7,
+                    132.7
+                  ],
+                  "center": [
+                    288.7142857142857,
+                    126.85714285714286
+                  ],
+                  "dark_pixels": 35,
+                  "aspect": 2.2,
+                  "contrast": 0.4601107297379045,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+            },
+            "left": {
+              "valid": true,
+              "rgb_mae": 0.08808193611144495,
+              "edge_chamfer_pixels": 7.934828335801246,
+              "dark_feature_count": 3,
+              "reference_dark_feature_count": 1,
+              "features": [
+                {
+                  "box": [
+                    213.875,
+                    102.875,
+                    235.125,
+                    114.125
+                  ],
+                  "center": [
+                    225.68,
+                    108.32
+                  ],
+                  "dark_pixels": 25,
+                  "aspect": 3.0,
+                  "contrast": 0.2665148019992311,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    227.875,
+                    101.875,
+                    255.125,
+                    118.125
+                  ],
+                  "center": [
+                    242.2578125,
+                    109.59375
+                  ],
+                  "dark_pixels": 128,
+                  "aspect": 2.1,
+                  "contrast": 0.12153211031887501,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    240.875,
+                    110.875,
+                    268.125,
+                    136.125
+                  ],
+                  "center": [
+                    254.93478260869566,
+                    122.84782608695652
+                  ],
+                  "dark_pixels": 92,
+                  "aspect": 1.105263157894737,
+                  "contrast": 0.23219429436041622,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "reference_features": [
+                {
+                  "box": [
+                    210.875,
+                    122.875,
+                    232.125,
+                    135.125
+                  ],
+                  "center": [
+                    221.3469387755102,
+                    128.40816326530611
+                  ],
+                  "dark_pixels": 49,
+                  "aspect": 2.5,
+                  "contrast": 0.4646491930105375,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+            },
+            "right": {
+              "valid": true,
+              "rgb_mae": 0.08745678648896739,
+              "edge_chamfer_pixels": 8.991033327262105,
+              "dark_feature_count": 2,
+              "reference_dark_feature_count": 2,
+              "features": [
+                {
+                  "box": [
+                    238.9,
+                    108.9,
+                    268.1,
+                    137.1
+                  ],
+                  "center": [
+                    252.2183908045977,
+                    124.26436781609195
+                  ],
+                  "dark_pixels": 87,
+                  "aspect": 1.0454545454545454,
+                  "contrast": 0.28944728400778696,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    315.9,
+                    126.9,
+                    332.1,
+                    137.1
+                  ],
+                  "center": [
+                    322.7083333333333,
+                    131.08333333333334
+                  ],
+                  "dark_pixels": 24,
+                  "aspect": 2.5,
+                  "contrast": 0.4733877995642701,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "reference_features": [
+                {
+                  "box": [
+                    276.9,
+                    121.9,
+                    299.1,
+                    134.1
+                  ],
+                  "center": [
+                    287.3191489361702,
+                    127.68085106382979
+                  ],
+                  "dark_pixels": 47,
+                  "aspect": 2.6666666666666665,
+                  "contrast": 0.48031768105193207,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    319.9,
+                    132.9,
+                    332.1,
+                    145.1
+                  ],
+                  "center": [
+                    325.6666666666667,
+                    138.33333333333334
+                  ],
+                  "dark_pixels": 27,
+                  "aspect": 1.0,
+                  "contrast": 0.30647542967804403,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+            },
+            "front_left": {
+              "valid": true,
+              "rgb_mae": 0.06804792892284398,
+              "edge_chamfer_pixels": 4.13612325857449,
+              "dark_feature_count": 3,
+              "reference_dark_feature_count": 1,
+              "features": [
+                {
+                  "box": [
+                    212.175,
+                    95.175,
+                    246.825,
+                    109.825
+                  ],
+                  "center": [
+                    230.84782608695653,
+                    101.58695652173913
+                  ],
+                  "dark_pixels": 92,
+                  "aspect": 3.2222222222222223,
+                  "contrast": 0.36498979682370675,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    224.175,
+                    121.175,
+                    244.825,
+                    131.825
+                  ],
+                  "center": [
+                    233.6829268292683,
+                    125.6829268292683
+                  ],
+                  "dark_pixels": 41,
+                  "aspect": 3.0,
+                  "contrast": 0.4187468141929059,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    244.175,
+                    110.175,
+                    264.825,
+                    121.825
+                  ],
+                  "center": [
+                    254.3783783783784,
+                    114.89189189189189
+                  ],
+                  "dark_pixels": 37,
+                  "aspect": 2.5,
+                  "contrast": 0.44435978302549317,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "reference_features": [
+                {
+                  "box": [
+                    237.175,
+                    117.175,
+                    257.825,
+                    127.825
+                  ],
+                  "center": [
+                    247.04651162790697,
+                    121.83720930232558
+                  ],
+                  "dark_pixels": 43,
+                  "aspect": 3.0,
+                  "contrast": 0.47868379910103576,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+            },
+            "front_right": {
+              "valid": true,
+              "rgb_mae": 0.07477731295711318,
+              "edge_chamfer_pixels": 3.7735419383307294,
+              "dark_feature_count": 2,
+              "reference_dark_feature_count": 1,
+              "features": [
+                {
+                  "box": [
+                    253.25,
+                    112.25,
+                    273.75,
+                    122.75
+                  ],
+                  "center": [
+                    262.65625,
+                    116.25
+                  ],
+                  "dark_pixels": 32,
+                  "aspect": 3.0,
+                  "contrast": 0.46120592269829724,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    264.25,
+                    99.25,
+                    293.75,
+                    112.75
+                  ],
+                  "center": [
+                    275.8636363636364,
+                    104.65151515151516
+                  ],
+                  "dark_pixels": 66,
+                  "aspect": 3.0,
+                  "contrast": 0.36526804158623727,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "reference_features": [
+                {
+                  "box": [
+                    251.25,
+                    119.25,
+                    271.75,
+                    129.75
+                  ],
+                  "center": [
+                    261.20454545454544,
+                    123.68181818181819
+                  ],
+                  "dark_pixels": 44,
+                  "aspect": 3.0,
+                  "contrast": 0.4745515377868319,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+            }
+          },
+          "neural": {
+            "front": {
+              "valid": true,
+              "rgb_mae": 0.10763369096066101,
+              "edge_chamfer_pixels": 4.626454064542691,
+              "dark_feature_count": 4,
+              "reference_dark_feature_count": 2,
+              "features": [
+                {
+                  "box": [
+                    219.3,
+                    110.3,
+                    230.7,
+                    118.7
+                  ],
+                  "center": [
+                    224.53333333333333,
+                    114.2
+                  ],
+                  "dark_pixels": 15,
+                  "aspect": 2.0,
+                  "contrast": 0.3098603101371268,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    237.3,
+                    114.3,
+                    251.7,
+                    126.7
+                  ],
+                  "center": [
+                    243.9777777777778,
+                    120.2
+                  ],
+                  "dark_pixels": 45,
+                  "aspect": 1.2857142857142858,
+                  "contrast": 0.1767009968970753,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    259.3,
+                    115.3,
+                    274.7,
+                    127.7
+                  ],
+                  "center": [
+                    266.6326530612245,
+                    120.71428571428571
+                  ],
+                  "dark_pixels": 49,
+                  "aspect": 1.4285714285714286,
+                  "contrast": 0.17107963958530276,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    284.3,
+                    111.3,
+                    299.7,
+                    122.7
+                  ],
+                  "center": [
+                    291.95652173913044,
+                    115.73913043478261
+                  ],
+                  "dark_pixels": 23,
+                  "aspect": 1.6666666666666667,
+                  "contrast": 0.29700614247928825,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "reference_features": [
+                {
+                  "box": [
+                    219.3,
+                    122.3,
+                    235.7,
+                    132.7
+                  ],
+                  "center": [
+                    226.82857142857142,
+                    126.65714285714286
+                  ],
+                  "dark_pixels": 35,
+                  "aspect": 2.2,
+                  "contrast": 0.4763404145113034,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    281.3,
+                    122.3,
+                    297.7,
+                    132.7
+                  ],
+                  "center": [
+                    288.7142857142857,
+                    126.85714285714286
+                  ],
+                  "dark_pixels": 35,
+                  "aspect": 2.2,
+                  "contrast": 0.4601107297379045,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+            },
+            "left": {
+              "valid": true,
+              "rgb_mae": 0.09671846736494376,
+              "edge_chamfer_pixels": 8.298317814316583,
+              "dark_feature_count": 3,
+              "reference_dark_feature_count": 1,
+              "features": [
+                {
+                  "box": [
+                    207.875,
+                    118.875,
+                    222.125,
+                    128.125
+                  ],
+                  "center": [
+                    214.5,
+                    122.6
+                  ],
+                  "dark_pixels": 10,
+                  "aspect": 2.6666666666666665,
+                  "contrast": 0.2277841855696527,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    213.875,
+                    102.875,
+                    235.125,
+                    114.125
+                  ],
+                  "center": [
+                    225.0,
+                    108.27272727272727
+                  ],
+                  "dark_pixels": 22,
+                  "aspect": 3.0,
+                  "contrast": 0.31230936819172106,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    237.875,
+                    101.875,
+                    255.125,
+                    114.125
+                  ],
+                  "center": [
+                    246.25531914893617,
+                    106.76595744680851
+                  ],
+                  "dark_pixels": 47,
+                  "aspect": 1.8333333333333333,
+                  "contrast": 0.11140616591996053,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "reference_features": [
+                {
+                  "box": [
+                    210.875,
+                    122.875,
+                    232.125,
+                    135.125
+                  ],
+                  "center": [
+                    221.3469387755102,
+                    128.40816326530611
+                  ],
+                  "dark_pixels": 49,
+                  "aspect": 2.5,
+                  "contrast": 0.4646491930105375,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+            },
+            "right": {
+              "valid": true,
+              "rgb_mae": 0.10560043014182004,
+              "edge_chamfer_pixels": 8.49125150130827,
+              "dark_feature_count": 3,
+              "reference_dark_feature_count": 2,
+              "features": [
+                {
+                  "box": [
+                    227.9,
+                    121.9,
+                    239.1,
+                    132.1
+                  ],
+                  "center": [
+                    233.0,
+                    126.14285714285714
+                  ],
+                  "dark_pixels": 7,
+                  "aspect": 1.25,
+                  "contrast": 0.11536442027791494,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    233.9,
+                    125.9,
+                    245.1,
+                    133.1
+                  ],
+                  "center": [
+                    239.0,
+                    129.0
+                  ],
+                  "dark_pixels": 5,
+                  "aspect": 5.0,
+                  "contrast": 0.09412854030501089,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    286.9,
+                    120.9,
+                    300.1,
+                    129.1
+                  ],
+                  "center": [
+                    293.4166666666667,
+                    124.58333333333333
+                  ],
+                  "dark_pixels": 12,
+                  "aspect": 3.5,
+                  "contrast": 0.22902687000726227,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "reference_features": [
+                {
+                  "box": [
+                    276.9,
+                    121.9,
+                    299.1,
+                    134.1
+                  ],
+                  "center": [
+                    287.3191489361702,
+                    127.68085106382979
+                  ],
+                  "dark_pixels": 47,
+                  "aspect": 2.6666666666666665,
+                  "contrast": 0.48031768105193207,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    319.9,
+                    132.9,
+                    332.1,
+                    145.1
+                  ],
+                  "center": [
+                    325.6666666666667,
+                    138.33333333333334
+                  ],
+                  "dark_pixels": 27,
+                  "aspect": 1.0,
+                  "contrast": 0.30647542967804403,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+            },
+            "front_left": {
+              "valid": true,
+              "rgb_mae": 0.09441863122603605,
+              "edge_chamfer_pixels": 3.6834842881519525,
+              "dark_feature_count": 3,
+              "reference_dark_feature_count": 1,
+              "features": [
+                {
+                  "box": [
+                    201.175,
+                    118.175,
+                    214.825,
+                    129.825
+                  ],
+                  "center": [
+                    207.75,
+                    123.41666666666667
+                  ],
+                  "dark_pixels": 36,
+                  "aspect": 1.3333333333333333,
+                  "contrast": 0.180559186637618,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    212.175,
+                    95.175,
+                    246.825,
+                    109.825
+                  ],
+                  "center": [
+                    230.84782608695653,
+                    101.58695652173913
+                  ],
+                  "dark_pixels": 92,
+                  "aspect": 3.2222222222222223,
+                  "contrast": 0.3004879779966285,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    230.175,
+                    111.175,
+                    248.825,
+                    120.825
+                  ],
+                  "center": [
+                    239.625,
+                    115.16666666666667
+                  ],
+                  "dark_pixels": 24,
+                  "aspect": 3.25,
+                  "contrast": 0.31037700104196264,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "reference_features": [
+                {
+                  "box": [
+                    237.175,
+                    117.175,
+                    257.825,
+                    127.825
+                  ],
+                  "center": [
+                    247.04651162790697,
+                    121.83720930232558
+                  ],
+                  "dark_pixels": 43,
+                  "aspect": 3.0,
+                  "contrast": 0.47868379910103576,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+            },
+            "front_right": {
+              "valid": true,
+              "rgb_mae": 0.08611303468869137,
+              "edge_chamfer_pixels": 4.878984689158713,
+              "dark_feature_count": 4,
+              "reference_dark_feature_count": 1,
+              "features": [
+                {
+                  "box": [
+                    233.25,
+                    112.25,
+                    245.75,
+                    119.75
+                  ],
+                  "center": [
+                    239.0,
+                    115.28571428571429
+                  ],
+                  "dark_pixels": 7,
+                  "aspect": 3.5,
+                  "contrast": 0.2585226683265899,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    264.25,
+                    99.25,
+                    293.75,
+                    112.75
+                  ],
+                  "center": [
+                    275.8636363636364,
+                    104.65151515151516
+                  ],
+                  "dark_pixels": 66,
+                  "aspect": 3.0,
+                  "contrast": 0.3059771749805276,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    270.25,
+                    114.25,
+                    288.75,
+                    123.75
+                  ],
+                  "center": [
+                    278.5151515151515,
+                    118.0909090909091
+                  ],
+                  "dark_pixels": 33,
+                  "aspect": 3.25,
+                  "contrast": 0.3511396762432389,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    298.25,
+                    120.25,
+                    311.75,
+                    133.75
+                  ],
+                  "center": [
+                    304.51428571428573,
+                    126.42857142857143
+                  ],
+                  "dark_pixels": 35,
+                  "aspect": 1.0,
+                  "contrast": 0.18146507087683555,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "reference_features": [
+                {
+                  "box": [
+                    251.25,
+                    119.25,
+                    271.75,
+                    129.75
+                  ],
+                  "center": [
+                    261.20454545454544,
+                    123.68181818181819
+                  ],
+                  "dark_pixels": 44,
+                  "aspect": 3.0,
+                  "contrast": 0.4745515377868319,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+            }
+          }
+        },
+        "face_screen": {
+          "accepted": false,
+          "heldout_roles": [
+            "front_left",
+            "front_right"
+          ],
+          "geometry_unchanged": true,
+          "rgb_before": 0.07141262093997858,
+          "rgb_after": 0.0902658329573637,
+          "edge_before": 3.95483259845261,
+          "edge_after": 4.281234488655333,
+          "feature_counts_not_worse": false,
+          "per_view_not_worse": false,
+          "reason": "Candidate failed reserved-view paint gates; preserve control.",
+          "limitation": "Development-view validation and appearance metrics, not a general semantic quality score."
+        },
+        "geometry_and_uv_unchanged": true,
+        "applied_to_final_model": false,
+        "full_visual_acceptance": false,
+        "conditioning": "One front reference; baseline projection uses four references. No neural multireference claim."
+      }
+    },
+    "multiref": {
+      "run": {
+        "experimental": true,
+        "source": "58e682a2-907f-4925-98d4-373c755b190e",
+        "raster_backend": "experimental OpenGL adapter",
+        "render_size": 512,
+        "texture_size": 1024,
+        "shape_changed": false,
+        "uv_changed": false,
+        "applied_to_final_model": false,
+        "neural_inference_completed": true,
+        "source_sha256": "75e59f6a1aa22f1c5f03b64ffca81675d2e78819dc8b17e3a082afdde56b0d2d",
+        "conditioning_views": [
+          "front",
+          "left",
+          "back",
+          "right"
+        ],
+        "multiview_steps": 30,
+        "offload": "component CPU (delight: sequential)",
+        "full_visual_acceptance": false,
+        "reference_sha256": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a",
+        "controls_rendered": true,
+        "delight_reused_from": "neural-paint-pilot-v4",
+        "delight_completed": true,
+        "reference_hashes": {
+          "front": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a",
+          "left": "7e7d1a24f7cdf996061fb01ce02e5d39712b1c919c2fbdb026b2a9b2b1a55f7b",
+          "back": "f08b5644aa9a3105f9cad30f1e525f1202ab0ee3e0c6f4df9343f86f5cb2c690",
+          "right": "7fe8ae98e17ac40bf9669f8b01c383fb1b47c69ceb30d958e700267d80b02a98"
+        },
+        "neural_paint_seconds": 21.64,
+        "effective_scheduler_updates": 10,
+        "candidate_written": true,
+        "peak_allocated_mb": 4303.24462890625,
+        "peak_reserved_mb": 4560.0,
+        "seconds": 153.61,
+        "source_unchanged": true
+      },
+      "evaluation": {
+        "metrics": {
+          "control": {
+            "front": {
+              "valid": true,
+              "rgb_mae": 0.021174892095202864,
+              "edge_chamfer_pixels": 1.8809772282528365,
+              "dark_feature_count": 2,
+              "reference_dark_feature_count": 2,
+              "features": [
+                {
+                  "box": [
+                    219.3,
+                    122.3,
+                    235.7,
+                    132.7
+                  ],
+                  "center": [
+                    227.0,
+                    126.54545454545455
+                  ],
+                  "dark_pixels": 33,
+                  "aspect": 2.2,
+                  "contrast": 0.4388497076476616,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    281.3,
+                    122.3,
+                    297.7,
+                    132.7
+                  ],
+                  "center": [
+                    288.7741935483871,
+                    126.61290322580645
+                  ],
+                  "dark_pixels": 31,
+                  "aspect": 2.2,
+                  "contrast": 0.42762242013201157,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "reference_features": [
+                {
+                  "box": [
+                    219.3,
+                    122.3,
+                    235.7,
+                    132.7
+                  ],
+                  "center": [
+                    226.82857142857142,
+                    126.65714285714286
+                  ],
+                  "dark_pixels": 35,
+                  "aspect": 2.2,
+                  "contrast": 0.4763404145113034,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    281.3,
+                    122.3,
+                    297.7,
+                    132.7
+                  ],
+                  "center": [
+                    288.7142857142857,
+                    126.85714285714286
+                  ],
+                  "dark_pixels": 35,
+                  "aspect": 2.2,
+                  "contrast": 0.4601107297379045,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+            },
+            "left": {
+              "valid": true,
+              "rgb_mae": 0.08808193611144495,
+              "edge_chamfer_pixels": 7.934828335801246,
+              "dark_feature_count": 3,
+              "reference_dark_feature_count": 1,
+              "features": [
+                {
+                  "box": [
+                    213.875,
+                    102.875,
+                    235.125,
+                    114.125
+                  ],
+                  "center": [
+                    225.68,
+                    108.32
+                  ],
+                  "dark_pixels": 25,
+                  "aspect": 3.0,
+                  "contrast": 0.2665148019992311,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    227.875,
+                    101.875,
+                    255.125,
+                    118.125
+                  ],
+                  "center": [
+                    242.2578125,
+                    109.59375
+                  ],
+                  "dark_pixels": 128,
+                  "aspect": 2.1,
+                  "contrast": 0.12153211031887501,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    240.875,
+                    110.875,
+                    268.125,
+                    136.125
+                  ],
+                  "center": [
+                    254.93478260869566,
+                    122.84782608695652
+                  ],
+                  "dark_pixels": 92,
+                  "aspect": 1.105263157894737,
+                  "contrast": 0.23219429436041622,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "reference_features": [
+                {
+                  "box": [
+                    210.875,
+                    122.875,
+                    232.125,
+                    135.125
+                  ],
+                  "center": [
+                    221.3469387755102,
+                    128.40816326530611
+                  ],
+                  "dark_pixels": 49,
+                  "aspect": 2.5,
+                  "contrast": 0.4646491930105375,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+            },
+            "right": {
+              "valid": true,
+              "rgb_mae": 0.08745678648896739,
+              "edge_chamfer_pixels": 8.991033327262105,
+              "dark_feature_count": 2,
+              "reference_dark_feature_count": 2,
+              "features": [
+                {
+                  "box": [
+                    238.9,
+                    108.9,
+                    268.1,
+                    137.1
+                  ],
+                  "center": [
+                    252.2183908045977,
+                    124.26436781609195
+                  ],
+                  "dark_pixels": 87,
+                  "aspect": 1.0454545454545454,
+                  "contrast": 0.28944728400778696,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    315.9,
+                    126.9,
+                    332.1,
+                    137.1
+                  ],
+                  "center": [
+                    322.7083333333333,
+                    131.08333333333334
+                  ],
+                  "dark_pixels": 24,
+                  "aspect": 2.5,
+                  "contrast": 0.4733877995642701,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "reference_features": [
+                {
+                  "box": [
+                    276.9,
+                    121.9,
+                    299.1,
+                    134.1
+                  ],
+                  "center": [
+                    287.3191489361702,
+                    127.68085106382979
+                  ],
+                  "dark_pixels": 47,
+                  "aspect": 2.6666666666666665,
+                  "contrast": 0.48031768105193207,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    319.9,
+                    132.9,
+                    332.1,
+                    145.1
+                  ],
+                  "center": [
+                    325.6666666666667,
+                    138.33333333333334
+                  ],
+                  "dark_pixels": 27,
+                  "aspect": 1.0,
+                  "contrast": 0.30647542967804403,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+            },
+            "front_left": {
+              "valid": true,
+              "rgb_mae": 0.06804792892284398,
+              "edge_chamfer_pixels": 4.13612325857449,
+              "dark_feature_count": 3,
+              "reference_dark_feature_count": 1,
+              "features": [
+                {
+                  "box": [
+                    212.175,
+                    95.175,
+                    246.825,
+                    109.825
+                  ],
+                  "center": [
+                    230.84782608695653,
+                    101.58695652173913
+                  ],
+                  "dark_pixels": 92,
+                  "aspect": 3.2222222222222223,
+                  "contrast": 0.36498979682370675,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    224.175,
+                    121.175,
+                    244.825,
+                    131.825
+                  ],
+                  "center": [
+                    233.6829268292683,
+                    125.6829268292683
+                  ],
+                  "dark_pixels": 41,
+                  "aspect": 3.0,
+                  "contrast": 0.4187468141929059,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    244.175,
+                    110.175,
+                    264.825,
+                    121.825
+                  ],
+                  "center": [
+                    254.3783783783784,
+                    114.89189189189189
+                  ],
+                  "dark_pixels": 37,
+                  "aspect": 2.5,
+                  "contrast": 0.44435978302549317,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "reference_features": [
+                {
+                  "box": [
+                    237.175,
+                    117.175,
+                    257.825,
+                    127.825
+                  ],
+                  "center": [
+                    247.04651162790697,
+                    121.83720930232558
+                  ],
+                  "dark_pixels": 43,
+                  "aspect": 3.0,
+                  "contrast": 0.47868379910103576,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+            },
+            "front_right": {
+              "valid": true,
+              "rgb_mae": 0.07477731295711318,
+              "edge_chamfer_pixels": 3.7735419383307294,
+              "dark_feature_count": 2,
+              "reference_dark_feature_count": 1,
+              "features": [
+                {
+                  "box": [
+                    253.25,
+                    112.25,
+                    273.75,
+                    122.75
+                  ],
+                  "center": [
+                    262.65625,
+                    116.25
+                  ],
+                  "dark_pixels": 32,
+                  "aspect": 3.0,
+                  "contrast": 0.46120592269829724,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    264.25,
+                    99.25,
+                    293.75,
+                    112.75
+                  ],
+                  "center": [
+                    275.8636363636364,
+                    104.65151515151516
+                  ],
+                  "dark_pixels": 66,
+                  "aspect": 3.0,
+                  "contrast": 0.36526804158623727,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "reference_features": [
+                {
+                  "box": [
+                    251.25,
+                    119.25,
+                    271.75,
+                    129.75
+                  ],
+                  "center": [
+                    261.20454545454544,
+                    123.68181818181819
+                  ],
+                  "dark_pixels": 44,
+                  "aspect": 3.0,
+                  "contrast": 0.4745515377868319,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+            }
+          },
+          "neural": {
+            "front": {
+              "valid": true,
+              "rgb_mae": 0.11432729066469353,
+              "edge_chamfer_pixels": 5.25871717322709,
+              "dark_feature_count": 3,
+              "reference_dark_feature_count": 2,
+              "features": [
+                {
+                  "box": [
+                    232.3,
+                    111.3,
+                    246.7,
+                    122.7
+                  ],
+                  "center": [
+                    238.70731707317074,
+                    116.63414634146342
+                  ],
+                  "dark_pixels": 41,
+                  "aspect": 1.5,
+                  "contrast": 0.1640619029906452,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    256.3,
+                    111.3,
+                    271.7,
+                    122.7
+                  ],
+                  "center": [
+                    263.77272727272725,
+                    116.95454545454545
+                  ],
+                  "dark_pixels": 44,
+                  "aspect": 1.6666666666666667,
+                  "contrast": 0.16245791245791238,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    285.3,
+                    111.3,
+                    299.7,
+                    120.7
+                  ],
+                  "center": [
+                    292.35714285714283,
+                    115.14285714285714
+                  ],
+                  "dark_pixels": 14,
+                  "aspect": 2.25,
+                  "contrast": 0.29680604974722613,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "reference_features": [
+                {
+                  "box": [
+                    219.3,
+                    122.3,
+                    235.7,
+                    132.7
+                  ],
+                  "center": [
+                    226.82857142857142,
+                    126.65714285714286
+                  ],
+                  "dark_pixels": 35,
+                  "aspect": 2.2,
+                  "contrast": 0.4763404145113034,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    281.3,
+                    122.3,
+                    297.7,
+                    132.7
+                  ],
+                  "center": [
+                    288.7142857142857,
+                    126.85714285714286
+                  ],
+                  "dark_pixels": 35,
+                  "aspect": 2.2,
+                  "contrast": 0.4601107297379045,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+            },
+            "left": {
+              "valid": true,
+              "rgb_mae": 0.09859348213065938,
+              "edge_chamfer_pixels": 8.171027094192196,
+              "dark_feature_count": 3,
+              "reference_dark_feature_count": 1,
+              "features": [
+                {
+                  "box": [
+                    201.875,
+                    116.875,
+                    223.125,
+                    130.125
+                  ],
+                  "center": [
+                    212.7674418604651,
+                    123.30232558139535
+                  ],
+                  "dark_pixels": 43,
+                  "aspect": 2.142857142857143,
+                  "contrast": 0.31876678319906776,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    213.875,
+                    102.875,
+                    235.125,
+                    114.125
+                  ],
+                  "center": [
+                    225.0,
+                    108.27272727272727
+                  ],
+                  "dark_pixels": 22,
+                  "aspect": 3.0,
+                  "contrast": 0.32352941176470584,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    239.875,
+                    101.875,
+                    255.125,
+                    114.125
+                  ],
+                  "center": [
+                    247.53658536585365,
+                    107.02439024390245
+                  ],
+                  "dark_pixels": 41,
+                  "aspect": 1.5,
+                  "contrast": 0.08933615722711855,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "reference_features": [
+                {
+                  "box": [
+                    210.875,
+                    122.875,
+                    232.125,
+                    135.125
+                  ],
+                  "center": [
+                    221.3469387755102,
+                    128.40816326530611
+                  ],
+                  "dark_pixels": 49,
+                  "aspect": 2.5,
+                  "contrast": 0.4646491930105375,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+            },
+            "right": {
+              "valid": true,
+              "rgb_mae": 0.10713148151555482,
+              "edge_chamfer_pixels": 8.87552833530065,
+              "dark_feature_count": 1,
+              "reference_dark_feature_count": 2,
+              "features": [
+                {
+                  "box": [
+                    292.9,
+                    121.9,
+                    312.1,
+                    133.1
+                  ],
+                  "center": [
+                    301.6,
+                    127.04
+                  ],
+                  "dark_pixels": 25,
+                  "aspect": 2.6,
+                  "contrast": 0.2986920842411039,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "reference_features": [
+                {
+                  "box": [
+                    276.9,
+                    121.9,
+                    299.1,
+                    134.1
+                  ],
+                  "center": [
+                    287.3191489361702,
+                    127.68085106382979
+                  ],
+                  "dark_pixels": 47,
+                  "aspect": 2.6666666666666665,
+                  "contrast": 0.48031768105193207,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    319.9,
+                    132.9,
+                    332.1,
+                    145.1
+                  ],
+                  "center": [
+                    325.6666666666667,
+                    138.33333333333334
+                  ],
+                  "dark_pixels": 27,
+                  "aspect": 1.0,
+                  "contrast": 0.30647542967804403,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+            },
+            "front_left": {
+              "valid": true,
+              "rgb_mae": 0.09351159758314814,
+              "edge_chamfer_pixels": 4.37162344964678,
+              "dark_feature_count": 4,
+              "reference_dark_feature_count": 1,
+              "features": [
+                {
+                  "box": [
+                    199.175,
+                    115.175,
+                    212.825,
+                    125.825
+                  ],
+                  "center": [
+                    205.625,
+                    120.09375
+                  ],
+                  "dark_pixels": 32,
+                  "aspect": 1.6,
+                  "contrast": 0.17312521499828,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    212.175,
+                    95.175,
+                    246.825,
+                    109.825
+                  ],
+                  "center": [
+                    230.84782608695653,
+                    101.58695652173913
+                  ],
+                  "dark_pixels": 92,
+                  "aspect": 3.2222222222222223,
+                  "contrast": 0.3115251530476444,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    232.175,
+                    110.175,
+                    247.825,
+                    119.825
+                  ],
+                  "center": [
+                    240.0,
+                    114.38888888888889
+                  ],
+                  "dark_pixels": 18,
+                  "aspect": 2.5,
+                  "contrast": 0.29043209876543213,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    271.175,
+                    109.175,
+                    279.825,
+                    116.825
+                  ],
+                  "center": [
+                    274.75,
+                    112.75
+                  ],
+                  "dark_pixels": 4,
+                  "aspect": 1.5,
+                  "contrast": 0.18894246223079386,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "reference_features": [
+                {
+                  "box": [
+                    237.175,
+                    117.175,
+                    257.825,
+                    127.825
+                  ],
+                  "center": [
+                    247.04651162790697,
+                    121.83720930232558
+                  ],
+                  "dark_pixels": 43,
+                  "aspect": 3.0,
+                  "contrast": 0.47868379910103576,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+            },
+            "front_right": {
+              "valid": true,
+              "rgb_mae": 0.08883365849699552,
+              "edge_chamfer_pixels": 4.987608834419099,
+              "dark_feature_count": 3,
+              "reference_dark_feature_count": 1,
+              "features": [
+                {
+                  "box": [
+                    235.25,
+                    112.25,
+                    251.75,
+                    120.75
+                  ],
+                  "center": [
+                    243.33333333333334,
+                    116.33333333333333
+                  ],
+                  "dark_pixels": 18,
+                  "aspect": 3.6666666666666665,
+                  "contrast": 0.29067254724834846,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    264.25,
+                    99.25,
+                    293.75,
+                    112.75
+                  ],
+                  "center": [
+                    275.8636363636364,
+                    104.65151515151516
+                  ],
+                  "dark_pixels": 66,
+                  "aspect": 3.0,
+                  "contrast": 0.3170307155677469,
+                  "method": "dark connected component inside predicted head mask"
+                },
+                {
+                  "box": [
+                    291.25,
+                    117.25,
+                    306.75,
+                    128.75
+                  ],
+                  "center": [
+                    299.0263157894737,
+                    122.34210526315789
+                  ],
+                  "dark_pixels": 38,
+                  "aspect": 1.6666666666666667,
+                  "contrast": 0.16690850715618508,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "reference_features": [
+                {
+                  "box": [
+                    251.25,
+                    119.25,
+                    271.75,
+                    129.75
+                  ],
+                  "center": [
+                    261.20454545454544,
+                    123.68181818181819
+                  ],
+                  "dark_pixels": 44,
+                  "aspect": 3.0,
+                  "contrast": 0.4745515377868319,
+                  "method": "dark connected component inside predicted head mask"
+                }
+              ],
+              "limitation": "Dark components are appearance hypotheses, not semantic eye/face detections. RGB and edges also measure shape/camera disagreement."
+            }
+          }
+        },
+        "face_screen": {
+          "accepted": false,
+          "heldout_roles": [
+            "front_left",
+            "front_right"
+          ],
+          "geometry_unchanged": true,
+          "rgb_before": 0.07141262093997858,
+          "rgb_after": 0.09117262804007184,
+          "edge_before": 3.95483259845261,
+          "edge_after": 4.679616142032939,
+          "feature_counts_not_worse": false,
+          "per_view_not_worse": false,
+          "reason": "Candidate failed reserved-view paint gates; preserve control.",
+          "limitation": "Development-view validation and appearance metrics, not a general semantic quality score."
+        },
+        "geometry_and_uv_unchanged": true,
+        "applied_to_final_model": false,
+        "full_visual_acceptance": false,
+        "conditioning_views": [
+          "front",
+          "left",
+          "back",
+          "right"
+        ],
+        "baseline_conditioning_views": [
+          "front",
+          "left",
+          "back",
+          "right"
+        ]
+      }
+    }
+  }
+}

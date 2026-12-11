@@ -1,0 +1,17 @@
+{
+  "normals-position.webp": {
+    "source": "data/experiments/neural-paint-controls-v1/controls.jpg",
+    "source_sha256": "f63a62ec6924df744a4f20ef4e758d58c7cc3d0abd56ea9581ff5155194dccfb",
+    "kind": "Actual normal and position controls rendered from unchanged capybara GLB; not final colors."
+  },
+  "single-head.webp": {
+    "source": "data/experiments/neural-paint-pilot-v5/head-comparison.jpg",
+    "source_sha256": "1936f5d14eddf5875ff876ca5af87be4289142917e963cf1ef0eea461302eae4",
+    "kind": "Actual GLB render comparison; refused neural paint candidate."
+  },
+  "multiref-head.webp": {
+    "source": "data/experiments/neural-paint-multiref-v1/head-comparison.jpg",
+    "source_sha256": "8507e3bcadc716107fe4403772b66c050d65fe7c8ea6cf9daad42afe509210a0",
+    "kind": "Actual GLB render comparison; refused neural paint candidate."
+  }
+}
