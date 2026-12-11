@@ -302,3 +302,8 @@ Registro limitado de translação/escala 3D implementado com validação local r
 ### Correspondências faciais e galeria do pescador — 11/12/2026
 
 Associação em superfície com validação reservada e limpeza por cores observadas implementadas. Na capivara, pontos livres podem encaixar em 3–4 px, mas a superfície visível exige erros de 9–36 px nas associações investigadas. Nenhuma passou; ensaio independente com 1.092 texels suspeitos alterou zero. Gato/pescador/baú impediram pintura indevida. Duas consultas neurais em recortes detectaram regiões, mas confundiram olhos e sobrancelhas, sem promoção. README substituído por oito etapas reais do pescador e mapas da mesma superfície; abstenção facial identificada como controle mantido. Próximo passo: identidade semântica/pontos anatômicos antes de ajustar forma/câmera. [Evidências](CORRESPONDENCIAS-FACIAIS.md).
+
+
+### Planejamento de arquitetura e medição — 11/12/2026
+
+Criado o [plano de evolução da reconstrução e da pintura](PLANO-EVOLUCAO-RECONSTRUCAO.md), com diagnóstico por etapa, motores intercambiáveis, ajuste conjunto de forma/câmeras, aparência no mestre, revisão assistida e avaliação reservada. Métricas, controles, critérios propostos e registro de decisões definidos. Documento vinculado no README; nenhuma nova implementação ou melhora visual atribuída a esta atividade de planejamento.

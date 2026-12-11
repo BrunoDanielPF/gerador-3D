@@ -4,6 +4,8 @@ Transforme imagens de referência em modelos 3D estáticos, revise o resultado n
 
 **Estado: protótipo experimental em desenvolvimento.** A fidelidade de forma, profundidade e pintura ainda está sendo refinada. Os modelos exigem revisão antes de entrar em um jogo.
 
+O [plano de evolução da reconstrução e da pintura](docs/PLANO-EVOLUCAO-RECONSTRUCAO.md) organiza as próximas explorações: comparação de motores, ajuste conjunto de forma/câmeras, aparência no mestre e revisão assistida, com métricas, controles e critérios de adoção. As estratégias estão planejadas; ainda não representam ganhos implementados.
+
 ## Como uma referência vira um modelo
 
 O exemplo principal desta sequência é o **pescador**, com oito vistas. As imagens abaixo são recortes de entradas, diagnósticos e renderizações reais do protótipo. Não representam resultados ideais: preservam as limitações observadas durante os testes.

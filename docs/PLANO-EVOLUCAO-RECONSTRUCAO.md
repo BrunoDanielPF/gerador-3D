@@ -1,0 +1,190 @@
+# Plano de evolução da reconstrução e da pintura
+
+Criado em **11/12/2026**. Referência inicial do código: `2730b50`.
+
+**Objetivo:** obter modelos estáticos com forma, profundidade, posições e pintura suficientemente fiéis às referências para uso em jogos. A geração deve funcionar em diferentes classes de objetos. Animações entram depois de validar essa qualidade.
+
+Este arquivo organiza as próximas explorações. Os critérios novos abaixo são **propostas para os próximos experimentos**, não resultados alcançados nem funcionalidades já implementadas. O [plano anterior](PLANO-IMPLEMENTACAO.md) e os relatórios permanecem como histórico; este passa a orientar a ordem das explorações de arquitetura.
+
+## 1. Diagnóstico que orienta a mudança
+
+| Eixo | Evidência atual | Implicação para o plano |
+| --- | --- | --- |
+| Forma e câmeras | Há pontos faciais que se aproximam das observações no espaço livre, mas não encaixam na superfície visível | Investigar forma, associação e calibração antes de apagar pintura |
+| Modelo gerador | O padrão usa Hunyuan3D-2mv Turbo, quatro referências cardinais, oito passos e extração 256 | Comparar outros motores sem confundir resolução de extração 3D com resolução da imagem |
+| Resolução e passos | Turbo 384 e Standard 384/30 passos já foram executados; mais faces não resolveram as falhas consistentemente | Reutilizar resultados compatíveis; não repetir “aumentar resolução” como hipótese nova |
+| Pintura | O exportador reduz a geometria e aplica aparência em cada LOD; projeções divergentes podem criar emendas e marcas repetidas | Investigar uma aparência comum no mestre e transferência aos LODs |
+| Reconhecimento facial | Componentes escuros e detector genérico confundem olhos, sobrancelhas, boca e barba | Identidade facial precisa de confirmação; contagem de marcas não autoriza remoção |
+| Hardware | RTX 3050 Laptop com 6 GB; reconstrução e etapas de pintura já executadas com offload | Medir custo e memória por etapa; separar falha de qualidade de falta de memória |
+| Referências | Pranchas desenhadas podem conter proporções e elementos inconsistentes entre vistas | Conferir coerência das entradas; oito imagens não garantem um único objeto geometricamente consistente |
+
+Os últimos ensaios melhoraram a capacidade de diagnosticar e recusar regressões. **Ainda não demonstraram correção segura da duplicação facial.** A prioridade passa a ser produzir ganhos verificáveis no resultado, usando os diagnósticos como suporte.
+
+Fontes locais: [perfis da capivara](PERFIS-GEOMETRIA-CAPIVARA.md), [perfis do pescador](PERFIS-GEOMETRIA-PESCADOR.md), [contornos entre modelos](CONTORNOS-ENTRE-MODELOS.md), [correspondências faciais](CORRESPONDENCIAS-FACIAIS.md) e [pintura neural](PINTURA-NEURAL.md).
+
+## 2. Conjunto de avaliação e controles
+
+| Caso | Controle local congelado | O que deve revelar |
+| --- | --- | --- |
+| Pescador | `0cdd7e51-862f-46e7-80d8-4a2642fc30ee` | Rosto com olhos abertos/barba, roupa e acessório fino |
+| Gato com veículo | `70563453-41f7-4c18-99b0-1822614d8890` | Separação entre personagem e rosto decorativo do veículo |
+| Capivara com veículo | `58e682a2-907f-4925-98d4-373c755b190e` | Olhos fechados, focinho, estepe e emendas entre peças |
+| Baú | `ab425c5c-d447-4f1c-a1bb-5158c958e35c` | Volume rígido, tampa, ferragens e controle sem rosto |
+| Caso novo reservado | A selecionar antes da escolha final de parâmetros | Verificar transferência do método para uma entrada ainda não usada no desenvolvimento |
+
+Os quatro primeiros casos já influenciaram o desenvolvimento. Não devem ser apresentados como testes cegos. A seleção do quinto caso precisa ser registrada antes da rodada final; se seus resultados orientarem alterações, ele passa a integrar o desenvolvimento e outra entrada precisa ser reservada.
+
+Para cada controle, registrar hashes das imagens originais, recortes preparados, máscaras, GLBs e configurações. Avaliar a validade das máscaras: regiões ambíguas recebem `não disponível`, sem inventar um valor favorável. Informar a cobertura da avaliação e as abstenções.
+
+Usar a prancha completa para conferir coerência, quatro vistas compatíveis com o motor atual para gerar a forma e vistas excluídas do ajuste local para verificar o resultado. Não fornecer oito imagens a um motor treinado para quatro posições sem um adaptador/modelo que suporte isso.
+
+## 3. Experimentos priorizados
+
+| ID | Hipótese / mudança | Comparação principal | Estado inicial |
+| --- | --- | --- | --- |
+| E00 | Um protocolo único permite localizar a origem da perda | Mestre versus LOD; cinza versus pintado; câmeras fixas versus recalibradas | Planejado; componentes de avaliação já existem |
+| E01 | Outro reconstrutor oferece um mestre melhor que o atual | Motores com as mesmas referências disponíveis e avaliação equivalente | Planejado; Turbo/Standard anteriores são evidência reutilizável |
+| E02 | Calibrar câmeras e corrigir forma em conjunto reduz incompatibilidades | Câmera apenas, forma apenas e ajuste conjunto | Planejado; ajustes locais anteriores não equivalem a esta integração |
+| E03 | Uma aparência única no mestre reduz deriva entre vistas e LODs | Pintura por LOD atual versus mestre pintado e transferência | Planejado |
+| E04 | Pontos assistidos permitem separar erro de detecção de erro de reconstrução | Automático versus pequeno conjunto de marcações verificadas | Planejado; recurso opcional de revisão |
+| E05 | O ganho se mantém fora dos casos conhecidos e nos exports | Método candidato versus controle no caso reservado e no Godot | Planejado; depende dos candidatos anteriores |
+
+### E00 — Medir a perda por etapa
+
+**Primeira entrega executável.** Montar um manifesto de benchmark e uma matriz de renderizações reproduzível. Congelar a versão de código, pesos, sementes e entradas antes de executar os candidatos.
+
+Comparar, para cada caso:
+
+1. Mestre original sem pintura.
+2. LOD principal sem pintura, com câmeras iguais às do mestre.
+3. LOD principal pintado, com a mesma câmera e iluminação.
+4. Outros LODs, para medir a perda adicional de redução/transferência.
+
+Manter dois protocolos de câmera separados: um com câmeras do controle fixas, outro com recalibração permitida para todos os candidatos sob o mesmo orçamento. Reservar observações locais para validar a recalibração. O primeiro pode favorecer o controle; o segundo pode esconder erros de forma se for julgado apenas pela silhueta usada no ajuste. Nenhum dos dois, sozinho, é prova de superioridade geométrica.
+
+**Saída:** relatório por etapa e caso, imagens recortadas reais, hashes, tempos e classificação do gargalo provável: entrada, câmera, forma, redução, aparência ou evidência insuficiente. Permitir mais de uma causa e registrar incerteza.
+
+### E01 — Comparar motores intercambiáveis
+
+Introduzir uma interface de reconstrução que receba referências identificadas/configuração e devolva malha mestre, sistema de coordenadas, motor, revisão, parâmetros, tempo e memória. Separar a geração da exportação, da pintura e da avaliação.
+
+Comparações iniciais:
+
+- Controle Turbo atual e resultados Standard já existentes, reaproveitados apenas quando os hashes e o protocolo forem compatíveis.
+- Um motor alternativo com suporte e requisitos verificados, antes de desenvolver correções específicas para sua saída.
+- Para motores com uma imagem de entrada, registrar essa diferença e comparar também um controle com informação equivalente. Não atribuir toda diferença de qualidade somente à arquitetura quando as entradas mudam.
+
+TRELLIS.2 é um candidato de pesquisa, não uma substituição aprovada. O repositório oficial consultado informa GPU com pelo menos 24 GB e testes em Linux. Isso está fora do ambiente local atual. Um ensaio em outro equipamento pode medir o benefício antes de decidir sobre hardware; ambiente, acesso e eventual orçamento continuam pendentes de definição. Nenhum recurso remoto foi contratado por este plano.
+
+Começar com uma semente e os quatro casos conhecidos. Só os candidatos promissores avançam para três sementes, com custo documentado. Comparar malhas densas antes da redução, sem usar número de faces como nota de fidelidade.
+
+**Decisão:** adotar, manter como opção, descartar ou registrar incompatibilidade de execução. A falha de instalar/rodar um motor não conta como evidência de qualidade inferior.
+
+### E02 — Ajustar câmeras e forma com evidência comum
+
+Criar um otimizador regional que combine silhuetas, contornos de componentes e pontos internos confirmados. Fixar escala/origem e uma referência de câmera para evitar soluções equivalentes que apenas deslocam tudo. Limitar movimentos/deformações e preservar topologia, orientação e peças protegidas.
+
+Comparar três variantes com as mesmas observações: câmera apenas, forma apenas e ajuste conjunto. Avaliar nas vistas reservadas. Não ajustar a câmera usando a mesma marca que será anunciada como validação independente.
+
+Olho, sobrancelha e decoração de veículo precisam de identidades distintas. Caixas de focinho entram como regiões; seus centros não se tornam automaticamente pontos anatômicos. Contradições entre desenhos devem poder produzir abstenção, em vez de forçar um encaixe impossível.
+
+**Decisão:** seguir para pintura apenas onde houver melhora de forma/registro validada. Quando a identidade dos pontos impedir essa análise, executar E04 para investigar o limite da automação.
+
+### E03 — Pintar o mestre e transferir a aparência
+
+Construir um mestre com aparência coerente antes de exportar os LODs. Comparar esse caminho com o atual, que aplica a aparência depois da redução de cada LOD. Usar a mesma geometria mestre para isolar o efeito da nova pintura.
+
+Investigar seleção de fontes por componente, otimização das transições no atlas e uma localização única para olhos, boca e estampas. Testar máscaras de identidade, visibilidade e regiões incertas separadamente. Cores estimadas precisam continuar distinguíveis de cores observadas.
+
+Transferir cor e relevo do mestre aos LODs por correspondências limitadas à mesma superfície/componente. Medir se pneu recebe carroceria, se uma marca se repete, se acessórios perdem pintura e se aparecem emendas novas. Normais não corrigem uma silhueta incorreta.
+
+**Decisão:** manter a arquitetura nova somente se reduzir falhas sem degradar marcas legítimas, cobertura ou consistência entre LODs. Promover forma e aparência em etapas separadas para identificar a origem do ganho.
+
+### E04 — Revisão assistida de poucos pontos
+
+Adicionar uma ferramenta opcional para confirmar identidade e marcar aproximadamente 4–8 pontos úteis por vista selecionada, conforme o objeto. Exemplos: olhos/nariz em personagens; centro e borda de estepe em veículos; cantos e ferragens no baú. Não exigir o mesmo conjunto anatômico de todas as classes.
+
+Registrar pontos, visibilidade, papel e modelo de origem. Permitir indicar “não visível” e corrigir uma associação errada. Nunca tratar uma marca estimada como observação confirmada.
+
+Comparar automático e assistido nas mesmas imagens. Se ambos falham no encaixe, investigar motor/forma/câmera. Se o assistido melhora e o automático falha, priorizar o reconhecimento de identidade/pontos. Medir também o tempo de intervenção para avaliar utilidade prática.
+
+**Decisão:** oferecer revisão como recurso de produção quando trouxer ganho comprovado, enquanto a automação evolui. Guardar os exemplos corrigidos com procedência; treinamento de um modelo próprio seria outra etapa, dependente de dados adequados e avaliação separada.
+
+### E05 — Generalização, integração e entrega
+
+Congelar parâmetros do candidato antes de abrir o caso novo reservado. Conferir a qualidade em todos os ângulos, a pintura, os três LODs e a importação no Godot. Manter o pescador como exemplo principal do README e outros casos como evidência comparativa.
+
+Se o caso reservado falhar, registrar a falha sem ajustar silenciosamente o método e continuar chamando esse caso de cego. Atualizar o estado para “ganho limitado aos casos conhecidos” quando essa for a evidência disponível.
+
+**Saída:** opção revisável no navegador, GLBs válidos, comparação antes/depois, limitações documentadas e uma decisão explícita sobre o padrão. Animação permanece posterior a essa revisão estática.
+
+## 4. Métricas e critérios propostos
+
+Os limites devem ser definidos no manifesto **antes** de medir os novos candidatos. Alterações posteriores criam uma rodada nova, com justificativa e repetição dos controles; não reclassificam uma tentativa anterior como sucesso.
+
+| Dimensão | Medida | Critério proposto para avançar |
+| --- | --- | --- |
+| Forma global | IoU e erro simétrico de contorno por vista | Ganho mediano de pelo menos 10% no erro reservado em pelo menos três dos quatro casos conhecidos; nenhuma vista válida perde mais de 0,005 de IoU ou piora mais de 5% no erro |
+| Posições internas | Erro de reprojeção de pontos com identidade confirmada | Redução de pelo menos 20% na mediana reservada; nenhuma observação válida piora mais de 2 px, em referências de 512 px |
+| Identidade facial | Revisão de olhos, sobrancelhas, nariz e boca, apoiada por correspondências | Nenhuma duplicação nova ou remoção de marca legítima; contagem de componentes escuros sozinha não aprova |
+| Pintura | Erro regional, continuidade nas emendas e contaminação entre componentes | Redução de pelo menos 10% no erro regional reservado; nenhuma contaminação nova ou perda de estampa na revisão |
+| LODs e materiais | Correspondência com o mestre, atributos, textura e importação | Três LODs dentro dos orçamentos, sem perda de atributos necessários e com importação Godot válida |
+| Cobertura da avaliação | Casos/vistas/regiões válidos e abstenções | Mostrar denominadores; métrica indisponível impede aprovação naquela dimensão |
+| Eficiência | Tempo, pico alocado/reservado, memória do processo/driver quando disponível | Registrar qualidade versus custo; pico PyTorch não representa toda a VRAM |
+| Transferência | Caso novo reservado e três sementes dos candidatos promissores | Ganho persistente, sem depender de uma semente escolhida pelo melhor resultado |
+
+Esses critérios são portas de avanço de pesquisa, não garantias de qualidade comercial. Um ganho pode justificar somente uma opção experimental ou um perfil específico; mudança global de padrão exige avaliação válida nas classes relevantes e revisão visual. Os valores podem precisar de calibração em uma rodada piloto explicitamente identificada.
+
+## 5. Registro obrigatório por experimento
+
+Cada execução recebe um ID, pasta própria e relatório com:
+
+- Hipótese, comparação, variável principal e diferenças inevitáveis entre variantes.
+- Commit do código, motor/revisão/licença, configurações, sementes e hashes de entradas/controles.
+- Vistas usadas em geração, ajuste, seleção e avaliação; registrar usos distintos da mesma vista.
+- Estado: planejado, executando, concluído, recusado, aceito para revisão ou inconclusivo por falta de recurso/evidência.
+- Métricas por caso/vista/região e valores indisponíveis; tempo e memória com a etapa efetivamente medida.
+- Imagens e GLBs reais, preservação dos controles, regressões e grau de confiança na interpretação.
+- Decisão, justificativa, próxima hipótese e indicação explícita de aplicação ou não ao padrão.
+
+Registrar implementação, execução, ganho medido e promoção como acontecimentos separados. Um script funcionar, um teste passar ou um ensaio terminar sem editar pixels não significa melhora visual.
+
+Modelo de ficha:
+
+```text
+ID / data:
+Hipótese e variável principal:
+Controle / commit / hashes:
+Casos e sementes:
+Vistas de ajuste / vistas reservadas:
+Critérios definidos antes da execução:
+Qualidade antes → depois por caso e região:
+Cobertura / abstenções / regressões:
+Tempo / memória / ambiente:
+Artefatos reais:
+Decisão e aplicação ao padrão:
+Próxima ação:
+```
+
+## 6. Ordem imediata e acompanhamento
+
+| Ordem | Entrega | Evidência necessária para encerrar |
+| --- | --- | --- |
+| 1 | E00: manifesto e diagnóstico da perda por etapa | Quatro controles, imagens/hash/configuração conferidos e relatório reproduzível |
+| 2 | E01: interface de motores e benchmark inicial | Comparação equivalente, limitações de entrada/ambiente explícitas e decisão por motor |
+| 3 | E04 piloto e E02 | Separação mensurável entre falha de identificação e falha de ajuste/forma |
+| 4 | E03: aparência no mestre | Comparação isolada, emendas/estampas conferidas e transferência aos LODs |
+| 5 | E05: caso reservado e integração | Resultado fora dos casos conhecidos, revisão Godot e decisão sobre padrão |
+
+A interface de motores e a preparação do benchmark podem avançar localmente enquanto se define um ambiente para o candidato mais pesado. Se o diagnóstico E00 apontar uma perda dominante em uma etapa posterior ao gerador, essa evidência pode antecipar E02/E03; registrar a mudança de prioridade.
+
+Ao encerrar cada rodada, atualizar este arquivo, o [registro de progressão](PROGRESSAO.md) e o README com resultados reais e limites. Fazer commit e push das mudanças de código/documentação, preservando dados privados, pesos e artefatos completos fora do Git. Publicar apenas as imagens e medidas curadas para documentação.
+
+## 7. Fontes técnicas e limites de hardware
+
+Consultadas em 11/12/2026:
+
+- [Hunyuan3D-2 — modelos e requisitos](https://github.com/Tencent-Hunyuan/Hunyuan3D-2#-models-zoo): documentação informa 6 GB para forma e 16 GB para forma e textura no fluxo descrito. Nossos ensaios usam etapas separadas e offload; esses valores não substituem medição local.
+- [TRELLIS.2 — instalação e requisitos](https://github.com/microsoft/TRELLIS.2#-installation): candidato de benchmark com requisito oficial de pelo menos 24 GB e ambiente testado em Linux. Compatibilidade, termos e requisitos devem ser reconferidos antes de integração.
+
+O ambiente local continua sendo RTX 3050 Laptop de 6 GB. Compra de hardware não é uma conclusão deste plano. Primeiro medir o benefício de outra arquitetura/motor sob um protocolo comparável.

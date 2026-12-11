@@ -1,5 +1,7 @@
 # Plano de implementação: qualidade antes da animação
 
+Atualização de direção em 11/12/2026: o [plano de evolução da reconstrução e da pintura](PLANO-EVOLUCAO-RECONSTRUCAO.md) passa a orientar os próximos experimentos de arquitetura e suas métricas. Este documento conserva o histórico das implementações e ensaios anteriores.
+
 Iniciado em 9 de dezembro de 2026. Registrar cada etapa concluída com testes,
 comparação de resultados, commit e push. Nenhuma opção experimental deve
 substituir silenciosamente o controle.
