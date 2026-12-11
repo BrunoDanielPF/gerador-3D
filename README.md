@@ -30,7 +30,15 @@ O refinamento por três faixas suaves utiliza as vistas cardinais e reserva as q
 
 ![Pescador: referência, mestre atual e variante de profundidade não promovida](docs/images/depth-bands/fisher-dense.webp)
 
-[Protocolo, comparações dos quatro objetos e teste de sensibilidade](docs/PROFUNDIDADE-POR-FAIXAS.md). Próxima hipótese: localizar e medir erros internos por componente nas malhas densas. 314 testes Python e 32 JavaScript aprovados nesta rodada.
+[Protocolo, comparações dos quatro objetos e teste de sensibilidade](docs/PROFUNDIDADE-POR-FAIXAS.md). O diagnóstico regional subsequente está documentado abaixo.
+
+## Forma regional e consistência das correspondências
+
+Seis deformações regionais de cabeça foram testadas, preservando a frente e o exterior. Nenhuma passou nos critérios de pontos, contorno local e integridade. A auditoria epipolar identificou conflitos nos quatro pares laterais anotados do gato e nos quatro da capivara, mesmo com margem de ±2 px, sob as câmeras atuais. Esse diagnóstico independe da malha e da pintura, mas depende das câmeras e das identidades assistidas; não determina sozinho qual delas está incorreta.
+
+![Pescador: referência, mestre denso, LOD 0 cinza e o mesmo LOD com pintura](docs/images/regional-rays/fisher-stages.webp)
+
+[Comparações dos quatro controles, testes regionais e auditoria de correspondências](docs/DIAGNOSTICO-REGIONAL-E-CONSISTENCIA.md). A geração padrão permanece preservada. A próxima investigação precisa resolver a consistência dos pares antes de voltar a utilizá-los como alvos de forma. 319 testes Python e 32 JavaScript aprovados nesta rodada.
 
 ## Como uma referência vira um modelo
 

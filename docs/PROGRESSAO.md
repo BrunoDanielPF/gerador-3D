@@ -333,3 +333,10 @@ Executados quatro ajustes iniciais, oito reajustes com máscaras contraídas/exp
 Gato/capivara nos controles de imagem única passaram nos critérios locais após a proteção, com ganhos originais de 6,0%/8,6%, repetidos sob as duas perturbações. A proteção recusou uma inversão de triângulo na capivara expandida e reduziu a intensidade. Pescador/baú sem ganho suficiente. Nos mestres multivista atuais, melhora inferior a 1% ou inexistente: nenhuma variante promovida, nenhuma pintura alterada. Casos conhecidos e câmeras preparadas previamente limitam a generalização.
 
 E02 permanece parcial. Próximo experimento: diagnóstico interno por componente e deformação regional em malhas densas; E03 deve isolar aparência da forma e E05 ainda exige caso novo. 314 testes Python, 32 JavaScript e sintaxe aprovados. [Protocolo, imagens reais e dados](PROFUNDIDADE-POR-FAIXAS.md).
+
+
+## E02/E04: sondagens regionais e consistência epipolar — 11/12/2026
+
+Executadas seis deformações regionais de cabeça nos mestres densos de pescador/gato/capivara; baú sem intervenção facial. Sondagens de superfície sob marcações frontais ajustam profundidade pelas laterais, sem utilizar pontos oblíquos na seleção. Exterior e projeção frontal preservados, mas nenhuma variante passou nos critérios de treinamento, sondagens reservadas e contorno local. Capivara em 50% apresentou um triângulo invertido e foi recusada. Não há detector validado do relevo anatômico.
+
+Auditoria independente de malha/textura identificou conflito epipolar, com caixas de incerteza ±2 px, em 0/4 pares laterais do pescador, 4/4 do gato e 4/4 da capivara. Nas oblíquas, 3/6, 1/6 e 6/6. Conclusão condicional às câmeras e identidades assistidas: não distingue erro de câmera, anotação ou desenho. Nenhuma geometria/pintura promovida. Próxima investigação deve resolver consistência e visibilidade antes de utilizar essas correspondências como alvos; E03 mantém geometria congelada e E05 exige caso novo. Comparações densas/LOD cinza/mesmo LOD com pintura publicadas, com fontes por hash. 319 testes Python e 32 JavaScript aprovados. [Método e resultados](DIAGNOSTICO-REGIONAL-E-CONSISTENCIA.md).

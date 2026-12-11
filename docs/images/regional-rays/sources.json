@@ -1,0 +1,52 @@
+{
+  "docs\\images\\regional-rays\\fisher-comparison.webp": {
+    "source": "data\\experiments\\regional-rays-v1\\fisher\\comparison.jpg",
+    "source_sha256": "95830de43d25ffe603d6e831d6782e49054cc8726d0c905f4a6c72a02671e347",
+    "published_sha256": "f456b58f1ba83c0d767ac6239088136d8f91ed7a2fc63bd4b3b42f11338b937f"
+  },
+  "docs\\images\\regional-rays\\fisher-stages.webp": {
+    "source": "data\\experiments\\regional-rays-v1\\fisher\\stages.jpg",
+    "source_sha256": "d773417d6acc59562cbbaf3a3a74f4ef9417b11239be79cadd23ecc66d56fd8b",
+    "published_sha256": "60b1992dcab9ac12b61aa8459fa3073c61b8a71d632573757613d51894b24c9e"
+  },
+  "docs\\images\\regional-rays\\cat-comparison.webp": {
+    "source": "data\\experiments\\regional-rays-v1\\cat\\comparison.jpg",
+    "source_sha256": "0ec81fab66883fcc494e7a66040590f8bfa975e3c617894ea4a029389aae12d7",
+    "published_sha256": "f3f077a3687c34c7c2c49f9b0f04c2b83da7be7b01a078e33d604776ab06a80e"
+  },
+  "docs\\images\\regional-rays\\cat-stages.webp": {
+    "source": "data\\experiments\\regional-rays-v1\\cat\\stages.jpg",
+    "source_sha256": "23dfdcc87c752a5a2e44691ce5b91b1125cf0c02df60ea47529778a53e4187b3",
+    "published_sha256": "974488e0e1ae253a4798584fb959bf2fdf75ee3487a4e122ae25890258e44f16"
+  },
+  "docs\\images\\regional-rays\\capy-comparison.webp": {
+    "source": "data\\experiments\\regional-rays-v1\\capy\\comparison.jpg",
+    "source_sha256": "f743eb318b93a94917e8d9824e5b7634bca90a92e2a7ee417f415fb130518b75",
+    "published_sha256": "fa92479ecc769827397f3aabfae43eb2efa1ea48fa3ec4b0cb1542028ecd6434"
+  },
+  "docs\\images\\regional-rays\\capy-stages.webp": {
+    "source": "data\\experiments\\regional-rays-v1\\capy\\stages.jpg",
+    "source_sha256": "619ea4a60e8a03bdcdb592819dcdab2f7ccc26d4a396d65e525d02a07b9a02a9",
+    "published_sha256": "9e04025c0f929e5feaf91fd1cc9af2ec5004ea82079c1367b80812c44b7a4afd"
+  },
+  "docs\\images\\regional-rays\\chest-stages.webp": {
+    "source": "data\\experiments\\regional-rays-v1\\chest\\stages.jpg",
+    "source_sha256": "26ddd2e1497883b90e93674c3960fb38a7a9d564eb9929fa65269d92fb1c8015",
+    "published_sha256": "ac1f7e5bcc614c52135e6c8513633ff37842be231badcbb95f241c9c63f01923"
+  },
+  "docs\\images\\regional-rays\\fisher-epipolar.webp": {
+    "source": "data\\experiments\\epipolar-regions-v2\\fisher\\epipolar.jpg",
+    "source_sha256": "0507770baf2aa44ecfe238de43825463d1761eeec64a71756d81316db73bd913",
+    "published_sha256": "c41b243de07cfa39befe18a4d06e5e6246dbf98be4022c5f3ae3e8469c36a759"
+  },
+  "docs\\images\\regional-rays\\cat-epipolar.webp": {
+    "source": "data\\experiments\\epipolar-regions-v2\\cat\\epipolar.jpg",
+    "source_sha256": "c3741c474d7d54f3c8dcd554d1a8d93add56a38267918fc321eac7eaca3bcf60",
+    "published_sha256": "5e745187d7b9d46d03c659dd2647f74f02c8304f0eb9091b81ba3ed14c1b655f"
+  },
+  "docs\\images\\regional-rays\\capy-epipolar.webp": {
+    "source": "data\\experiments\\epipolar-regions-v2\\capy\\epipolar.jpg",
+    "source_sha256": "bb211c5cf761e9dd113dcbed36b2cbc9d52530e08552a30fc09cf931856f305a",
+    "published_sha256": "1c788dbba9dbdca367fb48de7cdb84de77afc17cebc1fe7d3ba99476c34a0638"
+  }
+}

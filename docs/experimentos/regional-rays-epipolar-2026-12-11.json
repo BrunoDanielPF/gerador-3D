@@ -1,0 +1,861 @@
+{
+  "manifest": {
+    "status": "completed",
+    "input_sha256": {
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\docs\\annotations\\head-landmarks-v1.json": "d39df3615994c9436054cf211bd6b601067ee09476f176553cda3de6d876913b",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\stage-quality-v4\\fisher\\report.json": "29c9f2f53701742e8d5b136ff6ffff1637817d7c6ec447bd2c55529a354f541f",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\front.png": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\left.png": "d390a02453b873845a9178ef91150558130b5e58b3a6cb91328d564134c1c09d",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\right.png": "d9cbee255836b3488b97dc9f3e4db55bb330864e4fa66e2d5bf70dc15d025ab4",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\front_left.png": "63d9b9cd10da939d63d4011501c5125d80e2eefdea8d749a7ebb867fcf406930",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\front_right.png": "28e1e327003fb321084e762611cae3cf428d90f7f8a1c67ce2260fd7e81aa102",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\fisher\\masks\\left.png": "858a60fcf7b2a7d8901b92196f122682e23a55ea31b40dea130daf19dc7dbf72",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\fisher\\masks\\right.png": "7bca26ee5f20826e0829a22df603ddccc7721641382f998827226a4c9527adcc",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\stage-quality-v4\\cat\\report.json": "27fcf4825d36de3528bafeaf99f4d7dc85df2c0f975f0a16e1f77e085c383448",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\front.png": "7f0ef93615364e50308300e75f377714734250f3d7ecb6473bf2177a65843d17",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\left.png": "434a6e957351bc723702389252a85b5cb3451c84ad9839f8fadb6a4e948a6f7c",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\right.png": "c1ccfc0ad11f291ed059d252e00f3172e14a3987fb95a4555d7d5f5b6859bf32",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\front_left.png": "d1500af5a4c4684d7554e05a2cbd3d260317990773e0bba5893a12d7158795ee",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\front_right.png": "2e832fccd63e709134825160146dcdbf963b889ba0cf75363c1a56e0f7c93e4f",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\cat\\masks\\left.png": "33c0c7548929a790056c0c0fbb365fd7e82d5dcf68fefd3ea3fb72e1e75b1c8b",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\cat\\masks\\right.png": "2de6428f546f38e2a219c7ebbd6a7ac80b83bad3e66c96f91a91ac2ed90a9264",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\stage-quality-v4\\capy\\report.json": "76cc191d542e66706ddc995acf6b5fca5f602c2a151782291b727317d6c6b32b",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\front.png": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\left.png": "7e7d1a24f7cdf996061fb01ce02e5d39712b1c919c2fbdb026b2a9b2b1a55f7b",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\right.png": "7fe8ae98e17ac40bf9669f8b01c383fb1b47c69ceb30d958e700267d80b02a98",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\front_left.png": "96b10a5282e87b33f3fc19d643414ade197a86ddfde3c70b12987e86e748a7c5",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\front_right.png": "f13e979ad1732680a5b1bd3fa029c92984994067629fe851a298e691c0beed37",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\capy\\masks\\left.png": "a96ac4730c8839ea46e8eaa9d455aff9bedb270ede9ee6c10905785c115e41aa",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\capy\\masks\\right.png": "7e1f05fa54607b7a7279039967d6fa16bf8214844ae8d65eab9c0e1307e00803",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\stage-quality-v4\\chest\\report.json": "1cd1abe1bd34d7f3ab09029a918769bf95a45dc88eac62ae4b7c5953b791ca93"
+    },
+    "code_sha256": {
+      "app/epipolar_audit.py": "d12449d1a5132f457478f8eadfb481c928811046c07204a28f74cb10e395e08d",
+      "scripts/audit_epipolar_regions.py": "39c39937134ed8e2155049014c3e69c568a040a8a22810158e07ea7cba4f251b"
+    },
+    "uncertainty_box_pixels": 2,
+    "conditional_on_cameras_and_assisted_identity": true,
+    "camera_refit": false,
+    "geometry_changed": false,
+    "painting_changed": false,
+    "applied_to_production": false,
+    "known_development_cases": true,
+    "selection_using_reserved": false,
+    "source_unchanged": true
+  },
+  "results": {
+    "fisher": {
+      "source": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+      "pairs": [
+        {
+          "label": "eye_plus_x",
+          "role": "left",
+          "front_pixel": [
+            273,
+            143
+          ],
+          "side_pixel": [
+            238,
+            142
+          ],
+          "split": "training",
+          "nominal_distance_pixels": 2.4839408534981886,
+          "normalized_epipolar_line": [
+            0.0712812056911839,
+            0.9974562595498667,
+            -156.11977495708464
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": false,
+          "conservative_remaining_gap_pixels": 0.0,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "nose_tip",
+          "role": "left",
+          "front_pixel": [
+            260,
+            151
+          ],
+          "side_pixel": [
+            227,
+            154
+          ],
+          "split": "training",
+          "nominal_distance_pixels": 3.5379826771771477,
+          "normalized_epipolar_line": [
+            0.058602917485415865,
+            0.9982813721903246,
+            -163.50021090932225
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": false,
+          "conservative_remaining_gap_pixels": 0.0,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "eye_minus_x",
+          "role": "right",
+          "front_pixel": [
+            246,
+            143
+          ],
+          "side_pixel": [
+            276,
+            139
+          ],
+          "split": "training",
+          "nominal_distance_pixels": 3.3024631375691866,
+          "normalized_epipolar_line": [
+            0.1164502378570641,
+            -0.993196527432025,
+            109.21651480207098
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": false,
+          "conservative_remaining_gap_pixels": 0.0,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "nose_tip",
+          "role": "right",
+          "front_pixel": [
+            260,
+            151
+          ],
+          "side_pixel": [
+            287,
+            151
+          ],
+          "split": "training",
+          "nominal_distance_pixels": 1.0688201500451826,
+          "normalized_epipolar_line": [
+            0.10163013589092662,
+            -0.9948222532084772,
+            122.1191313838293
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": false,
+          "conservative_remaining_gap_pixels": 0.0,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "eye_plus_x",
+          "role": "front_left",
+          "front_pixel": [
+            273,
+            143
+          ],
+          "side_pixel": [
+            260,
+            141
+          ],
+          "split": "reserved",
+          "nominal_distance_pixels": 2.3870244614236253,
+          "normalized_epipolar_line": [
+            0.011712788559520765,
+            0.9999314029393015,
+            -141.64862837849327
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": false,
+          "conservative_remaining_gap_pixels": 0.0,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "eye_minus_x",
+          "role": "front_left",
+          "front_pixel": [
+            246,
+            143
+          ],
+          "side_pixel": [
+            240,
+            141
+          ],
+          "split": "reserved",
+          "nominal_distance_pixels": 0.20073035732188454,
+          "normalized_epipolar_line": [
+            0.010309062757191794,
+            0.999946860200615,
+            -143.66741270733462
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": false,
+          "conservative_remaining_gap_pixels": 0.0,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "nose_tip",
+          "role": "front_left",
+          "front_pixel": [
+            260,
+            151
+          ],
+          "side_pixel": [
+            234,
+            151
+          ],
+          "split": "reserved",
+          "nominal_distance_pixels": 3.1194597626155076,
+          "normalized_epipolar_line": [
+            0.006347668673004071,
+            0.999979853348265,
+            -149.36285256245546
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": false,
+          "conservative_remaining_gap_pixels": 0.0,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "eye_minus_x",
+          "role": "front_right",
+          "front_pixel": [
+            246,
+            143
+          ],
+          "side_pixel": [
+            270,
+            139
+          ],
+          "split": "reserved",
+          "nominal_distance_pixels": 8.176952006440574,
+          "normalized_epipolar_line": [
+            0.23447328251382699,
+            -0.9721225641796364,
+            79.99420214867675
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": true,
+          "conservative_remaining_gap_pixels": 3.191317796767077,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "eye_plus_x",
+          "role": "front_right",
+          "front_pixel": [
+            273,
+            143
+          ],
+          "side_pixel": [
+            292,
+            139
+          ],
+          "split": "reserved",
+          "nominal_distance_pixels": 7.152527785689599,
+          "normalized_epipolar_line": [
+            0.23676686294246327,
+            -0.9715664941795722,
+            73.06434649745087
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": true,
+          "conservative_remaining_gap_pixels": 2.230616456674413,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "nose_tip",
+          "role": "front_right",
+          "front_pixel": [
+            260,
+            151
+          ],
+          "side_pixel": [
+            298,
+            151
+          ],
+          "split": "reserved",
+          "nominal_distance_pixels": 8.095906025214441,
+          "normalized_epipolar_line": [
+            0.23260423010236073,
+            -0.9725714740513872,
+            85.63813803647042
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": true,
+          "conservative_remaining_gap_pixels": 3.161795350107432,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        }
+      ],
+      "face_present": true,
+      "training": {
+        "pairs": 4,
+        "uncertainty_conflicts": 0,
+        "median_nominal_gap_pixels": 2.893201995533688
+      },
+      "reserved": {
+        "pairs": 6,
+        "uncertainty_conflicts": 3,
+        "median_nominal_gap_pixels": 5.135993774152553
+      }
+    },
+    "cat": {
+      "source": "70563453-41f7-4c18-99b0-1822614d8890",
+      "pairs": [
+        {
+          "label": "eye_plus_x",
+          "role": "left",
+          "front_pixel": [
+            280,
+            159
+          ],
+          "side_pixel": [
+            229,
+            161
+          ],
+          "split": "training",
+          "nominal_distance_pixels": 5.487380346348847,
+          "normalized_epipolar_line": [
+            0.11230213196491645,
+            0.9936741071176879,
+            -191.18609981226246
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": true,
+          "conservative_remaining_gap_pixels": 1.3140570244586647,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "nose_tip",
+          "role": "left",
+          "front_pixel": [
+            256,
+            163
+          ],
+          "side_pixel": [
+            205,
+            164
+          ],
+          "split": "training",
+          "nominal_distance_pixels": 8.459395677788592,
+          "normalized_epipolar_line": [
+            0.10700525054700372,
+            0.9942584555111276,
+            -193.4538587437493
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": true,
+          "conservative_remaining_gap_pixels": 4.424342580191463,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "eye_minus_x",
+          "role": "right",
+          "front_pixel": [
+            230,
+            159
+          ],
+          "side_pixel": [
+            296,
+            158
+          ],
+          "split": "training",
+          "nominal_distance_pixels": 4.890250077582825,
+          "normalized_epipolar_line": [
+            0.11482621483202576,
+            -0.9933855950170354,
+            127.85661449999479
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": true,
+          "conservative_remaining_gap_pixels": 0.39265818493108057,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "nose_tip",
+          "role": "right",
+          "front_pixel": [
+            256,
+            163
+          ],
+          "side_pixel": [
+            320,
+            162
+          ],
+          "split": "training",
+          "nominal_distance_pixels": 11.539938801991989,
+          "normalized_epipolar_line": [
+            0.10290944620613544,
+            -0.9946907287602245,
+            139.748814075185
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": true,
+          "conservative_remaining_gap_pixels": 7.201140898821385,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "eye_plus_x",
+          "role": "front_left",
+          "front_pixel": [
+            280,
+            159
+          ],
+          "side_pixel": [
+            259,
+            159
+          ],
+          "split": "reserved",
+          "nominal_distance_pixels": 3.6309372607742363,
+          "normalized_epipolar_line": [
+            -0.00980145211912313,
+            0.9999519646144791,
+            -152.82284901407505
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": false,
+          "conservative_remaining_gap_pixels": 0.0,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "eye_minus_x",
+          "role": "front_left",
+          "front_pixel": [
+            230,
+            159
+          ],
+          "side_pixel": [
+            216,
+            158
+          ],
+          "split": "reserved",
+          "nominal_distance_pixels": 2.540603362112647,
+          "normalized_epipolar_line": [
+            -0.01278365226411656,
+            0.999918285778788,
+            -157.76642362611196
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": false,
+          "conservative_remaining_gap_pixels": 0.0,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "nose_tip",
+          "role": "front_left",
+          "front_pixel": [
+            256,
+            163
+          ],
+          "side_pixel": [
+            235,
+            162
+          ],
+          "split": "reserved",
+          "nominal_distance_pixels": 0.17430268404485963,
+          "normalized_epipolar_line": [
+            -0.01333358110645695,
+            0.9999111038561764,
+            -158.67790458063834
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": false,
+          "conservative_remaining_gap_pixels": 0.0,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "eye_minus_x",
+          "role": "front_right",
+          "front_pixel": [
+            230,
+            159
+          ],
+          "side_pixel": [
+            256,
+            157
+          ],
+          "split": "reserved",
+          "nominal_distance_pixels": 5.105856523323748,
+          "normalized_epipolar_line": [
+            -0.06167208580932182,
+            -0.9980964651935842,
+            167.38334247925533
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": true,
+          "conservative_remaining_gap_pixels": 0.648688886969413,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "eye_plus_x",
+          "role": "front_right",
+          "front_pixel": [
+            280,
+            159
+          ],
+          "side_pixel": [
+            296,
+            157
+          ],
+          "split": "reserved",
+          "nominal_distance_pixels": 0.19583652802572465,
+          "normalized_epipolar_line": [
+            -0.06497668521151184,
+            -0.9978867823450335,
+            176.09716017880345
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": false,
+          "conservative_remaining_gap_pixels": 0.0,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "nose_tip",
+          "role": "front_right",
+          "front_pixel": [
+            256,
+            163
+          ],
+          "side_pixel": [
+            281,
+            162
+          ],
+          "split": "reserved",
+          "nominal_distance_pixels": 3.586959110651169,
+          "normalized_epipolar_line": [
+            -0.06507471835888698,
+            -0.9978803941507777,
+            176.35566060062206
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": false,
+          "conservative_remaining_gap_pixels": 0.0,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        }
+      ],
+      "face_present": true,
+      "training": {
+        "pairs": 4,
+        "uncertainty_conflicts": 4,
+        "median_nominal_gap_pixels": 6.973388012068719
+      },
+      "reserved": {
+        "pairs": 6,
+        "uncertainty_conflicts": 1,
+        "median_nominal_gap_pixels": 3.063781236381908
+      }
+    },
+    "capy": {
+      "source": "58e682a2-907f-4925-98d4-373c755b190e",
+      "pairs": [
+        {
+          "label": "eye_plus_x",
+          "role": "left",
+          "front_pixel": [
+            289,
+            128
+          ],
+          "side_pixel": [
+            221,
+            130
+          ],
+          "split": "training",
+          "nominal_distance_pixels": 6.509882326139577,
+          "normalized_epipolar_line": [
+            0.16409213079705906,
+            0.9864450175303643,
+            -171.012095511237
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": true,
+          "conservative_remaining_gap_pixels": 2.01421626865816,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "nostril_plus_x",
+          "role": "left",
+          "front_pixel": [
+            269,
+            138
+          ],
+          "side_pixel": [
+            180,
+            139
+          ],
+          "split": "training",
+          "nominal_distance_pixels": 15.471549052423624,
+          "normalized_epipolar_line": [
+            0.14597938088812815,
+            0.9892876327719451,
+            -179.25881856758707
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": true,
+          "conservative_remaining_gap_pixels": 11.175842838751903,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "eye_minus_x",
+          "role": "right",
+          "front_pixel": [
+            228,
+            128
+          ],
+          "side_pixel": [
+            287,
+            128
+          ],
+          "split": "training",
+          "nominal_distance_pixels": 11.21879170110191,
+          "normalized_epipolar_line": [
+            0.16735347658791117,
+            -0.9858969590550218,
+            89.3831546794142
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": true,
+          "conservative_remaining_gap_pixels": 6.757513548228789,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "nostril_minus_x",
+          "role": "right",
+          "front_pixel": [
+            248,
+            138
+          ],
+          "side_pixel": [
+            325,
+            139
+          ],
+          "split": "training",
+          "nominal_distance_pixels": 17.410954488618987,
+          "normalized_epipolar_line": [
+            0.14902151749582015,
+            -0.9888339533628703,
+            106.4268808199164
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": true,
+          "conservative_remaining_gap_pixels": 13.15863597194579,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "eye_plus_x",
+          "role": "front_left",
+          "front_pixel": [
+            289,
+            128
+          ],
+          "side_pixel": [
+            247,
+            122
+          ],
+          "split": "reserved",
+          "nominal_distance_pixels": 5.578182133760845,
+          "normalized_epipolar_line": [
+            -0.029124429166787424,
+            0.9995757938374202,
+            -120.33269497772963
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": true,
+          "conservative_remaining_gap_pixels": 1.2649835482455307,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "nostril_plus_x",
+          "role": "front_left",
+          "front_pixel": [
+            269,
+            138
+          ],
+          "side_pixel": [
+            211,
+            133
+          ],
+          "split": "reserved",
+          "nominal_distance_pixels": 6.095144804306219,
+          "normalized_epipolar_line": [
+            -0.03621493122296587,
+            0.99934402422615,
+            -131.36654953833838
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": true,
+          "conservative_remaining_gap_pixels": 1.8387696862780092,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "nostril_minus_x",
+          "role": "front_left",
+          "front_pixel": [
+            248,
+            138
+          ],
+          "side_pixel": [
+            195,
+            132
+          ],
+          "split": "reserved",
+          "nominal_distance_pixels": 9.699986864712367,
+          "normalized_epipolar_line": [
+            -0.03802897122762143,
+            0.9992766370467033,
+            -134.18885356549103
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": true,
+          "conservative_remaining_gap_pixels": 5.476002224442788,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "eye_minus_x",
+          "role": "front_right",
+          "front_pixel": [
+            228,
+            128
+          ],
+          "side_pixel": [
+            261,
+            126
+          ],
+          "split": "reserved",
+          "nominal_distance_pixels": 5.8060836654088455,
+          "normalized_epipolar_line": [
+            -0.013405641678081564,
+            -0.9999101403482209,
+            135.29363382726396
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": true,
+          "conservative_remaining_gap_pixels": 1.5754468723791921,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "nostril_minus_x",
+          "role": "front_right",
+          "front_pixel": [
+            248,
+            138
+          ],
+          "side_pixel": [
+            311,
+            135
+          ],
+          "split": "reserved",
+          "nominal_distance_pixels": 8.233037484626823,
+          "normalized_epipolar_line": [
+            -0.021463474012431257,
+            -0.9997696331072061,
+            149.87707837196578
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": true,
+          "conservative_remaining_gap_pixels": 4.079234623231729,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        },
+        {
+          "label": "nostril_plus_x",
+          "role": "front_right",
+          "front_pixel": [
+            269,
+            138
+          ],
+          "side_pixel": [
+            296,
+            135
+          ],
+          "split": "reserved",
+          "nominal_distance_pixels": 11.6454139082294,
+          "normalized_epipolar_line": [
+            -0.023501579188686093,
+            -0.9997237997445284,
+            153.5645943135918
+          ],
+          "uncertainty_box_radius_pixels": 2,
+          "uncertainty_boxes_conflict": true,
+          "conservative_remaining_gap_pixels": 7.483152899440765,
+          "geometry_independent": true,
+          "texture_independent": true,
+          "limitation": "Conditional on supplied cameras and landmark identities. Passing is necessary, not sufficient, for a valid visible 3D correspondence."
+        }
+      ],
+      "face_present": true,
+      "training": {
+        "pairs": 4,
+        "uncertainty_conflicts": 4,
+        "median_nominal_gap_pixels": 13.345170376762766
+      },
+      "reserved": {
+        "pairs": 6,
+        "uncertainty_conflicts": 6,
+        "median_nominal_gap_pixels": 7.164091144466521
+      }
+    },
+    "chest": {
+      "source": "ab425c5c-d447-4f1c-a1bb-5158c958e35c",
+      "pairs": [],
+      "face_present": false,
+      "training": {
+        "pairs": 0,
+        "uncertainty_conflicts": 0,
+        "median_nominal_gap_pixels": null
+      },
+      "reserved": {
+        "pairs": 0,
+        "uncertainty_conflicts": 0,
+        "median_nominal_gap_pixels": null
+      }
+    }
+  }
+}

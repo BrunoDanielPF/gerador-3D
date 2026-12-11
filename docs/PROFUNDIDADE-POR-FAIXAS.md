@@ -66,3 +66,6 @@ O próximo ensaio de forma deve localizar o erro interno por componente nas malh
 - [Dados do ajuste](experimentos/depth-bands-bands-2026-12-11.json), [sensibilidade](experimentos/depth-bands-stress-2026-12-11.json), [proteção](experimentos/depth-bands-guard-2026-12-11.json) e [mestres atuais](experimentos/depth-bands-dense-2026-12-11.json).
 - [Publicação reproduzível](../scripts/publish_depth_bands.py) e [fontes/hashes das imagens reais](images/depth-bands/sources.json). Os manifestos verificam entradas e código; os controles originais permaneceram inalterados.
 - 314 testes Python, 32 JavaScript e verificação sintática JavaScript aprovados. A rodada não valida animação, exportação adicional em Godot ou ausência de interseções.
+
+
+O experimento regional seguinte está apresentado em [Diagnóstico regional e consistência entre vistas](DIAGNOSTICO-REGIONAL-E-CONSISTENCIA.md), incluindo candidatas recusadas e a auditoria condicional independente de malha e pintura.
