@@ -97,3 +97,7 @@ Implementadas correspondências de janela/lanternas, validação na vista oposta
 ### Ciclo da cabeça
 
 Concluída a infraestrutura de avaliação separada de forma/pintura, tentativas locais limitadas, recusa de regressões e integração opcional na interface/pipeline. Os ensaios não aprovaram correção da duplicação. Permanecem pendentes: melhores máscaras/identidade em cenas com veículo, correspondências faciais, crítico semântico geral e reconstrução neural quando a forma falhar. 159 testes Python e 29 JavaScript. [Resultados e limites](CICLO-AVALIACAO-CABECA.md).
+
+### Escala das referências e pintura neural
+
+Comparação pareada de escala original/comum em três personagens, com nova inferência e medidas separadas da pintura. Capivara: melhora parcial de 10,9% no erro da cabeça, disponibilizada como prévia cinza separada no navegador. Gato e pescador recusados; padrão preservado. Pré-teste da pintura neural encontrou `custom_rasterizer` ausente: qualidade e VRAM da pintura ainda não medidas. 169 testes Python e 30 JavaScript. Próximos passos: correspondências 3D em vistas reservadas e preparação do renderizador da pintura neural. [Resultados](ESCALA-E-PINTURA-NEURAL.md).

@@ -1,0 +1,715 @@
+{
+  "date": "2026-12-10",
+  "development_cases_not_blind_benchmark": true,
+  "cases": {
+    "capy": {
+      "source": "58e682a2-907f-4925-98d4-373c755b190e",
+      "case": "capy",
+      "variants": {
+        "original": {
+          "engine": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "shape_steps": 8,
+            "shape_resolution": 256,
+            "shape_seconds": 116.0,
+            "seed": 12345,
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "weights_subfolder": "hunyuan3d-dit-v2-mv-turbo",
+            "conditioning_views": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ]
+          },
+          "wall_seconds": 122.74,
+          "peak_allocated_mb": 2514.22,
+          "peak_reserved_mb": 2804.0,
+          "triangles": 497708,
+          "closed": true,
+          "views": {
+            "front": {
+              "silhouette_iou": 0.9495836845763639,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 2.7205882352941178,
+                "projected_width_ratio": 1.0497524752475247,
+                "rows": 34,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            },
+            "left": {
+              "silhouette_iou": 0.9409028927632219,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 6.611111111111111,
+                "projected_width_ratio": 1.1100574712643678,
+                "rows": 36,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            },
+            "back": {
+              "silhouette_iou": 0.9264590971930036
+            },
+            "right": {
+              "silhouette_iou": 0.9264897888798561,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 9.568965517241379,
+                "projected_width_ratio": 1.113821138211382,
+                "rows": 29,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            }
+          }
+        },
+        "shared": {
+          "engine": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "shape_steps": 8,
+            "shape_resolution": 256,
+            "shape_seconds": 103.9,
+            "seed": 12345,
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "weights_subfolder": "hunyuan3d-dit-v2-mv-turbo",
+            "conditioning_views": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ]
+          },
+          "wall_seconds": 105.67,
+          "peak_allocated_mb": 2514.22,
+          "peak_reserved_mb": 2804.0,
+          "triangles": 482074,
+          "closed": true,
+          "views": {
+            "front": {
+              "silhouette_iou": 0.9465095059309231,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 2.338235294117647,
+                "projected_width_ratio": 1.0377358490566038,
+                "rows": 34,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            },
+            "left": {
+              "silhouette_iou": 0.9357770038261553,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 5.597222222222222,
+                "projected_width_ratio": 1.07816301703163,
+                "rows": 36,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            },
+            "back": {
+              "silhouette_iou": 0.9204681011702529
+            },
+            "right": {
+              "silhouette_iou": 0.9172273645341561,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 8.913793103448276,
+                "projected_width_ratio": 1.0826446280991735,
+                "rows": 29,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            }
+          }
+        }
+      },
+      "source_reference_sha256": {
+        "front": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a",
+        "left": "7e7d1a24f7cdf996061fb01ce02e5d39712b1c919c2fbdb026b2a9b2b1a55f7b",
+        "back": "f08b5644aa9a3105f9cad30f1e525f1202ab0ee3e0c6f4df9343f86f5cb2c690",
+        "right": "7fe8ae98e17ac40bf9669f8b01c383fb1b47c69ceb30d958e700267d80b02a98"
+      },
+      "shared_scale_extents": {
+        "front": [
+          268,
+          393
+        ],
+        "left": [
+          355,
+          381
+        ],
+        "back": [
+          248,
+          392
+        ],
+        "right": [
+          358,
+          381
+        ]
+      },
+      "seed": 12345,
+      "steps": 8,
+      "resolution": 256,
+      "texture_generated": false,
+      "source_assets_unchanged": true,
+      "assessment": {
+        "geometry_preview_accepted": true,
+        "reasons": [],
+        "head_boundary_improvement": 0.10853661808501447,
+        "measured_head_views": 3,
+        "gates": {
+          "min_head_improvement": 0.1,
+          "max_view_head_regression": 0.05,
+          "max_view_iou_loss": 0.01,
+          "max_runtime_ratio": 1.5,
+          "min_head_views": 3
+        },
+        "applied_to_final_model": false,
+        "limitation": "Known development cases, fixed conditioning cameras; painting and unseen geometry remain unvalidated."
+      }
+    },
+    "cat": {
+      "source": "70563453-41f7-4c18-99b0-1822614d8890",
+      "case": "cat",
+      "variants": {
+        "original": {
+          "engine": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "shape_steps": 8,
+            "shape_resolution": 256,
+            "shape_seconds": 101.4,
+            "seed": 12345,
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "weights_subfolder": "hunyuan3d-dit-v2-mv-turbo",
+            "conditioning_views": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ]
+          },
+          "wall_seconds": 102.56,
+          "peak_allocated_mb": 2514.22,
+          "peak_reserved_mb": 2804.0,
+          "triangles": 490578,
+          "closed": true,
+          "views": {
+            "front": {
+              "silhouette_iou": 0.9221168730650154,
+              "head": {
+                "valid": false,
+                "reason": "Target head is ambiguous relative to the complete object."
+              }
+            },
+            "left": {
+              "silhouette_iou": 0.9356546161601613,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 4.652777777777778,
+                "projected_width_ratio": 0.9631887985546521,
+                "rows": 36,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            },
+            "back": {
+              "silhouette_iou": 0.9178341392557482,
+              "head": {
+                "valid": false,
+                "reason": "Target head is ambiguous relative to the complete object."
+              }
+            },
+            "right": {
+              "silhouette_iou": 0.9381422006505912,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 3.9444444444444446,
+                "projected_width_ratio": 0.9640705679862307,
+                "rows": 36,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            }
+          }
+        },
+        "shared": {
+          "engine": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "shape_steps": 8,
+            "shape_resolution": 256,
+            "shape_seconds": 26125.4,
+            "seed": 12345,
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "weights_subfolder": "hunyuan3d-dit-v2-mv-turbo",
+            "conditioning_views": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ]
+          },
+          "wall_seconds": 26126.7,
+          "peak_allocated_mb": 2514.22,
+          "peak_reserved_mb": 2804.0,
+          "triangles": 498356,
+          "closed": true,
+          "views": {
+            "front": {
+              "silhouette_iou": 0.9279125649174482,
+              "head": {
+                "valid": false,
+                "reason": "Target head is ambiguous relative to the complete object."
+              }
+            },
+            "left": {
+              "silhouette_iou": 0.9342823677808811,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 3.5416666666666665,
+                "projected_width_ratio": 0.9658343012001549,
+                "rows": 36,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            },
+            "back": {
+              "silhouette_iou": 0.9192371664020564,
+              "head": {
+                "valid": false,
+                "reason": "Target head is ambiguous relative to the complete object."
+              }
+            },
+            "right": {
+              "silhouette_iou": 0.9287170089232192,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 5.486111111111111,
+                "projected_width_ratio": 0.9531135531135531,
+                "rows": 36,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            }
+          }
+        }
+      },
+      "source_reference_sha256": {
+        "front": "7f0ef93615364e50308300e75f377714734250f3d7ecb6473bf2177a65843d17",
+        "left": "434a6e957351bc723702389252a85b5cb3451c84ad9839f8fadb6a4e948a6f7c",
+        "back": "3a18dfca39d48bc31561e9d7ab665e0575c723e08e141f948369cf8ffebf5038",
+        "right": "c1ccfc0ad11f291ed059d252e00f3172e14a3987fb95a4555d7d5f5b6859bf32"
+      },
+      "shared_scale_extents": {
+        "front": [
+          231,
+          330
+        ],
+        "left": [
+          285,
+          327
+        ],
+        "back": [
+          231,
+          332
+        ],
+        "right": [
+          290,
+          331
+        ]
+      },
+      "seed": 12345,
+      "steps": 8,
+      "resolution": 256,
+      "texture_generated": false,
+      "source_assets_unchanged": true,
+      "assessment": {
+        "geometry_preview_accepted": false,
+        "reasons": [
+          "runtime_gate",
+          "right:head_regression",
+          "insufficient_head_evidence"
+        ],
+        "head_boundary_improvement": null,
+        "measured_head_views": 2,
+        "gates": {
+          "min_head_improvement": 0.1,
+          "max_view_head_regression": 0.05,
+          "max_view_iou_loss": 0.01,
+          "max_runtime_ratio": 1.5,
+          "min_head_views": 3
+        },
+        "applied_to_final_model": false,
+        "limitation": "Known development cases, fixed conditioning cameras; painting and unseen geometry remain unvalidated."
+      }
+    },
+    "fisher": {
+      "source": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+      "case": "fisher",
+      "variants": {
+        "original": {
+          "engine": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "shape_steps": 8,
+            "shape_resolution": 256,
+            "shape_seconds": 91.5,
+            "seed": 12345,
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "weights_subfolder": "hunyuan3d-dit-v2-mv-turbo",
+            "conditioning_views": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ]
+          },
+          "wall_seconds": 92.28,
+          "peak_allocated_mb": 2514.22,
+          "peak_reserved_mb": 2804.0,
+          "triangles": 224166,
+          "closed": true,
+          "views": {
+            "front": {
+              "silhouette_iou": 0.9151576032362284,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 4.357142857142857,
+                "projected_width_ratio": 1.0653072104491537,
+                "rows": 28,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            },
+            "left": {
+              "silhouette_iou": 0.8438613786304694,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 4.277777777777778,
+                "projected_width_ratio": 0.9304295220810648,
+                "rows": 36,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            },
+            "back": {
+              "silhouette_iou": 0.9063851014299966,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 3.1818181818181817,
+                "projected_width_ratio": 1.0076923076923077,
+                "rows": 33,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            },
+            "right": {
+              "silhouette_iou": 0.8222666370567769,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 2.5294117647058822,
+                "projected_width_ratio": 1.0084033613445378,
+                "rows": 34,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            }
+          }
+        },
+        "shared": {
+          "engine": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "shape_steps": 8,
+            "shape_resolution": 256,
+            "shape_seconds": 87.6,
+            "seed": 12345,
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "weights_subfolder": "hunyuan3d-dit-v2-mv-turbo",
+            "conditioning_views": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ]
+          },
+          "wall_seconds": 88.3,
+          "peak_allocated_mb": 2514.22,
+          "peak_reserved_mb": 2804.0,
+          "triangles": 225690,
+          "closed": true,
+          "views": {
+            "front": {
+              "silhouette_iou": 0.8970378156922993,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 4.5,
+                "projected_width_ratio": 1.065844736485571,
+                "rows": 28,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            },
+            "left": {
+              "silhouette_iou": 0.8427830170813922,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 4.277777777777778,
+                "projected_width_ratio": 0.9310344827586207,
+                "rows": 36,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            },
+            "back": {
+              "silhouette_iou": 0.8993855181576617,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 4.0606060606060606,
+                "projected_width_ratio": 1.0,
+                "rows": 33,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            },
+            "right": {
+              "silhouette_iou": 0.8297643746295199,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 2.4411764705882355,
+                "projected_width_ratio": 1.0084033613445378,
+                "rows": 34,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            }
+          }
+        }
+      },
+      "source_reference_sha256": {
+        "front": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3",
+        "left": "d390a02453b873845a9178ef91150558130b5e58b3a6cb91328d564134c1c09d",
+        "back": "3ae347db2fde9e1348a4584249e2a5e21373fcd42182082b5e33fe3160611ec9",
+        "right": "d9cbee255836b3488b97dc9f3e4db55bb330864e4fa66e2d5bf70dc15d025ab4"
+      },
+      "shared_scale_extents": {
+        "front": [
+          173,
+          340
+        ],
+        "left": [
+          146,
+          340
+        ],
+        "back": [
+          156,
+          339
+        ],
+        "right": [
+          145,
+          342
+        ]
+      },
+      "seed": 12345,
+      "steps": 8,
+      "resolution": 256,
+      "texture_generated": false,
+      "source_assets_unchanged": true,
+      "assessment": {
+        "geometry_preview_accepted": false,
+        "reasons": [
+          "front:silhouette_regression",
+          "back:head_regression",
+          "insufficient_head_improvement"
+        ],
+        "head_boundary_improvement": -0.06506342744893856,
+        "measured_head_views": 4,
+        "gates": {
+          "min_head_improvement": 0.1,
+          "max_view_head_regression": 0.05,
+          "max_view_iou_loss": 0.01,
+          "max_runtime_ratio": 1.5,
+          "min_head_views": 3
+        },
+        "applied_to_final_model": false,
+        "limitation": "Known development cases, fixed conditioning cameras; painting and unseen geometry remain unvalidated."
+      }
+    }
+  },
+  "repeats": {
+    "cat": {
+      "source": "70563453-41f7-4c18-99b0-1822614d8890",
+      "case": "cat",
+      "variants": {
+        "original": {
+          "engine": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "shape_steps": 8,
+            "shape_resolution": 256,
+            "shape_seconds": 91.7,
+            "seed": 12345,
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "weights_subfolder": "hunyuan3d-dit-v2-mv-turbo",
+            "conditioning_views": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ]
+          },
+          "wall_seconds": 98.11,
+          "peak_allocated_mb": 2514.22,
+          "peak_reserved_mb": 2804.0,
+          "triangles": 490578,
+          "closed": true,
+          "views": {
+            "front": {
+              "silhouette_iou": 0.9221168730650154,
+              "head": {
+                "valid": false,
+                "reason": "Target head is ambiguous relative to the complete object."
+              }
+            },
+            "left": {
+              "silhouette_iou": 0.9356546161601613,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 4.652777777777778,
+                "projected_width_ratio": 0.9631887985546521,
+                "rows": 36,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            },
+            "back": {
+              "silhouette_iou": 0.9178341392557482,
+              "head": {
+                "valid": false,
+                "reason": "Target head is ambiguous relative to the complete object."
+              }
+            },
+            "right": {
+              "silhouette_iou": 0.9381422006505912,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 3.9444444444444446,
+                "projected_width_ratio": 0.9640705679862307,
+                "rows": 36,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            }
+          }
+        },
+        "shared": {
+          "engine": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "shape_steps": 8,
+            "shape_resolution": 256,
+            "shape_seconds": 90.9,
+            "seed": 12345,
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "weights_subfolder": "hunyuan3d-dit-v2-mv-turbo",
+            "conditioning_views": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ]
+          },
+          "wall_seconds": 92.23,
+          "peak_allocated_mb": 2514.22,
+          "peak_reserved_mb": 2804.0,
+          "triangles": 498356,
+          "closed": true,
+          "views": {
+            "front": {
+              "silhouette_iou": 0.9279125649174482,
+              "head": {
+                "valid": false,
+                "reason": "Target head is ambiguous relative to the complete object."
+              }
+            },
+            "left": {
+              "silhouette_iou": 0.9342823677808811,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 3.5416666666666665,
+                "projected_width_ratio": 0.9658343012001549,
+                "rows": 36,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            },
+            "back": {
+              "silhouette_iou": 0.9192371664020564,
+              "head": {
+                "valid": false,
+                "reason": "Target head is ambiguous relative to the complete object."
+              }
+            },
+            "right": {
+              "silhouette_iou": 0.9287170089232192,
+              "head": {
+                "valid": true,
+                "boundary_error_pixels": 5.486111111111111,
+                "projected_width_ratio": 0.9531135531135531,
+                "rows": 36,
+                "limitation": "Projected skull-band widths at fixed cameras; not physical 3D dimensions or proof of the cause of elongation."
+              }
+            }
+          }
+        }
+      },
+      "source_reference_sha256": {
+        "front": "7f0ef93615364e50308300e75f377714734250f3d7ecb6473bf2177a65843d17",
+        "left": "434a6e957351bc723702389252a85b5cb3451c84ad9839f8fadb6a4e948a6f7c",
+        "back": "3a18dfca39d48bc31561e9d7ab665e0575c723e08e141f948369cf8ffebf5038",
+        "right": "c1ccfc0ad11f291ed059d252e00f3172e14a3987fb95a4555d7d5f5b6859bf32"
+      },
+      "shared_scale_extents": {
+        "front": [
+          231,
+          330
+        ],
+        "left": [
+          285,
+          327
+        ],
+        "back": [
+          231,
+          332
+        ],
+        "right": [
+          290,
+          331
+        ]
+      },
+      "seed": 12345,
+      "steps": 8,
+      "resolution": 256,
+      "texture_generated": false,
+      "source_assets_unchanged": true,
+      "assessment": {
+        "geometry_preview_accepted": false,
+        "reasons": [
+          "right:head_regression",
+          "insufficient_head_evidence"
+        ],
+        "head_boundary_improvement": null,
+        "measured_head_views": 2,
+        "gates": {
+          "min_head_improvement": 0.1,
+          "max_view_head_regression": 0.05,
+          "max_view_iou_loss": 0.01,
+          "max_runtime_ratio": 1.5,
+          "min_head_views": 3
+        },
+        "applied_to_final_model": false,
+        "limitation": "Known development cases, fixed conditioning cameras; painting and unseen geometry remain unvalidated."
+      }
+    }
+  },
+  "cat_max_repeated_iou_difference": 0.0,
+  "neural_paint_preflight": {
+    "stage": "dependency_preflight",
+    "neural_inference_executed": false,
+    "quality_measured": false,
+    "paint_vram_measured": false,
+    "baseline_replaced": false,
+    "vendor": "vendor/Hunyuan3D-2",
+    "cuda_compiler_on_path": false,
+    "msvc_on_path": false,
+    "pipeline_imported": true,
+    "status": "blocked_dependency",
+    "renderer_constructed": false,
+    "error_type": "ModuleNotFoundError",
+    "error": "No module named 'custom_rasterizer'",
+    "elapsed_seconds": 10.47
+  },
+  "notes": [
+    "First cat candidate duration contains an anomalous interval and is excluded from performance conclusions.",
+    "Geometry gates were defined during this development experiment; preview acceptance is not full visual acceptance.",
+    "PyTorch allocated/reserved memory excludes other GPU allocations."
+  ]
+}

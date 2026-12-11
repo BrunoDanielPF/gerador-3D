@@ -182,7 +182,7 @@ npm run check
 ./.venv/Scripts/python.exe -m pip check
 ```
 
-A última verificação registrada passou em **159 testes Python e 29 JavaScript**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
+A última verificação registrada passou em **169 testes Python e 30 JavaScript**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
 
 Ensaios de geometria, sem pintura ou redução:
 
@@ -234,3 +234,5 @@ A pipeline distingue etapas reutilizadas de novas execuções e oferece contorno
 Janela e lanternas agora orientam um ensaio de alinhamento com vista reservada. Uma vista passou; a outra foi preservada. A pintura candidata protege marcas e contornos, mas emendas grandes permanecem. Veja [comparações, controles e limites](docs/ALINHAMENTO-CARROCERIA.md).
 
 A opção **Avaliar forma e pintura da cabeça** separa os diagnósticos e testa até cinco correções locais com rejeição de regressões entre vistas. As tentativas atuais não corrigiram a duplicação com segurança; os controles foram preservados. Veja [o ciclo, resultados e pendências](docs/CICLO-AVALIACAO-CABECA.md).
+
+A escala comum das vistas reduziu em 10,9% o erro projetado da cabeça da capivara, com pequena perda da silhueta global. Gato e pescador recusaram a mudança. O comparador disponibiliza a candidata cinza em uma revisão isolada; o padrão permanece preservado. A pintura neural ainda está bloqueada pela dependência `custom_rasterizer`, sem inferência ou resultado de qualidade. Veja [medidas, eficiência e próximos testes](docs/ESCALA-E-PINTURA-NEURAL.md).

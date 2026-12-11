@@ -275,3 +275,7 @@ A vista reservada direita da capivara melhorou de 13,31 para 4,29 px de erro mé
 ### Cabeça: avaliação e tentativas limitadas
 
 Implementado ciclo experimental com avaliações separadas de forma e pintura, cinco variantes locais e proteção contra regressões em outras vistas. Capivara: cinco tentativas recusadas. Gato/pescador: abstenção por evidência ou aparência fora do contrato. A duplicação permanece pendente; nenhuma correção foi promovida. README documentado com oito imagens reais recortadas. 159 testes Python e 29 JavaScript. [Relatório](CICLO-AVALIACAO-CABECA.md).
+
+### Proporções: ganho local, sem promoção global
+
+Inferências pareadas com escala comum das referências: erro da cabeça da capivara caiu 10,9%, mas a silhueta do conjunto perdeu até 0,93 ponto percentual. Candidata cinza disponível em comparação isolada; pintura e LODs atuais preservados. Gato e pescador recusados. Pintura neural: importação disponível, renderizador nativo ausente; nenhuma inferência de textura executada. 169 testes Python e 30 JavaScript. [Método, eficiência e limites](ESCALA-E-PINTURA-NEURAL.md).

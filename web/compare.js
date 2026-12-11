@@ -58,6 +58,12 @@ export function comparableModels(meta){
   if(head?.paint_candidate_accepted===true&&head.applied_to_final_model===false&&typeof head.preview==='string'&&/^diagnostics\/[a-z0-9_/-]+\.glb$/i.test(head.preview)){
     models.push({file:head.preview,label:'Cabeça · candidato avaliado (experimental)',note:'Candidato separado que passou nas métricas de aparência. A forma ainda exige revisão; não é aprovação visual completa.'});
   }
+  const scale=meta?.shape_scale_review;
+  const safeDiagnostic=file=>typeof file==='string'&&/^diagnostics\/[a-z0-9_/-]+\.glb$/i.test(file);
+  if(scale?.geometry_preview_accepted===true&&scale.applied_to_final_model===false&&safeDiagnostic(scale.control)&&safeDiagnostic(scale.preview)){
+    models.push({file:scale.control,label:'Proporções · controle cinza',note:'Geração neural de controle, antes da redução e sem pintura. Compare com a escala comum usando o mesmo ângulo.'});
+    models.push({file:scale.preview,label:'Proporções · escala comum (experimental)',note:'Nova geometria com escala relativa preservada entre vistas. Melhora parcial nas medidas da cabeça; pintura e ângulos não medidos ainda exigem validação. Não substitui o modelo atual.'});
+  }
   return models;
 }
 export class ComparisonView{

@@ -3,6 +3,18 @@ import test from 'node:test';
 import {comparableViews,comparableModels,ComparisonView} from '../web/compare.js';
 const camera={position:[4,1,0],target:[0,1,0],fov:40};
 
+test('scale review requires an accepted isolated pair with safe paths',()=>{
+  const review={geometry_preview_accepted:true,applied_to_final_model:false,
+    control:'diagnostics/shape-scale/original.glb',preview:'diagnostics/shape-scale/shared.glb'};
+  const variants=comparableModels({shape_scale_review:review});
+  assert.deepEqual(variants.map(v=>v.file),['model.glb',review.control,review.preview]);
+  assert.match(variants[2].note,/pintura.*validação/);
+  for(const bad of [{geometry_preview_accepted:false},{applied_to_final_model:true},
+    {control:'diagnostics/../original.glb'},{preview:'https://example.com/shared.glb'}]){
+    assert.equal(comparableModels({shape_scale_review:{...review,...bad}}).length,1);
+  }
+});
+
 test('head cycle exposes only accepted isolated candidates and never refused attempts',()=>{
   const head={paint_candidate_accepted:true,applied_to_final_model:false,preview:'diagnostics/head-quality/candidate.glb'};
   assert.equal(comparableModels({head_quality_cycle:head}).length,2);
