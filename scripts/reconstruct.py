@@ -1,4 +1,4 @@
-"""Isolated GPU worker: single image -> TripoSR -> colored low-poly GLB."""
+"""Isolated GPU worker: single image -> TripoSR -> colored GLB with optional game optimization."""
 import argparse
 import json
 import sys
@@ -122,7 +122,7 @@ def main():
             return query['color'].float().cpu().numpy()
         appearance=TextureBaker(mesh,rgba,colors_at,settings.get('texture_resolution',1024),settings.get('projection_strength',.95),calibration=calibration)
         progress(75,"Criando texturas UV e projetando apenas superfícies visíveis…")
-    progress(80,"Reduzindo triângulos e preparando os GLBs para Godot…")
+    progress(80,"Preparando geometria, pintura e exportação para Godot…")
     metadata=export_asset(mesh,folder,settings["triangles"],settings["size_m"],settings["flat"],settings,appearance=appearance)
     metadata["generation_seconds"]=round(time.monotonic()-start,1)
     metadata["gpu"]=torch.cuda.get_device_name(0)
@@ -134,7 +134,7 @@ def main():
     (folder/"metadata.json").write_text(json.dumps(metadata,indent=2,ensure_ascii=False),encoding="utf-8")
     # Refresh archive metadata after adding measured generation information.
     package_asset(folder)
-    progress(100,"Modelo low poly pronto para revisar e importar no Godot.")
+    progress(100,"Modelo 3D pronto para revisar e importar no Godot.")
 
 
 if __name__=="__main__":

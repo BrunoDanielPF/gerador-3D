@@ -1,0 +1,32 @@
+{
+  "fisher.webp": {
+    "source": "data\\experiments\\regional-standard-v1\\curation\\fisher.jpg",
+    "source_sha256": "0f9362673dafa604014b5bb5b0105cee7265808affb95e2ca4295d3374ff7d9e",
+    "published_sha256": "518caf95a10ffcc6782a928969c27a7dd45eabeb3b24fefa03adfceb38ca1acb",
+    "description": "Actual regional masters in the same frozen cameras and shared square crop; dense inference outputs, no game decimation."
+  },
+  "cat.webp": {
+    "source": "data\\experiments\\regional-standard-v1\\curation\\cat.jpg",
+    "source_sha256": "b1302d41e29bb293296007ce419c707b6e394c6db530c4f165e533b4ef3dfa61",
+    "published_sha256": "b184c467105496aa990179f0cca34e4e3913625374362e1ee7de09a585ad67bb",
+    "description": "Actual regional masters in the same frozen cameras and shared square crop; dense inference outputs, no game decimation."
+  },
+  "capy.webp": {
+    "source": "data\\experiments\\regional-standard-v1\\curation\\capy.jpg",
+    "source_sha256": "0e72388541205a1d2350775c87dd6d07ad6d57c928c7ef3efe98701d5874a71a",
+    "published_sha256": "a7229d719ab02f37bf2d61299ae20a4f40c879bf2511ae52d4bb3f707e75d0e8",
+    "description": "Actual regional masters in the same frozen cameras and shared square crop; dense inference outputs, no game decimation."
+  },
+  "fisher-mobile.webp": {
+    "source": "data\\experiments\\regional-standard-v1\\curation\\fisher-mobile.webp",
+    "source_sha256": "a82ab41daff6c55fa4759031662f14294a2da0032067527fcc405a7d48987dd9",
+    "published_sha256": "ebb90b1c94bd9a44a96806c8b8cbd1d89b36c9fe7852bc2f70212b8297d3ce0f",
+    "description": "Same reserved view/crop/scale rearranged into 2x2. No profile automatically adopted."
+  },
+  "fisher-dense-uv.webp": {
+    "source": "data\\experiments\\regional-standard-v1\\curation\\fisher-dense-uv.jpg",
+    "source_sha256": "767ef83dc18b5f9cab50f6b732c2be1b4126ce6cd3b3d19423b2521e9489aa81",
+    "published_sha256": "13d94b57c1d7f66f72c66895842851abc659fc48d27cbd8b977a02d68576f598",
+    "description": "Actual full-density cached master, same geometry before/after basic UV bake. Not a claim of corrected face geometry or texture alignment."
+  }
+}

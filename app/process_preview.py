@@ -100,7 +100,7 @@ class ProcessJournal:
                    dict(file='diagnostics/anchors/anchor-reprojection.png',label='Traços e superfície',kind='image',description='Verde: traço observado. Rosa: ponto na superfície. Azul, quando disponível: previsão pelas outras duas vistas. As distâncias mostram desacordo; esta análise não altera a geometria.'),
                    dict(file='diagnostics/anchors/joint-calibration.png',label='Calibração cruzada',kind='image',description='Contornos: verde observado, rosa anterior, azul candidato. Olhos e narinas são alternados entre ajuste e verificação. Candidato de análise; a projeção do modelo é preservada.'),
                    dict(file='diagnostics/anchors/angular-calibration.png',label='Teste dos ângulos',kind='image',description='Contornos renderizados novamente: verde observado, rosa anterior, azul candidato angular. A análise verifica olhos e narinas separadamente; candidatos reprovados não alteram o modelo.'),
-                   dict(file='model.glb',label='Primeiro modelo texturizado',kind='model',description='LOD principal já exportado; outros níveis e colisão podem estar em processamento.')]
+                   dict(file='model.glb',label='Primeiro modelo texturizado',kind='model',description='Modelo principal já exportado; o pacote e a colisão podem estar em processamento.')]
         for artifact in available:
             if (self.folder/artifact['file']).is_file() and not any(a['file']==artifact['file'] for a in self.artifacts):
                 self.artifacts.append(artifact)

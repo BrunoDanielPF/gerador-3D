@@ -11,6 +11,8 @@ CANONICAL_AZIMUTHS={'front':270,'left':0,'back':90,'right':180,
                      'front_left':315,'back_left':45,'back_right':135,'front_right':225}
 
 def export_turnaround(mesh_y_up,references,folder,settings,geometry_stats,notify=lambda p,m:None):
+    if settings.get('export_mode','faithful')=='faithful' and settings.get('regular_wheels'):
+        raise ValueError('A malha fiel não aceita substituição geométrica de rodas; escolha otimização para jogos.')
     source=mesh_y_up.copy();source.apply_transform(trimesh.transformations.rotation_matrix(np.pi/2,[1,0,0]))
     source.visual.vertex_colors=[183,123,62,255]
     np.savez_compressed(folder/'reconstruction.npz',vertices=source.vertices,faces=source.faces,colors=source.visual.vertex_colors)
@@ -72,7 +74,7 @@ def export_turnaround(mesh_y_up,references,folder,settings,geometry_stats,notify
             paint_report={'applied':False,'reason':'Wheel masks unavailable: '+str(error)}
     baker=ReferenceSetBaker(source,views,settings.get('texture_resolution',1024),head_alignment=alignment,wheel_paint=wheel_paint,precise_visibility=settings.get('precise_visibility',False),local_paint_completion=settings.get('local_paint_completion',False))
     baker.normal_maps=settings.get('normal_maps',False)
-    notify(80,f'Aplicando {len(roles)} referências nas faces visíveis e preparando os LODs…')
+    notify(80,f'Aplicando {len(roles)} referências nas faces visíveis e preparando a exportação…')
     metadata=export_asset(source,folder,settings['triangles'],settings['size_m'],settings['flat'],settings,appearance=baker,lod_builder=wheel_builder,notify=notify)
     transform=godot_transform(source,settings['size_m']);cameras={}
     for role,(_,camera,_) in views.items():

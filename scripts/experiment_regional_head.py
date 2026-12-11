@@ -39,11 +39,13 @@ def place(mesh,matrices,masks,roles,center,extent):
 
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--output',type=Path,required=True);p.add_argument('--reuse-generated',type=Path);p.add_argument('--bundles',type=Path);p.add_argument('--allow-face-core-study',action='store_true');args=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--output',type=Path,required=True);p.add_argument('--reuse-generated',type=Path);p.add_argument('--bundles',type=Path);p.add_argument('--allow-face-core-study',action='store_true');p.add_argument('--variant',choices=('turbo','standard'),default='turbo');p.add_argument('--steps',type=int);args=p.parse_args()
+    steps=args.steps if args.steps is not None else (30 if args.variant=='standard' else 8)
+    if not 1<=steps<=100:p.error('Steps must be between 1 and 100.')
     if not args.bundles and not args.allow_face_core_study:p.error('Supply --bundles for head reconstruction; --allow-face-core-study is only for explicit legacy research.')
     args.output.mkdir(parents=True,exist_ok=False);summary={}
     for case,ident in CASES.items():
-        folder=ROOT/'data/models'/ident;out=args.output/case;out.mkdir();baseline=json.loads((ROOT/'data/experiments/stage-quality-v4'/case/'report.json').read_text(encoding='utf-8'));report=dict(source=ident,applied_to_final_model=False,head_assembled=False,new_inference_executed=False)
+        folder=ROOT/'data/models'/ident;out=args.output/case;out.mkdir();baseline=json.loads((ROOT/'data/experiments/stage-quality-v4'/case/'report.json').read_text(encoding='utf-8'));report=dict(source=ident,applied_to_final_model=False,head_assembled=False,new_inference_executed=False,inference_profile=dict(variant=args.variant,steps=steps,resolution=256,triangle_budget=None))
         def record():
             report['source_unchanged']=all(sha(ROOT/f)==v for f,v in baseline['input_sha256'].items());save(out/'report.json',report);summary[case]=report;save(args.output/'summary.json',summary)
         if any(sha(ROOT/f)!=v for f,v in baseline['input_sha256'].items()):raise ValueError('Frozen source input drifted.')
@@ -74,10 +76,12 @@ def main():
         if args.reuse_generated:
             previous=args.reuse_generated/case;cached=json.loads((previous/'report.json').read_text(encoding='utf-8'))
             if cached['source']!=ident or cached['conditioning_sha256']!=hashes:raise ValueError('Cached neural inference belongs to different crops.')
+            expected='hunyuan3d-dit-v2-mv'+('-turbo' if args.variant=='turbo' else '')
+            if cached['engine']['weights_subfolder']!=expected or cached['engine']['shape_steps']!=steps:raise ValueError('Cached inference uses a different profile.')
             generated=trimesh.load(previous/'head-raw.glb',force='mesh',process=False);engine=cached['engine'];report.update(inference_reused_from=str(previous),reused_raw_sha256=sha(previous/'head-raw.glb'),original_stage_seconds=cached['seconds_neural'],original_peak_torch_allocated_mb=cached['peak_torch_allocated_mb'])
         else:
             torch.cuda.reset_peak_memory_stats();print(case,'GENERATING head',list(conditioning),flush=True)
-            generated,engine=generate_hunyuan(conditioning,256,8,multiview=True,shared_scale_extents=contract['extents'],notify=lambda s:print(s,flush=True));generated=clean_fragments(generated);report.update(new_inference_executed=True,seconds_neural=round(time.monotonic()-started,2),peak_torch_allocated_mb=round(torch.cuda.max_memory_allocated()/1024**2,2))
+            generated,engine=generate_hunyuan(conditioning,256,steps,multiview=True,multiview_variant=args.variant,shared_scale_extents=contract['extents'],notify=lambda s:print(s,flush=True));generated=clean_fragments(generated);report.update(new_inference_executed=True,seconds_neural=round(time.monotonic()-started,2),peak_torch_allocated_mb=round(torch.cuda.max_memory_allocated()/1024**2,2))
         generated.export(out/'head-raw.glb');report.update(engine=engine,conditioning_sha256=hashes)
         center=old_head.bounds.mean(0);extent=float(old_head.extents.max());generated.vertices=(generated.vertices-generated.bounds.mean(0))*(extent/generated.extents.max())+center
         models={};metrics={};images={};placement={};component_support={}

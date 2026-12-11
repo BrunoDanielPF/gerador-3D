@@ -12,7 +12,7 @@ def test_custom_lod_uses_final_geometry_for_collision(tmp_path):
         mesh=trimesh.creation.box([1.1,.9,.9]);mesh.visual.vertex_colors=[180,110,50,255]
         builder.last_stats={'kind':'test constrained replacement'};return mesh
     builder.last_stats={}
-    export_asset(source,tmp_path,1000,2,False,lod_builder=builder)
+    export_asset(source,tmp_path,1000,2,False,settings={'export_mode':'game'},lod_builder=builder)
     final=next(iter(trimesh.load(tmp_path/'model.glb',force='scene').geometry.values()))
     hull=next(iter(trimesh.load(tmp_path/'collision.glb',force='scene').geometry.values()))
     assert np.max(final.vertices@hull.face_normals.T-np.einsum('ij,ij->i',hull.triangles_center,hull.face_normals))<1e-5
@@ -25,7 +25,7 @@ def test_low_poly_glb_roundtrip_preserves_color_scale_and_lods(tmp_path):
     # Asymmetric shape catches accidental axis/scale changes.
     source.apply_scale([1,2,3])
     source.visual.vertex_colors=np.tile([220,140,55,255],(len(source.vertices),1))
-    metadata=export_asset(source,tmp_path,400,2.0,True)
+    metadata=export_asset(source,tmp_path,400,2.0,True,settings={'export_mode':'game'})
     assert [lod["triangles"] for lod in metadata["lods"]] == [400,200,100]
     assert metadata["rigged"] is False and metadata["animations"] == []
     collider=next(iter(trimesh.load(tmp_path/'collision.glb',force='scene').geometry.values()))

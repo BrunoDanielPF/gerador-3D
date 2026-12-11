@@ -53,7 +53,7 @@ def test_uv_texture_roundtrip_and_finite_normal_raster(tmp_path):
     finally:renderer.close()
     ref=Image.fromarray(np.uint8(np.clip(reference,0,1)*255))
     baker=TextureBaker(mesh,ref,lambda points:np.tile([.1,.25,.7],(len(points),1)),512,.95)
-    metadata=export_asset(mesh,tmp_path,200,2,False,appearance=baker)
+    metadata=export_asset(mesh,tmp_path,200,2,False,settings={'export_mode':'game'},appearance=baker)
     assert baker.camera['silhouette_iou']>.75
     assert [lod['resolution'] for lod in metadata['lods']]==[512,256,256]
     for lod in metadata['lods']:

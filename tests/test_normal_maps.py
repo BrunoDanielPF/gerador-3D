@@ -120,7 +120,7 @@ def test_baker_exports_rotated_tangents_and_normal_maps_in_every_lod(tmp_path):
         return np.tile([.3,.5,.7],(len(points),1))
     baker=TextureBaker(source,reference,colors,256,0,calibration=(camera,matrix))
     baker.normal_maps=True
-    metadata=export_asset(source,tmp_path,100,2,False,appearance=baker)
+    metadata=export_asset(source,tmp_path,100,2,False,settings={'export_mode':'game'},appearance=baker)
     diagnostic=next(iter(trimesh.load(tmp_path/metadata['lods'][0]['diagnostic_models']['probe'],force='scene',process=False).geometry.values()))
     assert diagnostic.visual.kind=='texture' and len(diagnostic.visual.uv)==len(diagnostic.vertices)
     for lod in metadata['lods']:

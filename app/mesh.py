@@ -9,8 +9,11 @@ from scipy.spatial import cKDTree
 
 
 def package_asset(folder):
+    metadata_path=folder/'metadata.json'
+    faithful=metadata_path.exists() and json.loads(metadata_path.read_text(encoding='utf-8')).get('export_mode')=='faithful'
     with zipfile.ZipFile(folder/"godot-asset.zip","w",zipfile.ZIP_DEFLATED) as archive:
         for path in folder.iterdir():
+            if faithful and path.name in {f'model-lod{i}{suffix}' for i in (1,2) for suffix in ('.glb','-texture.png','-normal.png')}:continue
             if path.is_file() and (path.suffix == ".glb" or path.name.endswith(('-texture.png','-normal.png')) or (path.name.startswith('reference-') and path.suffix=='.png') or path.name in ("metadata.json","GODOT.md","reference.png","quality-report.json","head-alignment.json","parts.json","process.json")):
                 archive.write(path,path.name)
         for name in ('diagnostics','process'):
@@ -77,6 +80,11 @@ def collision_hull(source):
 
 
 def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, settings=None, appearance=None,lod_builder=None,notify=lambda p,m:None):
+    mode=(settings or {}).get('export_mode','faithful')
+    if mode not in ('faithful','game'):raise ValueError('Modo de exportação inválido.')
+    faithful=mode=='faithful'
+    if faithful and (flat or lod_builder or (settings or {}).get('preserve_thin_parts')):
+        raise ValueError('Faces marcadas, redução e substituição de rodas exigem otimização explícita para jogos.')
     if flat and getattr(appearance,'normal_maps',False):
         raise ValueError('Preservar relevo exige normais suaves; desative Faces marcadas.')
     folder.mkdir(parents=True, exist_ok=True)
@@ -86,18 +94,21 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
     normalized=source.copy();normalized.apply_transform(transform)
     normalized.export(folder/'model-high.glb',file_type='glb',include_normals=True)
     thin_reducer=None
-    if (settings or {}).get('preserve_thin_parts') and not lod_builder:
+    if not faithful and (settings or {}).get('preserve_thin_parts') and not lod_builder:
         from .thin_parts import ThicknessReducer
         notify(80,'Medindo espessura e protegendo regiões finas na redução…')
         thin_reducer=ThicknessReducer(source)
     lods = [];collision_source=normalized
-    for index, target in enumerate((budget, max(100,budget//2), max(100,budget//4))):
+    targets=(len(source.faces),) if faithful else (budget,max(100,budget//2),max(100,budget//4))
+    for index, target in enumerate(targets):
         notify(81+index*4,f'Preparando geometria e textura do nível {index}…')
-        mesh = lod_builder(source,target,index) if lod_builder else simplify_colored(source, target,reducer=thin_reducer)
+        mesh = source.copy() if faithful else (lod_builder(source,target,index) if lod_builder else simplify_colored(source, target,reducer=thin_reducer))
         reduction_validation=mesh.metadata.get('reduction_validation')
         name = "model.glb" if index == 0 else f"model-lod{index}.glb"
         if appearance is not None:
             mesh=appearance(mesh,name,folder)
+        if faithful and len(mesh.faces)!=len(source.faces):
+            raise ValueError('A pintura alterou a contagem de faces da malha densa.')
         mesh.apply_transform(transform)
         if '_TANGENT' in mesh.vertex_attributes:
             tangent=mesh.vertex_attributes['_TANGENT'].copy()
@@ -126,7 +137,8 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
     hull = collision_hull(collision_source)
     # Collision is an intentionally coarse convex approximation, exported separately.
     hull.export(folder/"collision.glb")
-    metadata = {"format":"glTF 2.0 / GLB", "generator":"TripoSR local + low-poly reduction", "up_axis":"Y", "units":"meters",
+    metadata = {"format":"glTF 2.0 / GLB", "generator":"Local image reconstruction", "up_axis":"Y", "units":"meters",
+                "export_mode":mode,"mesh_reduction_applied":not faithful and any(lod['triangles']<len(source.faces) for lod in lods),"triangle_budget":None if faithful else budget,
                 "size_m":size_m, "source_triangles":len(source.faces),"bounds":normalized.bounds.tolist(),"flat_shading":flat,
                 "lods":lods,"collision":{"file":"collision.glb","type":"convex approximation","triangles":len(hull.faces)},
                 "colors":"UV texture + visible reference projection" if appearance is not None else "vertex colors (COLOR_0), no texture atlas",
@@ -149,5 +161,11 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
 O modelo é estático: não há esqueleto, rodas separadas nem animações. Revise a silhueta, as costas e a topologia antes de usá-lo no jogo. A imagem única não define as partes ocultas.
 Para mobile e web, comece com a versão menor e o renderizador Compatibility. O orçamento de triângulos é uma meta de redução, não garantia de desempenho do jogo inteiro.
 """,encoding="utf-8")
+    if faithful:
+        guide=folder/'GODOT.md'
+        text=guide.read_text(encoding='utf-8')
+        text=text.replace('4. model-lod1.glb e model-lod2.glb são alternativas mais leves. A seleção automática de LOD precisa ser configurada no projeto; estes arquivos não a ativam sozinhos.','4. O modelo principal preserva os triângulos da reconstrução. Este modo não cria LODs reduzidos. A otimização para jogos é uma exportação opcional separada.')
+        text=text.replace('Para mobile e web, comece com a versão menor e o renderizador Compatibility. O orçamento de triângulos é uma meta de redução, não garantia de desempenho do jogo inteiro.','A malha densa pode ser pesada para mobile e web. A redução exige seleção explícita do modo de otimização para jogos; ela não melhora a reconstrução neural.')
+        guide.write_text(text,encoding='utf-8')
     package_asset(folder)
     return metadata

@@ -82,7 +82,7 @@ test('multiview requires confirmation and submits the chosen cell order',async()
 test('detail options follow server capability and reject incompatible UI combinations',async()=>{
   state.clear();
   const p=await page('http://localhost:8765/',{capabilities:{part_refinement_available:true,region_refinement_available:true,normal_maps_available:true,wheel_paint_available:true,thin_parts_available:true,precise_visibility_available:true,local_paint_completion_available:true}});
-  p.el('engine').value='hunyuan-mv';p.el('regular-wheels').checked=true;
+  p.el('engine').value='hunyuan-mv';p.el('export-mode').value='game';p.el('regular-wheels').checked=true;
   vm.runInContext('updateEngineMode()',p.context);
   assert.equal(p.el('normal-maps').disabled,false);assert.equal(p.el('wheel-paint').disabled,false);
   p.el('normal-maps').checked=true;p.el('wheel-paint').checked=true;p.el('preserve-thin-parts').checked=true;p.el('precise-visibility').checked=true;vm.runInContext('updateEngineMode()',p.context);p.el('local-paint-completion').checked=true;
@@ -126,4 +126,23 @@ test('head evaluation is explicit and requires regional head evidence and server
   await vm.runInContext("$('generate').onclick()",p.context);
   const payload=JSON.parse(p.requests.find(([path,method])=>path==='/api/models'&&method==='POST')[2]);assert.equal(payload.head_quality_cycle,true);
   p.el('segmented-head').checked=false;p.el('segmented-head').onchange();assert.equal(p.el('head-quality-cycle').disabled,true);
+});
+
+
+test('dense output is the default and cannot send hidden geometry optimization flags',async()=>{
+  state.clear();const p=await page('http://localhost:8765/',{capabilities:{part_refinement_available:true,thin_parts_available:true}});
+  p.el('engine').value='hunyuan-mv';p.el('flat').checked=true;p.el('regular-wheels').checked=true;p.el('preserve-thin-parts').checked=true;
+  vm.runInContext('updateEngineMode()',p.context);
+  assert.equal(p.el('game-options').hidden,true);assert.equal(p.el('triangles').disabled,true);assert.equal(p.el('flat').checked,false);
+  await vm.runInContext("asset={id:'dense'};$('generate').onclick()",p.context);
+  const payload=JSON.parse(p.requests.find(([path,method])=>path==='/api/models'&&method==='POST')[2]);
+  assert.equal(payload.export_mode,'faithful');assert.equal(payload.flat,false);assert.equal(payload.regular_wheels,false);assert.equal(payload.preserve_thin_parts,false);
+});
+
+test('game optimization requires explicit selection and engine changes keep the chosen budget',async()=>{
+  state.clear();const p=await page('http://localhost:8765/');p.el('export-mode').value='game';p.el('triangles').value='2300';p.el('engine').value='hunyuan-mv';
+  vm.runInContext('updateEngineMode(true)',p.context);
+  assert.equal(p.el('game-options').hidden,false);assert.equal(p.el('triangles').disabled,false);assert.equal(p.el('triangles').value,'2300');
+  await vm.runInContext("asset={id:'game'};$('generate').onclick()",p.context);
+  const payload=JSON.parse(p.requests.find(([path,method])=>path==='/api/models'&&method==='POST')[2]);assert.equal(payload.export_mode,'game');assert.equal(payload.triangles,2300);
 });

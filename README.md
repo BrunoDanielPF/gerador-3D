@@ -6,6 +6,12 @@ Protótipo de reconstrução de imagens em modelos 3D estáticos, com inspeção
 
 O [plano de pesquisa](docs/PLANO-EVOLUCAO-RECONSTRUCAO.md) organiza hipóteses, experimentos, controles e critérios de adoção. Resultados locais, variantes recusadas e estratégias pendentes são registrados separadamente; ganhos de projeção não equivalem a ganhos de geometria ou textura.
 
+## Reconstrução densa por padrão
+
+A geração preserva a malha densa reconstruída. **Otimizar para jogos** é uma escolha explícita de exportação; somente esse modo aplica orçamento de triângulos, LODs e faces marcadas opcionais. O orçamento não condiciona a inferência neural. A interface e a API utilizam a resolução de reconstrução 256 por padrão.
+
+A auditoria preservou os 224.166/490.578/497.708/373.196 triângulos dos mestres de pescador/gato/capivara/baú, sem deslocamento de vértices. O pescador também foi exportado com UV de 1.024 px, mantendo todos os triângulos. [Auditoria, limites e comportamento dos modos](docs/MALHA-DENSA-E-PERFIS.md).
+
 ## Como uma referência vira um modelo
 
 A sequência utiliza o **pescador**, com oito vistas, como estudo principal. Os recortes documentam entradas, diagnósticos e renderizações reais, incluindo as limitações observadas no protótipo.
@@ -48,9 +54,9 @@ Modelos locais propõem partes e máscaras. As regiões destacadas são hipótes
 
 ### 7. Projeção da pintura na superfície
 
-As imagens são projetadas nas partes visíveis e exportadas como textura UV. Abaixo está a mesma malha cinza e pintada; as emendas ainda visíveis fazem parte do resultado real em desenvolvimento.
+As imagens são projetadas nas partes visíveis e exportadas como textura UV. O ensaio denso do pescador mantém 224.166 triângulos antes e depois da pintura. As emendas e os desalinhamentos visíveis continuam pendentes.
 
-![Mesma geometria sem pintura e com textura UV](docs/images/pipeline/07-pintura.webp)
+![Malha densa preservada antes e depois da pintura UV](docs/images/regional-profiles/fisher-dense-uv.webp)
 
 ### 8. Avaliação e comparação das variantes
 
@@ -58,7 +64,7 @@ O ciclo experimental separa mestre cinza, LOD cinza e pintura, com rejeição de
 
 ![Pescador: referência, volumes cinza, pintura atual e controle mantido](docs/images/pipeline/08-avaliacao.webp)
 
-Depois da revisão, o pacote disponibiliza GLBs, três níveis de detalhe, materiais e colisão para Godot. A animação permanece uma etapa futura. As imagens foram preparadas por [um script reproduzível](scripts/build_readme_images.py), com [fontes e hashes dos artefatos locais](docs/images/pipeline/sources.json).
+O pacote disponibiliza malha principal, materiais e colisão para Godot, com LODs somente no modo de otimização. A animação permanece futura. Os registros de referência/análise utilizam [um script reproduzível](scripts/build_readme_images.py) e [fontes rastreáveis](docs/images/pipeline/sources.json); a etapa UV densa utiliza [seu próprio ensaio reproduzível](scripts/smoke_dense_uv.py) e [fontes das novas imagens](docs/images/regional-profiles/sources.json).
 
 ## Auditoria de qualidade: mestre, LOD e pintura
 
@@ -121,6 +127,20 @@ O ajuste conjunto de ângulos laterais e pontos 3D foi avaliado com a câmera fr
 
 **Resultado:** doze variantes principais recusadas. A redução do erro de treinamento não se transferiu de forma consistente às vistas reservadas. Câmeras de produção, geometria e pintura permanecem preservadas. O protocolo difere do registro anterior, que utilizava silhuetas das oblíquas; os números não representam ganhos acumulados. [Método, testes de estresse e comparações dos quatro controles](docs/AJUSTE-CONJUNTO-POSES-PONTOS.md).
 
+## Estudo de perfis regionais: Turbo e Standard
+
+Três novas inferências Standard utilizaram os mesmos recortes, resolução, seed e câmeras do Turbo. As malhas regionais contêm de aproximadamente 417 mil a 558 mil triângulos, sem redução para jogos. O ensaio compara pesos e passos da mesma família; não representa outra arquitetura.
+
+| Região | Erro médio reservado: Turbo → Standard | Decisão |
+| --- | ---: | --- |
+| Pescador | 6,145 → 6,094 px | Ganho insuficiente e regressões por vista |
+| Gato | 6,917 → 6,868 px | Ganho insuficiente e suporte incompleto |
+| Capivara | 10,989 → 10,106 px | Ganho médio de 8%; perda de suporte a componentes |
+
+![Pescador: mestre e dois perfis regionais densos](docs/images/regional-profiles/fisher-mobile.webp)
+
+**Nenhuma troca de perfil foi adotada.** O baú permanece controle sem rosto neste ensaio regional e foi validado na exportação densa. [Método, olhos/focinho, comparações e limites](docs/MALHA-DENSA-E-PERFIS.md).
+
 ## Funcionalidades disponíveis
 
 - Importação de PNG, JPG e WebP, com remoção local de fundo.
@@ -129,7 +149,7 @@ O ajuste conjunto de ângulos laterais e pontos 3D foi avaliado com a câmera fr
 - Prévia 3D com órbita, zoom, malha e comparação entre referência e resultado.
 - Comparação do volume original, antes dos refinamentos e da redução.
 - Etapas reais de processamento, contornos, profundidade estimada, histórico e diagnósticos.
-- Texturas UV, três níveis de detalhe e colisão convexa separada.
+- Texturas UV, malha densa por padrão, LODs opcionais e colisão convexa separada.
 - Exportação em GLB com Y para cima, escala em metros e base no chão.
 - Refinamentos experimentais de rosto e rodas, com rejeição de hipóteses incompatíveis.
 
@@ -176,12 +196,12 @@ O modo offline não substitui a preparação prévia dos pesos e configurações
 
 1. Importe uma referência com o objeto completo e fundo simples.
 2. Escolha o motor e confira a ordem das vistas, se usar uma prancha.
-3. Defina nome, dimensão em metros, resolução e orçamento de triângulos.
+3. Defina nome, dimensão e resolução. O orçamento de triângulos só se aplica ao selecionar otimização para jogos.
 4. Gere e acompanhe as etapas reais do processamento.
 5. Revise todos os lados. Use **Comparar referência e 3D** e **Volume original · antes da redução** para inspecionar perdas de forma.
 6. Baixe o pacote e configure os modelos na sua cena Godot.
 
-Os perfis iniciais sugerem 1.500 triângulos para mobile, 3.000 para navegador e 8.000 para desktop. São orçamentos editáveis de exportação, não garantias de desempenho ou limites do modelo neural. A reconstrução detalhada é preservada separadamente.
+No modo opcional **Otimizar para jogos**, os perfis sugerem 1.500/3.000/8.000 triângulos para mobile/navegador/desktop. Esses orçamentos não limitam a inferência nem se aplicam ao modo padrão **Preservar malha densa**. A malha densa pode gerar arquivos maiores; o orçamento otimizado não garante desempenho por dispositivo.
 
 ### Preparar uma prancha multivista
 
@@ -203,7 +223,7 @@ Prefira vistas maiores e coerentes. Mais ângulos não corrigem desenhos contrad
 | Arquivo | Conteúdo |
 | --- | --- |
 | `model.glb` | Modelo principal com textura UV ou cores nos vértices |
-| `model-lod1.glb`, `model-lod2.glb` | Versões com orçamentos menores |
+| `model-lod1.glb`, `model-lod2.glb` | Versões menores, somente no modo de otimização |
 | `model-high.glb` | Volume reconstruído antes dos refinamentos e da redução |
 | `collision.glb` | Colisão convexa aproximada, separada |
 | `model-texture.png` e variantes | Texturas dos níveis de detalhe |
@@ -245,7 +265,7 @@ npm run check
 ./.venv/Scripts/python.exe -m pip check
 ```
 
-A validação atual registra **292 testes Python e 30 JavaScript aprovados**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
+A validação atual registra **297 testes Python e 32 JavaScript aprovados**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
 
 Ensaios de geometria, sem pintura ou redução:
 
@@ -286,6 +306,7 @@ O [plano de implementação](docs/PLANO-IMPLEMENTACAO.md) registra o que foi imp
 | Completude da cabeça | Recuperação visual de orelhas/fruta na regional; forma recusada | [Máscaras e componentes](docs/REGIOES-E-COMPONENTES.md) |
 | Correspondências semânticas | Redução do erro mediano de previsão; deformações recusadas | [Estudo de olhos e focinho](docs/CORRESPONDENCIAS-SEMANTICAS.md) |
 | Ajuste conjunto de poses e pontos | Doze variantes sem estabilidade entre personagens | [Órbitas, pontos e contornos](docs/AJUSTE-CONJUNTO-POSES-PONTOS.md) |
+| Preservação densa e perfis regionais | Exportação densa adotada; Standard regional sem ganho estável | [Modos e comparação de perfis](docs/MALHA-DENSA-E-PERFIS.md) |
 
 Os resultados são restritos aos controles e protocolos documentados. [Testes adicionais de pintura](docs/TESTE-CEGO-PINTURA.md), [baú](docs/TESTE-GENERALIZACAO-BAU.md) e [reconstrução lateral](docs/RECONSTRUCAO-LATERAL.md) complementam a avaliação. Pesos e artefatos completos em `data/` permanecem locais; imagens curadas, medições e hashes acompanham os relatórios.
 

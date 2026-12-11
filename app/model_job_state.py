@@ -42,11 +42,18 @@ def read_verified_export(folder):
         meta = json.loads((folder / "metadata.json").read_text(encoding="utf-8"))
         if not isinstance(meta, dict) or not meta:
             raise ValueError("Expected nonempty model metadata.")
+        required=REQUIRED_ASSET_FILES
+        if meta.get('export_mode')=='faithful':
+            if meta.get('mesh_reduction_applied') is not False or len(meta.get('lods',[]))!=1 or meta['lods'][0].get('file')!='model.glb':
+                raise ValueError('Invalid faithful reconstruction package contract.')
+            if meta['lods'][0].get('triangles')!=meta.get('source_triangles'):
+                raise ValueError('Faithful package changed the source triangle count.')
+            required=('model.glb','model-high.glb','collision.glb')
         with zipfile.ZipFile(folder / "godot-asset.zip") as archive:
             corrupt = archive.testzip()
             if corrupt is not None:
                 raise zipfile.BadZipFile(f"Invalid CRC for {corrupt!r}.")
-            for name in REQUIRED_ASSET_FILES:
+            for name in required:
                 actual = (folder / name).read_bytes()
                 if len(actual) < 20:
                     raise ValueError(f"Empty or truncated GLB: {name}")

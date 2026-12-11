@@ -20,7 +20,7 @@ ROOT=Path(__file__).resolve().parent.parent
 DATA=ROOT/"data"
 MODELS=DATA/"models"
 MODELS.mkdir(parents=True,exist_ok=True)
-router=APIRouter(prefix="/api/models",tags=["Low poly 3D"])
+router=APIRouter(prefix="/api/models",tags=["Reconstrução 3D"])
 executor=ThreadPoolExecutor(max_workers=1)
 lock=threading.RLock()
 active={}
@@ -32,7 +32,8 @@ class Reconstruction(BaseModel):
     asset_id: str
     name: str=Field(default="Meu modelo",min_length=1,max_length=80)
     triangles: int=Field(default=3000,ge=100,le=20000)
-    resolution: Literal[96,128,192,256]=192
+    export_mode: Literal['faithful','game']='faithful'
+    resolution: Literal[96,128,192,256]=256
     size_m: float=Field(default=2.0,ge=0.05,le=100)
     flat: bool=False
     remove_bg: bool=True
@@ -64,6 +65,8 @@ class Reconstruction(BaseModel):
             raise ValueError('Preservar relevo exige prancha multivista, textura UV e faces suaves.')
         if self.wheel_paint and (self.engine!='hunyuan-mv' or not self.regular_wheels):
             raise ValueError('Proteger pintura das rodas exige prancha multivista e correção das rodas.')
+        if self.export_mode=='faithful' and (self.flat or self.regular_wheels or self.preserve_thin_parts):
+            raise ValueError('Faces marcadas, correção geométrica de rodas e proteção na redução exigem otimização explícita para jogos.')
         return self
 
     @field_validator('reference_roles')
@@ -130,7 +133,7 @@ def worker(job_id):
                         save(job_id,status="cancelled",message="Reconstrução cancelada.")
                     else:
                         save(job_id,**read_final_progress(folder),status="completed",progress=100,
-                             message="Modelo low poly pronto para Godot.",metadata=meta,url=f"/models/{job_id}")
+                             message="Modelo 3D pronto para revisão e exportação.",metadata=meta,url=f"/models/{job_id}")
         finally:
             log.close()
     except Exception as error:
