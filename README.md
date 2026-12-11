@@ -277,3 +277,14 @@ Abaixo: **referência com contornos projetados**, vermelho antes e verde após o
 
 
 As correspondências faciais agora separam ponto livre, ponto na superfície e conferência em outra vista. A capivara não passou no encaixe sobre a malha; gato, pescador e baú impediram aplicação indevida. Duas consultas neurais também confundiram olhos/sobrancelhas. Nenhuma remoção foi promovida. Veja [testes, imagens e limites](docs/CORRESPONDENCIAS-FACIAIS.md). A sequência principal deste README foi substituída pelo pescador, incluindo todas as oito etapas e mapas de normais/posição reais.
+
+
+### Pilotos seguintes: mestre, região facial e pintura oblíqua
+
+Testamos deformação do mestre e novas fontes de pintura nos quatro modelos, além de duas inferências locais de cabeça e transferências limitadas para o mestre. **Nenhuma variante foi promovida.** No pescador, a transferência segura reduziu menos de 1% do erro reservado da janela facial; a pintura oblíqua não apresentou ganho útil. Uma melhora numérica da máscara da capivara perdeu componentes, reforçando que o critério precisa verificar identidade e presença de elementos. O controle regional foi corrigido para evitar ganhos artificiais causados por recortes.
+
+Referência → mestre original → transferência de 25% → transferência de 50%, em um ensaio não aprovado:
+
+![Pescador: comparações reais das transferências limitadas](docs/images/master-obliques/fisher-transfer.webp)
+
+Veja [experimentos, regressões, outros modelos e próximas decisões](docs/MESTRE-E-OBLIQUAS.md). **258 testes Python passaram.** A aparência única no mestre e a correção da duplicação ainda estão pendentes.

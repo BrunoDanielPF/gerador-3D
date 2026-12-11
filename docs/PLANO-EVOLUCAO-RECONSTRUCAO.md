@@ -197,3 +197,10 @@ O ambiente local continua sendo RTX 3050 Laptop de 6 GB. Compra de hardware não
 Decisão: o erro de contorno já existe no mestre e muda pouco no LOD 0; relevo e cor exigem avaliação própria. Preservar mapas de normais, comparar motores em E01, priorizar identidade/pontos internos em E02/E04 e preparar a aparência no mestre em E03. O reenquadramento global não foi promovido. Nenhuma correção facial ou mudança de motor foi aplicada. E01–E05 continuam planejadas, e o caso novo reservado ainda será selecionado para uma rodada futura.
 
 Pendência revelada por E00: os LODs 1/2 do gato apresentam 7/8 arestas não manifold após solda exata, sem arestas abertas. E05 deverá validar/corrigir esse caminho antes da promoção; os controles foram preservados e a medição não os declara conformes nesse critério.
+
+
+## 9. Pilotos de forma/região/pintura — 11/12/2026
+
+Executados quatro ajustes de mestre, oito seleções de pintura oblíqua, duas inferências regionais e quatro transferências limitadas. Nenhuma variante promovida. O controle de cabeça foi corrigido porque o recorte por projeção introduzia cortes; métricas favoráveis em máscaras que excluem componentes não aprovam uma cabeça completa. Pescador: transferência no mestre preservou exterior/topologia, mas ganho reservado abaixo de 1%. Pintura oblíqua sem ganho útil. [Comparações e dados](MESTRE-E-OBLIQUAS.md).
+
+E02 tem pilotos locais executados, sem calibração conjunta completa. E03 recebeu um precursor de seleção de fontes; a aparência única no mestre permanece planejada. E01 ainda exige comparar outro motor, e E04 continua como opção para confirmar regiões/pontos. Prioridade: equivalência e completude das regiões antes de novas otimizações ou montagem de componentes. 258 testes Python e 30 JavaScript nesta rodada.

@@ -131,3 +131,8 @@ Associação em superfície com validação reservada e limpeza por cores observ
 ### E00: medição entre mestre, LOD e pintura — 11/12/2026
 
 Concluída auditoria reproduzível de pescador/gato/capivara/baú: mestre, três LODs e dois controles sem reconstrução das rodas, oito vistas, câmeras fixas e reenquadramento compartilhado. Diferença de contorno mestre→LOD 0 é pequena; o desacordo já existe no mestre. Normais recuperam parte da aparência do relevo, enquanto cor tem erro maior em oblíquas e piora média nos LODs menores. 16 imagens e JSON/CSV publicados; controles preservados por hash. 246 testes Python e 30 JavaScript. Próximos passos E01/E02/E04/E03 orientados pelos dados; nenhuma correção facial promovida. [Relatório](AUDITORIA-MESTRE-LOD-PINTURA.md).
+
+
+### Pilotos após E00: forma e fontes oblíquas — 11/12/2026
+
+Quatro modelos testados em deformação do mestre e pintura oblíqua; duas novas inferências regionais e quatro transferências de forma. Nenhuma variante promovida. Controle regional corrigido para remover viés de cortes por máscara. Ganho de transferência do pescador abaixo de 1%; máscara favorável da capivara omite componentes e não representa aprovação visual. 258 testes Python. Próxima prioridade: identidade/completude regional, correspondências confirmadas e benchmark de outro motor. [Relatório](MESTRE-E-OBLIQUAS.md).

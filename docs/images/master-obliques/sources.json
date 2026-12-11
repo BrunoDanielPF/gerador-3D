@@ -1,0 +1,92 @@
+{
+  "fisher-shape.webp": {
+    "source": "data/experiments/master-obliques-v4/fisher/shape-comparison.jpg",
+    "sha256": "7c4492c30c49c3e6716f6051e9a2d673a9ccea86c8c6dd7b3b79e43cdffc4b6c",
+    "description": "Real rendered experimental comparison or actual source crop; refused/unpromoted candidates."
+  },
+  "fisher-paint-left.webp": {
+    "source": "data/experiments/master-obliques-v4/fisher/paint-left-comparison.jpg",
+    "sha256": "a03b69023e37fb1656420c4dc1609552eb15f8b41724b3b05f86586d426b3437",
+    "description": "Real rendered experimental comparison or actual source crop; refused/unpromoted candidates."
+  },
+  "fisher-paint-right.webp": {
+    "source": "data/experiments/master-obliques-v4/fisher/paint-right-comparison.jpg",
+    "sha256": "1fff1d8b748e37e77960831b087cd53b3d46d1ab068677259684a9d653d3f9f8",
+    "description": "Real rendered experimental comparison or actual source crop; refused/unpromoted candidates."
+  },
+  "fisher-regional-head.webp": {
+    "source": "data/experiments/regional-head-v3/fisher/comparison.jpg",
+    "sha256": "c7da79f16a17dd417a0fde6a1b6f032dca3265c3529a12fe3cbc2ae3c7125c0a",
+    "description": "Real rendered experimental comparison or actual source crop; refused/unpromoted candidates."
+  },
+  "fisher-conditioning.webp": {
+    "source": "data/experiments/regional-head-v3/fisher/conditioning.jpg",
+    "sha256": "a8fd4ba158ae45f46964e1952206e0e2559b6b0fabc2854aef62c198d00e92a5",
+    "description": "Real rendered experimental comparison or actual source crop; refused/unpromoted candidates."
+  },
+  "fisher-transfer.webp": {
+    "source": "data/experiments/regional-transfer-v1/fisher/comparison.jpg",
+    "sha256": "4f7df3c954a5c217fe3a22e20ae84a3b8e4c0a59529978c5af3536f275d6b680",
+    "description": "Real rendered experimental comparison or actual source crop; refused/unpromoted candidates."
+  },
+  "cat-shape.webp": {
+    "source": "data/experiments/master-obliques-v4/cat/shape-comparison.jpg",
+    "sha256": "83857403bde06fe1cf205a8b6a3bb8678a774c3ba2ebec1e2e25b9498f9b986a",
+    "description": "Real rendered experimental comparison or actual source crop; refused/unpromoted candidates."
+  },
+  "cat-paint-left.webp": {
+    "source": "data/experiments/master-obliques-v4/cat/paint-left-comparison.jpg",
+    "sha256": "a0872c60ac199a6588c77054087fa45101c1ebce3f62d24f28106474fde95d95",
+    "description": "Real rendered experimental comparison or actual source crop; refused/unpromoted candidates."
+  },
+  "cat-paint-right.webp": {
+    "source": "data/experiments/master-obliques-v4/cat/paint-right-comparison.jpg",
+    "sha256": "e09a0ec9d50fcbcf1354d72d4b120f6263371ca724e9cf2833e41ac11a444bed",
+    "description": "Real rendered experimental comparison or actual source crop; refused/unpromoted candidates."
+  },
+  "capy-shape.webp": {
+    "source": "data/experiments/master-obliques-v4/capy/shape-comparison.jpg",
+    "sha256": "37c9865ceffb234b34dd882057c4bb3553b2d78eb8e246946482ef31686a9c19",
+    "description": "Real rendered experimental comparison or actual source crop; refused/unpromoted candidates."
+  },
+  "capy-paint-left.webp": {
+    "source": "data/experiments/master-obliques-v4/capy/paint-left-comparison.jpg",
+    "sha256": "6b836f9516b35a0ebdfb75643c99a521b63c8e5be6269b3ca6577fb185ca854e",
+    "description": "Real rendered experimental comparison or actual source crop; refused/unpromoted candidates."
+  },
+  "capy-paint-right.webp": {
+    "source": "data/experiments/master-obliques-v4/capy/paint-right-comparison.jpg",
+    "sha256": "8c8acc223b32250c230008fdd279f4c844983dce1a29512dd68d0c14aa0f9e19",
+    "description": "Real rendered experimental comparison or actual source crop; refused/unpromoted candidates."
+  },
+  "capy-regional-head.webp": {
+    "source": "data/experiments/regional-head-v3/capy/comparison.jpg",
+    "sha256": "476acfdaa77ac150d92602fad0432be8ac9b76c4080c17576a214cd05384362b",
+    "description": "Real rendered experimental comparison or actual source crop; refused/unpromoted candidates."
+  },
+  "capy-conditioning.webp": {
+    "source": "data/experiments/regional-head-v3/capy/conditioning.jpg",
+    "sha256": "52e28c0ed7a13bb0da83ba00c7fc64a101960d35176e5e67c2f0ce83832bfefc",
+    "description": "Real rendered experimental comparison or actual source crop; refused/unpromoted candidates."
+  },
+  "capy-transfer.webp": {
+    "source": "data/experiments/regional-transfer-v1/capy/comparison.jpg",
+    "sha256": "b81db68dfb3ddf6cfd0262643e331d75232afa2f57f2970bf9975d72cb3527aa",
+    "description": "Real rendered experimental comparison or actual source crop; refused/unpromoted candidates."
+  },
+  "chest-shape.webp": {
+    "source": "data/experiments/master-obliques-v4/chest/shape-comparison.jpg",
+    "sha256": "c9612305901dafa99f3fd4e69560bf2647579c46fba84db173ccfd82dfe47059",
+    "description": "Real rendered experimental comparison or actual source crop; refused/unpromoted candidates."
+  },
+  "chest-paint-left.webp": {
+    "source": "data/experiments/master-obliques-v4/chest/paint-left-comparison.jpg",
+    "sha256": "bd3480d9bfea5110af6bde04461f6dd0681e67e1f385e3052eaca8d01543047d",
+    "description": "Real rendered experimental comparison or actual source crop; refused/unpromoted candidates."
+  },
+  "chest-paint-right.webp": {
+    "source": "data/experiments/master-obliques-v4/chest/paint-right-comparison.jpg",
+    "sha256": "36eae0a7d2d05684dad6bea10289e0ed3f39b2379595d142f435e144d382a7ec",
+    "description": "Real rendered experimental comparison or actual source crop; refused/unpromoted candidates."
+  }
+}
