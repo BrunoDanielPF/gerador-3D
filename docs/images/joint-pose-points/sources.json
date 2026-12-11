@@ -1,0 +1,68 @@
+{
+  "fisher-head.webp": {
+    "source": "data\\experiments\\joint-pose-points-v4\\curation\\fisher-head.jpg",
+    "source_sha256": "8866115062adf2a959daf7b607028ca9c5c29883bd68758cbd51b86a17a56a51",
+    "published_sha256": "d365a96a60cc8cc062e588f3ed1b10d5b1b75bd7b02c0265944038dd26219fbc",
+    "description": "Actual dense master; only projection changes. Shared square crop includes union of head extents from all variants and source masks."
+  },
+  "fisher-scene.webp": {
+    "source": "data\\experiments\\joint-pose-points-v4\\curation\\fisher-scene.jpg",
+    "source_sha256": "3e0d977d16210c1308f22ffba1f767c99b9e1ea0e96d523277b134d70942395e",
+    "published_sha256": "0bde07929fd4ad8738da6b89ba00b7585bfd1b62ef0c4f491008fefa75107da4",
+    "description": "Actual dense master; only projection changes. Shared square crop includes union of head extents from all variants and source masks."
+  },
+  "fisher-points.webp": {
+    "source": "data\\experiments\\joint-pose-points-v4\\fisher\\points.webp",
+    "source_sha256": "4f55e96d449bc614ecbc5ecce58794afb7124124cd0beed86e31300b4a70a7ec",
+    "published_sha256": "11b7d47aee3df819890902cec575e7e43d8a71ef54d4ce38b649a6c85c9160c4",
+    "description": "Original reference images with observed/predicted points; not generated geometry."
+  },
+  "cat-head.webp": {
+    "source": "data\\experiments\\joint-pose-points-v4\\curation\\cat-head.jpg",
+    "source_sha256": "bffc8ab5457846ea969a8846fc80652ad62d3cdd735649d8d7196b02a464b439",
+    "published_sha256": "5c160d9814caec8cfee696dec6f6459d41fecbdc4cc5d1b67eb00ff2567c892f",
+    "description": "Actual dense master; only projection changes. Shared square crop includes union of head extents from all variants and source masks."
+  },
+  "cat-scene.webp": {
+    "source": "data\\experiments\\joint-pose-points-v4\\curation\\cat-scene.jpg",
+    "source_sha256": "c10e244205f7e6496d35a4bccf14a1887be700a364f515787f99220c866dbf17",
+    "published_sha256": "e2ec4258caf50ad69d9b8ce3cd526c7178ee23a8fe95110771bcc74ac1937406",
+    "description": "Actual dense master; only projection changes. Shared square crop includes union of head extents from all variants and source masks."
+  },
+  "cat-points.webp": {
+    "source": "data\\experiments\\joint-pose-points-v4\\cat\\points.webp",
+    "source_sha256": "706c4840604affe309ab461e9f1f4e27d6a052f281c274438a79a1e7ccd051f2",
+    "published_sha256": "fe3e00e6a345d6f2716f3194a85e77957b0d087b17d9a648fb3c210b306ef27f",
+    "description": "Original reference images with observed/predicted points; not generated geometry."
+  },
+  "capy-head.webp": {
+    "source": "data\\experiments\\joint-pose-points-v4\\curation\\capy-head.jpg",
+    "source_sha256": "18050cade99f8d69e7a01940e28c7dcc0afe4bffa787d236badf3de175f542ec",
+    "published_sha256": "6755053706f3d5443679ad2f88eafd1be7ad3e50cb253c1d4580ff59173613bf",
+    "description": "Actual dense master; only projection changes. Shared square crop includes union of head extents from all variants and source masks."
+  },
+  "capy-scene.webp": {
+    "source": "data\\experiments\\joint-pose-points-v4\\curation\\capy-scene.jpg",
+    "source_sha256": "6d5e4eb94df2e8a5a4f7a1ad45ab9e9fc5869902946e7423aac41144676ba04b",
+    "published_sha256": "9b24b2d3faabae045bf39db405c3b6f1386bdd05c789dc66548a0dd6bdba86f3",
+    "description": "Actual dense master; only projection changes. Shared square crop includes union of head extents from all variants and source masks."
+  },
+  "capy-points.webp": {
+    "source": "data\\experiments\\joint-pose-points-v4\\capy\\points.webp",
+    "source_sha256": "8a24f70f121bf3a83e59d2ad90a9962d40a619870da4d1247e71fcd29f9d3ebf",
+    "published_sha256": "a8f331118fe5668b310ff9f7e44abc166aa71d950146c204fcd4b4372e45017a",
+    "description": "Original reference images with observed/predicted points; not generated geometry."
+  },
+  "chest-comparison.webp": {
+    "source": "data\\experiments\\joint-pose-points-v4\\chest\\comparison.jpg",
+    "source_sha256": "0a2e8e756d603ef9482a6bd9d11cdf0ebd04a77e1c597a4f7f13c82f85691fe2",
+    "published_sha256": "c0b7e3cc63333e5cefeb964055e9ae5563b9184ec2c5eedaa40606ab4e292840",
+    "description": "Non-face source and unchanged 3D control."
+  },
+  "fisher-mobile.webp": {
+    "source": "data\\experiments\\joint-pose-points-v4\\curation\\fisher-mobile.webp",
+    "source_sha256": "ce2e3f24475c56a6d0c5295151ab25b2377543c162b3f0aff18a3a8b8620c9fe",
+    "published_sha256": "269fd893becef1bc7e593eb7d444d2c49c06777768e4d30edea30530f5ddb4c3",
+    "description": "Same actual oblique/crop/scale reorganized into 2x2; geometry unchanged."
+  }
+}

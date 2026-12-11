@@ -106,6 +106,21 @@ Duas deformações limitadas do pescador preservaram topologia e região externa
 
 [Protocolo, critérios, comparações dos quatro controles e decisões técnicas](docs/CORRESPONDENCIAS-SEMANTICAS.md).
 
+## Estudo de calibração conjunta de poses e pontos
+
+O ajuste conjunto de ângulos laterais e pontos 3D foi avaliado com a câmera frontal fixa. Quatro variantes combinam órbita da cena ou da cabeça, com pontos ou pontos e contornos cardinais. As oblíquas recebem correções interpoladas; seus pontos e silhuetas não entram no novo ajuste.
+
+| Controle | Erro mediano reservado: fixo → órbita da cabeça com contorno | Decisão |
+| --- | ---: | --- |
+| Pescador | 7,215 → 6,694 px | Ganho insuficiente; regressões de contorno |
+| Gato | 9,409 → 11,724 px | Regressão |
+| Capivara | 17,670 → 21,001 px | Regressão |
+| Baú | Não aplicável | Sem ajuste facial |
+
+![Pescador: mesma geometria com projeções de diagnóstico](docs/images/joint-pose-points/fisher-mobile.webp)
+
+**Resultado:** doze variantes principais recusadas. A redução do erro de treinamento não se transferiu de forma consistente às vistas reservadas. Câmeras de produção, geometria e pintura permanecem preservadas. O protocolo difere do registro anterior, que utilizava silhuetas das oblíquas; os números não representam ganhos acumulados. [Método, testes de estresse e comparações dos quatro controles](docs/AJUSTE-CONJUNTO-POSES-PONTOS.md).
+
 ## Funcionalidades disponíveis
 
 - Importação de PNG, JPG e WebP, com remoção local de fundo.
@@ -230,7 +245,7 @@ npm run check
 ./.venv/Scripts/python.exe -m pip check
 ```
 
-A validação atual registra **282 testes Python e 30 JavaScript aprovados**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
+A validação atual registra **292 testes Python e 30 JavaScript aprovados**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
 
 Ensaios de geometria, sem pintura ou redução:
 
@@ -270,13 +285,14 @@ O [plano de implementação](docs/PLANO-IMPLEMENTACAO.md) registra o que foi imp
 | Mestre regional e pintura oblíqua | Ajustes e transferências sem ganho estável para adoção | [Experimentos de forma e pintura](docs/MESTRE-E-OBLIQUAS.md) |
 | Completude da cabeça | Recuperação visual de orelhas/fruta na regional; forma recusada | [Máscaras e componentes](docs/REGIOES-E-COMPONENTES.md) |
 | Correspondências semânticas | Redução do erro mediano de previsão; deformações recusadas | [Estudo de olhos e focinho](docs/CORRESPONDENCIAS-SEMANTICAS.md) |
+| Ajuste conjunto de poses e pontos | Doze variantes sem estabilidade entre personagens | [Órbitas, pontos e contornos](docs/AJUSTE-CONJUNTO-POSES-PONTOS.md) |
 
 Os resultados são restritos aos controles e protocolos documentados. [Testes adicionais de pintura](docs/TESTE-CEGO-PINTURA.md), [baú](docs/TESTE-GENERALIZACAO-BAU.md) e [reconstrução lateral](docs/RECONSTRUCAO-LATERAL.md) complementam a avaliação. Pesos e artefatos completos em `data/` permanecem locais; imagens curadas, medições e hashes acompanham os relatórios.
 
 ## Prioridades de pesquisa
 
-1. Calibração conjunta de pontos e poses, com referência frontal fixada e verificação de visibilidade.
-2. Comparação de motores sob o mesmo protocolo de forma e correspondências.
+1. Comparação de perfis de reconstrução e motores sob o mesmo protocolo de forma e correspondências.
+2. Avaliação de calibração e identidade com controles preservados; o ajuste angular conjunto permanece diagnóstico.
 3. Aparência coerente no mestre, preservando identidade de peças, marcas e regiões oclusas.
 4. Correção topológica dos LODs menores do gato e validação dos materiais na engine.
 5. Separação de peças e pivôs para animação, após validação dos modelos estáticos.
