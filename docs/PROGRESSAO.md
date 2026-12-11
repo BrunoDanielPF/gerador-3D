@@ -307,3 +307,8 @@ Associação em superfície com validação reservada e limpeza por cores observ
 ### Planejamento de arquitetura e medição — 11/12/2026
 
 Criado o [plano de evolução da reconstrução e da pintura](PLANO-EVOLUCAO-RECONSTRUCAO.md), com diagnóstico por etapa, motores intercambiáveis, ajuste conjunto de forma/câmeras, aparência no mestre, revisão assistida e avaliação reservada. Métricas, controles, critérios propostos e registro de decisões definidos. Documento vinculado no README; nenhuma nova implementação ou melhora visual atribuída a esta atividade de planejamento.
+
+
+### E00: medição entre mestre, LOD e pintura — 11/12/2026
+
+Concluída auditoria reproduzível de pescador/gato/capivara/baú: mestre, três LODs e dois controles sem reconstrução das rodas, oito vistas, câmeras fixas e reenquadramento compartilhado. Diferença de contorno mestre→LOD 0 é pequena; o desacordo já existe no mestre. Normais recuperam parte da aparência do relevo, enquanto cor tem erro maior em oblíquas e piora média nos LODs menores. 16 imagens e JSON/CSV publicados; controles preservados por hash. 246 testes Python e 30 JavaScript. Próximos passos E01/E02/E04/E03 orientados pelos dados; nenhuma correção facial promovida. [Relatório](AUDITORIA-MESTRE-LOD-PINTURA.md).

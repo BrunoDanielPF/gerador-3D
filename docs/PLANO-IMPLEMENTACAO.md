@@ -126,3 +126,8 @@ Registro limitado de translação/escala 3D implementado com validação local r
 ### Correspondências faciais e galeria do pescador — 11/12/2026
 
 Associação em superfície com validação reservada e limpeza por cores observadas implementadas. Na capivara, pontos livres podem encaixar em 3–4 px, mas a superfície visível exige erros de 9–36 px nas associações investigadas. Nenhuma passou; ensaio independente com 1.092 texels suspeitos alterou zero. Gato/pescador/baú impediram pintura indevida. Duas consultas neurais em recortes detectaram regiões, mas confundiram olhos e sobrancelhas, sem promoção. README substituído por oito etapas reais do pescador e mapas da mesma superfície; abstenção facial identificada como controle mantido. Próximo passo: identidade semântica/pontos anatômicos antes de ajustar forma/câmera. [Evidências](CORRESPONDENCIAS-FACIAIS.md).
+
+
+### E00: medição entre mestre, LOD e pintura — 11/12/2026
+
+Concluída auditoria reproduzível de pescador/gato/capivara/baú: mestre, três LODs e dois controles sem reconstrução das rodas, oito vistas, câmeras fixas e reenquadramento compartilhado. Diferença de contorno mestre→LOD 0 é pequena; o desacordo já existe no mestre. Normais recuperam parte da aparência do relevo, enquanto cor tem erro maior em oblíquas e piora média nos LODs menores. 16 imagens e JSON/CSV publicados; controles preservados por hash. 246 testes Python e 30 JavaScript. Próximos passos E01/E02/E04/E03 orientados pelos dados; nenhuma correção facial promovida. [Relatório](AUDITORIA-MESTRE-LOD-PINTURA.md).

@@ -42,7 +42,7 @@ Usar a prancha completa para conferir coerência, quatro vistas compatíveis com
 
 | ID | Hipótese / mudança | Comparação principal | Estado inicial |
 | --- | --- | --- | --- |
-| E00 | Um protocolo único permite localizar a origem da perda | Mestre versus LOD; cinza versus pintado; câmeras fixas versus recalibradas | Planejado; componentes de avaliação já existem |
+| E00 | Um protocolo único permite localizar a origem da perda | Mestre versus LOD; cinza versus pintado; câmeras fixas versus recalibradas | Concluído como diagnóstico em 11/12/2026; [resultados](AUDITORIA-MESTRE-LOD-PINTURA.md) |
 | E01 | Outro reconstrutor oferece um mestre melhor que o atual | Motores com as mesmas referências disponíveis e avaliação equivalente | Planejado; Turbo/Standard anteriores são evidência reutilizável |
 | E02 | Calibrar câmeras e corrigir forma em conjunto reduz incompatibilidades | Câmera apenas, forma apenas e ajuste conjunto | Planejado; ajustes locais anteriores não equivalem a esta integração |
 | E03 | Uma aparência única no mestre reduz deriva entre vistas e LODs | Pintura por LOD atual versus mestre pintado e transferência | Planejado |
@@ -188,3 +188,12 @@ Consultadas em 11/12/2026:
 - [TRELLIS.2 — instalação e requisitos](https://github.com/microsoft/TRELLIS.2#-installation): candidato de benchmark com requisito oficial de pelo menos 24 GB e ambiente testado em Linux. Compatibilidade, termos e requisitos devem ser reconferidos antes de integração.
 
 O ambiente local continua sendo RTX 3050 Laptop de 6 GB. Compra de hardware não é uma conclusão deste plano. Primeiro medir o benefício de outra arquitetura/motor sob um protocolo comparável.
+
+
+## 8. Execução E00 — 11/12/2026
+
+**Concluída a rodada de medição**, com quatro controles preservados, mestre/três LODs, dois controles de redução sem reconstrução de rodas, oito vistas, protocolos fixo/reenquadramento compartilhado e comparações reais. Foram publicadas 16 imagens curadas, JSON/CSV e hashes. 246 testes Python e 30 JavaScript passaram. [Relatório e limites](AUDITORIA-MESTRE-LOD-PINTURA.md).
+
+Decisão: o erro de contorno já existe no mestre e muda pouco no LOD 0; relevo e cor exigem avaliação própria. Preservar mapas de normais, comparar motores em E01, priorizar identidade/pontos internos em E02/E04 e preparar a aparência no mestre em E03. O reenquadramento global não foi promovido. Nenhuma correção facial ou mudança de motor foi aplicada. E01–E05 continuam planejadas, e o caso novo reservado ainda será selecionado para uma rodada futura.
+
+Pendência revelada por E00: os LODs 1/2 do gato apresentam 7/8 arestas não manifold após solda exata, sem arestas abertas. E05 deverá validar/corrigir esse caminho antes da promoção; os controles foram preservados e a medição não os declara conformes nesse critério.

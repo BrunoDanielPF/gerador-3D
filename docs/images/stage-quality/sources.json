@@ -1,0 +1,88 @@
+{
+  "fisher-overview.webp": {
+    "source": "data/experiments/stage-quality-v4/fisher/overview.jpg",
+    "sha256": "1cfc7d2038ee33d674e0aade537a49b8a9df69f7d003a21e02322256a83c3fb3",
+    "description": "Actual paired GLB renders from the completed fixed-camera audit; no image synthesis."
+  },
+  "fisher-lods.webp": {
+    "source": "data/experiments/stage-quality-v4/fisher/lods.jpg",
+    "sha256": "2f48503f7eef4840c27e125e22c02ef897df8c3f84e4ac45bb024d8bee12c79e",
+    "description": "Actual paired GLB renders from the completed fixed-camera audit; no image synthesis."
+  },
+  "fisher-head-detail.webp": {
+    "source": "data/experiments/stage-quality-v4/fisher/head-detail.jpg",
+    "sha256": "c68db3b3f9267cb1e157b6cdc583c871e61ac249ad703033cb66eb203397c48b",
+    "description": "Actual paired GLB renders from the completed fixed-camera audit; no image synthesis."
+  },
+  "fisher-relief.webp": {
+    "source": "data/experiments/stage-quality-v4/fisher/relief.jpg",
+    "sha256": "26573b26e234319f5ef9ea91491e0872d4571acc1fcc241dab46b4dac648ea4b",
+    "description": "Actual paired GLB renders from the completed fixed-camera audit; no image synthesis."
+  },
+  "cat-overview.webp": {
+    "source": "data/experiments/stage-quality-v4/cat/overview.jpg",
+    "sha256": "124d7c153a87cd155d6081ce87f739b5d7f8b7e2da7abd58e5143ebfd2c89b44",
+    "description": "Actual paired GLB renders from the completed fixed-camera audit; no image synthesis."
+  },
+  "cat-lods.webp": {
+    "source": "data/experiments/stage-quality-v4/cat/lods.jpg",
+    "sha256": "683e064da1e77727576465d073d3816ac5692a78872e267377bd023471927195",
+    "description": "Actual paired GLB renders from the completed fixed-camera audit; no image synthesis."
+  },
+  "cat-structural-ablation.webp": {
+    "source": "data/experiments/stage-quality-v4/cat/structural-ablation.jpg",
+    "sha256": "0983671fb1e3ccb44366d892112303d8b947bd62129083014855e9b7b4c2eceb",
+    "reduction_glb_sha256": "6b3b5b2f2ffedfedb65f12a49fbef809edcca1187da0e7bad06acf2c0dfbd723",
+    "description": "Supplemental actual renders using the exact stored fixed matrices and experimental reduction-only GLB."
+  },
+  "capy-overview.webp": {
+    "source": "data/experiments/stage-quality-v4/capy/overview.jpg",
+    "sha256": "ae650745e6fe6147f0b99d8a35e4d66565e4275dd4d5df42e7e53c85a3c530ef",
+    "description": "Actual paired GLB renders from the completed fixed-camera audit; no image synthesis."
+  },
+  "capy-lods.webp": {
+    "source": "data/experiments/stage-quality-v4/capy/lods.jpg",
+    "sha256": "ee945f1821da0d37626a3317ecb1065254e682333e7cd25428980a8a20e0625e",
+    "description": "Actual paired GLB renders from the completed fixed-camera audit; no image synthesis."
+  },
+  "capy-head-detail.webp": {
+    "source": "data/experiments/stage-quality-v4/capy/head-detail.jpg",
+    "sha256": "3f628edf1ab6dc960c5355ebb55d86bab1c55946b86b4b10568b26192ae3476e",
+    "description": "Actual paired GLB renders from the completed fixed-camera audit; no image synthesis."
+  },
+  "capy-relief.webp": {
+    "source": "data/experiments/stage-quality-v4/capy/relief.jpg",
+    "sha256": "58985694f5ba26bcc3c71d5dc2e11dea23d3300abe5e22669366a2e9aac57bd1",
+    "description": "Actual paired GLB renders from the completed fixed-camera audit; no image synthesis."
+  },
+  "capy-structural-ablation.webp": {
+    "source": "data/experiments/stage-quality-v4/capy/structural-ablation.jpg",
+    "sha256": "6be037605878e9876e3e05c07e823a719dd07a07a835ded14e53db2e6e2c8c68",
+    "reduction_glb_sha256": "857ddfe5a865025a042677ab88aa332ec74248c4bf2b37aea7057e25fc57323b",
+    "description": "Supplemental actual renders using the exact stored fixed matrices and experimental reduction-only GLB."
+  },
+  "chest-overview.webp": {
+    "source": "data/experiments/stage-quality-v4/chest/overview.jpg",
+    "sha256": "e181205d24e61ac16456097609bdb0863396f2361a5f3d036dd4555a7b287992",
+    "description": "Actual paired GLB renders from the completed fixed-camera audit; no image synthesis."
+  },
+  "chest-lods.webp": {
+    "source": "data/experiments/stage-quality-v4/chest/lods.jpg",
+    "sha256": "f273edfea27b71f9db049a864cc5f79e4911631ae9d401f956c58c1c861361dc",
+    "description": "Actual paired GLB renders from the completed fixed-camera audit; no image synthesis."
+  },
+  "chest-relief.webp": {
+    "source": "data/experiments/stage-quality-v4/chest/relief.jpg",
+    "sha256": "e76ed80584209205b553323da0e81e4396bd78e73c9c27b71370e57fbb26354d",
+    "description": "Actual paired GLB renders from the completed fixed-camera audit; no image synthesis."
+  },
+  "all-models.webp": {
+    "description": "Fixed front-left view in all four cases, from reference and stored audit passes.",
+    "reports": {
+      "fisher": "29c9f2f53701742e8d5b136ff6ffff1637817d7c6ec447bd2c55529a354f541f",
+      "cat": "27fcf4825d36de3528bafeaf99f4d7dc85df2c0f975f0a16e1f77e085c383448",
+      "capy": "76cc191d542e66706ddc995acf6b5fca5f602c2a151782291b727317d6c6b32b",
+      "chest": "1cd1abe1bd34d7f3ab09029a918769bf95a45dc88eac62ae4b7c5953b791ca93"
+    }
+  }
+}

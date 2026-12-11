@@ -60,6 +60,25 @@ O ciclo experimental da cabeça separa mestre cinza, LOD cinza e pintura. Testa 
 
 Depois da revisão, o pacote disponibiliza GLBs, três níveis de detalhe, materiais e colisão para Godot. A animação permanece uma etapa futura. As imagens foram preparadas por [um script reproduzível](scripts/build_readme_images.py), com [fontes e hashes dos artefatos locais](docs/images/pipeline/sources.json).
 
+## Onde estamos perdendo qualidade — medição E00
+
+Comparamos mestre denso, três LODs e pintura em **pescador, gato, capivara e baú**, nas oito vistas. Os controles originais foram preservados; esta rodada mede as perdas e não aplica uma nova correção.
+
+| Caso | Erro de contorno: mestre → LOD 0 | Erro RGB: LOD 0 → LOD 2 |
+| --- | ---: | ---: |
+| Pescador | 3,833 → 3,834 px | 0,06255 → 0,06511 |
+| Gato | 4,028 → 4,028 px | 0,11543 → 0,12496 |
+| Capivara | 4,399 → 4,214 px | 0,09888 → 0,10548 |
+| Baú | 3,302 → 3,299 px | 0,05045 → 0,05152 |
+
+O desacordo com a referência já aparece no mestre. O LOD 0 preserva quase todo o contorno global; há perda de relevo, cuja aparência os mapas de normais ajudam a recuperar. Gato e capivara também passam por reconstrução de rodas, separada nos controles adicionais. A pintura tem maior erro nas oblíquas e piora na média dos LODs menores. RGB não é uma nota de nitidez nem prova que um olho esteja correto; cobertura e limitações estão no relatório.
+
+Referência → mestre cinza → LOD 0 cinza → LOD 0 com cor, sem luz adicional:
+
+![Comparação real das etapas no pescador](docs/images/stage-quality/fisher-overview.webp)
+
+Veja [as medições, câmeras, controles e decisões](docs/AUDITORIA-MESTRE-LOD-PINTURA.md), a [comparação dos quatro modelos](docs/images/stage-quality/all-models.webp) e os detalhes do [gato](docs/images/stage-quality/cat-overview.webp), da [capivara](docs/images/stage-quality/capy-overview.webp) e do [baú](docs/images/stage-quality/chest-overview.webp). **246 testes Python e 30 JavaScript passaram.** A duplicação facial permanece pendente. A auditoria também identificou contatos não manifold nos dois LODs menores do gato, registrados para correção; os próximos experimentos serão orientados por estas medidas.
+
 ## O que já funciona
 
 - Importação de PNG, JPG e WebP, com remoção local de fundo.
