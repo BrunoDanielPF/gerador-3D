@@ -1,0 +1,62 @@
+{
+  "docs\\images\\depth-bands\\fisher-bands.webp": {
+    "source": "data\\experiments\\projective-bands-v1\\fisher\\comparison.jpg",
+    "source_sha256": "2c07e2341cf311d927760543f37c175fad51d76c0e770b73ac06e8cb0cf6fef2",
+    "published_sha256": "a21fb9f320a65fd7a5cfc0371d2743aa0ec72424fa5581dfbfe54d95b23a27ce"
+  },
+  "docs\\images\\depth-bands\\cat-bands.webp": {
+    "source": "data\\experiments\\projective-bands-v1\\cat\\comparison.jpg",
+    "source_sha256": "f15657044c917ee8b55072f4bca067050aa9bea4c997af91bdcdd6105da3e24e",
+    "published_sha256": "6c288f33cf3f41e33287552a35c5621d370143272c2a6fbc3fa37e9a4a01bacf"
+  },
+  "docs\\images\\depth-bands\\capy-bands.webp": {
+    "source": "data\\experiments\\projective-bands-v1\\capy\\comparison.jpg",
+    "source_sha256": "1a39ad35d5a91cf97f533937c53b24fe6dc80900bf816d41ac0a31868e9b48eb",
+    "published_sha256": "30598f6ef7cf7dc8838437252699fc23fd8c0b0863d6a9ca7699078c9e5c3713"
+  },
+  "docs\\images\\depth-bands\\chest-bands.webp": {
+    "source": "data\\experiments\\projective-bands-v1\\chest\\comparison.jpg",
+    "source_sha256": "5cf7a454d2a8f653cda77a64d88b84d9c630d8f0ace00d6de2e8d8c587f6ad47",
+    "published_sha256": "dc274f042ba616f108aea9f479ff2ea65eae75e83ea02e199cf39bdd02e4833f"
+  },
+  "docs\\images\\depth-bands\\fisher-guard.webp": {
+    "source": "data\\experiments\\projective-bands-guard-v1\\fisher\\comparison.jpg",
+    "source_sha256": "444c733779b6a70589f72aab3b69585ae515096523ee1a0ffd67cf61e2685581",
+    "published_sha256": "80bcbeae15e31ba85402ab4a5d94c367ac92eb4f290318ed24323485d1bbf375"
+  },
+  "docs\\images\\depth-bands\\cat-guard.webp": {
+    "source": "data\\experiments\\projective-bands-guard-v1\\cat\\comparison.jpg",
+    "source_sha256": "a7d4b3116cdf7637e6124140d005853a94c553d7d7ab0f6d0eb300c5786a6215",
+    "published_sha256": "8318a76e4c22eccac75534dfeb9ce47f08d50c3c2bb3ba28d97f9c114e59c3fe"
+  },
+  "docs\\images\\depth-bands\\capy-guard.webp": {
+    "source": "data\\experiments\\projective-bands-guard-v1\\capy\\comparison.jpg",
+    "source_sha256": "f0b6f7c82333276845af52efd62b8dc3f9d8a1289591adfb089b79cac8095bf5",
+    "published_sha256": "f17fba4e9c436b35b6a5dae298464a52a2e1bdbde2d878497c0fe2d68ff18907"
+  },
+  "docs\\images\\depth-bands\\chest-guard.webp": {
+    "source": "data\\experiments\\projective-bands-guard-v1\\chest\\comparison.jpg",
+    "source_sha256": "68b901c3764db7f5b96df82313fbb2254252a10b9a60ac77de5b1f5b4edaffe9",
+    "published_sha256": "c88ab76a7f634965b2b9b313cedff18f0838346fbfda4b9d8b166ae4a6e3c644"
+  },
+  "docs\\images\\depth-bands\\fisher-dense.webp": {
+    "source": "data\\experiments\\dense-bands-v1\\fisher\\comparison.jpg",
+    "source_sha256": "91106f95cc42f3bff56473f74daa9ebb245888d7b9dc3e43b91bbcd01f5468f7",
+    "published_sha256": "73b8426028eeafd1811080a26d86be3aff8041aa1c31b76d3b27e55f968066ec"
+  },
+  "docs\\images\\depth-bands\\cat-dense.webp": {
+    "source": "data\\experiments\\dense-bands-v1\\cat\\comparison.jpg",
+    "source_sha256": "abb821848f91be8c2cb9407242edb4b9a229a1fbd2ceb9df8148da4e9f0fc9a7",
+    "published_sha256": "a8098c154d23a0713d0373a4e8868ab874432c7818f8e9c5e5035f8267f0426c"
+  },
+  "docs\\images\\depth-bands\\capy-dense.webp": {
+    "source": "data\\experiments\\dense-bands-v1\\capy\\comparison.jpg",
+    "source_sha256": "ce4598ad587241389497546f61d5b08bd89ef0bd64f2bb77e4028bf8b5525afc",
+    "published_sha256": "abd4755e3faa7af3ce80c518aa8a998941069a0bab6e44aefebc894a5d52612c"
+  },
+  "docs\\images\\depth-bands\\chest-dense.webp": {
+    "source": "data\\experiments\\dense-bands-v1\\chest\\comparison.jpg",
+    "source_sha256": "2c12560fc7c4861b5cc41beb02aac8945dfbb803f87ffbcf72e8d5b5c1d02863",
+    "published_sha256": "41ebe3fbea8a67c60c6fb179dc3c353a6e0fdb2eb0fff40824fcaffa17496199"
+  }
+}

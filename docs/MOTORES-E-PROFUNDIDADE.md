@@ -60,3 +60,6 @@ O próximo ensaio deve substituir o fator global por três faixas suaves de altu
 - [Manifestos e medidas dos motores](experimentos/single-view-engines-2026-12-11.json), [medidas de profundidade](experimentos/single-view-depth-2026-12-11.json) e [hashes das imagens reais](images/single-view-study/sources.json).
 - 309 testes Python e 32 JavaScript aprovados; verificação sintática JavaScript aprovada. Testes automatizados não substituem avaliação visual ou validação em Godot.
 - Referências técnicas: [TripoSR](https://github.com/VAST-AI-Research/TripoSR) e [modelos Hunyuan3D-2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2/blob/main/docs/source/modelzoo.md). Pesos e malhas completas permanecem fora do Git.
+
+
+A hipótese de faixas foi executada posteriormente. O [estudo de profundidade por faixas](PROFUNDIDADE-POR-FAIXAS.md) apresenta a proteção geométrica, a sensibilidade e a ausência de ganho suficiente nos mestres multivista atuais.

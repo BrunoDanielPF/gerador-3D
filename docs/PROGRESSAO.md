@@ -324,3 +324,12 @@ Quatro modelos testados em deformação do mestre e pintura oblíqua; duas novas
 E01: oito inferências nativas, TripoSR/mini × pescador/gato/capivara/baú, mesma frente, resolução 256 e malha sem redução. Avaliação v3 corrige orientação das faces e fixa profundidade do centro; reutiliza as oito inferências originais por hash. Mini reduz a média reservada nos quatro casos, mas piora a frente e não passa nos critérios. Limpeza isolada sem ganho suficiente. Nenhum motor promovido.
 
 E02: oito transferências de profundidade ao longo dos raios, em duas intensidades. Frente idêntica ao controle, topologia/base preservadas. Gato melhora 16,8% na média reservada, com regressão por vista; pescador/capivara têm ganho insuficiente, baú também regride por vista. Nenhuma variante promovida. Próxima hipótese: três faixas suaves de altura ajustadas por frente/laterais/traseira, preservando as quatro oblíquas para avaliação. E03 e E05 permanecem pendentes. 309 testes Python, 32 JavaScript e sintaxe aprovados. [Resultados, imagens e limites](MOTORES-E-PROFUNDIDADE.md).
+
+
+## E02: faixas de profundidade, sensibilidade e mestres atuais — 11/12/2026
+
+Executados quatro ajustes iniciais, oito reajustes com máscaras contraídas/expandidas em dois pixels, seleção conservadora das doze configurações e quatro ajustes nos mestres multivista atuais. Frente preservada por deslocamento nos raios; seleção utiliza somente geometria e três vistas cardinais, com avaliação nas quatro oblíquas. O proxy de 8.000 faces é exclusivo do cálculo; saídas permanecem densas.
+
+Gato/capivara nos controles de imagem única passaram nos critérios locais após a proteção, com ganhos originais de 6,0%/8,6%, repetidos sob as duas perturbações. A proteção recusou uma inversão de triângulo na capivara expandida e reduziu a intensidade. Pescador/baú sem ganho suficiente. Nos mestres multivista atuais, melhora inferior a 1% ou inexistente: nenhuma variante promovida, nenhuma pintura alterada. Casos conhecidos e câmeras preparadas previamente limitam a generalização.
+
+E02 permanece parcial. Próximo experimento: diagnóstico interno por componente e deformação regional em malhas densas; E03 deve isolar aparência da forma e E05 ainda exige caso novo. 314 testes Python, 32 JavaScript e sintaxe aprovados. [Protocolo, imagens reais e dados](PROFUNDIDADE-POR-FAIXAS.md).

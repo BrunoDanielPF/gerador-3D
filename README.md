@@ -20,7 +20,17 @@ Em E02, um campo de profundidade preservou a projeção frontal e reduziu o erro
 
 ![Comparação real do gato: referência, controle e profundidade em duas intensidades](docs/images/single-view-study/cat-depth.webp)
 
-[Protocolo, comparação dos quatro objetos e decisões](docs/MOTORES-E-PROFUNDIDADE.md). Próxima hipótese: profundidade por faixas suaves ajustada pelas vistas cardinais, com as oblíquas reservadas. 309 testes Python e 32 JavaScript aprovados nesta rodada.
+[Protocolo e resultados da comparação de motores](docs/MOTORES-E-PROFUNDIDADE.md).
+
+## Profundidade por faixas: ganho local e limite de transferência
+
+O refinamento por três faixas suaves utiliza as vistas cardinais e reserva as quatro oblíquas. A seleção conservadora reduz automaticamente a intensidade quando a geometria ou alguma vista de treinamento regride. Nos controles TripoSR de imagem única, gato e capivara passaram nos critérios de contorno com ganhos de 6,0% e 8,6%, também repetidos sob perturbação das máscaras.
+
+**Nos mestres multivista atuais, o ganho foi inferior a 1% ou inexistente.** Nenhuma variante foi aplicada à geração padrão. O ensaio não resolve os detalhes faciais ou a pintura; delimita onde uma deformação ampla de profundidade ajuda e onde ela se torna insuficiente.
+
+![Pescador: referência, mestre atual e variante de profundidade não promovida](docs/images/depth-bands/fisher-dense.webp)
+
+[Protocolo, comparações dos quatro objetos e teste de sensibilidade](docs/PROFUNDIDADE-POR-FAIXAS.md). Próxima hipótese: localizar e medir erros internos por componente nas malhas densas. 314 testes Python e 32 JavaScript aprovados nesta rodada.
 
 ## Como uma referência vira um modelo
 
