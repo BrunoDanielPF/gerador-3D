@@ -1,0 +1,74 @@
+{
+  "capy-3d.webp": {
+    "source": "data\\experiments\\bundle-audit-v3\\capy-3d.webp",
+    "sha256": "74996b670c8c45793a0653b3a6002d2ccff7e6cca0381b6d2cf978e3f08e3924",
+    "published_sha256": "04d8b723dcea3bee6d74c6761fe3b609de042165214b34e52cd821e2207f6583",
+    "description": "Actual input-mask diagnostic or rendered 3D experiment; no generated illustration."
+  },
+  "capy-mask-front.webp": {
+    "source": "data\\experiments\\bundle-audit-v3\\capy-mask-front.webp",
+    "sha256": "baf014c00015ba25e262c264a7ee3c7862b4fdeff57e2186d061347d3ebfdfc0",
+    "published_sha256": "b9e724e0d64425ed0ace323e7571ec8c4cc17a1ad20d50e8ab16344172c7f794",
+    "description": "Actual input-mask diagnostic or rendered 3D experiment; no generated illustration."
+  },
+  "capy-masks.webp": {
+    "source": "data\\experiments\\bundle-audit-v3\\capy-masks.webp",
+    "sha256": "d78ebe7f4ec9dc3ab5a907970208fbb6821f1781235434fce2094e7eff879dcd",
+    "published_sha256": "77a4623f6f7c57c6548a5262f964fb1512c3fb2da9f88a15c8f990c4954e9ec9",
+    "description": "Actual input-mask diagnostic or rendered 3D experiment; no generated illustration."
+  },
+  "cat-3d.webp": {
+    "source": "data\\experiments\\bundle-audit-v3\\cat-3d.webp",
+    "sha256": "510d0fdd288f8e80f2c773743c54072ffda04ec2a2cc335db21b92b7216c692c",
+    "published_sha256": "71b7907ad839d6bbc1fb7674da286b22b9e6314f1832f8906d4a5502eacece66",
+    "description": "Actual input-mask diagnostic or rendered 3D experiment; no generated illustration."
+  },
+  "cat-mask-front.webp": {
+    "source": "data\\experiments\\bundle-audit-v3\\cat-mask-front.webp",
+    "sha256": "115ba53edb9d1a1272d23656b7c47ec94da739eb71d8d44cb80d88ac34be58fa",
+    "published_sha256": "f9098c1ebfe4686eb90bf299b6d42d64f522124c99e09143dbb8e5de98b9ee31",
+    "description": "Actual input-mask diagnostic or rendered 3D experiment; no generated illustration."
+  },
+  "cat-masks.webp": {
+    "source": "data\\experiments\\bundle-audit-v3\\cat-masks.webp",
+    "sha256": "bcdb2a7ebb2b5470b120d44369f5f21d73c7ca522273a28461673b102848c010",
+    "published_sha256": "c9da227dec4c6b31b94bed602d64cc6bb1c804d0e3900bdd300be560a00691c3",
+    "description": "Actual input-mask diagnostic or rendered 3D experiment; no generated illustration."
+  },
+  "chest-negative-control.webp": {
+    "source": "data\\experiments\\bundle-audit-v3\\chest-negative-control.webp",
+    "sha256": "dfb52955f1fb849e5250a89ea8da8068e06c7784af1711d8e328a8c3e2ffa0dd",
+    "published_sha256": "c229655ddc5901c634d74c82e6b20618fc436a45ff6b640c9ab6deaa53070e51",
+    "description": "Actual input-mask diagnostic or rendered 3D experiment; no generated illustration."
+  },
+  "fisher-3d.webp": {
+    "source": "data\\experiments\\bundle-audit-v3\\fisher-3d.webp",
+    "sha256": "571b1818b2cae8a04d5db1553f9763206bb751b8e5922830f1938cbdaf44a5b1",
+    "published_sha256": "2e6d4538348b24d68b5f519aa942107271441e787e79f88c973000a45731d5cc",
+    "description": "Actual input-mask diagnostic or rendered 3D experiment; no generated illustration."
+  },
+  "fisher-mask-front.webp": {
+    "source": "data\\experiments\\bundle-audit-v3\\fisher-mask-front.webp",
+    "sha256": "297671b494f992f3786a54c682a8741c1a72f30a1dec546d0370aff131b9d716",
+    "published_sha256": "b3f1070570c46da32d733005552f7f012b9f31fb7ea7e5e063bd317eab2dc1ec",
+    "description": "Actual input-mask diagnostic or rendered 3D experiment; no generated illustration."
+  },
+  "fisher-masks.webp": {
+    "source": "data\\experiments\\bundle-audit-v3\\fisher-masks.webp",
+    "sha256": "0c2f58f223e8770e798a669e8e14873defcc42d198e0fb0f9518b595354d10c1",
+    "published_sha256": "e7ae13b1478ed8c84f45e2a02907a22675609eb982f7851c09e849fa299e6b41",
+    "description": "Actual input-mask diagnostic or rendered 3D experiment; no generated illustration."
+  },
+  "fisher-mobile.webp": {
+    "source": "data\\experiments\\bundle-audit-v3\\fisher-3d.webp",
+    "sha256": "571b1818b2cae8a04d5db1553f9763206bb751b8e5922830f1938cbdaf44a5b1",
+    "published_sha256": "7a401c4dcf0ce1aa7bedd15b0cb1bf2ae3911ceeb1b014c7598661f57f89dbb4",
+    "description": "First rendered oblique, same crop and scale, rearranged into 2x2 for mobile."
+  },
+  "capy-mobile.webp": {
+    "source": "data\\experiments\\bundle-audit-v3\\capy-3d.webp",
+    "sha256": "74996b670c8c45793a0653b3a6002d2ccff7e6cca0381b6d2cf978e3f08e3924",
+    "published_sha256": "801d1a2b08f526959ce55cf017b2182d8450ea4aaada76bef9e3637e18ee06d7",
+    "description": "First rendered oblique, same crop and scale, rearranged into 2x2 for mobile."
+  }
+}

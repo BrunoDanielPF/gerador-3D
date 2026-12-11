@@ -79,6 +79,14 @@ Referência → mestre cinza → LOD 0 cinza → LOD 0 com cor, sem luz adiciona
 
 Veja [as medições, câmeras, controles e decisões](docs/AUDITORIA-MESTRE-LOD-PINTURA.md), a [comparação dos quatro modelos](docs/images/stage-quality/all-models.webp) e os detalhes do [gato](docs/images/stage-quality/cat-overview.webp), da [capivara](docs/images/stage-quality/capy-overview.webp) e do [baú](docs/images/stage-quality/chest-overview.webp). **246 testes Python e 30 JavaScript passaram.** A duplicação facial permanece pendente. A auditoria também identificou contatos não manifold nos dois LODs menores do gato, registrados para correção; os próximos experimentos serão orientados por estas medidas.
 
+## Evolução recente: preservar componentes da cabeça
+
+O experimento agora diferencia o núcleo facial de uma cabeça com orelhas, chapéu e fruta, e exige evidência desses componentes na avaliação regional. Foram testados pescador, gato, capivara e baú, com três novas inferências locais. O baú permaneceu sem hipótese facial aceita.
+
+![Pescador: referência, mestre cinza, regional anterior e nova candidata](docs/images/head-bundles/fisher-mobile.webp)
+
+Na capivara, a nova entrada recuperou orelhas e fruta que a regional anterior omitia. O focinho e a estabilidade entre vistas continuam insuficientes. **Nenhuma candidata substituiu o mestre; esta rodada não modifica a pintura.** O próximo passo é validar correspondências internas antes de ajustar a forma e retomar a pintura oblíqua. [Comparações dos quatro casos, medidas e próximos critérios](docs/REGIOES-E-COMPONENTES.md). **271 testes Python e 30 JavaScript passaram.**
+
 ## O que já funciona
 
 - Importação de PNG, JPG e WebP, com remoção local de fundo.

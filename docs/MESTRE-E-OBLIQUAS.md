@@ -101,8 +101,8 @@ Os resultados não sustentam promover os novos métodos. A próxima prioridade �
 
 ```powershell
 ./.venv/Scripts/python.exe scripts/experiment_master_obliques.py --output data/experiments/NOVO-MESTRE-OBLIQUAS
-./.venv/Scripts/python.exe scripts/experiment_regional_head.py --output data/experiments/NOVAS-CABECAS
-./.venv/Scripts/python.exe scripts/experiment_regional_head.py --output data/experiments/NOVA-AVALIACAO-CABECAS --reuse-generated data/experiments/NOVAS-CABECAS
+./.venv/Scripts/python.exe scripts/experiment_regional_head.py --output data/experiments/NOVAS-CABECAS --allow-face-core-study
+./.venv/Scripts/python.exe scripts/experiment_regional_head.py --output data/experiments/NOVA-AVALIACAO-CABECAS --reuse-generated data/experiments/NOVAS-CABECAS --allow-face-core-study
 ```
 
 Os comandos exigem controles/máscaras locais e os relatórios E00. A transferência e a publicação desta rodada usam caminhos de experimento explicitamente fixados em seus scripts; para outra rodada, atualizar esses caminhos antes de executar. Os resultados completos atuais estão em `master-obliques-v4`, `regional-head-v1` (inferências), `regional-head-v3` (controle corrigido) e `regional-transfer-v1`.
@@ -110,3 +110,5 @@ Os comandos exigem controles/máscaras locais e os relatórios E00. A transferê
 [Relatórios e medidas compactados](experimentos/master-obliques-2026-12-11.json); procedência em `images/master-obliques/sources.json`. Os fontes e controles são verificados por hash na publicação; os GLBs e pesos completos permanecem fora do Git. Foram publicadas 18 imagens reais de ensaios e recortes, sem síntese de imagens para aparentar melhoria.
 
 Validação: **258 testes Python passaram**, incluindo deformação limitada, preservação de altura/topologia/regiões, fontes incompatíveis, separação de objetos sem rosto, consistência dos recortes e controle contínuo sem cortes por máscara. Interface sem mudanças; os 30 testes JavaScript também foram executados nesta rodada.
+
+Continuação: [regiões com componentes e três novas inferências](REGIOES-E-COMPONENTES.md). O modo facial legado agora exige a opção explícita acima; os artefatos e números históricos desta página permanecem os da execução original, sem recalcular sua procedência com código novo.
