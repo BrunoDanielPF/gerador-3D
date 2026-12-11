@@ -182,7 +182,7 @@ npm run check
 ./.venv/Scripts/python.exe -m pip check
 ```
 
-A última verificação registrada passou em **172 testes Python e 30 JavaScript**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
+A última verificação registrada passou em **188 testes Python e 30 JavaScript**. Os testes automatizados verificam processamento, exportação, escala, topologia, projeção, progresso e comportamento da interface. Eles não comprovam qualidade visual da reconstrução neural; essa avaliação requer geração real na GPU e inspeção em vários ângulos.
 
 Ensaios de geometria, sem pintura ou redução:
 
@@ -240,3 +240,5 @@ A escala comum das vistas reduziu em 10,9% o erro projetado da cabeça da capiva
 A pintura neural experimental utiliza mapas de normais e posição da mesma malha. As cores abaixo representam orientação e coordenadas; não são a pintura final. Os ensaios permanecem separados do gerador padrão.
 
 ![Mapas reais para orientar a pintura neural](docs/images/neural-paint/normals-position.webp)
+
+O bake em 2.048 px, quatro composições protegidas e um ensaio adicional com pescador foram avaliados em oito vistas. As alterações preservaram observações, mas não atingiram ganho suficiente para adoção. Veja [comparações, áreas editadas e próximos refinamentos](docs/BAKE-2K-E-COMPOSICAO.md).

@@ -1,0 +1,12 @@
+{
+  "capy-comparison.webp": {
+    "source": "data/experiments/protected-neural-v1/hybrid-02/protected-comparison.jpg",
+    "sha256": "f48c22cba377258a289a7d1972bce16d2dc680724d138aa69a7c0484e75854cc",
+    "kind": "Real GLB renders; candidates refused, not promoted."
+  },
+  "fisher-comparison.webp": {
+    "source": "data/experiments/neural-paint-fisher-2k-v1/head-comparison.jpg",
+    "sha256": "1a48a7c1afc419a48bc62ec4244a10564d21207f87d3e0a9b4aa431d1cd2d610",
+    "kind": "Real GLB renders; candidates refused, not promoted."
+  }
+}

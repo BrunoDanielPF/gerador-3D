@@ -105,3 +105,7 @@ Comparação pareada de escala original/comum em três personagens, com nova inf
 ### Pintura neural executada, sem promoção
 
 Adaptador experimental de rasterização, pesos oficiais compatíveis e offload por componente permitiram gerar e aplicar texturas na RTX 3050 de 6 GB. Ensaios com uma e quatro referências concluídos, mas recusados por regressão facial e perda de detalhes. Controles preservados e diagnósticos navegáveis. Próxima hipótese: síntese apenas em regiões incertas, preservando observações e estampas. 172 testes Python e 30 JavaScript. [Relatório e imagens](PINTURA-NEURAL.md).
+
+### Bake 2K, proteção e controle com pescador
+
+Dois rebakes com imagens congeladas, quatro composições com proteção de pixels observados e uma nova geração neural do pescador foram avaliados. A resolução não resolveu as marcas faciais; a composição neural não superou significativamente a mediana local. Pescador: ganho em uma vista traseira e regressão nas demais. Todos separados e recusados. Avaliação ampliada para oito vistas, diagnóstico 3D de regiões protegidas e 188 testes Python/30 JavaScript. Próxima prioridade: observações conflitantes e seleção da fonte por componente. [Resultados](BAKE-2K-E-COMPOSICAO.md).

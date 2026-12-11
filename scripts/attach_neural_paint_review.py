@@ -19,9 +19,16 @@ def main():
     hashes={lod['file']:hashlib.sha256((folder/lod['file']).read_bytes()).hexdigest() for lod in meta['lods']}
     target=folder/'diagnostics'/f'neural-paint-{args.tag}';target.mkdir(parents=True,exist_ok=False)
     for name in ('candidate.glb','report.json','evaluation.json','controls.jpg','comparison.jpg','head-comparison.jpg'):shutil.copyfile(args.experiment/name,target/name)
-    status='candidato experimental' if evaluation['face_screen']['accepted'] else 'ensaio recusado'
+    status='candidato experimental' if evaluation.get('completion_screen',evaluation['face_screen'])['accepted'] else 'ensaio recusado'
     process=json.loads((folder/'process.json').read_text(encoding='utf-8'));prefix=f'diagnostics/neural-paint-{args.tag}'
-    for name,kind,label in [('candidate.glb','model',f'Pintura neural {args.tag} · {status}'),('head-comparison.jpg','image',f'Rosto · pintura neural {args.tag}'),('comparison.jpg','image',f'Comparação · pintura neural {args.tag}')]:
+    label_prefix='Composição protegida' if report.get('paint_method') else 'Pintura neural'
+    artifacts=[('candidate.glb','model',f'{label_prefix} {args.tag} · {status}'),('head-comparison.jpg','image',f'Rosto · {label_prefix.lower()} {args.tag}'),('comparison.jpg','image',f'Comparação · {label_prefix.lower()} {args.tag}')]
+    frozen=ROOT/'data/models'/report['source']/'model.glb'
+    if frozen.is_file() and report.get('source_sha256')==hashlib.sha256(frozen.read_bytes()).hexdigest():
+        shutil.copyfile(frozen,target/'control.glb');artifacts.insert(0,('control.glb','model',f'Controle congelado · {args.tag}'))
+    for name,kind,label in [('edit-regions.glb','model',f'Áreas protegidas e estimadas · {args.tag}'),('edit-mask.png','image',f'Máscara de edição · {args.tag}')]:
+        if (args.experiment/name).exists():shutil.copyfile(args.experiment/name,target/name);artifacts.append((name,kind,label))
+    for name,kind,label in artifacts:
         process['artifacts'].append(dict(file=f'{prefix}/{name}',kind=kind,stage='texture',label=label,description=f'Experimento separado: {status}. Forma/UV preservadas; não substitui o modelo principal.'))
     process['events'].append(dict(stage='texture',origin='posthoc',message=f'Pintura neural {args.tag}: {status}; modelo principal preservado.'))
     job=json.loads((folder/'job.json').read_text(encoding='utf-8'));job['process']=process

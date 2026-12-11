@@ -1,5 +1,5 @@
 """Isolated Hunyuan paint experiment on unchanged geometry/UVs; never promotes."""
-import argparse,hashlib,json,sys,time,traceback,gc
+import argparse,hashlib,json,sys,time,traceback,gc,uuid
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent;sys.path.insert(0,str(ROOT));sys.path.insert(0,str(ROOT/'vendor/Hunyuan3D-2'))
 import numpy as np
@@ -11,18 +11,18 @@ from app.generation_lock import run_exclusive
 
 
 def main():
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--output',type=Path,required=True);parser.add_argument('--weights',type=Path);parser.add_argument('--reuse-delight',type=Path);parser.add_argument('--reference-roles',nargs='+',choices=['front','left','back','right'],default=['front']);parser.add_argument('--controls-only',action='store_true');args=parser.parse_args()
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--output',type=Path,required=True);parser.add_argument('--weights',type=Path);parser.add_argument('--reuse-delight',type=Path);parser.add_argument('--source-id',default='58e682a2-907f-4925-98d4-373c755b190e');parser.add_argument('--texture-size',type=int,choices=[1024,2048],default=2048);parser.add_argument('--reference-roles',nargs='+',choices=['front','left','back','right'],default=['front']);parser.add_argument('--controls-only',action='store_true');args=parser.parse_args()
     if args.reference_roles[0]!='front' or len(set(args.reference_roles))!=len(args.reference_roles):raise ValueError('Start with front and supply unique reference roles.')
     out=args.output;out.mkdir(parents=True,exist_ok=False)
-    source=ROOT/'data/models/58e682a2-907f-4925-98d4-373c755b190e'
+    source=ROOT/'data/models'/str(uuid.UUID(args.source_id))
     digest=hashlib.sha256((source/'model.glb').read_bytes()).hexdigest();start=time.monotonic()
     report=dict(experimental=True,source=source.name,raster_backend='experimental OpenGL adapter',
-        render_size=512,texture_size=1024,shape_changed=False,uv_changed=False,applied_to_final_model=False,
+        render_size=512,texture_size=args.texture_size,shape_changed=False,uv_changed=False,applied_to_final_model=False,seed=0,
         neural_inference_completed=False,source_sha256=digest,conditioning_views=args.reference_roles,
         multiview_steps=30,offload='component CPU (delight: sequential)',full_visual_acceptance=False,
         reference_sha256=hashlib.sha256((source/'references/front.png').read_bytes()).hexdigest())
     try:
-        mesh=load_paint_mesh(source/'model.glb');renderer=make_paint_renderer(default_resolution=512,texture_size=1024,device='cuda')
+        mesh=load_paint_mesh(source/'model.glb');renderer=make_paint_renderer(default_resolution=512,texture_size=args.texture_size,device='cuda')
         renderer.load_mesh(mesh)
         azims=[0,90,180,270,0,180];elevs=[0,0,0,0,90,-90]
         normals=[renderer.render_normal(e,a,use_abs_coor=True,return_type='pl') for e,a in zip(elevs,azims)]
@@ -68,7 +68,7 @@ def main():
         from diffusers import AutoencoderKL,DDIMScheduler,LCMScheduler
         from transformers import CLIPTextModel,CLIPTokenizer,CLIPImageProcessor
         root=args.weights/'hunyuan3d-paint-v2-0-turbo'
-        unet=UNet2p5DConditionModel.from_pretrained(str(root/'unet'),torch_dtype=torch.float16)
+        unet=UNet2p5DConditionModel.from_pretrained(str(root/'unet'),torch_dtype=torch.float16);unet.eval()
         pipe=HunyuanPaintPipeline(vae=AutoencoderKL.from_pretrained(root/'vae',torch_dtype=torch.float16),
             text_encoder=CLIPTextModel.from_pretrained(root/'text_encoder',torch_dtype=torch.float16),
             tokenizer=CLIPTokenizer.from_pretrained(root/'tokenizer'),unet=unet,

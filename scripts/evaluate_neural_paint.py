@@ -18,7 +18,7 @@ def main():
     baseline=load_paint_mesh(source/'model.glb');candidate=load_paint_mesh(out/'candidate.glb')
     unchanged=all(np.array_equal(a,b) for a,b in [(baseline.vertices,candidate.vertices),(baseline.faces,candidate.faces),(baseline.visual.uv,candidate.visual.uv)])
     if not unchanged:raise ValueError('Paint experiment changed geometry or UVs.')
-    roles=('front','left','right','front_left','front_right');metrics={};renders={};references={};matrices={}
+    roles=('front','left','right','front_left','front_right','back','back_left','back_right');metrics={};surface_metrics={};renders={};references={};matrices={}
     rotation=trimesh.transformations.rotation_matrix(np.pi/2,[1,0,0]);zup=baseline.copy();zup.apply_transform(rotation)
     for role in roles:
         references[role]=Image.open(source/'references'/f'{role}.png').convert('RGBA')
@@ -27,17 +27,22 @@ def main():
         else:
             _,matrix=fit_reference_camera(zup,references[role],color_weight=0,azimuth_hint=CANONICAL_AZIMUTHS[role]);matrices[role]=matrix@rotation
     for name,mesh in [('control',baseline),('neural',candidate)]:
-        renderer=SurfaceRenderer(mesh);metrics[name]={};renders[name]={}
+        renderer=SurfaceRenderer(mesh);metrics[name]={};surface_metrics[name]={};renders[name]={}
         try:
             for role in roles:
                 rgba=renderer.render(matrices[role],512);im=Image.fromarray(np.uint8(np.clip(rgba,0,1)*255));renders[name][role]=im
                 if role in masks:metrics[name][role]=head_image_metrics(references[role],im,masks[role],parts.get('landmarks',{}).get(role,{}).get('nose_box'))
+                ref=np.asarray(references[role]);region=(ref[:,:,3]>128)&(rgba[:,:,3]>.5)
+                surface_metrics[name][role]=dict(rgb_mae=float(np.abs(ref[:,:,:3].astype(float)/255-np.asarray(im)[:,:,:3]/255)[region].mean()),pixels=int(region.sum()))
         finally:renderer.close()
     assessment=choose_head_repair(metrics['control'],metrics['neural'],geometry_unchanged=unchanged)
     # This is only a narrow facial screen: body patterns and seams still require review.
-    result=dict(metrics=metrics,face_screen=assessment,geometry_and_uv_unchanged=unchanged,applied_to_final_model=False,
+    result=dict(metrics=metrics,surface_metrics=surface_metrics,face_screen=assessment,geometry_and_uv_unchanged=unchanged,applied_to_final_model=False,
                 full_visual_acceptance=False,conditioning_views=report.get('conditioning_views',['front']),
                 baseline_conditioning_views=['front','left','back','right'])
+    if report.get('paint_method') in ('local','hybrid'):
+        from app.neural_completion import assess_completion
+        result['completion_screen']=assess_completion(report,surface_metrics,metrics)
     (out/'evaluation.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
     canvas=Image.new('RGB',(1080,60+360*len(roles)),'#151923');draw=ImageDraw.Draw(canvas);font=ImageFont.truetype('C:/Windows/Fonts/segoeui.ttf',20)
     for col,label in enumerate(('Referência','Projeção · controle','Pintura neural · teste')):draw.text((5+col*360,10),label,font=font,fill='white')

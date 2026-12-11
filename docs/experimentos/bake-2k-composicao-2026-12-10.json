@@ -1,0 +1,1658 @@
+{
+  "date": "2026-12-10",
+  "development_cases_not_blind": true,
+  "experiments": {
+    "single_2k": {
+      "run": {
+        "source": "58e682a2-907f-4925-98d4-373c755b190e",
+        "source_sha256": "75e59f6a1aa22f1c5f03b64ffca81675d2e78819dc8b17e3a082afdde56b0d2d",
+        "generated_images_sha256": {
+          "generated-0.png": "147ce134d34e911457aa1816db113a14ead2106897180213eb3cebab8aa1acff",
+          "generated-1.png": "1aaef337571b79028a413d869e23c387147dad7c2fff7777604dd751ff5e03e0",
+          "generated-2.png": "4d3d077127c7d53aced51ec29de91491b322c6604ea17ba6ac1477c04a731a35",
+          "generated-3.png": "f28ed53993080163966beb84b3506aaec77b4f68608937db5ad70bfa8c9ba0ea",
+          "generated-4.png": "1ebf813e1237ee1508a1e950813bddb6e4ae5b92d74a45c1cad44c9ae1d3ad97",
+          "generated-5.png": "b3ed66ff1017412a1d7a2e8064830b03bcb4338fa5a39f80ebba606f134b7c5c"
+        },
+        "generated_images_unchanged": true,
+        "texture_size": 2048,
+        "render_size": 512,
+        "conditioning_views": [
+          "front"
+        ],
+        "seconds": 13.22,
+        "neural_paint_seconds": 0,
+        "prior_neural_paint_seconds": 17.12,
+        "new_neural_inference_executed": false,
+        "neural_inference_reused": true,
+        "peak_allocated_mb": 616.767578125,
+        "peak_reserved_mb": 794.0,
+        "source_unchanged": true
+      },
+      "head_metrics": {
+        "control": {
+          "front": {
+            "valid": true,
+            "rgb_mae": 0.021174892095202864,
+            "edge_chamfer_pixels": 1.8809772282528365,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "left": {
+            "valid": true,
+            "rgb_mae": 0.08808193611144495,
+            "edge_chamfer_pixels": 7.934828335801246,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "right": {
+            "valid": true,
+            "rgb_mae": 0.08745678648896739,
+            "edge_chamfer_pixels": 8.991033327262105,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "front_left": {
+            "valid": true,
+            "rgb_mae": 0.06804792892284398,
+            "edge_chamfer_pixels": 4.13612325857449,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "front_right": {
+            "valid": true,
+            "rgb_mae": 0.07477731295711318,
+            "edge_chamfer_pixels": 3.7735419383307294,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 1
+          },
+          "back_left": {
+            "valid": true,
+            "rgb_mae": 0.0854739004906389,
+            "edge_chamfer_pixels": 7.410485887455929,
+            "dark_feature_count": 0,
+            "reference_dark_feature_count": 0
+          }
+        },
+        "neural": {
+          "front": {
+            "valid": true,
+            "rgb_mae": 0.10764474041188801,
+            "edge_chamfer_pixels": 4.694348538825185,
+            "dark_feature_count": 4,
+            "reference_dark_feature_count": 2
+          },
+          "left": {
+            "valid": true,
+            "rgb_mae": 0.09564896732437017,
+            "edge_chamfer_pixels": 8.272300046800186,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "right": {
+            "valid": true,
+            "rgb_mae": 0.1048286690340822,
+            "edge_chamfer_pixels": 8.626257067685565,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "front_left": {
+            "valid": true,
+            "rgb_mae": 0.09401419012812742,
+            "edge_chamfer_pixels": 3.7993956846209525,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "front_right": {
+            "valid": true,
+            "rgb_mae": 0.08624773782006487,
+            "edge_chamfer_pixels": 5.044973351429422,
+            "dark_feature_count": 4,
+            "reference_dark_feature_count": 1
+          },
+          "back_left": {
+            "valid": true,
+            "rgb_mae": 0.10397382078395946,
+            "edge_chamfer_pixels": 7.417549241903329,
+            "dark_feature_count": 0,
+            "reference_dark_feature_count": 0
+          }
+        }
+      },
+      "surface_metrics": {
+        "control": {
+          "front": {
+            "rgb_mae": 0.035896895306681165,
+            "pixels": 63614
+          },
+          "left": {
+            "rgb_mae": 0.04048433143964604,
+            "pixels": 77188
+          },
+          "right": {
+            "rgb_mae": 0.03815307790026859,
+            "pixels": 75081
+          },
+          "front_left": {
+            "rgb_mae": 0.19987700344040135,
+            "pixels": 75394
+          },
+          "front_right": {
+            "rgb_mae": 0.19576437970445926,
+            "pixels": 74381
+          },
+          "back": {
+            "rgb_mae": 0.02677331021408246,
+            "pixels": 60974
+          },
+          "back_left": {
+            "rgb_mae": 0.1676627344170986,
+            "pixels": 74655
+          },
+          "back_right": {
+            "rgb_mae": 0.17218005103300507,
+            "pixels": 75207
+          }
+        },
+        "neural": {
+          "front": {
+            "rgb_mae": 0.1848073069787121,
+            "pixels": 63614
+          },
+          "left": {
+            "rgb_mae": 0.19332206807858313,
+            "pixels": 77188
+          },
+          "right": {
+            "rgb_mae": 0.1968539249941218,
+            "pixels": 75081
+          },
+          "front_left": {
+            "rgb_mae": 0.23512392674925503,
+            "pixels": 75394
+          },
+          "front_right": {
+            "rgb_mae": 0.23717811131927796,
+            "pixels": 74381
+          },
+          "back": {
+            "rgb_mae": 0.17691157765519258,
+            "pixels": 60974
+          },
+          "back_left": {
+            "rgb_mae": 0.1969794124869826,
+            "pixels": 74655
+          },
+          "back_right": {
+            "rgb_mae": 0.1992538936761119,
+            "pixels": 75207
+          }
+        }
+      },
+      "face_screen": {
+        "accepted": false,
+        "heldout_roles": [
+          "front_left",
+          "front_right"
+        ],
+        "geometry_unchanged": true,
+        "rgb_before": 0.07141262093997858,
+        "rgb_after": 0.09013096397409615,
+        "edge_before": 3.95483259845261,
+        "edge_after": 4.422184518025187,
+        "feature_counts_not_worse": false,
+        "per_view_not_worse": false,
+        "reason": "Candidate failed reserved-view paint gates; preserve control.",
+        "limitation": "Development-view validation and appearance metrics, not a general semantic quality score."
+      },
+      "completion_screen": null,
+      "geometry_and_uv_unchanged": true,
+      "applied_to_final_model": false
+    },
+    "multiref_2k": {
+      "run": {
+        "source": "58e682a2-907f-4925-98d4-373c755b190e",
+        "source_sha256": "75e59f6a1aa22f1c5f03b64ffca81675d2e78819dc8b17e3a082afdde56b0d2d",
+        "reference_hashes": {
+          "front": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a",
+          "left": "7e7d1a24f7cdf996061fb01ce02e5d39712b1c919c2fbdb026b2a9b2b1a55f7b",
+          "back": "f08b5644aa9a3105f9cad30f1e525f1202ab0ee3e0c6f4df9343f86f5cb2c690",
+          "right": "7fe8ae98e17ac40bf9669f8b01c383fb1b47c69ceb30d958e700267d80b02a98"
+        },
+        "generated_images_sha256": {
+          "generated-0.png": "c3cebcd7ca7cc77591e2b546cc73181a15685ba4cc09a473587a4a196582d72e",
+          "generated-1.png": "5f4818fda808ec067e6e6f33ca1962425f6fbacd3abd60b1ad8d2b41a980bf89",
+          "generated-2.png": "2898496e412fa6bd6f8fbf7829c2bf010f644b379ef9d5ca3345517983585b7e",
+          "generated-3.png": "999a745c524d2c7ccf80e506cbefe949232a8241e18c55503018160518bd77ce",
+          "generated-4.png": "86aede33292dd69b6b5bf77d3c87e0048bc5dc099539bb3a9397cf713d129ac0",
+          "generated-5.png": "fd981553ce8b11cf3fb3b77b80a3a2210d264915732fcf38a031350f2a0a8e45"
+        },
+        "generated_images_unchanged": true,
+        "texture_size": 2048,
+        "render_size": 512,
+        "conditioning_views": [
+          "front",
+          "left",
+          "back",
+          "right"
+        ],
+        "seconds": 13.11,
+        "neural_paint_seconds": 0,
+        "prior_neural_paint_seconds": 21.64,
+        "new_neural_inference_executed": false,
+        "neural_inference_reused": true,
+        "peak_allocated_mb": 616.767578125,
+        "peak_reserved_mb": 794.0,
+        "source_unchanged": true
+      },
+      "head_metrics": {
+        "control": {
+          "front": {
+            "valid": true,
+            "rgb_mae": 0.021174892095202864,
+            "edge_chamfer_pixels": 1.8809772282528365,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "left": {
+            "valid": true,
+            "rgb_mae": 0.08808193611144495,
+            "edge_chamfer_pixels": 7.934828335801246,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "right": {
+            "valid": true,
+            "rgb_mae": 0.08745678648896739,
+            "edge_chamfer_pixels": 8.991033327262105,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "front_left": {
+            "valid": true,
+            "rgb_mae": 0.06804792892284398,
+            "edge_chamfer_pixels": 4.13612325857449,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "front_right": {
+            "valid": true,
+            "rgb_mae": 0.07477731295711318,
+            "edge_chamfer_pixels": 3.7735419383307294,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 1
+          },
+          "back_left": {
+            "valid": true,
+            "rgb_mae": 0.0854739004906389,
+            "edge_chamfer_pixels": 7.410485887455929,
+            "dark_feature_count": 0,
+            "reference_dark_feature_count": 0
+          }
+        },
+        "neural": {
+          "front": {
+            "valid": true,
+            "rgb_mae": 0.11426336169688,
+            "edge_chamfer_pixels": 5.196077196216674,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 2
+          },
+          "left": {
+            "valid": true,
+            "rgb_mae": 0.09734093857565028,
+            "edge_chamfer_pixels": 8.0134175165709,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "right": {
+            "valid": true,
+            "rgb_mae": 0.10600174591784373,
+            "edge_chamfer_pixels": 8.489670459366412,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "front_left": {
+            "valid": true,
+            "rgb_mae": 0.09350955701252299,
+            "edge_chamfer_pixels": 4.23662109536639,
+            "dark_feature_count": 4,
+            "reference_dark_feature_count": 1
+          },
+          "front_right": {
+            "valid": true,
+            "rgb_mae": 0.08859334305135266,
+            "edge_chamfer_pixels": 4.907353419859589,
+            "dark_feature_count": 4,
+            "reference_dark_feature_count": 1
+          },
+          "back_left": {
+            "valid": true,
+            "rgb_mae": 0.1019669837221248,
+            "edge_chamfer_pixels": 7.451356917664186,
+            "dark_feature_count": 0,
+            "reference_dark_feature_count": 0
+          }
+        }
+      },
+      "surface_metrics": {
+        "control": {
+          "front": {
+            "rgb_mae": 0.035896895306681165,
+            "pixels": 63614
+          },
+          "left": {
+            "rgb_mae": 0.04048433143964604,
+            "pixels": 77188
+          },
+          "right": {
+            "rgb_mae": 0.03815307790026859,
+            "pixels": 75081
+          },
+          "front_left": {
+            "rgb_mae": 0.19987707279284542,
+            "pixels": 75394
+          },
+          "front_right": {
+            "rgb_mae": 0.19576437970445926,
+            "pixels": 74381
+          },
+          "back": {
+            "rgb_mae": 0.02677331021408246,
+            "pixels": 60974
+          },
+          "back_left": {
+            "rgb_mae": 0.1676627344170986,
+            "pixels": 74655
+          },
+          "back_right": {
+            "rgb_mae": 0.17218005103300507,
+            "pixels": 75207
+          }
+        },
+        "neural": {
+          "front": {
+            "rgb_mae": 0.1851719654755982,
+            "pixels": 63614
+          },
+          "left": {
+            "rgb_mae": 0.16736955962879527,
+            "pixels": 77188
+          },
+          "right": {
+            "rgb_mae": 0.16109023170009068,
+            "pixels": 75081
+          },
+          "front_left": {
+            "rgb_mae": 0.2280415164536073,
+            "pixels": 75394
+          },
+          "front_right": {
+            "rgb_mae": 0.22799486797044682,
+            "pixels": 74381
+          },
+          "back": {
+            "rgb_mae": 0.18484419910254257,
+            "pixels": 60974
+          },
+          "back_left": {
+            "rgb_mae": 0.18809260725699875,
+            "pixels": 74655
+          },
+          "back_right": {
+            "rgb_mae": 0.19066638821949458,
+            "pixels": 75207
+          }
+        }
+      },
+      "face_screen": {
+        "accepted": false,
+        "heldout_roles": [
+          "front_left",
+          "front_right"
+        ],
+        "geometry_unchanged": true,
+        "rgb_before": 0.07141262093997858,
+        "rgb_after": 0.09105145003193782,
+        "edge_before": 3.95483259845261,
+        "edge_after": 4.57198725761299,
+        "feature_counts_not_worse": false,
+        "per_view_not_worse": false,
+        "reason": "Candidate failed reserved-view paint gates; preserve control.",
+        "limitation": "Development-view validation and appearance metrics, not a general semantic quality score."
+      },
+      "completion_screen": null,
+      "geometry_and_uv_unchanged": true,
+      "applied_to_final_model": false
+    },
+    "fisher_2k": {
+      "run": {
+        "source": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+        "source_sha256": "aa373ce8f26bb3ed2d0937c5f1768e219eb71a98fb6d93eac7015e5c8256c81b",
+        "reference_hashes": {
+          "front": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3",
+          "left": "d390a02453b873845a9178ef91150558130b5e58b3a6cb91328d564134c1c09d",
+          "back": "3ae347db2fde9e1348a4584249e2a5e21373fcd42182082b5e33fe3160611ec9",
+          "right": "d9cbee255836b3488b97dc9f3e4db55bb330864e4fa66e2d5bf70dc15d025ab4"
+        },
+        "texture_size": 2048,
+        "render_size": 512,
+        "seed": 0,
+        "conditioning_views": [
+          "front",
+          "left",
+          "back",
+          "right"
+        ],
+        "seconds": 214.7,
+        "neural_paint_seconds": 21.94,
+        "peak_allocated_mb": 4303.24462890625,
+        "peak_reserved_mb": 4560.0,
+        "source_unchanged": true
+      },
+      "head_metrics": {
+        "control": {
+          "front": {
+            "valid": true,
+            "rgb_mae": 0.05017346191794774,
+            "edge_chamfer_pixels": 0.5562558460369487,
+            "dark_feature_count": 5,
+            "reference_dark_feature_count": 5
+          },
+          "left": {
+            "valid": true,
+            "rgb_mae": 0.06484348125214998,
+            "edge_chamfer_pixels": 1.0370418759201492,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "right": {
+            "valid": true,
+            "rgb_mae": 0.03406379053271473,
+            "edge_chamfer_pixels": 0.8966663997459747,
+            "dark_feature_count": 1,
+            "reference_dark_feature_count": 2
+          },
+          "front_left": {
+            "valid": true,
+            "rgb_mae": 0.16115221561326304,
+            "edge_chamfer_pixels": 1.760379820885868,
+            "dark_feature_count": 1,
+            "reference_dark_feature_count": 3
+          },
+          "front_right": {
+            "valid": true,
+            "rgb_mae": 0.18914570448641502,
+            "edge_chamfer_pixels": 2.0140289794080353,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 3
+          },
+          "back": {
+            "valid": true,
+            "rgb_mae": 0.03721052459365056,
+            "edge_chamfer_pixels": 1.3024772660802586,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 0
+          },
+          "back_left": {
+            "valid": true,
+            "rgb_mae": 0.1228041047466492,
+            "edge_chamfer_pixels": 1.695948191850589,
+            "dark_feature_count": 1,
+            "reference_dark_feature_count": 0
+          },
+          "back_right": {
+            "valid": true,
+            "rgb_mae": 0.07149702577660276,
+            "edge_chamfer_pixels": 4.304508087784093,
+            "dark_feature_count": 0,
+            "reference_dark_feature_count": 1
+          }
+        },
+        "neural": {
+          "front": {
+            "valid": true,
+            "rgb_mae": 0.140930085392316,
+            "edge_chamfer_pixels": 1.604505517387799,
+            "dark_feature_count": 4,
+            "reference_dark_feature_count": 5
+          },
+          "left": {
+            "valid": true,
+            "rgb_mae": 0.16630463053856545,
+            "edge_chamfer_pixels": 2.6030619684537193,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 2
+          },
+          "right": {
+            "valid": true,
+            "rgb_mae": 0.10874950640322135,
+            "edge_chamfer_pixels": 3.2868534849610374,
+            "dark_feature_count": 1,
+            "reference_dark_feature_count": 2
+          },
+          "front_left": {
+            "valid": true,
+            "rgb_mae": 0.19029611360962007,
+            "edge_chamfer_pixels": 2.3303845336081928,
+            "dark_feature_count": 4,
+            "reference_dark_feature_count": 3
+          },
+          "front_right": {
+            "valid": true,
+            "rgb_mae": 0.23283061079217163,
+            "edge_chamfer_pixels": 2.597243737661969,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 3
+          },
+          "back": {
+            "valid": true,
+            "rgb_mae": 0.11584476510671018,
+            "edge_chamfer_pixels": 4.8391099464876355,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 0
+          },
+          "back_left": {
+            "valid": true,
+            "rgb_mae": 0.1511740931713572,
+            "edge_chamfer_pixels": 1.5661746728954924,
+            "dark_feature_count": 0,
+            "reference_dark_feature_count": 0
+          },
+          "back_right": {
+            "valid": true,
+            "rgb_mae": 0.0767735183961225,
+            "edge_chamfer_pixels": 3.5267093180295426,
+            "dark_feature_count": 0,
+            "reference_dark_feature_count": 1
+          }
+        }
+      },
+      "surface_metrics": {
+        "control": {
+          "front": {
+            "rgb_mae": 0.027639886663988495,
+            "pixels": 33727
+          },
+          "left": {
+            "rgb_mae": 0.05165072619030837,
+            "pixels": 22256
+          },
+          "right": {
+            "rgb_mae": 0.031254574384154465,
+            "pixels": 22227
+          },
+          "front_left": {
+            "rgb_mae": 0.10930495168615781,
+            "pixels": 30468
+          },
+          "front_right": {
+            "rgb_mae": 0.142882349728356,
+            "pixels": 30515
+          },
+          "back": {
+            "rgb_mae": 0.019725668452831305,
+            "pixels": 32706
+          },
+          "back_left": {
+            "rgb_mae": 0.09536312733734167,
+            "pixels": 28470
+          },
+          "back_right": {
+            "rgb_mae": 0.0758503231087293,
+            "pixels": 29768
+          }
+        },
+        "neural": {
+          "front": {
+            "rgb_mae": 0.11130362187274175,
+            "pixels": 33727
+          },
+          "left": {
+            "rgb_mae": 0.1308533382200232,
+            "pixels": 22256
+          },
+          "right": {
+            "rgb_mae": 0.11839501565986843,
+            "pixels": 22227
+          },
+          "front_left": {
+            "rgb_mae": 0.11709553192420463,
+            "pixels": 30468
+          },
+          "front_right": {
+            "rgb_mae": 0.15125958625298389,
+            "pixels": 30515
+          },
+          "back": {
+            "rgb_mae": 0.08234342882059975,
+            "pixels": 32706
+          },
+          "back_left": {
+            "rgb_mae": 0.08207042845237848,
+            "pixels": 28470
+          },
+          "back_right": {
+            "rgb_mae": 0.08319254961681885,
+            "pixels": 29768
+          }
+        }
+      },
+      "face_screen": {
+        "accepted": false,
+        "heldout_roles": [
+          "front_left",
+          "front_right"
+        ],
+        "geometry_unchanged": true,
+        "rgb_before": 0.17514896004983904,
+        "rgb_after": 0.21156336220089583,
+        "edge_before": 1.8872044001469517,
+        "edge_after": 2.463814135635081,
+        "feature_counts_not_worse": false,
+        "per_view_not_worse": false,
+        "reason": "Candidate failed reserved-view paint gates; preserve control.",
+        "limitation": "Development-view validation and appearance metrics, not a general semantic quality score."
+      },
+      "completion_screen": null,
+      "geometry_and_uv_unchanged": true,
+      "applied_to_final_model": false
+    },
+    "local-01": {
+      "run": {
+        "source": "58e682a2-907f-4925-98d4-373c755b190e",
+        "source_sha256": "75e59f6a1aa22f1c5f03b64ffca81675d2e78819dc8b17e3a082afdde56b0d2d",
+        "reference_hashes": {
+          "front": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a",
+          "left": "7e7d1a24f7cdf996061fb01ce02e5d39712b1c919c2fbdb026b2a9b2b1a55f7b",
+          "back": "f08b5644aa9a3105f9cad30f1e525f1202ab0ee3e0c6f4df9343f86f5cb2c690",
+          "right": "7fe8ae98e17ac40bf9669f8b01c383fb1b47c69ceb30d958e700267d80b02a98"
+        },
+        "generated_images_sha256": {
+          "generated-0.png": "c3cebcd7ca7cc77591e2b546cc73181a15685ba4cc09a473587a4a196582d72e",
+          "generated-1.png": "5f4818fda808ec067e6e6f33ca1962425f6fbacd3abd60b1ad8d2b41a980bf89",
+          "generated-2.png": "2898496e412fa6bd6f8fbf7829c2bf010f644b379ef9d5ca3345517983585b7e",
+          "generated-3.png": "999a745c524d2c7ccf80e506cbefe949232a8241e18c55503018160518bd77ce",
+          "generated-4.png": "86aede33292dd69b6b5bf77d3c87e0048bc5dc099539bb3a9397cf713d129ac0",
+          "generated-5.png": "fd981553ce8b11cf3fb3b77b80a3a2210d264915732fcf38a031350f2a0a8e45"
+        },
+        "generated_images_unchanged": true,
+        "texture_size": 2048,
+        "render_size": 512,
+        "conditioning_views": [
+          "front",
+          "left",
+          "back",
+          "right"
+        ],
+        "seconds": 7.27,
+        "neural_paint_seconds": 0,
+        "prior_neural_paint_seconds": 21.64,
+        "new_neural_inference_executed": false,
+        "neural_inference_reused": true,
+        "paint_method": "local",
+        "completion": {
+          "method": "same connected normal/part patch, eight agreeing anchors; neural contributes only bounded local variation",
+          "applied_texels": 4918,
+          "eligible_texels": 201990,
+          "radius_fraction": 0.01,
+          "strength": 0.35,
+          "observed_unchanged": true,
+          "outside_eligible_unchanged": true,
+          "limitation": "Geometric patches are not semantic materials. Estimates do not recover hidden factual details or fix face duplication."
+        },
+        "edited_texels": 4918,
+        "occupied_texels": 2437000,
+        "observed_pixels_unchanged": true,
+        "protected_pixels_unchanged": true,
+        "outside_eligible_pixels_unchanged": true,
+        "source_unchanged": true,
+        "gpu_memory_measured_for_completion": false,
+        "prior_bake_peak_allocated_mb": 616.767578125,
+        "prior_bake_peak_reserved_mb": 794.0,
+        "neural_texture_sha256": "3adc74bff34019cac50cac719ad4dee1fc7d8cd98147e70c0dede0710cdde42b"
+      },
+      "head_metrics": {
+        "control": {
+          "front": {
+            "valid": true,
+            "rgb_mae": 0.021174892095202864,
+            "edge_chamfer_pixels": 1.8809772282528365,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "left": {
+            "valid": true,
+            "rgb_mae": 0.08808193611144495,
+            "edge_chamfer_pixels": 7.934828335801246,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "right": {
+            "valid": true,
+            "rgb_mae": 0.08745678648896739,
+            "edge_chamfer_pixels": 8.991033327262105,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "front_left": {
+            "valid": true,
+            "rgb_mae": 0.06804792892284398,
+            "edge_chamfer_pixels": 4.13612325857449,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "front_right": {
+            "valid": true,
+            "rgb_mae": 0.07477731295711318,
+            "edge_chamfer_pixels": 3.7735419383307294,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 1
+          },
+          "back_left": {
+            "valid": true,
+            "rgb_mae": 0.0854739004906389,
+            "edge_chamfer_pixels": 7.410485887455929,
+            "dark_feature_count": 0,
+            "reference_dark_feature_count": 0
+          }
+        },
+        "neural": {
+          "front": {
+            "valid": true,
+            "rgb_mae": 0.021174892095202864,
+            "edge_chamfer_pixels": 1.8809772282528365,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "left": {
+            "valid": true,
+            "rgb_mae": 0.08808193611144495,
+            "edge_chamfer_pixels": 7.934828335801246,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "right": {
+            "valid": true,
+            "rgb_mae": 0.08745678648896739,
+            "edge_chamfer_pixels": 8.991033327262105,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "front_left": {
+            "valid": true,
+            "rgb_mae": 0.06804792892284398,
+            "edge_chamfer_pixels": 4.13612325857449,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "front_right": {
+            "valid": true,
+            "rgb_mae": 0.07477731295711318,
+            "edge_chamfer_pixels": 3.7735419383307294,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 1
+          },
+          "back_left": {
+            "valid": true,
+            "rgb_mae": 0.0854739004906389,
+            "edge_chamfer_pixels": 7.410485887455929,
+            "dark_feature_count": 0,
+            "reference_dark_feature_count": 0
+          }
+        }
+      },
+      "surface_metrics": {
+        "control": {
+          "front": {
+            "rgb_mae": 0.035896895306681165,
+            "pixels": 63614
+          },
+          "left": {
+            "rgb_mae": 0.04048433143964604,
+            "pixels": 77188
+          },
+          "right": {
+            "rgb_mae": 0.03815307790026859,
+            "pixels": 75081
+          },
+          "front_left": {
+            "rgb_mae": 0.19987452409052503,
+            "pixels": 75394
+          },
+          "front_right": {
+            "rgb_mae": 0.19576437970445926,
+            "pixels": 74381
+          },
+          "back": {
+            "rgb_mae": 0.026773374529505876,
+            "pixels": 60974
+          },
+          "back_left": {
+            "rgb_mae": 0.1676627344170986,
+            "pixels": 74655
+          },
+          "back_right": {
+            "rgb_mae": 0.17218005103300507,
+            "pixels": 75207
+          }
+        },
+        "neural": {
+          "front": {
+            "rgb_mae": 0.03586903117269167,
+            "pixels": 63614
+          },
+          "left": {
+            "rgb_mae": 0.040477879151522414,
+            "pixels": 77188
+          },
+          "right": {
+            "rgb_mae": 0.038148307453222854,
+            "pixels": 75081
+          },
+          "front_left": {
+            "rgb_mae": 0.19988333185092483,
+            "pixels": 75394
+          },
+          "front_right": {
+            "rgb_mae": 0.19576304406222228,
+            "pixels": 74381
+          },
+          "back": {
+            "rgb_mae": 0.02676336276192724,
+            "pixels": 60974
+          },
+          "back_left": {
+            "rgb_mae": 0.16758120907372168,
+            "pixels": 74655
+          },
+          "back_right": {
+            "rgb_mae": 0.1720970730804765,
+            "pixels": 75207
+          }
+        }
+      },
+      "face_screen": {
+        "accepted": false,
+        "heldout_roles": [
+          "front_left",
+          "front_right"
+        ],
+        "geometry_unchanged": true,
+        "rgb_before": 0.07141262093997858,
+        "rgb_after": 0.07141262093997858,
+        "edge_before": 3.95483259845261,
+        "edge_after": 3.95483259845261,
+        "feature_counts_not_worse": true,
+        "per_view_not_worse": true,
+        "reason": "Candidate failed reserved-view paint gates; preserve control.",
+        "limitation": "Development-view validation and appearance metrics, not a general semantic quality score."
+      },
+      "completion_screen": {
+        "accepted": false,
+        "reasons": [
+          "insufficient_reserved_gain"
+        ],
+        "heldout_roles": [
+          "front_left",
+          "front_right",
+          "back_left",
+          "back_right"
+        ],
+        "reserved_rgb_improvement": 0.00021350793641627952,
+        "applied_to_final_model": false,
+        "full_visual_acceptance": false,
+        "limitation": "Known development images and predicted provenance. Preserving prior defects is not proof of correct faces or anatomy."
+      },
+      "geometry_and_uv_unchanged": true,
+      "applied_to_final_model": false
+    },
+    "hybrid-01": {
+      "run": {
+        "source": "58e682a2-907f-4925-98d4-373c755b190e",
+        "source_sha256": "75e59f6a1aa22f1c5f03b64ffca81675d2e78819dc8b17e3a082afdde56b0d2d",
+        "reference_hashes": {
+          "front": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a",
+          "left": "7e7d1a24f7cdf996061fb01ce02e5d39712b1c919c2fbdb026b2a9b2b1a55f7b",
+          "back": "f08b5644aa9a3105f9cad30f1e525f1202ab0ee3e0c6f4df9343f86f5cb2c690",
+          "right": "7fe8ae98e17ac40bf9669f8b01c383fb1b47c69ceb30d958e700267d80b02a98"
+        },
+        "generated_images_sha256": {
+          "generated-0.png": "c3cebcd7ca7cc77591e2b546cc73181a15685ba4cc09a473587a4a196582d72e",
+          "generated-1.png": "5f4818fda808ec067e6e6f33ca1962425f6fbacd3abd60b1ad8d2b41a980bf89",
+          "generated-2.png": "2898496e412fa6bd6f8fbf7829c2bf010f644b379ef9d5ca3345517983585b7e",
+          "generated-3.png": "999a745c524d2c7ccf80e506cbefe949232a8241e18c55503018160518bd77ce",
+          "generated-4.png": "86aede33292dd69b6b5bf77d3c87e0048bc5dc099539bb3a9397cf713d129ac0",
+          "generated-5.png": "fd981553ce8b11cf3fb3b77b80a3a2210d264915732fcf38a031350f2a0a8e45"
+        },
+        "generated_images_unchanged": true,
+        "texture_size": 2048,
+        "render_size": 512,
+        "conditioning_views": [
+          "front",
+          "left",
+          "back",
+          "right"
+        ],
+        "seconds": 8.41,
+        "neural_paint_seconds": 0,
+        "prior_neural_paint_seconds": 21.64,
+        "new_neural_inference_executed": false,
+        "neural_inference_reused": true,
+        "paint_method": "hybrid",
+        "completion": {
+          "method": "same connected normal/part patch, eight agreeing anchors; neural contributes only bounded local variation",
+          "applied_texels": 4918,
+          "eligible_texels": 201990,
+          "radius_fraction": 0.01,
+          "strength": 0.35,
+          "observed_unchanged": true,
+          "outside_eligible_unchanged": true,
+          "limitation": "Geometric patches are not semantic materials. Estimates do not recover hidden factual details or fix face duplication."
+        },
+        "edited_texels": 4918,
+        "occupied_texels": 2437000,
+        "observed_pixels_unchanged": true,
+        "protected_pixels_unchanged": true,
+        "outside_eligible_pixels_unchanged": true,
+        "source_unchanged": true,
+        "gpu_memory_measured_for_completion": false,
+        "prior_bake_peak_allocated_mb": 616.767578125,
+        "prior_bake_peak_reserved_mb": 794.0,
+        "neural_texture_sha256": "3adc74bff34019cac50cac719ad4dee1fc7d8cd98147e70c0dede0710cdde42b"
+      },
+      "head_metrics": {
+        "control": {
+          "front": {
+            "valid": true,
+            "rgb_mae": 0.021174892095202864,
+            "edge_chamfer_pixels": 1.8809772282528365,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "left": {
+            "valid": true,
+            "rgb_mae": 0.08808193611144495,
+            "edge_chamfer_pixels": 7.934828335801246,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "right": {
+            "valid": true,
+            "rgb_mae": 0.08745678648896739,
+            "edge_chamfer_pixels": 8.991033327262105,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "front_left": {
+            "valid": true,
+            "rgb_mae": 0.06804792892284398,
+            "edge_chamfer_pixels": 4.13612325857449,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "front_right": {
+            "valid": true,
+            "rgb_mae": 0.07477731295711318,
+            "edge_chamfer_pixels": 3.7735419383307294,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 1
+          },
+          "back_left": {
+            "valid": true,
+            "rgb_mae": 0.0854739004906389,
+            "edge_chamfer_pixels": 7.410485887455929,
+            "dark_feature_count": 0,
+            "reference_dark_feature_count": 0
+          }
+        },
+        "neural": {
+          "front": {
+            "valid": true,
+            "rgb_mae": 0.021174892095202864,
+            "edge_chamfer_pixels": 1.8809772282528365,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "left": {
+            "valid": true,
+            "rgb_mae": 0.08808193611144495,
+            "edge_chamfer_pixels": 7.934828335801246,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "right": {
+            "valid": true,
+            "rgb_mae": 0.08745678648896739,
+            "edge_chamfer_pixels": 8.991033327262105,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "front_left": {
+            "valid": true,
+            "rgb_mae": 0.06804792892284398,
+            "edge_chamfer_pixels": 4.13612325857449,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "front_right": {
+            "valid": true,
+            "rgb_mae": 0.07477731295711318,
+            "edge_chamfer_pixels": 3.7735419383307294,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 1
+          },
+          "back_left": {
+            "valid": true,
+            "rgb_mae": 0.0854739004906389,
+            "edge_chamfer_pixels": 7.410485887455929,
+            "dark_feature_count": 0,
+            "reference_dark_feature_count": 0
+          }
+        }
+      },
+      "surface_metrics": {
+        "control": {
+          "front": {
+            "rgb_mae": 0.035896895306681165,
+            "pixels": 63614
+          },
+          "left": {
+            "rgb_mae": 0.04048433143964604,
+            "pixels": 77188
+          },
+          "right": {
+            "rgb_mae": 0.038142109354141536,
+            "pixels": 75081
+          },
+          "front_left": {
+            "rgb_mae": 0.19987707279284542,
+            "pixels": 75394
+          },
+          "front_right": {
+            "rgb_mae": 0.19576495965437796,
+            "pixels": 74381
+          },
+          "back": {
+            "rgb_mae": 0.02677331021408246,
+            "pixels": 60974
+          },
+          "back_left": {
+            "rgb_mae": 0.1676627344170986,
+            "pixels": 74655
+          },
+          "back_right": {
+            "rgb_mae": 0.17217794790517602,
+            "pixels": 75207
+          }
+        },
+        "neural": {
+          "front": {
+            "rgb_mae": 0.035869133916548564,
+            "pixels": 63614
+          },
+          "left": {
+            "rgb_mae": 0.040477862216382984,
+            "pixels": 77188
+          },
+          "right": {
+            "rgb_mae": 0.03814834227400421,
+            "pixels": 75081
+          },
+          "front_left": {
+            "rgb_mae": 0.19988347055581301,
+            "pixels": 75394
+          },
+          "front_right": {
+            "rgb_mae": 0.19576362401214098,
+            "pixels": 74381
+          },
+          "back": {
+            "rgb_mae": 0.02676336276192724,
+            "pixels": 60974
+          },
+          "back_left": {
+            "rgb_mae": 0.16758085887894775,
+            "pixels": 74655
+          },
+          "back_right": {
+            "rgb_mae": 0.17209656902504641,
+            "pixels": 75207
+          }
+        }
+      },
+      "face_screen": {
+        "accepted": false,
+        "heldout_roles": [
+          "front_left",
+          "front_right"
+        ],
+        "geometry_unchanged": true,
+        "rgb_before": 0.07141262093997858,
+        "rgb_after": 0.07141262093997858,
+        "edge_before": 3.95483259845261,
+        "edge_after": 3.95483259845261,
+        "feature_counts_not_worse": true,
+        "per_view_not_worse": true,
+        "reason": "Candidate failed reserved-view paint gates; preserve control.",
+        "limitation": "Development-view validation and appearance metrics, not a general semantic quality score."
+      },
+      "completion_screen": {
+        "accepted": false,
+        "reasons": [
+          "insufficient_reserved_gain"
+        ],
+        "heldout_roles": [
+          "front_left",
+          "front_right",
+          "back_left",
+          "back_right"
+        ],
+        "reserved_rgb_improvement": 0.00021508635671940723,
+        "applied_to_final_model": false,
+        "full_visual_acceptance": false,
+        "limitation": "Known development images and predicted provenance. Preserving prior defects is not proof of correct faces or anatomy."
+      },
+      "geometry_and_uv_unchanged": true,
+      "applied_to_final_model": false
+    },
+    "local-02": {
+      "run": {
+        "source": "58e682a2-907f-4925-98d4-373c755b190e",
+        "source_sha256": "75e59f6a1aa22f1c5f03b64ffca81675d2e78819dc8b17e3a082afdde56b0d2d",
+        "reference_hashes": {
+          "front": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a",
+          "left": "7e7d1a24f7cdf996061fb01ce02e5d39712b1c919c2fbdb026b2a9b2b1a55f7b",
+          "back": "f08b5644aa9a3105f9cad30f1e525f1202ab0ee3e0c6f4df9343f86f5cb2c690",
+          "right": "7fe8ae98e17ac40bf9669f8b01c383fb1b47c69ceb30d958e700267d80b02a98"
+        },
+        "generated_images_sha256": {
+          "generated-0.png": "c3cebcd7ca7cc77591e2b546cc73181a15685ba4cc09a473587a4a196582d72e",
+          "generated-1.png": "5f4818fda808ec067e6e6f33ca1962425f6fbacd3abd60b1ad8d2b41a980bf89",
+          "generated-2.png": "2898496e412fa6bd6f8fbf7829c2bf010f644b379ef9d5ca3345517983585b7e",
+          "generated-3.png": "999a745c524d2c7ccf80e506cbefe949232a8241e18c55503018160518bd77ce",
+          "generated-4.png": "86aede33292dd69b6b5bf77d3c87e0048bc5dc099539bb3a9397cf713d129ac0",
+          "generated-5.png": "fd981553ce8b11cf3fb3b77b80a3a2210d264915732fcf38a031350f2a0a8e45"
+        },
+        "generated_images_unchanged": true,
+        "texture_size": 2048,
+        "render_size": 512,
+        "conditioning_views": [
+          "front",
+          "left",
+          "back",
+          "right"
+        ],
+        "seconds": 11.84,
+        "neural_paint_seconds": 0,
+        "prior_neural_paint_seconds": 21.64,
+        "new_neural_inference_executed": false,
+        "neural_inference_reused": true,
+        "paint_method": "local",
+        "completion": {
+          "method": "same connected normal/part patch, eight agreeing anchors; neural contributes only bounded local variation",
+          "applied_texels": 11840,
+          "eligible_texels": 201990,
+          "radius_fraction": 0.02,
+          "strength": 0.35,
+          "observed_unchanged": true,
+          "outside_eligible_unchanged": true,
+          "limitation": "Geometric patches are not semantic materials. Estimates do not recover hidden factual details or fix face duplication."
+        },
+        "edited_texels": 11840,
+        "occupied_texels": 2437000,
+        "observed_pixels_unchanged": true,
+        "protected_pixels_unchanged": true,
+        "outside_eligible_pixels_unchanged": true,
+        "source_unchanged": true,
+        "gpu_memory_measured_for_completion": false,
+        "prior_bake_peak_allocated_mb": 616.767578125,
+        "prior_bake_peak_reserved_mb": 794.0,
+        "neural_texture_sha256": "3adc74bff34019cac50cac719ad4dee1fc7d8cd98147e70c0dede0710cdde42b"
+      },
+      "head_metrics": {
+        "control": {
+          "front": {
+            "valid": true,
+            "rgb_mae": 0.021174892095202864,
+            "edge_chamfer_pixels": 1.8809772282528365,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "left": {
+            "valid": true,
+            "rgb_mae": 0.08808193611144495,
+            "edge_chamfer_pixels": 7.934828335801246,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "right": {
+            "valid": true,
+            "rgb_mae": 0.08745678648896739,
+            "edge_chamfer_pixels": 8.991033327262105,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "front_left": {
+            "valid": true,
+            "rgb_mae": 0.06804792892284398,
+            "edge_chamfer_pixels": 4.13612325857449,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "front_right": {
+            "valid": true,
+            "rgb_mae": 0.07477731295711318,
+            "edge_chamfer_pixels": 3.7735419383307294,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 1
+          },
+          "back_left": {
+            "valid": true,
+            "rgb_mae": 0.0854739004906389,
+            "edge_chamfer_pixels": 7.410485887455929,
+            "dark_feature_count": 0,
+            "reference_dark_feature_count": 0
+          }
+        },
+        "neural": {
+          "front": {
+            "valid": true,
+            "rgb_mae": 0.021174892095202864,
+            "edge_chamfer_pixels": 1.8809772282528365,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "left": {
+            "valid": true,
+            "rgb_mae": 0.08808193611144495,
+            "edge_chamfer_pixels": 7.934828335801246,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "right": {
+            "valid": true,
+            "rgb_mae": 0.08745678648896739,
+            "edge_chamfer_pixels": 8.991033327262105,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "front_left": {
+            "valid": true,
+            "rgb_mae": 0.06804792892284398,
+            "edge_chamfer_pixels": 4.13612325857449,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "front_right": {
+            "valid": true,
+            "rgb_mae": 0.07477731295711318,
+            "edge_chamfer_pixels": 3.7735419383307294,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 1
+          },
+          "back_left": {
+            "valid": true,
+            "rgb_mae": 0.0854739004906389,
+            "edge_chamfer_pixels": 7.410485887455929,
+            "dark_feature_count": 0,
+            "reference_dark_feature_count": 0
+          }
+        }
+      },
+      "surface_metrics": {
+        "control": {
+          "front": {
+            "rgb_mae": 0.035896895306681165,
+            "pixels": 63614
+          },
+          "left": {
+            "rgb_mae": 0.04048433143964604,
+            "pixels": 77188
+          },
+          "right": {
+            "rgb_mae": 0.03815307790026859,
+            "pixels": 75081
+          },
+          "front_left": {
+            "rgb_mae": 0.19987707279284542,
+            "pixels": 75394
+          },
+          "front_right": {
+            "rgb_mae": 0.19576437970445926,
+            "pixels": 74381
+          },
+          "back": {
+            "rgb_mae": 0.02677331021408246,
+            "pixels": 60974
+          },
+          "back_left": {
+            "rgb_mae": 0.1676627344170986,
+            "pixels": 74655
+          },
+          "back_right": {
+            "rgb_mae": 0.17218036389499622,
+            "pixels": 75207
+          }
+        },
+        "neural": {
+          "front": {
+            "rgb_mae": 0.03586397617493251,
+            "pixels": 63614
+          },
+          "left": {
+            "rgb_mae": 0.0404722736203704,
+            "pixels": 77188
+          },
+          "right": {
+            "rgb_mae": 0.03814461645039914,
+            "pixels": 75081
+          },
+          "front_left": {
+            "rgb_mae": 0.19987851185606037,
+            "pixels": 75394
+          },
+          "front_right": {
+            "rgb_mae": 0.19575121659872904,
+            "pixels": 74381
+          },
+          "back": {
+            "rgb_mae": 0.026755923611285298,
+            "pixels": 60974
+          },
+          "back_left": {
+            "rgb_mae": 0.16751337634600644,
+            "pixels": 74655
+          },
+          "back_right": {
+            "rgb_mae": 0.17201079269581968,
+            "pixels": 75207
+          }
+        }
+      },
+      "face_screen": {
+        "accepted": false,
+        "heldout_roles": [
+          "front_left",
+          "front_right"
+        ],
+        "geometry_unchanged": true,
+        "rgb_before": 0.07141262093997858,
+        "rgb_after": 0.07141262093997858,
+        "edge_before": 3.95483259845261,
+        "edge_after": 3.95483259845261,
+        "feature_counts_not_worse": true,
+        "per_view_not_worse": true,
+        "reason": "Candidate failed reserved-view paint gates; preserve control.",
+        "limitation": "Development-view validation and appearance metrics, not a general semantic quality score."
+      },
+      "completion_screen": {
+        "accepted": false,
+        "reasons": [
+          "insufficient_reserved_gain"
+        ],
+        "heldout_roles": [
+          "front_left",
+          "front_right",
+          "back_left",
+          "back_right"
+        ],
+        "reserved_rgb_improvement": 0.00044957207111995245,
+        "applied_to_final_model": false,
+        "full_visual_acceptance": false,
+        "limitation": "Known development images and predicted provenance. Preserving prior defects is not proof of correct faces or anatomy."
+      },
+      "geometry_and_uv_unchanged": true,
+      "applied_to_final_model": false
+    },
+    "hybrid-02": {
+      "run": {
+        "source": "58e682a2-907f-4925-98d4-373c755b190e",
+        "source_sha256": "75e59f6a1aa22f1c5f03b64ffca81675d2e78819dc8b17e3a082afdde56b0d2d",
+        "reference_hashes": {
+          "front": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a",
+          "left": "7e7d1a24f7cdf996061fb01ce02e5d39712b1c919c2fbdb026b2a9b2b1a55f7b",
+          "back": "f08b5644aa9a3105f9cad30f1e525f1202ab0ee3e0c6f4df9343f86f5cb2c690",
+          "right": "7fe8ae98e17ac40bf9669f8b01c383fb1b47c69ceb30d958e700267d80b02a98"
+        },
+        "generated_images_sha256": {
+          "generated-0.png": "c3cebcd7ca7cc77591e2b546cc73181a15685ba4cc09a473587a4a196582d72e",
+          "generated-1.png": "5f4818fda808ec067e6e6f33ca1962425f6fbacd3abd60b1ad8d2b41a980bf89",
+          "generated-2.png": "2898496e412fa6bd6f8fbf7829c2bf010f644b379ef9d5ca3345517983585b7e",
+          "generated-3.png": "999a745c524d2c7ccf80e506cbefe949232a8241e18c55503018160518bd77ce",
+          "generated-4.png": "86aede33292dd69b6b5bf77d3c87e0048bc5dc099539bb3a9397cf713d129ac0",
+          "generated-5.png": "fd981553ce8b11cf3fb3b77b80a3a2210d264915732fcf38a031350f2a0a8e45"
+        },
+        "generated_images_unchanged": true,
+        "texture_size": 2048,
+        "render_size": 512,
+        "conditioning_views": [
+          "front",
+          "left",
+          "back",
+          "right"
+        ],
+        "seconds": 12.91,
+        "neural_paint_seconds": 0,
+        "prior_neural_paint_seconds": 21.64,
+        "new_neural_inference_executed": false,
+        "neural_inference_reused": true,
+        "paint_method": "hybrid",
+        "completion": {
+          "method": "same connected normal/part patch, eight agreeing anchors; neural contributes only bounded local variation",
+          "applied_texels": 11840,
+          "eligible_texels": 201990,
+          "radius_fraction": 0.02,
+          "strength": 0.35,
+          "observed_unchanged": true,
+          "outside_eligible_unchanged": true,
+          "limitation": "Geometric patches are not semantic materials. Estimates do not recover hidden factual details or fix face duplication."
+        },
+        "edited_texels": 11840,
+        "occupied_texels": 2437000,
+        "observed_pixels_unchanged": true,
+        "protected_pixels_unchanged": true,
+        "outside_eligible_pixels_unchanged": true,
+        "source_unchanged": true,
+        "gpu_memory_measured_for_completion": false,
+        "prior_bake_peak_allocated_mb": 616.767578125,
+        "prior_bake_peak_reserved_mb": 794.0,
+        "neural_texture_sha256": "3adc74bff34019cac50cac719ad4dee1fc7d8cd98147e70c0dede0710cdde42b"
+      },
+      "head_metrics": {
+        "control": {
+          "front": {
+            "valid": true,
+            "rgb_mae": 0.021174892095202864,
+            "edge_chamfer_pixels": 1.8809772282528365,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "left": {
+            "valid": true,
+            "rgb_mae": 0.08808193611144495,
+            "edge_chamfer_pixels": 7.934828335801246,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "right": {
+            "valid": true,
+            "rgb_mae": 0.08745678648896739,
+            "edge_chamfer_pixels": 8.991033327262105,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "front_left": {
+            "valid": true,
+            "rgb_mae": 0.06804792892284398,
+            "edge_chamfer_pixels": 4.13612325857449,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "front_right": {
+            "valid": true,
+            "rgb_mae": 0.07477731295711318,
+            "edge_chamfer_pixels": 3.7735419383307294,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 1
+          },
+          "back_left": {
+            "valid": true,
+            "rgb_mae": 0.0854739004906389,
+            "edge_chamfer_pixels": 7.410485887455929,
+            "dark_feature_count": 0,
+            "reference_dark_feature_count": 0
+          }
+        },
+        "neural": {
+          "front": {
+            "valid": true,
+            "rgb_mae": 0.021174892095202864,
+            "edge_chamfer_pixels": 1.8809772282528365,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "left": {
+            "valid": true,
+            "rgb_mae": 0.08808193611144495,
+            "edge_chamfer_pixels": 7.934828335801246,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "right": {
+            "valid": true,
+            "rgb_mae": 0.08745678648896739,
+            "edge_chamfer_pixels": 8.991033327262105,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 2
+          },
+          "front_left": {
+            "valid": true,
+            "rgb_mae": 0.06804792892284398,
+            "edge_chamfer_pixels": 4.13612325857449,
+            "dark_feature_count": 3,
+            "reference_dark_feature_count": 1
+          },
+          "front_right": {
+            "valid": true,
+            "rgb_mae": 0.07477731295711318,
+            "edge_chamfer_pixels": 3.7735419383307294,
+            "dark_feature_count": 2,
+            "reference_dark_feature_count": 1
+          },
+          "back_left": {
+            "valid": true,
+            "rgb_mae": 0.0854739004906389,
+            "edge_chamfer_pixels": 7.410485887455929,
+            "dark_feature_count": 0,
+            "reference_dark_feature_count": 0
+          }
+        }
+      },
+      "surface_metrics": {
+        "control": {
+          "front": {
+            "rgb_mae": 0.035896895306681165,
+            "pixels": 63614
+          },
+          "left": {
+            "rgb_mae": 0.04048433143964604,
+            "pixels": 77188
+          },
+          "right": {
+            "rgb_mae": 0.03815307790026859,
+            "pixels": 75081
+          },
+          "front_left": {
+            "rgb_mae": 0.19987707279284542,
+            "pixels": 75394
+          },
+          "front_right": {
+            "rgb_mae": 0.19576437970445926,
+            "pixels": 74381
+          },
+          "back": {
+            "rgb_mae": 0.02677331021408246,
+            "pixels": 60974
+          },
+          "back_left": {
+            "rgb_mae": 0.1676627344170986,
+            "pixels": 74655
+          },
+          "back_right": {
+            "rgb_mae": 0.1721749757162606,
+            "pixels": 75207
+          }
+        },
+        "neural": {
+          "front": {
+            "rgb_mae": 0.035866031052070375,
+            "pixels": 63614
+          },
+          "left": {
+            "rgb_mae": 0.0404722736203704,
+            "pixels": 77188
+          },
+          "right": {
+            "rgb_mae": 0.03815144132354486,
+            "pixels": 75081
+          },
+          "front_left": {
+            "rgb_mae": 0.19988132063004613,
+            "pixels": 75394
+          },
+          "front_right": {
+            "rgb_mae": 0.19574907254145385,
+            "pixels": 74381
+          },
+          "back": {
+            "rgb_mae": 0.026755923611285298,
+            "pixels": 60974
+          },
+          "back_left": {
+            "rgb_mae": 0.16751257089802632,
+            "pixels": 74655
+          },
+          "back_right": {
+            "rgb_mae": 0.17201002792206363,
+            "pixels": 75207
+          }
+        }
+      },
+      "face_screen": {
+        "accepted": false,
+        "heldout_roles": [
+          "front_left",
+          "front_right"
+        ],
+        "geometry_unchanged": true,
+        "rgb_before": 0.07141262093997858,
+        "rgb_after": 0.07141262093997858,
+        "edge_before": 3.95483259845261,
+        "edge_after": 3.95483259845261,
+        "feature_counts_not_worse": true,
+        "per_view_not_worse": true,
+        "reason": "Candidate failed reserved-view paint gates; preserve control.",
+        "limitation": "Development-view validation and appearance metrics, not a general semantic quality score."
+      },
+      "completion_screen": {
+        "accepted": false,
+        "reasons": [
+          "insufficient_reserved_gain"
+        ],
+        "heldout_roles": [
+          "front_left",
+          "front_right",
+          "back_left",
+          "back_right"
+        ],
+        "reserved_rgb_improvement": 0.00044348046232522975,
+        "applied_to_final_model": false,
+        "full_visual_acceptance": false,
+        "limitation": "Known development images and predicted provenance. Preserving prior defects is not proof of correct faces or anatomy."
+      },
+      "geometry_and_uv_unchanged": true,
+      "applied_to_final_model": false
+    }
+  }
+}

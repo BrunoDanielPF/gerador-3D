@@ -64,3 +64,5 @@ O script requer o controle local da capivara. `--reuse-delight` só aceita um tr
 Relatórios: `experimentos/pintura-neural-2026-12-10.json`. Artefatos completos em `data/experiments/neural-paint-pilot-v5/` e `data/experiments/neural-paint-multiref-v1/`, fora do Git. A procedência das imagens recortadas está em `images/neural-paint/sources.json`. Código de avaliação mantém `full_visual_acceptance=false`; a triagem facial sozinha não aprova o objeto inteiro.
 
 Validação: 172 testes Python e 30 JavaScript, verificação de sintaxe, dois GLBs neurais completos, preservação de geometria/UV e inspeção do GLB no navegador. Foi corrigida também a leitura UTF-8 dos scripts de revisão, com teste que protege nomes e rótulos em português.
+
+A etapa seguinte concluiu a ablação em 2.048 px e os ensaios de composição protegida, além de testar o pescador. Veja [novas medidas e limitações](BAKE-2K-E-COMPOSICAO.md).
