@@ -1,0 +1,717 @@
+{
+  "manifest": {
+    "status": "completed",
+    "input_sha256": {
+      "data\\experiments\\coherent-controls-v1\\fisher\\source.glb": "8faf1e07d6daa18d8b23bd392a92566f72fc736b871c3cd4f7199c839bc57553",
+      "data\\experiments\\coherent-controls-v1\\fisher\\report.json": "d493ce6bd012db1b1f107aeab19338b777eb73212dbf1f09417d11b1b7833743",
+      "data\\experiments\\coherent-controls-v1\\fisher\\references\\front.png": "dd70568452fe45841e6c901f01e4ecaffe68fecae662439c72572a08a79f31b3",
+      "data\\experiments\\coherent-controls-v1\\fisher\\references\\front_left.png": "1a5263a7e41aa580e165236a37373b4c97f7b535f7b7ba3b13eb942e54ae2c8e",
+      "data\\experiments\\coherent-controls-v1\\fisher\\references\\left.png": "38e04d340d7549ea2b95f1f3fa9c8d07fa49c55b5cdc4e3e38c9b7daacf4b6e8",
+      "data\\experiments\\coherent-controls-v1\\fisher\\references\\back_left.png": "95a0827ee2d5c8270334323ef650555a935f8531dbae511b64594cfdc9a3b1bf",
+      "data\\experiments\\coherent-controls-v1\\fisher\\references\\back.png": "02576d39a63c1840b69bf109f96a581adb88f6ac00355d45df411bbde3d397f0",
+      "data\\experiments\\coherent-controls-v1\\fisher\\references\\back_right.png": "80a2896c80c702090148994885ab7c85e590be5975c542255a854c885c6d1187",
+      "data\\experiments\\coherent-controls-v1\\fisher\\references\\right.png": "f458ac6ce70e63365e81e2fc540ed0297a8c2b1b87a4011569e9e596c2462291",
+      "data\\experiments\\coherent-controls-v1\\fisher\\references\\front_right.png": "d474dbb0ee3087ab922fa296e4f858afceef3314c96c67456e39438ec61bfd74",
+      "data\\experiments\\coherent-controls-v1\\cat\\source.glb": "3080b72711315b120fc507bd1503f8bfa8678cbcc947dc2cb782175f1dd61b42",
+      "data\\experiments\\coherent-controls-v1\\cat\\report.json": "ca4e9e1072a40bfada74386abcbb4f2a55b687dca09c4d2f0ac63098d8d491f9",
+      "data\\experiments\\coherent-controls-v1\\cat\\references\\front.png": "850561bcbd1d3fc4dbbf96899ae51e0e0361c1074a468c9f5499b319834edd16",
+      "data\\experiments\\coherent-controls-v1\\cat\\references\\front_left.png": "09e4ba1c225a47c466c21a1ae2f4e5fe41f78b475788a03be5abd78e048cd4a9",
+      "data\\experiments\\coherent-controls-v1\\cat\\references\\left.png": "03e82740e4ee433abdc4f85fde7834ce1a19d82b06092a3e6045437471d4b31b",
+      "data\\experiments\\coherent-controls-v1\\cat\\references\\back_left.png": "78b39a0334bf526cbc8104ffbbc68a3288b5f22e2bcac522fbb9c9f1cb4f5944",
+      "data\\experiments\\coherent-controls-v1\\cat\\references\\back.png": "f328dc83a242080a261214ce4ef8cdc76eef377754070a00bc2bb900e4df49c4",
+      "data\\experiments\\coherent-controls-v1\\cat\\references\\back_right.png": "4dab2e1d339fe13089fef78ba5306db542f631aa4f7fd82b074f50d586e2a9c3",
+      "data\\experiments\\coherent-controls-v1\\cat\\references\\right.png": "273a536cf4c0a32e562da4d9a8f24870124bcb36618be10b9012b014cf8c9c4c",
+      "data\\experiments\\coherent-controls-v1\\cat\\references\\front_right.png": "eb4e814a9fa81a15a5231820fced7184340fe8ec6f022803a8ae04fd037570aa",
+      "data\\experiments\\coherent-controls-v1\\capy\\source.glb": "a09dd59ecefcc07539127a6890190f4f3a24e7afb1135b738220d93abae84ca5",
+      "data\\experiments\\coherent-controls-v1\\capy\\report.json": "7cb9b40941039de3deeaebbd96553ebff7b8dbf0fc1f7f05284d2c74352e5af1",
+      "data\\experiments\\coherent-controls-v1\\capy\\references\\front.png": "b65ab2106e5437045e98e2ac3c35b5926c7bea5ec80a1137f2e11e3ae9a8c869",
+      "data\\experiments\\coherent-controls-v1\\capy\\references\\front_left.png": "a1c245894163ec992a1178e4fee4f69f447032f962a6355d1047025ee5f538ce",
+      "data\\experiments\\coherent-controls-v1\\capy\\references\\left.png": "b58a6bdca31a1e8e87434fcf682ee5a21fb1932127dd6813fc2622e058e2d9a7",
+      "data\\experiments\\coherent-controls-v1\\capy\\references\\back_left.png": "6cc021cf4087ba299c3a6d28ec38d37172191bf4272b9270db49aded1e799ce9",
+      "data\\experiments\\coherent-controls-v1\\capy\\references\\back.png": "d061ce4e1931dd1ff3cdaa2a8fd745d2cb2887a0f409e66e83a30732d5f37535",
+      "data\\experiments\\coherent-controls-v1\\capy\\references\\back_right.png": "ff2b7b5b7098ff78315a4756a0b49090b0d2f6c2bd28c19e883e7c493a97c0f6",
+      "data\\experiments\\coherent-controls-v1\\capy\\references\\right.png": "a05b6ab780642319f1a22764e77ba983c83a8e5e7bf7ebab2611f95d8b31f2a0",
+      "data\\experiments\\coherent-controls-v1\\capy\\references\\front_right.png": "1a8a60afa2a531ce2f829b8722894076ba755601b9c7fae0f18d635239fe44a4",
+      "data\\experiments\\coherent-controls-v1\\chest\\source.glb": "dd927bc6b80b0615a6a1f1c9f935dd827d05e7ca6af0da3f357a24fb970b3ba3",
+      "data\\experiments\\coherent-controls-v1\\chest\\report.json": "82e2e7b9d766e5a1cb82ed44c03dfa8484ada6174eb6841210902892cff8f8f3",
+      "data\\experiments\\coherent-controls-v1\\chest\\references\\front.png": "fc9191aa065108e99b3d864bf562b190ef8f8e48b3b27319c05604c339b8b944",
+      "data\\experiments\\coherent-controls-v1\\chest\\references\\front_left.png": "69f24831bbeb688cf8b1bba22414806ef24f4a345d52c83af66221c9a6d6da7f",
+      "data\\experiments\\coherent-controls-v1\\chest\\references\\left.png": "f41ffdb1c0fd829571538fd37288c0f883bdc131636eb27c2df3d033a608d314",
+      "data\\experiments\\coherent-controls-v1\\chest\\references\\back_left.png": "80c231b8389c974461def7f350c080b771b4604b2fd8c4aba3b39726eab69167",
+      "data\\experiments\\coherent-controls-v1\\chest\\references\\back.png": "73945afe3c0dad1cc2d1a2ae03fa657c73ad534ed9586429818b61864bb50f23",
+      "data\\experiments\\coherent-controls-v1\\chest\\references\\back_right.png": "331d6ca664afb94fc9db43ff39d82ef4120ac19fd6c6fffc829ab72b60bbb0e9",
+      "data\\experiments\\coherent-controls-v1\\chest\\references\\right.png": "4f23d19690c844a74226105093f0576a78bebb30d290753248ba39875b68145b",
+      "data\\experiments\\coherent-controls-v1\\chest\\references\\front_right.png": "bcb27bcc91f73f90167ff6d9378bd88be996df10651599f33afe37eb9964f697"
+    },
+    "code_sha256": {
+      "scripts/audit_known_surface_paint.py": "9bc248282998cd9f265033664951d0ee03bba78c3a8ddc15b1f38ed9f8c8e3bd",
+      "app/reference_views.py": "57e523655bf478bb4db57d6d512b9a9709222c6a0572f38bda99a404db12ede9",
+      "app/texturing.py": "e434739dbb5146be831d2ab4146ac4fc8af5ea136ab810f60b2bf2e75e8a4506"
+    },
+    "geometry_error": false,
+    "camera_error": false,
+    "conditioning_roles": [
+      "front",
+      "left",
+      "back",
+      "right"
+    ],
+    "reserved_roles": [
+      "front_left",
+      "back_left",
+      "back_right",
+      "front_right"
+    ],
+    "texture_resolution": 1024,
+    "variants": [
+      "raster_visibility",
+      "first_hit_visibility"
+    ],
+    "new_neural_inference": false,
+    "applied_to_production": false,
+    "limitation": "Identity roundtrip with known mesh/cameras. Residual includes image sampling, coverage, occlusion and UV resampling; not independent real-world evaluation.",
+    "source_unchanged": true
+  },
+  "results": {
+    "fisher": {
+      "variants": {
+        "raster_visibility": {
+          "stats": {
+            "texture": "model-texture.png",
+            "resolution": 1024,
+            "projected_texel_fraction": 0.0,
+            "uv_vertices": 24000,
+            "camera_fit": {
+              "position": [
+                0.0,
+                0.5780087825368238,
+                4.112746190534675
+              ],
+              "target": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "fov": 40,
+              "projection_enabled": true
+            },
+            "appearance_revision": "named-reference-views-v1",
+            "diagnostic_models": {
+              "conflicts": "diagnostics/conflicts.glb"
+            },
+            "reference_view_coverage": 0.8884,
+            "reference_views": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "projection_quality": {
+              "observed_fraction": 0.8883660939439,
+              "overlap_fraction": 0.3169946345681424,
+              "photometric_conflict_fraction": 0.0020441463246972675,
+              "conflict_fraction_of_overlap": 0.0064485202643322645,
+              "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector."
+            }
+          },
+          "triangles_preserved": true
+        },
+        "first_hit_visibility": {
+          "stats": {
+            "texture": "model-texture.png",
+            "resolution": 1024,
+            "projected_texel_fraction": 0.0,
+            "uv_vertices": 24000,
+            "camera_fit": {
+              "position": [
+                0.0,
+                0.5780087825368238,
+                4.112746190534675
+              ],
+              "target": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "fov": 40,
+              "projection_enabled": true
+            },
+            "appearance_revision": "named-reference-views-v1",
+            "diagnostic_models": {
+              "conflicts": "diagnostics/conflicts.glb"
+            },
+            "reference_view_coverage": 0.8849,
+            "reference_views": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "projection_quality": {
+              "observed_fraction": 0.8849109439614471,
+              "overlap_fraction": 0.311793819803979,
+              "photometric_conflict_fraction": 0.0014869807777886316,
+              "conflict_fraction_of_overlap": 0.004769115624945607,
+              "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector.",
+              "first_hit_visibility": {
+                "views": {
+                  "front": {
+                    "raster_candidates": 212948,
+                    "ray_rejected": 2300,
+                    "ray_visible": 210648
+                  },
+                  "left": {
+                    "raster_candidates": 150620,
+                    "ray_rejected": 1231,
+                    "ray_visible": 149389
+                  },
+                  "back": {
+                    "raster_candidates": 204222,
+                    "ray_rejected": 627,
+                    "ray_visible": 203595
+                  },
+                  "right": {
+                    "raster_candidates": 146792,
+                    "ray_rejected": 1350,
+                    "ray_visible": 145442
+                  }
+                },
+                "tolerance": 2e-05,
+                "limitation": "Rejects occluded projections on this LOD; does not identify parts or correct camera/geometry errors."
+              }
+            }
+          },
+          "triangles_preserved": true
+        }
+      },
+      "metrics": {
+        "front": {
+          "shared_pixels": 34407,
+          "raster_visibility": 0.008802406282387256,
+          "first_hit_visibility": 0.00879311380197435
+        },
+        "front_left": {
+          "shared_pixels": 32728,
+          "raster_visibility": 0.015065915071806138,
+          "first_hit_visibility": 0.015126929804236126
+        },
+        "left": {
+          "shared_pixels": 22698,
+          "raster_visibility": 0.008921074006578265,
+          "first_hit_visibility": 0.008905124174147745
+        },
+        "back_left": {
+          "shared_pixels": 30249,
+          "raster_visibility": 0.00967107269888052,
+          "first_hit_visibility": 0.009643272139945655
+        },
+        "back": {
+          "shared_pixels": 33967,
+          "raster_visibility": 0.0056428380615710155,
+          "first_hit_visibility": 0.0056788519209598955
+        },
+        "back_right": {
+          "shared_pixels": 32059,
+          "raster_visibility": 0.00804387979799519,
+          "first_hit_visibility": 0.008073318211771489
+        },
+        "right": {
+          "shared_pixels": 23317,
+          "raster_visibility": 0.008066898068697169,
+          "first_hit_visibility": 0.008021231618038442
+        },
+        "front_right": {
+          "shared_pixels": 29220,
+          "raster_visibility": 0.012561307993217434,
+          "first_hit_visibility": 0.01265538903746828
+        }
+      },
+      "reserved_rgb_means": {
+        "raster_visibility": 0.01133554389047482,
+        "first_hit_visibility": 0.011374727298355387
+      },
+      "source_unchanged": true,
+      "applied_to_final_model": false
+    },
+    "cat": {
+      "variants": {
+        "raster_visibility": {
+          "stats": {
+            "texture": "model-texture.png",
+            "resolution": 1024,
+            "projected_texel_fraction": 0.0,
+            "uv_vertices": 7361,
+            "camera_fit": {
+              "position": [
+                0.0,
+                0.633821929267607,
+                4.509877364893877
+              ],
+              "target": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "fov": 40,
+              "projection_enabled": true
+            },
+            "appearance_revision": "named-reference-views-v1",
+            "diagnostic_models": {
+              "conflicts": "diagnostics/conflicts.glb"
+            },
+            "reference_view_coverage": 0.6405,
+            "reference_views": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "projection_quality": {
+              "observed_fraction": 0.640508889181654,
+              "overlap_fraction": 0.1490402247487066,
+              "photometric_conflict_fraction": 0.0034947854169708062,
+              "conflict_fraction_of_overlap": 0.023448605387326047,
+              "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector."
+            }
+          },
+          "triangles_preserved": true
+        },
+        "first_hit_visibility": {
+          "stats": {
+            "texture": "model-texture.png",
+            "resolution": 1024,
+            "projected_texel_fraction": 0.0,
+            "uv_vertices": 7361,
+            "camera_fit": {
+              "position": [
+                0.0,
+                0.633821929267607,
+                4.509877364893877
+              ],
+              "target": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "fov": 40,
+              "projection_enabled": true
+            },
+            "appearance_revision": "named-reference-views-v1",
+            "diagnostic_models": {
+              "conflicts": "diagnostics/conflicts.glb"
+            },
+            "reference_view_coverage": 0.6185,
+            "reference_views": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "projection_quality": {
+              "observed_fraction": 0.6185360712416369,
+              "overlap_fraction": 0.14613294783280575,
+              "photometric_conflict_fraction": 0.0031298180147909718,
+              "conflict_fraction_of_overlap": 0.02141760678346044,
+              "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector.",
+              "first_hit_visibility": {
+                "views": {
+                  "front": {
+                    "raster_candidates": 108133,
+                    "ray_rejected": 1316,
+                    "ray_visible": 106817
+                  },
+                  "left": {
+                    "raster_candidates": 135352,
+                    "ray_rejected": 6131,
+                    "ray_visible": 129221
+                  },
+                  "back": {
+                    "raster_candidates": 100229,
+                    "ray_rejected": 1420,
+                    "ray_visible": 98809
+                  },
+                  "right": {
+                    "raster_candidates": 132142,
+                    "ray_rejected": 7342,
+                    "ray_visible": 124800
+                  }
+                },
+                "tolerance": 2e-05,
+                "limitation": "Rejects occluded projections on this LOD; does not identify parts or correct camera/geometry errors."
+              }
+            }
+          },
+          "triangles_preserved": true
+        }
+      },
+      "metrics": {
+        "front": {
+          "shared_pixels": 49979,
+          "raster_visibility": 0.01659529481134624,
+          "first_hit_visibility": 0.01659084583487811
+        },
+        "front_left": {
+          "shared_pixels": 57579,
+          "raster_visibility": 0.018399262074230947,
+          "first_hit_visibility": 0.01853364237746083
+        },
+        "left": {
+          "shared_pixels": 56630,
+          "raster_visibility": 0.015655220207510114,
+          "first_hit_visibility": 0.015821026007450653
+        },
+        "back_left": {
+          "shared_pixels": 57037,
+          "raster_visibility": 0.019029482273018407,
+          "first_hit_visibility": 0.019157294258197153
+        },
+        "back": {
+          "shared_pixels": 48322,
+          "raster_visibility": 0.016087045484055252,
+          "first_hit_visibility": 0.01607916243850801
+        },
+        "back_right": {
+          "shared_pixels": 56894,
+          "raster_visibility": 0.019592101842384798,
+          "first_hit_visibility": 0.019799330685158704
+        },
+        "right": {
+          "shared_pixels": 56130,
+          "raster_visibility": 0.016103864174612688,
+          "first_hit_visibility": 0.016265707965989223
+        },
+        "front_right": {
+          "shared_pixels": 57482,
+          "raster_visibility": 0.01914781560614489,
+          "first_hit_visibility": 0.01926342275285548
+        }
+      },
+      "reserved_rgb_means": {
+        "raster_visibility": 0.019042165448944763,
+        "first_hit_visibility": 0.01918842251841804
+      },
+      "source_unchanged": true,
+      "applied_to_final_model": false
+    },
+    "capy": {
+      "variants": {
+        "raster_visibility": {
+          "stats": {
+            "texture": "model-texture.png",
+            "resolution": 1024,
+            "projected_texel_fraction": 0.0,
+            "uv_vertices": 23988,
+            "camera_fit": {
+              "position": [
+                0.0,
+                0.6397836207208337,
+                4.552297003754363
+              ],
+              "target": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "fov": 40,
+              "projection_enabled": true
+            },
+            "appearance_revision": "named-reference-views-v1",
+            "diagnostic_models": {
+              "conflicts": "diagnostics/conflicts.glb"
+            },
+            "reference_view_coverage": 0.6699,
+            "reference_views": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "projection_quality": {
+              "observed_fraction": 0.6698707721761328,
+              "overlap_fraction": 0.08730645215463675,
+              "photometric_conflict_fraction": 0.0019774628018674636,
+              "conflict_fraction_of_overlap": 0.022649675402741043,
+              "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector."
+            }
+          },
+          "triangles_preserved": true
+        },
+        "first_hit_visibility": {
+          "stats": {
+            "texture": "model-texture.png",
+            "resolution": 1024,
+            "projected_texel_fraction": 0.0,
+            "uv_vertices": 23988,
+            "camera_fit": {
+              "position": [
+                0.0,
+                0.6397836207208337,
+                4.552297003754363
+              ],
+              "target": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "fov": 40,
+              "projection_enabled": true
+            },
+            "appearance_revision": "named-reference-views-v1",
+            "diagnostic_models": {
+              "conflicts": "diagnostics/conflicts.glb"
+            },
+            "reference_view_coverage": 0.6467,
+            "reference_views": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "projection_quality": {
+              "observed_fraction": 0.6467185033419541,
+              "overlap_fraction": 0.08579501561817754,
+              "photometric_conflict_fraction": 0.0015807107110469218,
+              "conflict_fraction_of_overlap": 0.018424272082211892,
+              "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector.",
+              "first_hit_visibility": {
+                "views": {
+                  "front": {
+                    "raster_candidates": 84553,
+                    "ray_rejected": 497,
+                    "ray_visible": 84056
+                  },
+                  "left": {
+                    "raster_candidates": 112093,
+                    "ray_rejected": 5562,
+                    "ray_visible": 106531
+                  },
+                  "back": {
+                    "raster_candidates": 75138,
+                    "ray_rejected": 469,
+                    "ray_visible": 74669
+                  },
+                  "right": {
+                    "raster_candidates": 113525,
+                    "ray_rejected": 5767,
+                    "ray_visible": 107758
+                  }
+                },
+                "tolerance": 2e-05,
+                "limitation": "Rejects occluded projections on this LOD; does not identify parts or correct camera/geometry errors."
+              }
+            }
+          },
+          "triangles_preserved": true
+        }
+      },
+      "metrics": {
+        "front": {
+          "shared_pixels": 45765,
+          "raster_visibility": 0.016864069423999997,
+          "first_hit_visibility": 0.016864278862976603
+        },
+        "front_left": {
+          "shared_pixels": 60606,
+          "raster_visibility": 0.022237183857733517,
+          "first_hit_visibility": 0.02230340561238085
+        },
+        "left": {
+          "shared_pixels": 60394,
+          "raster_visibility": 0.016769412092383834,
+          "first_hit_visibility": 0.01687520230697293
+        },
+        "back_left": {
+          "shared_pixels": 59700,
+          "raster_visibility": 0.022111497623253703,
+          "first_hit_visibility": 0.022178861424948394
+        },
+        "back": {
+          "shared_pixels": 45483,
+          "raster_visibility": 0.016071834526576043,
+          "first_hit_visibility": 0.016047397623683984
+        },
+        "back_right": {
+          "shared_pixels": 59813,
+          "raster_visibility": 0.02158423990970489,
+          "first_hit_visibility": 0.021665747059879614
+        },
+        "right": {
+          "shared_pixels": 60288,
+          "raster_visibility": 0.01662288695378432,
+          "first_hit_visibility": 0.016747443306522534
+        },
+        "front_right": {
+          "shared_pixels": 60465,
+          "raster_visibility": 0.022032822902207556,
+          "first_hit_visibility": 0.022154514123294826
+        }
+      },
+      "reserved_rgb_means": {
+        "raster_visibility": 0.021991436073224915,
+        "first_hit_visibility": 0.022075632055125922
+      },
+      "source_unchanged": true,
+      "applied_to_final_model": false
+    },
+    "chest": {
+      "variants": {
+        "raster_visibility": {
+          "stats": {
+            "texture": "model-texture.png",
+            "resolution": 1024,
+            "projected_texel_fraction": 0.0,
+            "uv_vertices": 24000,
+            "camera_fit": {
+              "position": [
+                0.0,
+                0.6339636486652039,
+                4.510885750804612
+              ],
+              "target": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "fov": 40,
+              "projection_enabled": true
+            },
+            "appearance_revision": "named-reference-views-v1",
+            "diagnostic_models": {
+              "conflicts": "diagnostics/conflicts.glb"
+            },
+            "reference_view_coverage": 0.7733,
+            "reference_views": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "projection_quality": {
+              "observed_fraction": 0.7732919735894933,
+              "overlap_fraction": 0.00539958781127222,
+              "photometric_conflict_fraction": 9.860974348788298e-06,
+              "conflict_fraction_of_overlap": 0.001826245760500913,
+              "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector."
+            }
+          },
+          "triangles_preserved": true
+        },
+        "first_hit_visibility": {
+          "stats": {
+            "texture": "model-texture.png",
+            "resolution": 1024,
+            "projected_texel_fraction": 0.0,
+            "uv_vertices": 24000,
+            "camera_fit": {
+              "position": [
+                0.0,
+                0.6339636486652039,
+                4.510885750804612
+              ],
+              "target": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "fov": 40,
+              "projection_enabled": true
+            },
+            "appearance_revision": "named-reference-views-v1",
+            "diagnostic_models": {
+              "conflicts": "diagnostics/conflicts.glb"
+            },
+            "reference_view_coverage": 0.7715,
+            "reference_views": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "projection_quality": {
+              "observed_fraction": 0.7715395375766515,
+              "overlap_fraction": 0.005244629642934119,
+              "photometric_conflict_fraction": 9.860974348788298e-06,
+              "conflict_fraction_of_overlap": 0.0018802041364491002,
+              "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector.",
+              "first_hit_visibility": {
+                "views": {
+                  "front": {
+                    "raster_candidates": 192936,
+                    "ray_rejected": 183,
+                    "ray_visible": 192753
+                  },
+                  "left": {
+                    "raster_candidates": 83085,
+                    "ray_rejected": 322,
+                    "ray_visible": 82763
+                  },
+                  "back": {
+                    "raster_candidates": 194814,
+                    "ray_rejected": 70,
+                    "ray_visible": 194744
+                  },
+                  "right": {
+                    "raster_candidates": 83921,
+                    "ray_rejected": 844,
+                    "ray_visible": 83077
+                  }
+                },
+                "tolerance": 2e-05,
+                "limitation": "Rejects occluded projections on this LOD; does not identify parts or correct camera/geometry errors."
+              }
+            }
+          },
+          "triangles_preserved": true
+        }
+      },
+      "metrics": {
+        "front": {
+          "shared_pixels": 62096,
+          "raster_visibility": 0.003716123500883429,
+          "first_hit_visibility": 0.003736486993639796
+        },
+        "front_left": {
+          "shared_pixels": 60929,
+          "raster_visibility": 0.00531029978257661,
+          "first_hit_visibility": 0.0052911677000514286
+        },
+        "left": {
+          "shared_pixels": 40027,
+          "raster_visibility": 0.002925938965025787,
+          "first_hit_visibility": 0.002936777452275752
+        },
+        "back_left": {
+          "shared_pixels": 61550,
+          "raster_visibility": 0.004146633969861463,
+          "first_hit_visibility": 0.004136132811572611
+        },
+        "back": {
+          "shared_pixels": 62821,
+          "raster_visibility": 0.003383528139718765,
+          "first_hit_visibility": 0.00338271852746657
+        },
+        "back_right": {
+          "shared_pixels": 59166,
+          "raster_visibility": 0.006040504671694088,
+          "first_hit_visibility": 0.006049338674803367
+        },
+        "right": {
+          "shared_pixels": 37982,
+          "raster_visibility": 0.003167178502376311,
+          "first_hit_visibility": 0.003272266940516482
+        },
+        "front_right": {
+          "shared_pixels": 58833,
+          "raster_visibility": 0.005924563958804888,
+          "first_hit_visibility": 0.005965356743585085
+        }
+      },
+      "reserved_rgb_means": {
+        "raster_visibility": 0.005355500595734262,
+        "first_hit_visibility": 0.005360498982503123
+      },
+      "source_unchanged": true,
+      "applied_to_final_model": false
+    }
+  }
+}

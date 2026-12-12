@@ -1,0 +1,43 @@
+{
+  "status": "completed",
+  "passed": true,
+  "glb_bytes_preserved_in_package": true,
+  "triangles": 156,
+  "engine_checks": {
+    "assets": [
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://model.glb",
+        "textured_surfaces": 0,
+        "triangles": 156,
+        "vertex_colored_surfaces": 1,
+        "vertex_material_adaptations": 1
+      }
+    ],
+    "passed": true
+  },
+  "outcomes": [
+    {
+      "stage": "import",
+      "exit_code": 0,
+      "errors": []
+    },
+    {
+      "stage": "scene",
+      "exit_code": 0,
+      "errors": []
+    }
+  ],
+  "source_sha256": "2553753ae1621b5f147f768f5e2bd4e2647bf1417806f2e448c77ebfefd0fcdd",
+  "source": "data\\experiments\\reserved-robot-v1\\source.glb",
+  "package_sha256": "d81fad0ba837622588d50c58fac0ac072e4b4ad2cfb19fbe5f23790d0c347403",
+  "code_sha256": {
+    "app/mesh.py": "44f8767a2d248bfb00abd03efedfac5bc6730a2862f7a13b3ff460e023767b6e",
+    "app/godot_delivery.py": "b155e2566f4e9afbdca4abf957448afc422fe29d42ea450f6bbd61aa25622d0b",
+    "scripts/smoke_godot_package.py": "e889922b1bb37d33ef4b394030d63193decd4554cbb8caed7ca6183023f54ff1",
+    "scripts/verify_study_godot.py": "aa3036f18be125e0adaab13119070f3ad209f37a320d0ccf6e1bf0d4cf2efbe0"
+  },
+  "limitation": "Production package and vertex-color material activation verified headlessly; no visual/gameplay or mobile performance approval."
+}

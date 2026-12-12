@@ -1,0 +1,581 @@
+{
+  "status": "completed",
+  "engine_version": "4.7.1.stable.official.a13da4feb",
+  "import_exit_code": 0,
+  "verify_exit_code": 0,
+  "passed": true,
+  "asset_count": 49,
+  "runtime_errors": [],
+  "input_sha256": {
+    "data\\experiments\\coherent-controls-v1\\capy\\source.glb": "a09dd59ecefcc07539127a6890190f4f3a24e7afb1135b738220d93abae84ca5",
+    "data\\experiments\\coherent-controls-v1\\cat\\source.glb": "3080b72711315b120fc507bd1503f8bfa8678cbcc947dc2cb782175f1dd61b42",
+    "data\\experiments\\coherent-controls-v1\\chest\\source.glb": "dd927bc6b80b0615a6a1f1c9f935dd827d05e7ca6af0da3f357a24fb970b3ba3",
+    "data\\experiments\\coherent-controls-v1\\fisher\\source.glb": "8faf1e07d6daa18d8b23bd392a92566f72fc736b871c3cd4f7199c839bc57553",
+    "data\\experiments\\coherent-controls-v1\\capy\\native-aligned.glb": "3f5ce015050532bd13d0c160831e1d67cdfe9929ddbc565f8ca1bd59a9553a2b",
+    "data\\experiments\\coherent-controls-v1\\capy\\preserve_canvas-aligned.glb": "cf50ab846cbe114d69c567f443fa069bae0484b05bf6e10b96efea5f449daf72",
+    "data\\experiments\\coherent-controls-v1\\cat\\native-aligned.glb": "fb50f35087e6db0c17beea06af3791835202082d9e27f104c206d0c32c6744c9",
+    "data\\experiments\\coherent-controls-v1\\cat\\preserve_canvas-aligned.glb": "63f019daa6a19681dff9c7a6c7f40532bab47982afae98e5cfc6cf31dc5c11c1",
+    "data\\experiments\\coherent-controls-v1\\chest\\native-aligned.glb": "db439e0959eb7a77861dce815713a39b6110df31200b8de6ab6e5c16a5bb065d",
+    "data\\experiments\\coherent-controls-v1\\chest\\preserve_canvas-aligned.glb": "c3830268e4306d60cafd262fe7a555cb3df93a76e8b40cbc8ad6935c23ee9710",
+    "data\\experiments\\coherent-controls-v1\\fisher\\native-aligned.glb": "aa050c24466577f072e29ba96146586a4943619b0f8dd7783ccf5f8b6aaa2882",
+    "data\\experiments\\coherent-controls-v1\\fisher\\preserve_canvas-aligned.glb": "060a7f725b64880bf995e7cbeeab4efadb6688ecae8bb10f3b08c4b991301a7c",
+    "data\\experiments\\master-atlas-v1\\capy\\master\\model.glb": "a95c4b86179890e5992fbf6c80cef5933e4f2d42fdb272bb49c3bb176a1fbbec",
+    "data\\experiments\\master-atlas-v1\\cat\\master\\model.glb": "27ca4346a518e1baf3001ccdbdcf911bb840d50e4d30f444760e68a34967c38c",
+    "data\\experiments\\master-atlas-v1\\chest\\master\\model.glb": "e13ab3c0809a3d8b7a5161972264679c1ec40abbe47611a4a26ac661da8fb484",
+    "data\\experiments\\master-atlas-v1\\fisher\\master\\model.glb": "6ae8727657afbe7ff7f618b67f55913e58041372e03c41710fd23018f55cd714",
+    "data\\experiments\\master-atlas-v1\\capy\\master_transfer\\model-lod1.glb": "16efcce0a70d8c1df11cec2ad19fb7504912ff1431960d956e4a51c867d77996",
+    "data\\experiments\\master-atlas-v1\\capy\\master_transfer\\model-lod2.glb": "dad3e66a3e3938b98f29868e3bf46152091e94f9b7c04bd39d3339a9a6134ad6",
+    "data\\experiments\\master-atlas-v1\\capy\\master_transfer\\model.glb": "55f07eee61d323d890f30ffa68f16d6604c2437d2f81a60624881c331aab121d",
+    "data\\experiments\\master-atlas-v1\\cat\\master_transfer\\model-lod1.glb": "39022080bd661067e05c1777775717032519051b884fad1f5e17a5994a5f4ce3",
+    "data\\experiments\\master-atlas-v1\\cat\\master_transfer\\model-lod2.glb": "c21d5f6b5577278305270f25d516cac84ea8c41859fef5e19715f6c609db238a",
+    "data\\experiments\\master-atlas-v1\\cat\\master_transfer\\model.glb": "e240ab1fa34f0c6be6aabd957b6cf7a6e48e140f6a8ef5e2a16d059b6e3e3061",
+    "data\\experiments\\master-atlas-v1\\chest\\master_transfer\\model-lod1.glb": "1f70391c63ab712ac90de6ce0ac137400df5764a8bb9647ea29b3b262dd69884",
+    "data\\experiments\\master-atlas-v1\\chest\\master_transfer\\model-lod2.glb": "6a5fe28dbfc5234491bb920f9e8bd7c61e3c8b031f8941803a649a914a620ad5",
+    "data\\experiments\\master-atlas-v1\\chest\\master_transfer\\model.glb": "5833432bbb9d0a1b232e1d7887254e4530f47cd4c75117ab46b3e87f61e30fc5",
+    "data\\experiments\\master-atlas-v1\\fisher\\master_transfer\\model-lod1.glb": "09ea2133b92c7d8e136aafdce366233755c359301d0f02a9cd9866db558dba61",
+    "data\\experiments\\master-atlas-v1\\fisher\\master_transfer\\model-lod2.glb": "91d0059148523d7d7a33d9b8717b902647cfbe5ef3cf0ebf3b76b111571d2598",
+    "data\\experiments\\master-atlas-v1\\fisher\\master_transfer\\model.glb": "8d3cb274ae211ef62e4d3509ba605dc3b304d69761a6d781ad5a2ccb7de449af",
+    "data\\experiments\\reserved-robot-v1\\source.glb": "2553753ae1621b5f147f768f5e2bd4e2647bf1417806f2e448c77ebfefd0fcdd",
+    "data\\experiments\\reserved-robot-v1\\native-aligned.glb": "d33f2ab6bd49c7aea1b832f9dd701e2f51fe027886fe0eabc4bddfd9c152f3e0",
+    "data\\experiments\\reserved-robot-v1\\preserve_canvas-aligned.glb": "648ddda6e0eb7b1e0f8592580c902c9ef790fef59c53f0ac5c54b2c29350804a",
+    "data\\experiments\\coherent-canonical-v1\\capy\\native-canonical.glb": "3af38d91f3fc867d5bf5f01a2c5a4ff61793e9314a16ca34fd74b2f0ddc5d614",
+    "data\\experiments\\coherent-canonical-v1\\capy\\preserve_canvas-canonical.glb": "ba77d8bc75e6506db7bfe8a115f39ac07fc3e8eddfecd82b0022fd940dcc0a1b",
+    "data\\experiments\\coherent-canonical-v1\\cat\\native-canonical.glb": "6c82a17a7c8a361037a1d52d174d0d4eef79c2bcb5fbce70a1fc52a2e6e10c18",
+    "data\\experiments\\coherent-canonical-v1\\cat\\preserve_canvas-canonical.glb": "206506eeb0733e287c59925db8d62c38ae01cb3798ccc4412f5664e9416c91bc",
+    "data\\experiments\\coherent-canonical-v1\\chest\\native-canonical.glb": "c5a637b17c2a1de4b9a18a74935b3ad37210583d1ba02ecdead033041a935961",
+    "data\\experiments\\coherent-canonical-v1\\chest\\preserve_canvas-canonical.glb": "af89d4c7faecb2633bffcb01cd7bdb5c75a80d47ea9607636ddd8ebbd0d2ef7f",
+    "data\\experiments\\coherent-canonical-v1\\fisher\\native-canonical.glb": "8397d4dddaafef66eadc06b22a6f05316253dcea260ce26a27d645d567af1046",
+    "data\\experiments\\coherent-canonical-v1\\fisher\\preserve_canvas-canonical.glb": "3291e1a096ab2d606136db24a153d2d75f23a5dfcff8496a2d56fee8443b9c87",
+    "data\\experiments\\coherent-canonical-v1\\reserved_robot\\native-canonical.glb": "fcc7fbd2b4cbd86bc286cdd110f02bac809555d796f58ddb2750d4565078f606",
+    "data\\experiments\\coherent-canonical-v1\\reserved_robot\\preserve_canvas-canonical.glb": "3a371e5f36e681ee2bde6132855609e294fa59cba144a4289a94c847f4aa3fbf",
+    "data\\experiments\\known-surface-paint-v2\\capy\\first_hit_visibility\\model.glb": "afc708e6245ee0d12019d6659b33658f72f7d275f0b5ce67511193b6fdd791ba",
+    "data\\experiments\\known-surface-paint-v2\\capy\\raster_visibility\\model.glb": "1fc573ddd6a2453e83ffba896f2bc295f87eefa31b8024022167a83162bceb4b",
+    "data\\experiments\\known-surface-paint-v2\\cat\\first_hit_visibility\\model.glb": "ff2ee32f07ed68550c4a94907cc14f7656ba25dd766dc56f106867e1902eb16b",
+    "data\\experiments\\known-surface-paint-v2\\cat\\raster_visibility\\model.glb": "78222effaa21d9bce40f6700196154dd0b0cfb84e4d8e9990a3097bb83cc16fd",
+    "data\\experiments\\known-surface-paint-v2\\chest\\first_hit_visibility\\model.glb": "e0d049664b753c712266893a4cbe19e61b1a1f431092beb49d9064a579156e83",
+    "data\\experiments\\known-surface-paint-v2\\chest\\raster_visibility\\model.glb": "e2fa5473c997fc29c9dade6a2be5c82bd1a8ad149b5faca61a03bb092178ff7e",
+    "data\\experiments\\known-surface-paint-v2\\fisher\\first_hit_visibility\\model.glb": "42a6188c601e465e22677eb08dc476d9f6f80bc4ea7aeafabd71802d8c898600",
+    "data\\experiments\\known-surface-paint-v2\\fisher\\raster_visibility\\model.glb": "aff1c09f59c8c1fbe10d390140f6cfc178fdf60ef8e0ccbab32e5ce027ecd39d"
+  },
+  "code_sha256": {
+    "scripts/verify_study_godot.py": "aa3036f18be125e0adaab13119070f3ad209f37a320d0ccf6e1bf0d4cf2efbe0",
+    "app/godot_delivery.py": "b155e2566f4e9afbdca4abf957448afc422fe29d42ea450f6bbd61aa25622d0b"
+  },
+  "verification": {
+    "assets": [
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-00.glb",
+        "textured_surfaces": 1,
+        "triangles": 7996,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-01.glb",
+        "textured_surfaces": 1,
+        "triangles": 8000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-02.glb",
+        "textured_surfaces": 1,
+        "triangles": 8000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-03.glb",
+        "textured_surfaces": 1,
+        "triangles": 8000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-04.glb",
+        "textured_surfaces": 0,
+        "triangles": 575262,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-05.glb",
+        "textured_surfaces": 0,
+        "triangles": 387194,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-06.glb",
+        "textured_surfaces": 0,
+        "triangles": 542498,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-07.glb",
+        "textured_surfaces": 0,
+        "triangles": 389300,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-08.glb",
+        "textured_surfaces": 0,
+        "triangles": 442356,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-09.glb",
+        "textured_surfaces": 0,
+        "triangles": 264508,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-10.glb",
+        "textured_surfaces": 0,
+        "triangles": 242182,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-11.glb",
+        "textured_surfaces": 0,
+        "triangles": 218232,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-12.glb",
+        "textured_surfaces": 1,
+        "triangles": 497708,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-13.glb",
+        "textured_surfaces": 1,
+        "triangles": 490578,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-14.glb",
+        "textured_surfaces": 1,
+        "triangles": 373196,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-15.glb",
+        "textured_surfaces": 1,
+        "triangles": 224166,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-16.glb",
+        "textured_surfaces": 1,
+        "triangles": 3998,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-17.glb",
+        "textured_surfaces": 1,
+        "triangles": 1988,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-18.glb",
+        "textured_surfaces": 1,
+        "triangles": 7996,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-19.glb",
+        "textured_surfaces": 1,
+        "triangles": 4000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-20.glb",
+        "textured_surfaces": 1,
+        "triangles": 2000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-21.glb",
+        "textured_surfaces": 1,
+        "triangles": 8000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-22.glb",
+        "textured_surfaces": 1,
+        "triangles": 4000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-23.glb",
+        "textured_surfaces": 1,
+        "triangles": 2000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-24.glb",
+        "textured_surfaces": 1,
+        "triangles": 8000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-25.glb",
+        "textured_surfaces": 1,
+        "triangles": 4000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-26.glb",
+        "textured_surfaces": 1,
+        "triangles": 2000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-27.glb",
+        "textured_surfaces": 1,
+        "triangles": 8000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-28.glb",
+        "textured_surfaces": 0,
+        "triangles": 156,
+        "vertex_colored_surfaces": 1,
+        "vertex_material_adaptations": 1
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-29.glb",
+        "textured_surfaces": 0,
+        "triangles": 296288,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-30.glb",
+        "textured_surfaces": 0,
+        "triangles": 245724,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-31.glb",
+        "textured_surfaces": 0,
+        "triangles": 575262,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-32.glb",
+        "textured_surfaces": 0,
+        "triangles": 387194,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-33.glb",
+        "textured_surfaces": 0,
+        "triangles": 542498,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-34.glb",
+        "textured_surfaces": 0,
+        "triangles": 389300,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-35.glb",
+        "textured_surfaces": 0,
+        "triangles": 442356,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-36.glb",
+        "textured_surfaces": 0,
+        "triangles": 264508,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-37.glb",
+        "textured_surfaces": 0,
+        "triangles": 242182,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-38.glb",
+        "textured_surfaces": 0,
+        "triangles": 218232,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-39.glb",
+        "textured_surfaces": 0,
+        "triangles": 296288,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-40.glb",
+        "textured_surfaces": 0,
+        "triangles": 245724,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-41.glb",
+        "textured_surfaces": 1,
+        "triangles": 7996,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-42.glb",
+        "textured_surfaces": 1,
+        "triangles": 7996,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-43.glb",
+        "textured_surfaces": 1,
+        "triangles": 8000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-44.glb",
+        "textured_surfaces": 1,
+        "triangles": 8000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-45.glb",
+        "textured_surfaces": 1,
+        "triangles": 8000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-46.glb",
+        "textured_surfaces": 1,
+        "triangles": 8000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-47.glb",
+        "textured_surfaces": 1,
+        "triangles": 8000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-48.glb",
+        "textured_surfaces": 1,
+        "triangles": 8000,
+        "vertex_colored_surfaces": 0
+      }
+    ],
+    "passed": true
+  },
+  "delivery_material_adaptations": 1,
+  "delivery_sha256": {
+    "res://assets/asset-00.glb": "a09dd59ecefcc07539127a6890190f4f3a24e7afb1135b738220d93abae84ca5",
+    "res://assets/asset-01.glb": "3080b72711315b120fc507bd1503f8bfa8678cbcc947dc2cb782175f1dd61b42",
+    "res://assets/asset-02.glb": "dd927bc6b80b0615a6a1f1c9f935dd827d05e7ca6af0da3f357a24fb970b3ba3",
+    "res://assets/asset-03.glb": "8faf1e07d6daa18d8b23bd392a92566f72fc736b871c3cd4f7199c839bc57553",
+    "res://assets/asset-04.glb": "3f5ce015050532bd13d0c160831e1d67cdfe9929ddbc565f8ca1bd59a9553a2b",
+    "res://assets/asset-05.glb": "cf50ab846cbe114d69c567f443fa069bae0484b05bf6e10b96efea5f449daf72",
+    "res://assets/asset-06.glb": "fb50f35087e6db0c17beea06af3791835202082d9e27f104c206d0c32c6744c9",
+    "res://assets/asset-07.glb": "63f019daa6a19681dff9c7a6c7f40532bab47982afae98e5cfc6cf31dc5c11c1",
+    "res://assets/asset-08.glb": "db439e0959eb7a77861dce815713a39b6110df31200b8de6ab6e5c16a5bb065d",
+    "res://assets/asset-09.glb": "c3830268e4306d60cafd262fe7a555cb3df93a76e8b40cbc8ad6935c23ee9710",
+    "res://assets/asset-10.glb": "aa050c24466577f072e29ba96146586a4943619b0f8dd7783ccf5f8b6aaa2882",
+    "res://assets/asset-11.glb": "060a7f725b64880bf995e7cbeeab4efadb6688ecae8bb10f3b08c4b991301a7c",
+    "res://assets/asset-12.glb": "a95c4b86179890e5992fbf6c80cef5933e4f2d42fdb272bb49c3bb176a1fbbec",
+    "res://assets/asset-13.glb": "27ca4346a518e1baf3001ccdbdcf911bb840d50e4d30f444760e68a34967c38c",
+    "res://assets/asset-14.glb": "e13ab3c0809a3d8b7a5161972264679c1ec40abbe47611a4a26ac661da8fb484",
+    "res://assets/asset-15.glb": "6ae8727657afbe7ff7f618b67f55913e58041372e03c41710fd23018f55cd714",
+    "res://assets/asset-16.glb": "16efcce0a70d8c1df11cec2ad19fb7504912ff1431960d956e4a51c867d77996",
+    "res://assets/asset-17.glb": "dad3e66a3e3938b98f29868e3bf46152091e94f9b7c04bd39d3339a9a6134ad6",
+    "res://assets/asset-18.glb": "55f07eee61d323d890f30ffa68f16d6604c2437d2f81a60624881c331aab121d",
+    "res://assets/asset-19.glb": "39022080bd661067e05c1777775717032519051b884fad1f5e17a5994a5f4ce3",
+    "res://assets/asset-20.glb": "c21d5f6b5577278305270f25d516cac84ea8c41859fef5e19715f6c609db238a",
+    "res://assets/asset-21.glb": "e240ab1fa34f0c6be6aabd957b6cf7a6e48e140f6a8ef5e2a16d059b6e3e3061",
+    "res://assets/asset-22.glb": "1f70391c63ab712ac90de6ce0ac137400df5764a8bb9647ea29b3b262dd69884",
+    "res://assets/asset-23.glb": "6a5fe28dbfc5234491bb920f9e8bd7c61e3c8b031f8941803a649a914a620ad5",
+    "res://assets/asset-24.glb": "5833432bbb9d0a1b232e1d7887254e4530f47cd4c75117ab46b3e87f61e30fc5",
+    "res://assets/asset-25.glb": "09ea2133b92c7d8e136aafdce366233755c359301d0f02a9cd9866db558dba61",
+    "res://assets/asset-26.glb": "91d0059148523d7d7a33d9b8717b902647cfbe5ef3cf0ebf3b76b111571d2598",
+    "res://assets/asset-27.glb": "8d3cb274ae211ef62e4d3509ba605dc3b304d69761a6d781ad5a2ccb7de449af",
+    "res://assets/asset-28.glb": "2553753ae1621b5f147f768f5e2bd4e2647bf1417806f2e448c77ebfefd0fcdd",
+    "res://assets/asset-29.glb": "d33f2ab6bd49c7aea1b832f9dd701e2f51fe027886fe0eabc4bddfd9c152f3e0",
+    "res://assets/asset-30.glb": "648ddda6e0eb7b1e0f8592580c902c9ef790fef59c53f0ac5c54b2c29350804a",
+    "res://assets/asset-31.glb": "3af38d91f3fc867d5bf5f01a2c5a4ff61793e9314a16ca34fd74b2f0ddc5d614",
+    "res://assets/asset-32.glb": "ba77d8bc75e6506db7bfe8a115f39ac07fc3e8eddfecd82b0022fd940dcc0a1b",
+    "res://assets/asset-33.glb": "6c82a17a7c8a361037a1d52d174d0d4eef79c2bcb5fbce70a1fc52a2e6e10c18",
+    "res://assets/asset-34.glb": "206506eeb0733e287c59925db8d62c38ae01cb3798ccc4412f5664e9416c91bc",
+    "res://assets/asset-35.glb": "c5a637b17c2a1de4b9a18a74935b3ad37210583d1ba02ecdead033041a935961",
+    "res://assets/asset-36.glb": "af89d4c7faecb2633bffcb01cd7bdb5c75a80d47ea9607636ddd8ebbd0d2ef7f",
+    "res://assets/asset-37.glb": "8397d4dddaafef66eadc06b22a6f05316253dcea260ce26a27d645d567af1046",
+    "res://assets/asset-38.glb": "3291e1a096ab2d606136db24a153d2d75f23a5dfcff8496a2d56fee8443b9c87",
+    "res://assets/asset-39.glb": "fcc7fbd2b4cbd86bc286cdd110f02bac809555d796f58ddb2750d4565078f606",
+    "res://assets/asset-40.glb": "3a371e5f36e681ee2bde6132855609e294fa59cba144a4289a94c847f4aa3fbf",
+    "res://assets/asset-41.glb": "afc708e6245ee0d12019d6659b33658f72f7d275f0b5ce67511193b6fdd791ba",
+    "res://assets/asset-42.glb": "1fc573ddd6a2453e83ffba896f2bc295f87eefa31b8024022167a83162bceb4b",
+    "res://assets/asset-43.glb": "ff2ee32f07ed68550c4a94907cc14f7656ba25dd766dc56f106867e1902eb16b",
+    "res://assets/asset-44.glb": "78222effaa21d9bce40f6700196154dd0b0cfb84e4d8e9990a3097bb83cc16fd",
+    "res://assets/asset-45.glb": "e0d049664b753c712266893a4cbe19e61b1a1f431092beb49d9064a579156e83",
+    "res://assets/asset-46.glb": "e2fa5473c997fc29c9dade6a2be5c82bd1a8ad149b5faca61a03bb092178ff7e",
+    "res://assets/asset-47.glb": "42a6188c601e465e22677eb08dc476d9f6f80bc4ea7aeafabd71802d8c898600",
+    "res://assets/asset-48.glb": "aff1c09f59c8c1fbe10d390140f6cfc178fdf60ef8e0ccbab32e5ce027ecd39d"
+  },
+  "source_unchanged": true,
+  "limitation": "Headless import and structural/material validation; no interactive gameplay, mobile/browser performance or visual-fidelity approval.",
+  "preceding_attempts": [
+    {
+      "source": "data\\experiments\\godot-coherent-study-v1\\report.json",
+      "sha256": "dfbf0d0d1f81e17cf6aba40b61a687e1e7d60fbad9739e08f5db83e773689069",
+      "passed": false,
+      "passed_assets": 48,
+      "asset_count": 49
+    },
+    {
+      "source": "data\\experiments\\godot-coherent-study-v2\\report.json",
+      "sha256": "c23481f43fe6b2cd960125fc247cf95fc84c99c1c52070b32e7cc668e5968df9",
+      "passed": false,
+      "passed_assets": 48,
+      "asset_count": 49
+    }
+  ]
+}

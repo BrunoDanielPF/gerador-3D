@@ -1,0 +1,2113 @@
+{
+  "manifest": {
+    "status": "completed",
+    "input_sha256": {
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/metadata.json": "046f5982e5ca6bdb81790abc27dc198875826be52bd13c876e31ff27fbf13b22",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/model-high.glb": "07c98ecbe7316c36f99c33380b287529d1ad5dc2ceea91bc32632395ca751bc0",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/model.glb": "aa373ce8f26bb3ed2d0937c5f1768e219eb71a98fb6d93eac7015e5c8256c81b",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/model-lod1.glb": "71f1c92d78ce09adabb2a2ab212e846991d8c6018d88e902c5763ffa432a4e36",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/model-lod2.glb": "dd0b869bb704eec5e2d178bebfe2e2eaefc2af7ebab5768795d4735bd514b7ce",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/front.png": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/front_left.png": "63d9b9cd10da939d63d4011501c5125d80e2eefdea8d749a7ebb867fcf406930",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/left.png": "d390a02453b873845a9178ef91150558130b5e58b3a6cb91328d564134c1c09d",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/back_left.png": "37a34c3edb0ec506716b409715ca309715c23dc094622132b82c6c07eeebeae6",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/back.png": "3ae347db2fde9e1348a4584249e2a5e21373fcd42182082b5e33fe3160611ec9",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/back_right.png": "fd45bbf079ad1f2aefd757477a26b9298a4af821cf2d3411a5507634fa10d43e",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/right.png": "d9cbee255836b3488b97dc9f3e4db55bb330864e4fa66e2d5bf70dc15d025ab4",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/front_right.png": "28e1e327003fb321084e762611cae3cf428d90f7f8a1c67ce2260fd7e81aa102",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/parts.json": "72a3823745e5c0e76231efbf664ed1d975780fd3e3394663f2319814987d3076",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/regions.json": "2e81fef9bc110f3523750d0614f88fbe0604c1566195eca121dbd84e3a85b3b8",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-back.png": "31af02313d7a77fa4e8d34990638b1b9b28b5f158cae5742ccf3529731f71245",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-back_left.png": "ba2fe2e3e92912885e4311a503be7039f5dfbcf9be2c81dc7360a1b09bbbea5d",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-back_right.png": "928a853d164f8deb9bea5f34b9813ebe35f959849f105ed6af9b1edf78a4e1f6",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-front.png": "bae74323f060a012233e7c7dd97cbc4ffc9ff40784d539d6bf9c79564b593b9d",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-front_left.png": "0ac940cfab167023e5c53dde66e5f87aa1d6a41f35a8375ef14105c6d8165a65",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-front_right.png": "fd7af7d85d3d3a7c3838a85403e0ba93f297a69c06ee355921c4dc9af51882a3",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-left.png": "029012f0dc5f1eb1fa19c710c59b8f922bb6328ee290dc9f2c314d2d33a5ba56",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-right.png": "c7ea80b87eec7e91f0213bde6990fa1f9a1ac634fcaf65958f23f29e5360a0c2",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\stage-quality-v4\\fisher\\report.json": "29c9f2f53701742e8d5b136ff6ffff1637817d7c6ec447bd2c55529a354f541f",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/metadata.json": "67703c070669bbe7ad8da1fdd15b4218cb07f0db325374529b52d29a553f757a",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/model-high.glb": "4c97342b27a6a1c23f2be5449441dfac4aa282f67a19b891463735f2cc714f28",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/model.glb": "df55f4c4fa1b3881a4f51694a6c901db9ed0a43670a19d49432e53adbd172e93",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/model-lod1.glb": "de9d4fe09d6bb0de66821c14c670deb686fab2025b26a94a5516c9f349543c05",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/model-lod2.glb": "e21332eb5d6d87b7a2db86610c87d4a6a65d2b39e4b45937b7a5c73c2b98015d",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/front.png": "7f0ef93615364e50308300e75f377714734250f3d7ecb6473bf2177a65843d17",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/front_left.png": "d1500af5a4c4684d7554e05a2cbd3d260317990773e0bba5893a12d7158795ee",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/left.png": "434a6e957351bc723702389252a85b5cb3451c84ad9839f8fadb6a4e948a6f7c",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/back_left.png": "97dce873f823751a935b9462f2ef6d08c45fce36f84cefc66afaf56109b90fdc",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/back.png": "3a18dfca39d48bc31561e9d7ab665e0575c723e08e141f948369cf8ffebf5038",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/back_right.png": "c81e06d07cd286145f4ed8ff4f79e0e4fde448bd079a2f2783a99a53cb9f635d",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/right.png": "c1ccfc0ad11f291ed059d252e00f3172e14a3987fb95a4555d7d5f5b6859bf32",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/front_right.png": "2e832fccd63e709134825160146dcdbf963b889ba0cf75363c1a56e0f7c93e4f",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/parts.json": "614c37cabfd2a217782ad6ad8169e49268e9059844d555ecda3fa90876f645d8",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/regions.json": "061373836b56457cdfb6b3a6d86153b9579ba8c02e9225ddff4f4be26aa26512",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-back.png": "c85639f09124953036317d871bb119ed81ad755941d76e3a65b2a660af936da2",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-back_left.png": "e9f21dc9bc047a8f60f3f94b300a7e360c55f0a952472799e606ad62eb11ca23",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-front.png": "48780d02ca2a143f2ca9597e44572f6f4ecfa3ff229c51bbfdd03bf265f68aea",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-front_left.png": "2a40706d9687c05fe69d2b776f279cfb4bb3021003cce8ba290ad2f81b5aac1c",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-left.png": "7e42487bdc98587594e58303a7e99584f6058543fff479dca41af78505767918",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-right.png": "4a632a03547d4584a5be87c3d84d5442494ac7ebe624f7eedeeb291447891f8d",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\stage-quality-v4\\cat\\report.json": "27fcf4825d36de3528bafeaf99f4d7dc85df2c0f975f0a16e1f77e085c383448",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/metadata.json": "d28b2929306f75046e0c9fc98cd2ed37cf10d81d6e299c6d651206c28159b09c",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/model-high.glb": "2a050d84d54f341dd85f84e7d4c627feedb040e99044e7836ed260e7c6431535",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/model.glb": "75e59f6a1aa22f1c5f03b64ffca81675d2e78819dc8b17e3a082afdde56b0d2d",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/model-lod1.glb": "171534253cd43619e59ad4a574f66087d8ef4f9d2038754def2aeb1fb8c621e5",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/model-lod2.glb": "76db3454b8619b0ebf2a9c6500f89dfb89a26ff00a6a775f9eb0584e0aaee7c2",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/front.png": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/front_left.png": "96b10a5282e87b33f3fc19d643414ade197a86ddfde3c70b12987e86e748a7c5",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/left.png": "7e7d1a24f7cdf996061fb01ce02e5d39712b1c919c2fbdb026b2a9b2b1a55f7b",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/back_left.png": "e61f920341d0ceb4d8d26af4451e29e6acbc38bb23bf7f9b971e9c9302ba61ae",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/back.png": "f08b5644aa9a3105f9cad30f1e525f1202ab0ee3e0c6f4df9343f86f5cb2c690",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/back_right.png": "72a156d961017a4ee2f567d580cfdf153d97c79882f31e7e278d402f82671f18",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/right.png": "7fe8ae98e17ac40bf9669f8b01c383fb1b47c69ceb30d958e700267d80b02a98",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/front_right.png": "f13e979ad1732680a5b1bd3fa029c92984994067629fe851a298e691c0beed37",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/parts.json": "50e4c2b9f5cf95d68470826866a559bee5a8b581d8b4568ad9c5f23d775f1bf0",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/regions.json": "bd7be29a569f71f97314b032bce82ca747b0cedb60171953bfc47ad05bb7913a",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-back_left.png": "0d53b8aa84d599fd2fe9e6992b9d4e74aa6f1f0e2c231fa67a3186660a77461a",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-front.png": "5b2ac215240fb758ef67a029f06ba7e056b3c6055f7298b3b6bd88fd86e177fe",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-front_left.png": "52e92e61ff78ddacebc594cf578b2738360dad1cc83e51c4b9f8af5c7b6a1310",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-front_right.png": "64641c9b6657426b46caac4d457422c01555758c73d0ddc72815fd5dc599b475",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-left.png": "70a4ea65d19fbf9aea2e6699188f0b251856a460c9c256cef9c6e5a02ec57ecc",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-right.png": "090c40f356c8d41de2d354b5a1e41183b8955694833fc44e45da5baf10ce9a01",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\stage-quality-v4\\capy\\report.json": "76cc191d542e66706ddc995acf6b5fca5f602c2a151782291b727317d6c6b32b",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/metadata.json": "c73b1a46f1d82f25618d0faba9784499e2f8da2b7c6dfacb4adfcb7f6bf6a3aa",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/model-high.glb": "3261264c761b96334c638bfb19d5e5e779f498177160ee3f621af48983493b46",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/model.glb": "ea79db67300f8a4beaabe1107bdf6d48bc359a26b5c07928f0f75f1887dbd6f7",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/model-lod1.glb": "d10dc8c828610f2e847e587539f36932daac08ae03a96fd3f8127091126a94dc",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/model-lod2.glb": "62322710a709fe0d767aed27e2ab6ade7578c842d9ab4770438f3f03bf98a19e",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/front.png": "ed91ea08fdee90d68f2b030eaa76385e962b12ba6d7ecf2d97c6dccf297dd642",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/front_left.png": "8d007dae721f49370c2a6aac3bf38562730e7d24c2ac0e3aef9e0e30a7551f84",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/left.png": "6d18609096d4db0f805fa3e2b3240ff71d203bb3aa68aeacf68e87e3304b2bdf",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/back_left.png": "f3584f5a58079c79aa8eaed2d1db37e7bc4a1076ea57e1dd5ec627532115d3f6",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/back.png": "71b32c6491cecd535b5d8cb39ca61c7b179c2c31ebb222bca11298dc6fec7723",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/back_right.png": "50a4994afd7118c97b85f32b3bcd36130fa177a840c6b36cd309075c0d1f9582",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/right.png": "80753dd12933d380e57d12b28f3822aa57c5f2ec9379c17eca1b3cd5d846593a",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/front_right.png": "3f98fd5df3115f3d139bb6c9ffb71a9525ec74e8d2e55b332d317ce2489c4d20",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/parts.json": "c87951c2d68b37b5fe5dbb88d1958b4f3a15a5641dbe487fdd9b7baf5dcc9778",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\stage-quality-v4\\chest\\report.json": "1cd1abe1bd34d7f3ab09029a918769bf95a45dc88eac62ae4b7c5953b791ca93"
+    },
+    "code_sha256": {
+      "app/master_atlas.py": "84fc453a448147aced5ea056c3f347e6e2454669db37ec4df307c0cbde8e574d",
+      "scripts/experiment_master_atlas.py": "5f256b3e185ec14b3c698cc78fcadcf20838ac6a1e151821b4400a851b2bf819",
+      "app/reference_views.py": "57e523655bf478bb4db57d6d512b9a9709222c6a0572f38bda99a404db12ede9",
+      "app/texturing.py": "e434739dbb5146be831d2ab4146ac4fc8af5ea136ab810f60b2bf2e75e8a4506"
+    },
+    "master_texture_resolution": 1024,
+    "lod_texture_resolutions": [
+      1024,
+      512,
+      256
+    ],
+    "reference_roles": [
+      "front",
+      "left",
+      "back",
+      "right"
+    ],
+    "reserved_roles": [
+      "front_left",
+      "back_left",
+      "back_right",
+      "front_right"
+    ],
+    "maximum_distance_fraction": 0.02,
+    "normal_cosine": 0.8,
+    "geometry_frozen": true,
+    "known_development_cases": true,
+    "applied_to_production": false,
+    "protocol": "Basic four-view projection on each LOD versus atlas from one dense master plus bounded surface transfer and same fallback.",
+    "criterion": "At least 10% lower reserved RGB mean on LOD0; no reserved view or lower LOD over 2% worse; final visual/identity review still required.",
+    "limitation": "No semantic component guarantee. Not a direct comparison to every regional refinement of current production paint; RGB error is not semantic sharpness.",
+    "source_unchanged": true
+  },
+  "results": {
+    "fisher": {
+      "source": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+      "master_triangles": 224166,
+      "master_seconds": 37.95,
+      "lods": {
+        "0": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "shared_pixels": 30322,
+              "per_lod": 0.02092293143446314,
+              "master_transfer": 0.026095397110523607
+            },
+            "front_left": {
+              "valid": true,
+              "shared_pixels": 27290,
+              "per_lod": 0.10464239986265507,
+              "master_transfer": 0.10298582910921124
+            },
+            "left": {
+              "valid": true,
+              "shared_pixels": 19964,
+              "per_lod": 0.047072636565589486,
+              "master_transfer": 0.04893067330669205
+            },
+            "back_left": {
+              "valid": true,
+              "shared_pixels": 26359,
+              "per_lod": 0.09117381153063416,
+              "master_transfer": 0.09008251877935636
+            },
+            "back": {
+              "valid": true,
+              "shared_pixels": 29533,
+              "per_lod": 0.012455648201641077,
+              "master_transfer": 0.015891990742546075
+            },
+            "back_right": {
+              "valid": true,
+              "shared_pixels": 27275,
+              "per_lod": 0.0714657349491273,
+              "master_transfer": 0.07131756348135793
+            },
+            "right": {
+              "valid": true,
+              "shared_pixels": 19279,
+              "per_lod": 0.0225409512221985,
+              "master_transfer": 0.025600877282438442
+            },
+            "front_right": {
+              "valid": true,
+              "shared_pixels": 28154,
+              "per_lod": 0.1425812109597869,
+              "master_transfer": 0.14134271652607477
+            }
+          },
+          "stats": {
+            "per_lod": {
+              "baker": {
+                "texture": "model-texture.png",
+                "resolution": 1024,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 24000,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    273.27177787239316,
+                    3.090655620231502,
+                    4.267149703944911,
+                    0.00037831836629825073,
+                    -0.009596685538751409
+                  ],
+                  "center": [
+                    -0.006363930646735488,
+                    0.0015695299219196102,
+                    -0.003456946482980061
+                  ],
+                  "position": [
+                    0.24592263399710665,
+                    1.2224858248868606,
+                    4.279315705339541
+                  ],
+                  "target": [
+                    0.0012937278772129834,
+                    0.9910491699157783,
+                    1.3738152734556223e-06
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9203,
+                  "coarse_color_error": 0.1534,
+                  "fit_cost": 0.0797,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "named-reference-views-v1",
+                "diagnostic_models": {
+                  "conflicts": "diagnostics/conflicts.glb"
+                },
+                "reference_view_coverage": 0.8371,
+                "reference_views": [
+                  "front",
+                  "left",
+                  "back",
+                  "right"
+                ],
+                "projection_quality": {
+                  "observed_fraction": 0.8371118162789485,
+                  "overlap_fraction": 0.25601689423227336,
+                  "photometric_conflict_fraction": 0.06543535423510395,
+                  "conflict_fraction_of_overlap": 0.25558998530674,
+                  "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector."
+                }
+              },
+              "triangles": 8000
+            },
+            "master_transfer": {
+              "baker": {
+                "texture": "model-texture.png",
+                "resolution": 1024,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 24000,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    273.27177787239316,
+                    3.090655620231502,
+                    4.267149703944911,
+                    0.00037831836629825073,
+                    -0.009596685538751409
+                  ],
+                  "center": [
+                    -0.006363930646735488,
+                    0.0015695299219196102,
+                    -0.003456946482980061
+                  ],
+                  "position": [
+                    0.24592263399710665,
+                    1.2224858248868606,
+                    4.279315705339541
+                  ],
+                  "target": [
+                    0.0012937278772129834,
+                    0.9910491699157783,
+                    1.3738152734556223e-06
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9203,
+                  "coarse_color_error": 0.1534,
+                  "fit_cost": 0.0797,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "uv-lod-angle-v3",
+                "diagnostic_models": {
+                  "master-transfer": "diagnostics/master-transfer.glb"
+                }
+              },
+              "triangles": 8000,
+              "transfer": {
+                "transferred_fraction": 0.9957522328245696,
+                "fallback_fraction": 0.004247767175430363,
+                "maximum_distance": 0.04,
+                "normal_cosine": 0.8,
+                "limitation": "Distance and normal agreement only; nearby components are not semantically identified. Fallback uses baseline observations."
+              }
+            }
+          },
+          "geometry_preserved": true
+        },
+        "1": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "shared_pixels": 30336,
+              "per_lod": 0.027107229740702593,
+              "master_transfer": 0.02910484582655029
+            },
+            "front_left": {
+              "valid": true,
+              "shared_pixels": 27316,
+              "per_lod": 0.10372432122445588,
+              "master_transfer": 0.10199356324857053
+            },
+            "left": {
+              "valid": true,
+              "shared_pixels": 19959,
+              "per_lod": 0.05006788604338887,
+              "master_transfer": 0.05138152974478315
+            },
+            "back_left": {
+              "valid": true,
+              "shared_pixels": 26379,
+              "per_lod": 0.09090155589409966,
+              "master_transfer": 0.08964829157962613
+            },
+            "back": {
+              "valid": true,
+              "shared_pixels": 29543,
+              "per_lod": 0.015127879363429983,
+              "master_transfer": 0.017384915864016165
+            },
+            "back_right": {
+              "valid": true,
+              "shared_pixels": 27281,
+              "per_lod": 0.07092760808313117,
+              "master_transfer": 0.0706729818386269
+            },
+            "right": {
+              "valid": true,
+              "shared_pixels": 19290,
+              "per_lod": 0.02582485882725951,
+              "master_transfer": 0.027768202125944757
+            },
+            "front_right": {
+              "valid": true,
+              "shared_pixels": 28162,
+              "per_lod": 0.14178141544074765,
+              "master_transfer": 0.1403178900775324
+            }
+          },
+          "stats": {
+            "per_lod": {
+              "baker": {
+                "texture": "model-lod1-texture.png",
+                "resolution": 512,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 12000,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    273.27177787239316,
+                    3.090655620231502,
+                    4.267149703944911,
+                    0.00037831836629825073,
+                    -0.009596685538751409
+                  ],
+                  "center": [
+                    -0.006363930646735488,
+                    0.0015695299219196102,
+                    -0.003456946482980061
+                  ],
+                  "position": [
+                    0.24592263399710665,
+                    1.2224858248868606,
+                    4.279315705339541
+                  ],
+                  "target": [
+                    0.0012937278772129834,
+                    0.9910491699157783,
+                    1.3738152734556223e-06
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9203,
+                  "coarse_color_error": 0.1534,
+                  "fit_cost": 0.0797,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "named-reference-views-v1",
+                "reference_view_coverage": 0.8417,
+                "reference_views": [
+                  "front",
+                  "left",
+                  "back",
+                  "right"
+                ],
+                "projection_quality": {
+                  "observed_fraction": 0.8416679715023878,
+                  "overlap_fraction": 0.2664996476943553,
+                  "photometric_conflict_fraction": 0.07068621310576999,
+                  "conflict_fraction_of_overlap": 0.2652394242068155,
+                  "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector."
+                }
+              },
+              "triangles": 4000
+            },
+            "master_transfer": {
+              "baker": {
+                "texture": "model-lod1-texture.png",
+                "resolution": 512,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 12000,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    273.27177787239316,
+                    3.090655620231502,
+                    4.267149703944911,
+                    0.00037831836629825073,
+                    -0.009596685538751409
+                  ],
+                  "center": [
+                    -0.006363930646735488,
+                    0.0015695299219196102,
+                    -0.003456946482980061
+                  ],
+                  "position": [
+                    0.24592263399710665,
+                    1.2224858248868606,
+                    4.279315705339541
+                  ],
+                  "target": [
+                    0.0012937278772129834,
+                    0.9910491699157783,
+                    1.3738152734556223e-06
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9203,
+                  "coarse_color_error": 0.1534,
+                  "fit_cost": 0.0797,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "uv-lod-angle-v3"
+              },
+              "triangles": 4000,
+              "transfer": {
+                "transferred_fraction": 0.975935567212088,
+                "fallback_fraction": 0.024064432787912003,
+                "maximum_distance": 0.04,
+                "normal_cosine": 0.8,
+                "limitation": "Distance and normal agreement only; nearby components are not semantically identified. Fallback uses baseline observations."
+              }
+            }
+          },
+          "geometry_preserved": true
+        },
+        "2": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "shared_pixels": 30310,
+              "per_lod": 0.04224189776971146,
+              "master_transfer": 0.04162423900989274
+            },
+            "front_left": {
+              "valid": true,
+              "shared_pixels": 27355,
+              "per_lod": 0.10176287153758862,
+              "master_transfer": 0.09922699841772238
+            },
+            "left": {
+              "valid": true,
+              "shared_pixels": 19958,
+              "per_lod": 0.0589790778325609,
+              "master_transfer": 0.06031773173175879
+            },
+            "back_left": {
+              "valid": true,
+              "shared_pixels": 26411,
+              "per_lod": 0.08976117168847247,
+              "master_transfer": 0.08791489544274929
+            },
+            "back": {
+              "valid": true,
+              "shared_pixels": 29564,
+              "per_lod": 0.02481765493701301,
+              "master_transfer": 0.025367718050348737
+            },
+            "back_right": {
+              "valid": true,
+              "shared_pixels": 27286,
+              "per_lod": 0.0709357643261553,
+              "master_transfer": 0.07008863033405283
+            },
+            "right": {
+              "valid": true,
+              "shared_pixels": 19304,
+              "per_lod": 0.037196359919323935,
+              "master_transfer": 0.03713433978680324
+            },
+            "front_right": {
+              "valid": true,
+              "shared_pixels": 28201,
+              "per_lod": 0.1387314950659767,
+              "master_transfer": 0.13692680851614095
+            }
+          },
+          "stats": {
+            "per_lod": {
+              "baker": {
+                "texture": "model-lod2-texture.png",
+                "resolution": 256,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 6000,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    273.27177787239316,
+                    3.090655620231502,
+                    4.267149703944911,
+                    0.00037831836629825073,
+                    -0.009596685538751409
+                  ],
+                  "center": [
+                    -0.006363930646735488,
+                    0.0015695299219196102,
+                    -0.003456946482980061
+                  ],
+                  "position": [
+                    0.24592263399710665,
+                    1.2224858248868606,
+                    4.279315705339541
+                  ],
+                  "target": [
+                    0.0012937278772129834,
+                    0.9910491699157783,
+                    1.3738152734556223e-06
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9203,
+                  "coarse_color_error": 0.1534,
+                  "fit_cost": 0.0797,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "named-reference-views-v1",
+                "reference_view_coverage": 0.8396,
+                "reference_views": [
+                  "front",
+                  "left",
+                  "back",
+                  "right"
+                ],
+                "projection_quality": {
+                  "observed_fraction": 0.839620315581854,
+                  "overlap_fraction": 0.2681213017751479,
+                  "photometric_conflict_fraction": 0.07230029585798817,
+                  "conflict_fraction_of_overlap": 0.2696551724137931,
+                  "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector."
+                }
+              },
+              "triangles": 2000
+            },
+            "master_transfer": {
+              "baker": {
+                "texture": "model-lod2-texture.png",
+                "resolution": 256,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 6000,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    273.27177787239316,
+                    3.090655620231502,
+                    4.267149703944911,
+                    0.00037831836629825073,
+                    -0.009596685538751409
+                  ],
+                  "center": [
+                    -0.006363930646735488,
+                    0.0015695299219196102,
+                    -0.003456946482980061
+                  ],
+                  "position": [
+                    0.24592263399710665,
+                    1.2224858248868606,
+                    4.279315705339541
+                  ],
+                  "target": [
+                    0.0012937278772129834,
+                    0.9910491699157783,
+                    1.3738152734556223e-06
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9203,
+                  "coarse_color_error": 0.1534,
+                  "fit_cost": 0.0797,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "uv-lod-angle-v3"
+              },
+              "triangles": 2000,
+              "transfer": {
+                "transferred_fraction": 0.9134615384615384,
+                "fallback_fraction": 0.08653846153846154,
+                "maximum_distance": 0.04,
+                "normal_cosine": 0.8,
+                "limitation": "Distance and normal agreement only; nearby components are not semantically identified. Fallback uses baseline observations."
+              }
+            }
+          },
+          "geometry_preserved": true
+        }
+      },
+      "applied_to_final_model": false,
+      "decision": {
+        "lod0_reserved_before": 0.10246578932555087,
+        "lod0_reserved_after": 0.10143215697400007,
+        "relative_gain": 0.010087584923264226,
+        "all_reserved_lods_stable": true,
+        "numeric_screen_passed": false,
+        "global_promotion": false
+      },
+      "source_unchanged": true
+    },
+    "cat": {
+      "source": "70563453-41f7-4c18-99b0-1822614d8890",
+      "master_triangles": 490578,
+      "master_seconds": 150.23,
+      "lods": {
+        "0": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "shared_pixels": 44921,
+              "per_lod": 0.038751794891111524,
+              "master_transfer": 0.058320567871120756
+            },
+            "front_left": {
+              "valid": true,
+              "shared_pixels": 52702,
+              "per_lod": 0.21623762628551915,
+              "master_transfer": 0.21406671348622752
+            },
+            "left": {
+              "valid": true,
+              "shared_pixels": 49399,
+              "per_lod": 0.040946243269264805,
+              "master_transfer": 0.055341022284387344
+            },
+            "back_left": {
+              "valid": true,
+              "shared_pixels": 50937,
+              "per_lod": 0.21255947715042847,
+              "master_transfer": 0.2105147750542452
+            },
+            "back": {
+              "valid": true,
+              "shared_pixels": 45114,
+              "per_lod": 0.03667412515258093,
+              "master_transfer": 0.05508183074770508
+            },
+            "back_right": {
+              "valid": true,
+              "shared_pixels": 52684,
+              "per_lod": 0.1935012790565176,
+              "master_transfer": 0.18966614028016718
+            },
+            "right": {
+              "valid": true,
+              "shared_pixels": 52133,
+              "per_lod": 0.03640332846793212,
+              "master_transfer": 0.05068338549652507
+            },
+            "front_right": {
+              "valid": true,
+              "shared_pixels": 52629,
+              "per_lod": 0.22263569122079666,
+              "master_transfer": 0.221259784430136
+            }
+          },
+          "stats": {
+            "per_lod": {
+              "baker": {
+                "texture": "model-texture.png",
+                "resolution": 1024,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 7444,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    268.779700865067,
+                    1.3781534930436108,
+                    4.569117035824535,
+                    0.009431290938176783,
+                    -0.056397236081200175
+                  ],
+                  "center": [
+                    -0.0061775311536970134,
+                    -0.003135939598923332,
+                    -0.00418739408236396
+                  ],
+                  "position": [
+                    -0.08840918258525998,
+                    1.0542801054437378,
+                    4.598328811041502
+                  ],
+                  "target": [
+                    0.009531703543066376,
+                    0.9436401692141251,
+                    0.00048003045576656115
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9299,
+                  "coarse_color_error": 0.2836,
+                  "fit_cost": 0.0701,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "named-reference-views-v1",
+                "diagnostic_models": {
+                  "conflicts": "diagnostics/conflicts.glb"
+                },
+                "reference_view_coverage": 0.6267,
+                "reference_views": [
+                  "front",
+                  "left",
+                  "back",
+                  "right"
+                ],
+                "projection_quality": {
+                  "observed_fraction": 0.6266779497012317,
+                  "overlap_fraction": 0.10369144471045269,
+                  "photometric_conflict_fraction": 0.06328318452938855,
+                  "conflict_fraction_of_overlap": 0.6103028529123121,
+                  "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector."
+                }
+              },
+              "triangles": 8000
+            },
+            "master_transfer": {
+              "baker": {
+                "texture": "model-texture.png",
+                "resolution": 1024,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 7444,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    268.779700865067,
+                    1.3781534930436108,
+                    4.569117035824535,
+                    0.009431290938176783,
+                    -0.056397236081200175
+                  ],
+                  "center": [
+                    -0.0061775311536970134,
+                    -0.003135939598923332,
+                    -0.00418739408236396
+                  ],
+                  "position": [
+                    -0.08840918258525998,
+                    1.0542801054437378,
+                    4.598328811041502
+                  ],
+                  "target": [
+                    0.009531703543066376,
+                    0.9436401692141251,
+                    0.00048003045576656115
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9299,
+                  "coarse_color_error": 0.2836,
+                  "fit_cost": 0.0701,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "uv-lod-angle-v3",
+                "diagnostic_models": {
+                  "master-transfer": "diagnostics/master-transfer.glb"
+                }
+              },
+              "triangles": 8000,
+              "transfer": {
+                "transferred_fraction": 0.7014798271124894,
+                "fallback_fraction": 0.29852017288751065,
+                "maximum_distance": 0.04,
+                "normal_cosine": 0.8,
+                "limitation": "Distance and normal agreement only; nearby components are not semantically identified. Fallback uses baseline observations."
+              }
+            }
+          },
+          "geometry_preserved": true
+        },
+        "1": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "shared_pixels": 44890,
+              "per_lod": 0.05204916764089289,
+              "master_transfer": 0.06642531697656626
+            },
+            "front_left": {
+              "valid": true,
+              "shared_pixels": 52651,
+              "per_lod": 0.21289689094694694,
+              "master_transfer": 0.2109493827186332
+            },
+            "left": {
+              "valid": true,
+              "shared_pixels": 49241,
+              "per_lod": 0.051605955144639705,
+              "master_transfer": 0.06187904957928735
+            },
+            "back_left": {
+              "valid": true,
+              "shared_pixels": 50871,
+              "per_lod": 0.20789195831666044,
+              "master_transfer": 0.20774099839676677
+            },
+            "back": {
+              "valid": true,
+              "shared_pixels": 44965,
+              "per_lod": 0.05037058219806848,
+              "master_transfer": 0.06310246908948304
+            },
+            "back_right": {
+              "valid": true,
+              "shared_pixels": 52589,
+              "per_lod": 0.19159280056764277,
+              "master_transfer": 0.18893215569831548
+            },
+            "right": {
+              "valid": true,
+              "shared_pixels": 52090,
+              "per_lod": 0.047264824834004966,
+              "master_transfer": 0.05962402630839456
+            },
+            "front_right": {
+              "valid": true,
+              "shared_pixels": 52589,
+              "per_lod": 0.22000235541147417,
+              "master_transfer": 0.21819098087814845
+            }
+          },
+          "stats": {
+            "per_lod": {
+              "baker": {
+                "texture": "model-lod1-texture.png",
+                "resolution": 512,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 4230,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    268.779700865067,
+                    1.3781534930436108,
+                    4.569117035824535,
+                    0.009431290938176783,
+                    -0.056397236081200175
+                  ],
+                  "center": [
+                    -0.0061775311536970134,
+                    -0.003135939598923332,
+                    -0.00418739408236396
+                  ],
+                  "position": [
+                    -0.08840918258525998,
+                    1.0542801054437378,
+                    4.598328811041502
+                  ],
+                  "target": [
+                    0.009531703543066376,
+                    0.9436401692141251,
+                    0.00048003045576656115
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9299,
+                  "coarse_color_error": 0.2836,
+                  "fit_cost": 0.0701,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "named-reference-views-v1",
+                "reference_view_coverage": 0.6263,
+                "reference_views": [
+                  "front",
+                  "left",
+                  "back",
+                  "right"
+                ],
+                "projection_quality": {
+                  "observed_fraction": 0.6263065452103387,
+                  "overlap_fraction": 0.09929743598574209,
+                  "photometric_conflict_fraction": 0.05905498252199817,
+                  "conflict_fraction_of_overlap": 0.5947281713344317,
+                  "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector."
+                }
+              },
+              "triangles": 4000
+            },
+            "master_transfer": {
+              "baker": {
+                "texture": "model-lod1-texture.png",
+                "resolution": 512,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 4230,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    268.779700865067,
+                    1.3781534930436108,
+                    4.569117035824535,
+                    0.009431290938176783,
+                    -0.056397236081200175
+                  ],
+                  "center": [
+                    -0.0061775311536970134,
+                    -0.003135939598923332,
+                    -0.00418739408236396
+                  ],
+                  "position": [
+                    -0.08840918258525998,
+                    1.0542801054437378,
+                    4.598328811041502
+                  ],
+                  "target": [
+                    0.009531703543066376,
+                    0.9436401692141251,
+                    0.00048003045576656115
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9299,
+                  "coarse_color_error": 0.2836,
+                  "fit_cost": 0.0701,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "uv-lod-angle-v3"
+              },
+              "triangles": 4000,
+              "transfer": {
+                "transferred_fraction": 0.6804022523375751,
+                "fallback_fraction": 0.3195977476624249,
+                "maximum_distance": 0.04,
+                "normal_cosine": 0.8,
+                "limitation": "Distance and normal agreement only; nearby components are not semantically identified. Fallback uses baseline observations."
+              }
+            }
+          },
+          "geometry_preserved": true
+        },
+        "2": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "shared_pixels": 44661,
+              "per_lod": 0.0834937114369893,
+              "master_transfer": 0.09484390093472445
+            },
+            "front_left": {
+              "valid": true,
+              "shared_pixels": 52606,
+              "per_lod": 0.20301752748667962,
+              "master_transfer": 0.20303783555146807
+            },
+            "left": {
+              "valid": true,
+              "shared_pixels": 48729,
+              "per_lod": 0.08042822943238588,
+              "master_transfer": 0.08603521439546176
+            },
+            "back_left": {
+              "valid": true,
+              "shared_pixels": 50708,
+              "per_lod": 0.20600203193052985,
+              "master_transfer": 0.20346206261870536
+            },
+            "back": {
+              "valid": true,
+              "shared_pixels": 44653,
+              "per_lod": 0.08246449940806733,
+              "master_transfer": 0.0905658005642961
+            },
+            "back_right": {
+              "valid": true,
+              "shared_pixels": 52411,
+              "per_lod": 0.18806087780866454,
+              "master_transfer": 0.18605708103119628
+            },
+            "right": {
+              "valid": true,
+              "shared_pixels": 51786,
+              "per_lod": 0.07594659802448836,
+              "master_transfer": 0.0842022891653613
+            },
+            "front_right": {
+              "valid": true,
+              "shared_pixels": 52322,
+              "per_lod": 0.21168610124813927,
+              "master_transfer": 0.21121959696989492
+            }
+          },
+          "stats": {
+            "per_lod": {
+              "baker": {
+                "texture": "model-lod2-texture.png",
+                "resolution": 256,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 2327,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    268.779700865067,
+                    1.3781534930436108,
+                    4.569117035824535,
+                    0.009431290938176783,
+                    -0.056397236081200175
+                  ],
+                  "center": [
+                    -0.0061775311536970134,
+                    -0.003135939598923332,
+                    -0.00418739408236396
+                  ],
+                  "position": [
+                    -0.08840918258525998,
+                    1.0542801054437378,
+                    4.598328811041502
+                  ],
+                  "target": [
+                    0.009531703543066376,
+                    0.9436401692141251,
+                    0.00048003045576656115
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9299,
+                  "coarse_color_error": 0.2836,
+                  "fit_cost": 0.0701,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "named-reference-views-v1",
+                "reference_view_coverage": 0.6242,
+                "reference_views": [
+                  "front",
+                  "left",
+                  "back",
+                  "right"
+                ],
+                "projection_quality": {
+                  "observed_fraction": 0.6241503581041011,
+                  "overlap_fraction": 0.08503261712513115,
+                  "photometric_conflict_fraction": 0.045663975183613884,
+                  "conflict_fraction_of_overlap": 0.5370171673819742,
+                  "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector."
+                }
+              },
+              "triangles": 2000
+            },
+            "master_transfer": {
+              "baker": {
+                "texture": "model-lod2-texture.png",
+                "resolution": 256,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 2327,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    268.779700865067,
+                    1.3781534930436108,
+                    4.569117035824535,
+                    0.009431290938176783,
+                    -0.056397236081200175
+                  ],
+                  "center": [
+                    -0.0061775311536970134,
+                    -0.003135939598923332,
+                    -0.00418739408236396
+                  ],
+                  "position": [
+                    -0.08840918258525998,
+                    1.0542801054437378,
+                    4.598328811041502
+                  ],
+                  "target": [
+                    0.009531703543066376,
+                    0.9436401692141251,
+                    0.00048003045576656115
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9299,
+                  "coarse_color_error": 0.2836,
+                  "fit_cost": 0.0701,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "uv-lod-angle-v3"
+              },
+              "triangles": 2000,
+              "transfer": {
+                "transferred_fraction": 0.6288946672140869,
+                "fallback_fraction": 0.37110533278591307,
+                "maximum_distance": 0.04,
+                "normal_cosine": 0.8,
+                "limitation": "Distance and normal agreement only; nearby components are not semantically identified. Fallback uses baseline observations."
+              }
+            }
+          },
+          "geometry_preserved": true
+        }
+      },
+      "applied_to_final_model": false,
+      "decision": {
+        "lod0_reserved_before": 0.21123351842831548,
+        "lod0_reserved_after": 0.20887685331269396,
+        "relative_gain": 0.011156681634412524,
+        "all_reserved_lods_stable": true,
+        "numeric_screen_passed": false,
+        "global_promotion": false
+      },
+      "source_unchanged": true
+    },
+    "capy": {
+      "source": "58e682a2-907f-4925-98d4-373c755b190e",
+      "master_triangles": 497708,
+      "master_seconds": 180.92,
+      "lods": {
+        "0": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "shared_pixels": 61013,
+              "per_lod": 0.032217881931170936,
+              "master_transfer": 0.048615997823932014
+            },
+            "front_left": {
+              "valid": true,
+              "shared_pixels": 72955,
+              "per_lod": 0.20637524230060908,
+              "master_transfer": 0.20370367052610766
+            },
+            "left": {
+              "valid": true,
+              "shared_pixels": 74394,
+              "per_lod": 0.021206158948329792,
+              "master_transfer": 0.03757954797406713
+            },
+            "back_left": {
+              "valid": true,
+              "shared_pixels": 72175,
+              "per_lod": 0.16430382310657007,
+              "master_transfer": 0.16392375360747394
+            },
+            "back": {
+              "valid": true,
+              "shared_pixels": 58548,
+              "per_lod": 0.025390819196458636,
+              "master_transfer": 0.04091781791502467
+            },
+            "back_right": {
+              "valid": true,
+              "shared_pixels": 72713,
+              "per_lod": 0.1708945354197667,
+              "master_transfer": 0.16906353325295373
+            },
+            "right": {
+              "valid": true,
+              "shared_pixels": 72358,
+              "per_lod": 0.0213859925098746,
+              "master_transfer": 0.039217032352880175
+            },
+            "front_right": {
+              "valid": true,
+              "shared_pixels": 71885,
+              "per_lod": 0.19757784301514517,
+              "master_transfer": 0.19547630938114063
+            }
+          },
+          "stats": {
+            "per_lod": {
+              "baker": {
+                "texture": "model-texture.png",
+                "resolution": 1024,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 23988,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    269.96653950605247,
+                    1.335747335753512,
+                    3.9365661199964177,
+                    -0.001598341739301463,
+                    -0.06214925204527817
+                  ],
+                  "center": [
+                    -0.005960610122157151,
+                    0.01145031081399811,
+                    -0.0024635949846942284
+                  ],
+                  "position": [
+                    -0.004793862513613722,
+                    1.0318942468749543,
+                    3.9608819980449272
+                  ],
+                  "target": [
+                    -0.002480471243306812,
+                    0.9395266220186727,
+                    -0.0004325387453115574
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9619,
+                  "coarse_color_error": 0.2473,
+                  "fit_cost": 0.0381,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "named-reference-views-v1",
+                "diagnostic_models": {
+                  "conflicts": "diagnostics/conflicts.glb"
+                },
+                "reference_view_coverage": 0.6791,
+                "reference_views": [
+                  "front",
+                  "left",
+                  "back",
+                  "right"
+                ],
+                "projection_quality": {
+                  "observed_fraction": 0.6790507634118882,
+                  "overlap_fraction": 0.05457941718425192,
+                  "photometric_conflict_fraction": 0.027076771280027324,
+                  "conflict_fraction_of_overlap": 0.49609857849196537,
+                  "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector."
+                }
+              },
+              "triangles": 7996
+            },
+            "master_transfer": {
+              "baker": {
+                "texture": "model-texture.png",
+                "resolution": 1024,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 23988,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    269.96653950605247,
+                    1.335747335753512,
+                    3.9365661199964177,
+                    -0.001598341739301463,
+                    -0.06214925204527817
+                  ],
+                  "center": [
+                    -0.005960610122157151,
+                    0.01145031081399811,
+                    -0.0024635949846942284
+                  ],
+                  "position": [
+                    -0.004793862513613722,
+                    1.0318942468749543,
+                    3.9608819980449272
+                  ],
+                  "target": [
+                    -0.002480471243306812,
+                    0.9395266220186727,
+                    -0.0004325387453115574
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9619,
+                  "coarse_color_error": 0.2473,
+                  "fit_cost": 0.0381,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "uv-lod-angle-v3",
+                "diagnostic_models": {
+                  "master-transfer": "diagnostics/master-transfer.glb"
+                }
+              },
+              "triangles": 7996,
+              "transfer": {
+                "transferred_fraction": 0.7362233775652621,
+                "fallback_fraction": 0.2637766224347379,
+                "maximum_distance": 0.04,
+                "normal_cosine": 0.8,
+                "limitation": "Distance and normal agreement only; nearby components are not semantically identified. Fallback uses baseline observations."
+              }
+            }
+          },
+          "geometry_preserved": true
+        },
+        "1": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "shared_pixels": 60931,
+              "per_lod": 0.0472452260976303,
+              "master_transfer": 0.0584199252208789
+            },
+            "front_left": {
+              "valid": true,
+              "shared_pixels": 72877,
+              "per_lod": 0.20183796422062372,
+              "master_transfer": 0.2000996466183001
+            },
+            "left": {
+              "valid": true,
+              "shared_pixels": 74260,
+              "per_lod": 0.036209395495520116,
+              "master_transfer": 0.045935893300233906
+            },
+            "back_left": {
+              "valid": true,
+              "shared_pixels": 72101,
+              "per_lod": 0.16066470118082915,
+              "master_transfer": 0.16084128990325813
+            },
+            "back": {
+              "valid": true,
+              "shared_pixels": 58499,
+              "per_lod": 0.04243759720241481,
+              "master_transfer": 0.050485813181482354
+            },
+            "back_right": {
+              "valid": true,
+              "shared_pixels": 72681,
+              "per_lod": 0.16734121418625936,
+              "master_transfer": 0.16635586567385602
+            },
+            "right": {
+              "valid": true,
+              "shared_pixels": 72262,
+              "per_lod": 0.03713123944433277,
+              "master_transfer": 0.0477507841208706
+            },
+            "front_right": {
+              "valid": true,
+              "shared_pixels": 71850,
+              "per_lod": 0.19410306106382463,
+              "master_transfer": 0.19248829664419645
+            }
+          },
+          "stats": {
+            "per_lod": {
+              "baker": {
+                "texture": "model-lod1-texture.png",
+                "resolution": 512,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 11994,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    269.96653950605247,
+                    1.335747335753512,
+                    3.9365661199964177,
+                    -0.001598341739301463,
+                    -0.06214925204527817
+                  ],
+                  "center": [
+                    -0.005960610122157151,
+                    0.01145031081399811,
+                    -0.0024635949846942284
+                  ],
+                  "position": [
+                    -0.004793862513613722,
+                    1.0318942468749543,
+                    3.9608819980449272
+                  ],
+                  "target": [
+                    -0.002480471243306812,
+                    0.9395266220186727,
+                    -0.0004325387453115574
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9619,
+                  "coarse_color_error": 0.2473,
+                  "fit_cost": 0.0381,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "named-reference-views-v1",
+                "reference_view_coverage": 0.6875,
+                "reference_views": [
+                  "front",
+                  "left",
+                  "back",
+                  "right"
+                ],
+                "projection_quality": {
+                  "observed_fraction": 0.6875021947536608,
+                  "overlap_fraction": 0.05836288934929944,
+                  "photometric_conflict_fraction": 0.02957942667181702,
+                  "conflict_fraction_of_overlap": 0.5068190934616927,
+                  "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector."
+                }
+              },
+              "triangles": 3998
+            },
+            "master_transfer": {
+              "baker": {
+                "texture": "model-lod1-texture.png",
+                "resolution": 512,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 11994,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    269.96653950605247,
+                    1.335747335753512,
+                    3.9365661199964177,
+                    -0.001598341739301463,
+                    -0.06214925204527817
+                  ],
+                  "center": [
+                    -0.005960610122157151,
+                    0.01145031081399811,
+                    -0.0024635949846942284
+                  ],
+                  "position": [
+                    -0.004793862513613722,
+                    1.0318942468749543,
+                    3.9608819980449272
+                  ],
+                  "target": [
+                    -0.002480471243306812,
+                    0.9395266220186727,
+                    -0.0004325387453115574
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9619,
+                  "coarse_color_error": 0.2473,
+                  "fit_cost": 0.0381,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "uv-lod-angle-v3"
+              },
+              "triangles": 3998,
+              "transfer": {
+                "transferred_fraction": 0.6907679882010043,
+                "fallback_fraction": 0.3092320117989957,
+                "maximum_distance": 0.04,
+                "normal_cosine": 0.8,
+                "limitation": "Distance and normal agreement only; nearby components are not semantically identified. Fallback uses baseline observations."
+              }
+            }
+          },
+          "geometry_preserved": true
+        },
+        "2": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "shared_pixels": 60422,
+              "per_lod": 0.08214065354030807,
+              "master_transfer": 0.08761952589594418
+            },
+            "front_left": {
+              "valid": true,
+              "shared_pixels": 72559,
+              "per_lod": 0.1967153596125679,
+              "master_transfer": 0.1955991305430795
+            },
+            "left": {
+              "valid": true,
+              "shared_pixels": 74119,
+              "per_lod": 0.07472574723681308,
+              "master_transfer": 0.07587163655568822
+            },
+            "back_left": {
+              "valid": true,
+              "shared_pixels": 71852,
+              "per_lod": 0.1633541138580374,
+              "master_transfer": 0.1614446138905434
+            },
+            "back": {
+              "valid": true,
+              "shared_pixels": 57880,
+              "per_lod": 0.07247333141929645,
+              "master_transfer": 0.07818531956129292
+            },
+            "back_right": {
+              "valid": true,
+              "shared_pixels": 72349,
+              "per_lod": 0.16552075104187952,
+              "master_transfer": 0.16568569729909322
+            },
+            "right": {
+              "valid": true,
+              "shared_pixels": 71957,
+              "per_lod": 0.07343112383914654,
+              "master_transfer": 0.0776214943987539
+            },
+            "front_right": {
+              "valid": true,
+              "shared_pixels": 71552,
+              "per_lod": 0.19209403758244611,
+              "master_transfer": 0.18996240055183577
+            }
+          },
+          "stats": {
+            "per_lod": {
+              "baker": {
+                "texture": "model-lod2-texture.png",
+                "resolution": 256,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 5964,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    269.96653950605247,
+                    1.335747335753512,
+                    3.9365661199964177,
+                    -0.001598341739301463,
+                    -0.06214925204527817
+                  ],
+                  "center": [
+                    -0.005960610122157151,
+                    0.01145031081399811,
+                    -0.0024635949846942284
+                  ],
+                  "position": [
+                    -0.004793862513613722,
+                    1.0318942468749543,
+                    3.9608819980449272
+                  ],
+                  "target": [
+                    -0.002480471243306812,
+                    0.9395266220186727,
+                    -0.0004325387453115574
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9619,
+                  "coarse_color_error": 0.2473,
+                  "fit_cost": 0.0381,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "named-reference-views-v1",
+                "reference_view_coverage": 0.6958,
+                "reference_views": [
+                  "front",
+                  "left",
+                  "back",
+                  "right"
+                ],
+                "projection_quality": {
+                  "observed_fraction": 0.695789918332864,
+                  "overlap_fraction": 0.06033511686848775,
+                  "photometric_conflict_fraction": 0.028372289495916643,
+                  "conflict_fraction_of_overlap": 0.47024504084014,
+                  "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector."
+                }
+              },
+              "triangles": 1988
+            },
+            "master_transfer": {
+              "baker": {
+                "texture": "model-lod2-texture.png",
+                "resolution": 256,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 5964,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    269.96653950605247,
+                    1.335747335753512,
+                    3.9365661199964177,
+                    -0.001598341739301463,
+                    -0.06214925204527817
+                  ],
+                  "center": [
+                    -0.005960610122157151,
+                    0.01145031081399811,
+                    -0.0024635949846942284
+                  ],
+                  "position": [
+                    -0.004793862513613722,
+                    1.0318942468749543,
+                    3.9608819980449272
+                  ],
+                  "target": [
+                    -0.002480471243306812,
+                    0.9395266220186727,
+                    -0.0004325387453115574
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9619,
+                  "coarse_color_error": 0.2473,
+                  "fit_cost": 0.0381,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "uv-lod-angle-v3"
+              },
+              "triangles": 1988,
+              "transfer": {
+                "transferred_fraction": 0.649112925936356,
+                "fallback_fraction": 0.35088707406364406,
+                "maximum_distance": 0.04,
+                "normal_cosine": 0.8,
+                "limitation": "Distance and normal agreement only; nearby components are not semantically identified. Fallback uses baseline observations."
+              }
+            }
+          },
+          "geometry_preserved": true
+        }
+      },
+      "applied_to_final_model": false,
+      "decision": {
+        "lod0_reserved_before": 0.18478786096052274,
+        "lod0_reserved_after": 0.183041816691919,
+        "relative_gain": 0.009448912171653778,
+        "all_reserved_lods_stable": true,
+        "numeric_screen_passed": false,
+        "global_promotion": false
+      },
+      "source_unchanged": true
+    },
+    "chest": {
+      "source": "ab425c5c-d447-4f1c-a1bb-5158c958e35c",
+      "master_triangles": 373196,
+      "master_seconds": 198.45,
+      "lods": {
+        "0": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "shared_pixels": 25432,
+              "per_lod": 0.003699408992208292,
+              "master_transfer": 0.007442024139636029
+            },
+            "front_left": {
+              "valid": true,
+              "shared_pixels": 26937,
+              "per_lod": 0.10134152632699643,
+              "master_transfer": 0.1003715409363513
+            },
+            "left": {
+              "valid": true,
+              "shared_pixels": 17912,
+              "per_lod": 0.009273192895694568,
+              "master_transfer": 0.01279485371151774
+            },
+            "back_left": {
+              "valid": true,
+              "shared_pixels": 26612,
+              "per_lod": 0.08698851215642664,
+              "master_transfer": 0.08655147680054388
+            },
+            "back": {
+              "valid": true,
+              "shared_pixels": 25275,
+              "per_lod": 0.0035531731352409354,
+              "master_transfer": 0.007487777982443249
+            },
+            "back_right": {
+              "valid": true,
+              "shared_pixels": 26500,
+              "per_lod": 0.08235713952056965,
+              "master_transfer": 0.0818880766540367
+            },
+            "right": {
+              "valid": true,
+              "shared_pixels": 17730,
+              "per_lod": 0.009478828415167203,
+              "master_transfer": 0.013262741432931251
+            },
+            "front_right": {
+              "valid": true,
+              "shared_pixels": 26712,
+              "per_lod": 0.10838536502906403,
+              "master_transfer": 0.10759437989776306
+            }
+          },
+          "stats": {
+            "per_lod": {
+              "baker": {
+                "texture": "model-texture.png",
+                "resolution": 1024,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 24000,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    272.7691605851326,
+                    -4.792767948944924,
+                    6.349999276642018,
+                    -0.008075858025445285,
+                    -0.013237071260614625
+                  ],
+                  "center": [
+                    -0.0035654698884675096,
+                    0.00904589683980872,
+                    -0.004685840193205337
+                  ],
+                  "position": [
+                    0.29963478308370933,
+                    0.054753866967248266,
+                    6.3587904632586465
+                  ],
+                  "target": [
+                    -0.007886370411606535,
+                    0.5884535673459347,
+                    0.000927720296001212
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9292,
+                  "coarse_color_error": 0.1588,
+                  "fit_cost": 0.0708,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "named-reference-views-v1",
+                "diagnostic_models": {
+                  "conflicts": "diagnostics/conflicts.glb"
+                },
+                "reference_view_coverage": 0.7104,
+                "reference_views": [
+                  "front",
+                  "left",
+                  "back",
+                  "right"
+                ],
+                "projection_quality": {
+                  "observed_fraction": 0.7104178406401442,
+                  "overlap_fraction": 0.01078552913332582,
+                  "photometric_conflict_fraction": 0.0014144032458018709,
+                  "conflict_fraction_of_overlap": 0.13113897596656218,
+                  "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector."
+                }
+              },
+              "triangles": 8000
+            },
+            "master_transfer": {
+              "baker": {
+                "texture": "model-texture.png",
+                "resolution": 1024,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 24000,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    272.7691605851326,
+                    -4.792767948944924,
+                    6.349999276642018,
+                    -0.008075858025445285,
+                    -0.013237071260614625
+                  ],
+                  "center": [
+                    -0.0035654698884675096,
+                    0.00904589683980872,
+                    -0.004685840193205337
+                  ],
+                  "position": [
+                    0.29963478308370933,
+                    0.054753866967248266,
+                    6.3587904632586465
+                  ],
+                  "target": [
+                    -0.007886370411606535,
+                    0.5884535673459347,
+                    0.000927720296001212
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9292,
+                  "coarse_color_error": 0.1588,
+                  "fit_cost": 0.0708,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "uv-lod-angle-v3",
+                "diagnostic_models": {
+                  "master-transfer": "diagnostics/master-transfer.glb"
+                }
+              },
+              "triangles": 8000,
+              "transfer": {
+                "transferred_fraction": 0.999716837597205,
+                "fallback_fraction": 0.00028316240279499603,
+                "maximum_distance": 0.04,
+                "normal_cosine": 0.8,
+                "limitation": "Distance and normal agreement only; nearby components are not semantically identified. Fallback uses baseline observations."
+              }
+            }
+          },
+          "geometry_preserved": true
+        },
+        "1": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "shared_pixels": 25430,
+              "per_lod": 0.006556660460478171,
+              "master_transfer": 0.00898568258126953
+            },
+            "front_left": {
+              "valid": true,
+              "shared_pixels": 26943,
+              "per_lod": 0.10081148289873357,
+              "master_transfer": 0.0997072780225486
+            },
+            "left": {
+              "valid": true,
+              "shared_pixels": 17912,
+              "per_lod": 0.011577769039328481,
+              "master_transfer": 0.01384235146955735
+            },
+            "back_left": {
+              "valid": true,
+              "shared_pixels": 26625,
+              "per_lod": 0.0864579581883743,
+              "master_transfer": 0.08603705789088277
+            },
+            "back": {
+              "valid": true,
+              "shared_pixels": 25275,
+              "per_lod": 0.006283244703368201,
+              "master_transfer": 0.008687259846152484
+            },
+            "back_right": {
+              "valid": true,
+              "shared_pixels": 26505,
+              "per_lod": 0.08156688340372045,
+              "master_transfer": 0.08130357917122061
+            },
+            "right": {
+              "valid": true,
+              "shared_pixels": 17733,
+              "per_lod": 0.012093466762854133,
+              "master_transfer": 0.014620890383449556
+            },
+            "front_right": {
+              "valid": true,
+              "shared_pixels": 26716,
+              "per_lod": 0.10806785010710439,
+              "master_transfer": 0.10712190161796162
+            }
+          },
+          "stats": {
+            "per_lod": {
+              "baker": {
+                "texture": "model-lod1-texture.png",
+                "resolution": 512,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 12000,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    272.7691605851326,
+                    -4.792767948944924,
+                    6.349999276642018,
+                    -0.008075858025445285,
+                    -0.013237071260614625
+                  ],
+                  "center": [
+                    -0.0035654698884675096,
+                    0.00904589683980872,
+                    -0.004685840193205337
+                  ],
+                  "position": [
+                    0.29963478308370933,
+                    0.054753866967248266,
+                    6.3587904632586465
+                  ],
+                  "target": [
+                    -0.007886370411606535,
+                    0.5884535673459347,
+                    0.000927720296001212
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9292,
+                  "coarse_color_error": 0.1588,
+                  "fit_cost": 0.0708,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "named-reference-views-v1",
+                "reference_view_coverage": 0.7181,
+                "reference_views": [
+                  "front",
+                  "left",
+                  "back",
+                  "right"
+                ],
+                "projection_quality": {
+                  "observed_fraction": 0.7181477152254873,
+                  "overlap_fraction": 0.019395438606029304,
+                  "photometric_conflict_fraction": 0.0020047842988012068,
+                  "conflict_fraction_of_overlap": 0.10336370007007709,
+                  "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector."
+                }
+              },
+              "triangles": 4000
+            },
+            "master_transfer": {
+              "baker": {
+                "texture": "model-lod1-texture.png",
+                "resolution": 512,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 12000,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    272.7691605851326,
+                    -4.792767948944924,
+                    6.349999276642018,
+                    -0.008075858025445285,
+                    -0.013237071260614625
+                  ],
+                  "center": [
+                    -0.0035654698884675096,
+                    0.00904589683980872,
+                    -0.004685840193205337
+                  ],
+                  "position": [
+                    0.29963478308370933,
+                    0.054753866967248266,
+                    6.3587904632586465
+                  ],
+                  "target": [
+                    -0.007886370411606535,
+                    0.5884535673459347,
+                    0.000927720296001212
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9292,
+                  "coarse_color_error": 0.1588,
+                  "fit_cost": 0.0708,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "uv-lod-angle-v3"
+              },
+              "triangles": 4000,
+              "transfer": {
+                "transferred_fraction": 0.9976078505993965,
+                "fallback_fraction": 0.002392149400603474,
+                "maximum_distance": 0.04,
+                "normal_cosine": 0.8,
+                "limitation": "Distance and normal agreement only; nearby components are not semantically identified. Fallback uses baseline observations."
+              }
+            }
+          },
+          "geometry_preserved": true
+        },
+        "2": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "shared_pixels": 25423,
+              "per_lod": 0.012237141723022893,
+              "master_transfer": 0.01326443941273858
+            },
+            "front_left": {
+              "valid": true,
+              "shared_pixels": 26955,
+              "per_lod": 0.09993378668644011,
+              "master_transfer": 0.09890987105512676
+            },
+            "left": {
+              "valid": true,
+              "shared_pixels": 17913,
+              "per_lod": 0.01798874835867378,
+              "master_transfer": 0.01847845562473214
+            },
+            "back_left": {
+              "valid": true,
+              "shared_pixels": 26632,
+              "per_lod": 0.0856705863816795,
+              "master_transfer": 0.08515429913331206
+            },
+            "back": {
+              "valid": true,
+              "shared_pixels": 25276,
+              "per_lod": 0.011019294819062263,
+              "master_transfer": 0.011954901557097039
+            },
+            "back_right": {
+              "valid": true,
+              "shared_pixels": 26516,
+              "per_lod": 0.08024167280313063,
+              "master_transfer": 0.08011060627986226
+            },
+            "right": {
+              "valid": true,
+              "shared_pixels": 17730,
+              "per_lod": 0.017125938625524903,
+              "master_transfer": 0.018139803427043473
+            },
+            "front_right": {
+              "valid": true,
+              "shared_pixels": 26728,
+              "per_lod": 0.10740406321748827,
+              "master_transfer": 0.10648612650402291
+            }
+          },
+          "stats": {
+            "per_lod": {
+              "baker": {
+                "texture": "model-lod2-texture.png",
+                "resolution": 256,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 6000,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    272.7691605851326,
+                    -4.792767948944924,
+                    6.349999276642018,
+                    -0.008075858025445285,
+                    -0.013237071260614625
+                  ],
+                  "center": [
+                    -0.0035654698884675096,
+                    0.00904589683980872,
+                    -0.004685840193205337
+                  ],
+                  "position": [
+                    0.29963478308370933,
+                    0.054753866967248266,
+                    6.3587904632586465
+                  ],
+                  "target": [
+                    -0.007886370411606535,
+                    0.5884535673459347,
+                    0.000927720296001212
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9292,
+                  "coarse_color_error": 0.1588,
+                  "fit_cost": 0.0708,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "named-reference-views-v1",
+                "reference_view_coverage": 0.7216,
+                "reference_views": [
+                  "front",
+                  "left",
+                  "back",
+                  "right"
+                ],
+                "projection_quality": {
+                  "observed_fraction": 0.7216271733548529,
+                  "overlap_fraction": 0.025566722911011665,
+                  "photometric_conflict_fraction": 0.002347590052087154,
+                  "conflict_fraction_of_overlap": 0.09182209469153516,
+                  "interpretation": "RGB disagreement between visible projections; not a semantic face-error detector."
+                }
+              },
+              "triangles": 2000
+            },
+            "master_transfer": {
+              "baker": {
+                "texture": "model-lod2-texture.png",
+                "resolution": 256,
+                "projected_texel_fraction": 0.0,
+                "uv_vertices": 6000,
+                "camera_fit": {
+                  "fit_version": "canonical-view-v1",
+                  "azimuth_hint": 270,
+                  "parameters": [
+                    272.7691605851326,
+                    -4.792767948944924,
+                    6.349999276642018,
+                    -0.008075858025445285,
+                    -0.013237071260614625
+                  ],
+                  "center": [
+                    -0.0035654698884675096,
+                    0.00904589683980872,
+                    -0.004685840193205337
+                  ],
+                  "position": [
+                    0.29963478308370933,
+                    0.054753866967248266,
+                    6.3587904632586465
+                  ],
+                  "target": [
+                    -0.007886370411606535,
+                    0.5884535673459347,
+                    0.000927720296001212
+                  ],
+                  "fov": 40,
+                  "silhouette_iou": 0.9292,
+                  "coarse_color_error": 0.1588,
+                  "fit_cost": 0.0708,
+                  "projection_enabled": true
+                },
+                "appearance_revision": "uv-lod-angle-v3"
+              },
+              "triangles": 2000,
+              "transfer": {
+                "transferred_fraction": 0.975863839776979,
+                "fallback_fraction": 0.024136160223021053,
+                "maximum_distance": 0.04,
+                "normal_cosine": 0.8,
+                "limitation": "Distance and normal agreement only; nearby components are not semantically identified. Fallback uses baseline observations."
+              }
+            }
+          },
+          "geometry_preserved": true
+        }
+      },
+      "applied_to_final_model": false,
+      "decision": {
+        "lod0_reserved_before": 0.09476813575826419,
+        "lod0_reserved_after": 0.09410136857217373,
+        "relative_gain": 0.007035774005212714,
+        "all_reserved_lods_stable": true,
+        "numeric_screen_passed": false,
+        "global_promotion": false
+      },
+      "source_unchanged": true
+    }
+  }
+}

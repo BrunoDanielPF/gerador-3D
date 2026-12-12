@@ -1,0 +1,97 @@
+{
+  "docs\\images\\coherent-study\\fisher-canonical.webp": {
+    "source": "data\\experiments\\coherent-canonical-v1\\fisher\\comparison.jpg",
+    "source_sha256": "9b627394badad6a47f3b4a95aabceb3f78340e708252598c33d4014ba6720be1",
+    "published_sha256": "6a167347e5fa5cffac823eac01a423b56303eed308311660d7ccc442d0e7abe3"
+  },
+  "docs\\images\\coherent-study\\cat-canonical.webp": {
+    "source": "data\\experiments\\coherent-canonical-v1\\cat\\comparison.jpg",
+    "source_sha256": "7c51f27e862eb8f56e61d37a05bed0cac4db1cd83fd42d54df4c8bc25d42ad8c",
+    "published_sha256": "72a1dc9a65af8baba70df28c2f8591987c9a80ee5c00f3df9f90338d2b935841"
+  },
+  "docs\\images\\coherent-study\\capy-canonical.webp": {
+    "source": "data\\experiments\\coherent-canonical-v1\\capy\\comparison.jpg",
+    "source_sha256": "c6ec9436778707af6d07f08cce4ad8261df1df2e290af6c3e0d6dac1a384e41c",
+    "published_sha256": "248dfb4bb45abadc1322b20696e8d2a8475e27870138920d6d5b45c5389ba697"
+  },
+  "docs\\images\\coherent-study\\chest-canonical.webp": {
+    "source": "data\\experiments\\coherent-canonical-v1\\chest\\comparison.jpg",
+    "source_sha256": "68ea164fb024ddde6274cb15ccff3b6764fd30f9be5e11df0cac6f600455763a",
+    "published_sha256": "1df8fa6696c39663c1723d27acce8a7264a462f93b200fe7434131b3c0fbdc1a"
+  },
+  "docs\\images\\coherent-study\\reserved_robot-canonical.webp": {
+    "source": "data\\experiments\\coherent-canonical-v1\\reserved_robot\\comparison.jpg",
+    "source_sha256": "1818f14aa313efa3a8ff6bfbb614971e55b4ed456c95bdf4f3c9ad38e151838c",
+    "published_sha256": "31860840164195e0b401cabeb2b423466e5d22e21b197e13db3fa8bdf91de882"
+  },
+  "docs\\images\\coherent-study\\fisher-identity-paint.webp": {
+    "source": "data\\experiments\\known-surface-paint-v2\\fisher\\comparison.jpg",
+    "source_sha256": "87d8043c689f74243145ea7b57afef5662459cec5f0fb5229d2bfb54a837f354",
+    "published_sha256": "1a4a57248c7e0c5c9088f8db699f14847dcff5eb532b0fda6ca80b8cb5aee04a"
+  },
+  "docs\\images\\coherent-study\\cat-identity-paint.webp": {
+    "source": "data\\experiments\\known-surface-paint-v2\\cat\\comparison.jpg",
+    "source_sha256": "53fcc43aa0a86049931f5fbc5fbadf123a8abc708b647b66efc5989978e2b7ab",
+    "published_sha256": "e113b62babdd46b85e6f1b4dabbdc70b2b0a1fd0590c8681572dacd1436e7063"
+  },
+  "docs\\images\\coherent-study\\capy-identity-paint.webp": {
+    "source": "data\\experiments\\known-surface-paint-v2\\capy\\comparison.jpg",
+    "source_sha256": "1a272b4224a1368bf83c5303f3afa6f0dde5c8d797006a9d0ffd202e3a6bd4af",
+    "published_sha256": "dfced50b19062043ea7f183ab8c7dcb1fb31fe2ec62cc889f5eb83d77323580a"
+  },
+  "docs\\images\\coherent-study\\chest-identity-paint.webp": {
+    "source": "data\\experiments\\known-surface-paint-v2\\chest\\comparison.jpg",
+    "source_sha256": "456bc194c80730fe0ed8e242b25c13845cb7d772fffd8789f915120d4fdfd5a6",
+    "published_sha256": "d95fb58bbfaf957ae295f16e48ebda5f876b09fb2e27a4be2727c3c737d6cefc"
+  },
+  "docs\\images\\coherent-study\\fisher-geometry.webp": {
+    "source": "data\\experiments\\coherent-controls-v1\\fisher\\geometry-comparison.jpg",
+    "source_sha256": "33ab9593f372979f6461871d5b7748e771192e7d262bc3d0b199ab1dcab83fbd",
+    "published_sha256": "0f01cfd36fb47e539b317e98cf63708c40db3d7e9e0bba51701b16ec2fc887ad"
+  },
+  "docs\\images\\coherent-study\\fisher-reference-sheet.webp": {
+    "source": "data\\experiments\\coherent-controls-v1\\fisher\\reference-sheet.jpg",
+    "source_sha256": "828aa9956b4573e31480bb926dc5cbbba534d2fb2d59dd14a3403f1b540c1c7e",
+    "published_sha256": "e434a693e41c6f4b715ea67539885ba96448636df6d6bfe842a3ddd711a8c95f"
+  },
+  "docs\\images\\coherent-study\\cat-geometry.webp": {
+    "source": "data\\experiments\\coherent-controls-v1\\cat\\geometry-comparison.jpg",
+    "source_sha256": "ad35dd14b5810e891559471670e45a47764715fc13d4cbcd3aec5aac8dad2a49",
+    "published_sha256": "2f0145c1666a3f4e3d5e99c486f0a59b58af068a2205fa9e41140820bcad7971"
+  },
+  "docs\\images\\coherent-study\\capy-geometry.webp": {
+    "source": "data\\experiments\\coherent-controls-v1\\capy\\geometry-comparison.jpg",
+    "source_sha256": "41b134d916778ac8d7c89a491a5f9b4a1dfe230ffad02b2de0b1d2e109bcb93e",
+    "published_sha256": "3939990da6fbf75df85d0fb59684220924369cea0031e8a7da528d206d3de729"
+  },
+  "docs\\images\\coherent-study\\chest-geometry.webp": {
+    "source": "data\\experiments\\coherent-controls-v1\\chest\\geometry-comparison.jpg",
+    "source_sha256": "87b70a27741eec48e3ec75366d457485431e28e83906f2b746386e702ab3ce24",
+    "published_sha256": "9ca632ee1486bee18f7b20fc8996a7f86f4adcfdc53ab0d6b132d3ff9f98b943"
+  },
+  "docs\\images\\coherent-study\\fisher-paint.webp": {
+    "source": "data\\experiments\\master-atlas-v1\\fisher\\comparison.jpg",
+    "source_sha256": "bacc795aef95aae047c1663b121288c19b64c49e3de83c51df32f036a48d35b8",
+    "published_sha256": "13706bda75f592d45542d6c529bea56e049a21309d134a80748106aa0c2bdd17"
+  },
+  "docs\\images\\coherent-study\\cat-paint.webp": {
+    "source": "data\\experiments\\master-atlas-v1\\cat\\comparison.jpg",
+    "source_sha256": "7ca18bb184d298e3a35202db1719e5411e6fb9c47d642a5b035c0acc53cc90c9",
+    "published_sha256": "6a22b0655cc0a4b1cf0977c412fcbf68e611b0824eea5160b0679f4422b3c6a8"
+  },
+  "docs\\images\\coherent-study\\capy-paint.webp": {
+    "source": "data\\experiments\\master-atlas-v1\\capy\\comparison.jpg",
+    "source_sha256": "2a60474eb27dc84be2da7dccec766ad5bb8621e73d4edf50ea6630117bccacb2",
+    "published_sha256": "f0e1779abc91aec10c89cbda2b729540ddb5b8c4fd9a6972454b0b2ce5136491"
+  },
+  "docs\\images\\coherent-study\\chest-paint.webp": {
+    "source": "data\\experiments\\master-atlas-v1\\chest\\comparison.jpg",
+    "source_sha256": "9439049a7020e800ced449781777275e61f9ca1548df91bc1538b631a5687191",
+    "published_sha256": "f5873a62e9181afc2078cb5d30e117b2eae32de52a4b53c8aa96b45eb45e3fb7"
+  },
+  "docs\\images\\coherent-study\\reserved-robot.webp": {
+    "source": "data\\experiments\\reserved-robot-v1\\comparison.jpg",
+    "source_sha256": "b62638b2804873d22e9f3480d1905271dd634da094a223b629ae8780a7cc52f9",
+    "published_sha256": "a1c9aba1cb92d791581de40415b60c725d6e7582cec385a3e4104257ece6e09b"
+  }
+}

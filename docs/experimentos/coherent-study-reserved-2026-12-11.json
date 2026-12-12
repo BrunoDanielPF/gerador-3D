@@ -1,0 +1,955 @@
+{
+  "protocol": {
+    "status": "frozen_before_inference",
+    "source_sha256": "2553753ae1621b5f147f768f5e2bd4e2647bf1417806f2e448c77ebfefd0fcdd",
+    "fixture": "New procedural robot, authored for reserved transfer test; not an independent real-world drawing.",
+    "code_sha256": {
+      "scripts/benchmark_reserved_robot.py": "b62169ef5ab89ed9ed916d14d0f349c3b8e43d56d1c1c73e1e54983011d2902e",
+      "app/coherent_control.py": "87ffb9e949a852a3981118b3402bcc564b7ee47d9a7eb9a34d038c1bd7532e7d",
+      "app/master_benchmark.py": "5c398294628b0743472e4d12adcebddf7574e29d70d03f282a7443ae2ed91825"
+    },
+    "seed": 12345,
+    "steps": 8,
+    "resolution": 256,
+    "framings": [
+      "native",
+      "preserve_canvas"
+    ],
+    "conditioning_roles": [
+      "front",
+      "left",
+      "back",
+      "right"
+    ],
+    "reserved_roles": [
+      "front_left",
+      "back_left",
+      "back_right",
+      "front_right"
+    ],
+    "tuning_allowed": false,
+    "applied_to_production": false
+  },
+  "results": {
+    "status": "completed",
+    "protocol_sha256": "80be2a56d253cc9eb41cc875608f40569fd9ce010186911cc5992b21fe70510a",
+    "variants": {
+      "native": {
+        "stats": {
+          "engine": "Hunyuan3D-2mv Turbo",
+          "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+          "framing": "native",
+          "steps": 8,
+          "resolution": 256,
+          "seed": 12345,
+          "seconds": 91.75,
+          "peak_torch_allocated_mib": 2514.22,
+          "native_triangles": 296288,
+          "reduction": false,
+          "fragment_cleanup": false,
+          "coordinate_system": "Y-up"
+        },
+        "winding": {
+          "changed_face_winding": 0,
+          "vertices_exact": true,
+          "triangle_surfaces_exact": true,
+          "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+        },
+        "placement": {
+          "chosen": {
+            "yaw": 0,
+            "loss": 0.07620473193006468,
+            "matrix": [
+              [
+                0.995726632059702,
+                0.0,
+                0.0,
+                0.004901010570125389
+              ],
+              [
+                0.0,
+                0.995726632059702,
+                0.0,
+                0.012249839210454297
+              ],
+              [
+                0.0,
+                0.0,
+                0.995726632059702,
+                0.015534157076016533
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "optimizer_success": true
+          },
+          "candidates": [
+            {
+              "yaw": 0,
+              "loss": 0.07620473193006468,
+              "matrix": [
+                [
+                  0.995726632059702,
+                  0.0,
+                  0.0,
+                  0.004901010570125389
+                ],
+                [
+                  0.0,
+                  0.995726632059702,
+                  0.0,
+                  0.012249839210454297
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.995726632059702,
+                  0.015534157076016533
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            {
+              "yaw": 90,
+              "loss": 0.5109584431569176,
+              "matrix": [
+                [
+                  6.187671196616238e-17,
+                  0.0,
+                  1.0105233935081257,
+                  -0.029191952270774583
+                ],
+                [
+                  0.0,
+                  1.0105233935081257,
+                  0.0,
+                  0.0013279982744620403
+                ],
+                [
+                  -1.0105233935081257,
+                  0.0,
+                  6.187671196616238e-17,
+                  -0.016224529145773176
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            {
+              "yaw": 180,
+              "loss": 0.13946250816982333,
+              "matrix": [
+                [
+                  -0.9822140731592286,
+                  0.0,
+                  1.2028653207719334e-16,
+                  -0.003478732421030324
+                ],
+                [
+                  0.0,
+                  0.9822140731592286,
+                  0.0,
+                  0.02385322127418863
+                ],
+                [
+                  -1.2028653207719334e-16,
+                  0.0,
+                  -0.9822140731592286,
+                  0.04459512256548569
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            {
+              "yaw": 270,
+              "loss": 0.5111061137366574,
+              "matrix": [
+                [
+                  -1.860567682199708e-16,
+                  0.0,
+                  -1.0128458716941122,
+                  0.029889066081121848
+                ],
+                [
+                  0.0,
+                  1.0128458716941122,
+                  0.0,
+                  0.0014767452014462258
+                ],
+                [
+                  1.0128458716941122,
+                  0.0,
+                  -1.860567682199708e-16,
+                  -0.030571428669174998
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            }
+          ],
+          "training_roles": [
+            "front",
+            "left",
+            "back",
+            "right"
+          ],
+          "reserved_used": false,
+          "limitation": "Known source bounds provide scale/center; discrete yaw chosen by training silhouettes, not semantic confirmation."
+        },
+        "metrics": {
+          "front": {
+            "valid": true,
+            "iou": 0.9314128147449386,
+            "contour_pixels": 7.040851707385777,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 65478,
+            "rendered_pixels": 67606
+          },
+          "front_left": {
+            "valid": true,
+            "iou": 0.9378934805311054,
+            "contour_pixels": 4.857704226907589,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 63955,
+            "rendered_pixels": 65942
+          },
+          "left": {
+            "valid": true,
+            "iou": 0.8975233129449514,
+            "contour_pixels": 4.4805402491482225,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 37150,
+            "rendered_pixels": 38546
+          },
+          "back_left": {
+            "valid": true,
+            "iou": 0.9437295799074031,
+            "contour_pixels": 4.835063178006597,
+            "thin_recall": null,
+            "thin_samples": 1,
+            "reference_pixels": 61427,
+            "rendered_pixels": 64101
+          },
+          "back": {
+            "valid": true,
+            "iou": 0.9404305964569633,
+            "contour_pixels": 6.762175881031588,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 61962,
+            "rendered_pixels": 65208
+          },
+          "back_right": {
+            "valid": true,
+            "iou": 0.9432217696346431,
+            "contour_pixels": 4.863613376996777,
+            "thin_recall": null,
+            "thin_samples": 1,
+            "reference_pixels": 61427,
+            "rendered_pixels": 64041
+          },
+          "right": {
+            "valid": true,
+            "iou": 0.8990029029408052,
+            "contour_pixels": 4.445559886100433,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 36954,
+            "rendered_pixels": 38275
+          },
+          "front_right": {
+            "valid": true,
+            "iou": 0.939227839593757,
+            "contour_pixels": 4.791776761720521,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 63955,
+            "rendered_pixels": 65886
+          }
+        },
+        "reserved": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 4.837039385907871,
+          "mean_iou": 0.9410181674167272,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        }
+      },
+      "preserve_canvas": {
+        "stats": {
+          "engine": "Hunyuan3D-2mv Turbo",
+          "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+          "framing": "preserve_canvas",
+          "steps": 8,
+          "resolution": 256,
+          "seed": 12345,
+          "seconds": 91.12,
+          "peak_torch_allocated_mib": 2514.22,
+          "native_triangles": 245724,
+          "reduction": false,
+          "fragment_cleanup": false,
+          "coordinate_system": "Y-up"
+        },
+        "winding": {
+          "changed_face_winding": 16,
+          "vertices_exact": true,
+          "triangle_surfaces_exact": true,
+          "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+        },
+        "placement": {
+          "chosen": {
+            "yaw": 0,
+            "loss": 0.13245837540134434,
+            "matrix": [
+              [
+                1.0224943712970647,
+                0.0,
+                0.0,
+                0.00500494991981372
+              ],
+              [
+                0.0,
+                1.0224943712970647,
+                0.0,
+                0.0041460742015818
+              ],
+              [
+                0.0,
+                0.0,
+                1.0224943712970647,
+                0.024236365639398526
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "optimizer_success": true
+          },
+          "candidates": [
+            {
+              "yaw": 0,
+              "loss": 0.13245837540134434,
+              "matrix": [
+                [
+                  1.0224943712970647,
+                  0.0,
+                  0.0,
+                  0.00500494991981372
+                ],
+                [
+                  0.0,
+                  1.0224943712970647,
+                  0.0,
+                  0.0041460742015818
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0224943712970647,
+                  0.024236365639398526
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            {
+              "yaw": 90,
+              "loss": 0.5038148051421616,
+              "matrix": [
+                [
+                  6.068743034109765e-17,
+                  0.0,
+                  0.9911009506308366,
+                  0.12533821414714333
+                ],
+                [
+                  0.0,
+                  0.9911009506308366,
+                  0.0,
+                  0.017724035282889794
+                ],
+                [
+                  -0.9911009506308366,
+                  0.0,
+                  6.068743034109765e-17,
+                  0.07068642241302567
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            {
+              "yaw": 180,
+              "loss": 0.1585169291751533,
+              "matrix": [
+                [
+                  -1.029264701889451,
+                  0.0,
+                  1.2604857226442709e-16,
+                  0.006757635782537703
+                ],
+                [
+                  0.0,
+                  1.029264701889451,
+                  0.0,
+                  0.0033777203949697373
+                ],
+                [
+                  -1.2604857226442709e-16,
+                  0.0,
+                  -1.029264701889451,
+                  0.05335327202353508
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            {
+              "yaw": 270,
+              "loss": 0.5042460151915487,
+              "matrix": [
+                [
+                  -1.8012589751256323e-16,
+                  0.0,
+                  -0.9805597153289363,
+                  -0.12419500274336205
+                ],
+                [
+                  0.0,
+                  0.9805597153289363,
+                  0.0,
+                  0.019896291559562296
+                ],
+                [
+                  0.9805597153289363,
+                  0.0,
+                  -1.8012589751256323e-16,
+                  0.0522073844152352
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            }
+          ],
+          "training_roles": [
+            "front",
+            "left",
+            "back",
+            "right"
+          ],
+          "reserved_used": false,
+          "limitation": "Known source bounds provide scale/center; discrete yaw chosen by training silhouettes, not semantic confirmation."
+        },
+        "metrics": {
+          "front": {
+            "valid": true,
+            "iou": 0.8944501541623844,
+            "contour_pixels": 7.064612967964288,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 65478,
+            "rendered_pixels": 63553
+          },
+          "front_left": {
+            "valid": true,
+            "iou": 0.94075538796407,
+            "contour_pixels": 4.608754950652386,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 63955,
+            "rendered_pixels": 62656
+          },
+          "left": {
+            "valid": true,
+            "iou": 0.8458578135823691,
+            "contour_pixels": 5.6387988105349205,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 37150,
+            "rendered_pixels": 34796
+          },
+          "back_left": {
+            "valid": true,
+            "iou": 0.9281525158475474,
+            "contour_pixels": 5.197606496282539,
+            "thin_recall": null,
+            "thin_samples": 1,
+            "reference_pixels": 61427,
+            "rendered_pixels": 60546
+          },
+          "back": {
+            "valid": true,
+            "iou": 0.8936032438599466,
+            "contour_pixels": 7.186263367589566,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 61962,
+            "rendered_pixels": 60859
+          },
+          "back_right": {
+            "valid": true,
+            "iou": 0.9266534966416436,
+            "contour_pixels": 5.269385353182539,
+            "thin_recall": null,
+            "thin_samples": 1,
+            "reference_pixels": 61427,
+            "rendered_pixels": 60482
+          },
+          "right": {
+            "valid": true,
+            "iou": 0.8459254286304483,
+            "contour_pixels": 5.643352222106868,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 36954,
+            "rendered_pixels": 34535
+          },
+          "front_right": {
+            "valid": true,
+            "iou": 0.9402763083245166,
+            "contour_pixels": 4.6337144308785625,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 63955,
+            "rendered_pixels": 62584
+          }
+        },
+        "reserved": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 4.927365307749007,
+          "mean_iou": 0.9339594271944444,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        }
+      }
+    },
+    "cameras": {
+      "front": {
+        "camera": {
+          "position": [
+            0.0,
+            0.5583869544005062,
+            3.9731296287156947
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fov": 40,
+          "projection_enabled": true
+        },
+        "matrix": [
+          [
+            2.7474774194546225,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.720739158074402,
+            -0.3823749522832581,
+            -1.8814330967213085e-16
+          ],
+          [
+            0.0,
+            -0.13931234368238662,
+            -0.9912588321920373,
+            3.9961800262050056
+          ],
+          [
+            0.0,
+            -0.13917310096006538,
+            -0.9902680687415703,
+            4.012175848267768
+          ]
+        ]
+      },
+      "front_left": {
+        "camera": {
+          "position": [
+            2.809426902998058,
+            0.5583869544005062,
+            2.809426902998058
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fov": 40,
+          "projection_enabled": true
+        },
+        "matrix": [
+          [
+            1.9427599144532801,
+            0.0,
+            -1.9427599144532801,
+            -2.89359784055511e-16
+          ],
+          [
+            -0.27037992171537434,
+            2.7207391580744025,
+            -0.27037992171537434,
+            -3.2304959580179903e-16
+          ],
+          [
+            -0.7009258421540475,
+            -0.13931234368238662,
+            -0.7009258421540475,
+            3.9961800262050065
+          ],
+          [
+            -0.7002252665996705,
+            -0.13917310096006538,
+            -0.7002252665996705,
+            4.012175848267769
+          ]
+        ]
+      },
+      "left": {
+        "camera": {
+          "position": [
+            3.9731296287156947,
+            0.5583869544005062,
+            2.4328402412020936e-16
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fov": 40,
+          "projection_enabled": true
+        },
+        "matrix": [
+          [
+            1.6823447137323665e-16,
+            0.0,
+            -2.7474774194546225,
+            1.3546109526157894e-31
+          ],
+          [
+            -0.3823749522832581,
+            2.720739158074402,
+            -2.3413713069390694e-17,
+            -1.8814330967213085e-16
+          ],
+          [
+            -0.9912588321920373,
+            -0.13931234368238662,
+            -6.069709779852608e-17,
+            3.9961800262050056
+          ],
+          [
+            -0.9902680687415703,
+            -0.13917310096006538,
+            -6.063643103410975e-17,
+            4.012175848267768
+          ]
+        ]
+      },
+      "back_left": {
+        "camera": {
+          "position": [
+            2.809426902998058,
+            0.5583869544005062,
+            -2.8094269029980574
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fov": 40,
+          "projection_enabled": true
+        },
+        "matrix": [
+          [
+            -1.94275991445328,
+            0.0,
+            -1.9427599144532801,
+            -6.800657689304894e-17
+          ],
+          [
+            -0.27037992171537434,
+            2.720739158074402,
+            0.2703799217153743,
+            -2.452115142222605e-16
+          ],
+          [
+            -0.7009258421540475,
+            -0.13931234368238662,
+            0.7009258421540474,
+            3.9961800262050056
+          ],
+          [
+            -0.7002252665996705,
+            -0.13917310096006538,
+            0.7002252665996704,
+            4.012175848267768
+          ]
+        ]
+      },
+      "back": {
+        "camera": {
+          "position": [
+            4.865680482404187e-16,
+            0.5583869544005062,
+            -3.9731296287156947
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fov": 40,
+          "projection_enabled": true
+        },
+        "matrix": [
+          [
+            -2.7474774194546225,
+            0.0,
+            -3.364689427464733e-16,
+            2.1322708092335256e-31
+          ],
+          [
+            -4.682742613878139e-17,
+            2.720739158074402,
+            0.3823749522832581,
+            -1.8814330967213085e-16
+          ],
+          [
+            -1.2139419559705216e-16,
+            -0.13931234368238662,
+            0.9912588321920373,
+            3.9961800262050056
+          ],
+          [
+            -1.212728620682195e-16,
+            -0.13917310096006538,
+            0.9902680687415703,
+            4.012175848267768
+          ]
+        ]
+      },
+      "back_right": {
+        "camera": {
+          "position": [
+            -2.8094269029980574,
+            0.5583869544005062,
+            -2.8094269029980583
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fov": 40,
+          "projection_enabled": true
+        },
+        "matrix": [
+          [
+            -1.9427599144532801,
+            0.0,
+            1.9427599144532794,
+            7.959790039799884e-17
+          ],
+          [
+            0.2703799217153742,
+            2.720739158074402,
+            0.27037992171537434,
+            -2.029767900078967e-16
+          ],
+          [
+            0.7009258421540474,
+            -0.13931234368238662,
+            0.7009258421540476,
+            3.9961800262050065
+          ],
+          [
+            0.7002252665996704,
+            -0.13917310096006538,
+            0.7002252665996707,
+            4.012175848267769
+          ]
+        ]
+      },
+      "right": {
+        "camera": {
+          "position": [
+            -3.9731296287156947,
+            0.5583869544005062,
+            -7.29852072360628e-16
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fov": 40,
+          "projection_enabled": true
+        },
+        "matrix": [
+          [
+            -5.047034141197099e-16,
+            0.0,
+            2.7474774194546225,
+            2.709221905231579e-31
+          ],
+          [
+            0.3823749522832581,
+            2.720739158074402,
+            7.024113920817208e-17,
+            -1.8814330967213078e-16
+          ],
+          [
+            0.9912588321920373,
+            -0.13931234368238662,
+            1.820912933955782e-16,
+            3.9961800262050056
+          ],
+          [
+            0.9902680687415703,
+            -0.13917310096006538,
+            1.8190929310232923e-16,
+            4.012175848267768
+          ]
+        ]
+      },
+      "front_right": {
+        "camera": {
+          "position": [
+            -2.8094269029980583,
+            0.5583869544005062,
+            2.809426902998057
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fov": 40,
+          "projection_enabled": true
+        },
+        "matrix": [
+          [
+            1.9427599144532794,
+            0.0,
+            1.9427599144532806,
+            -6.221091514057357e-17
+          ],
+          [
+            0.2703799217153744,
+            2.720739158074402,
+            -0.2703799217153742,
+            -1.673734326427219e-16
+          ],
+          [
+            0.7009258421540476,
+            -0.13931234368238662,
+            -0.7009258421540473,
+            3.9961800262050056
+          ],
+          [
+            0.7002252665996707,
+            -0.13917310096006538,
+            -0.7002252665996703,
+            4.012175848267768
+          ]
+        ]
+      }
+    },
+    "reference_sha256": {
+      "front": "c5bc95b581b01b3a39af38f06f52cdd8c8c6e519e03f62b675383f39be368b29",
+      "front_left": "b8f9942ed147d238f51f7cd1823009302db1a6bd67cef1371535c5a2220a9853",
+      "left": "24003d9426fb91c3d196a8375bec71a83ca649b626d33af3135ec0f984683d45",
+      "back_left": "fdbf214c9bf3b73c09544776ef26ad57f8ea54c0d69e22d612ed505cd977bf31",
+      "back": "a80be425b220975671568e3207e72fd6884dc9120858cd2b6bcac03084766b3a",
+      "back_right": "7ea573ffbea26b1cc1ec88465786b77ed38b3ee45b6936730a1086f4cf4bb28b",
+      "right": "a9cecf36ca85528512b084a8ac0f8ee3594241595c952d6009e59c7bfb191ac9",
+      "front_right": "8fe35302c2f63092f7f2630e6911fc0dfcbde09661b5fa08116519b1250b4c32"
+    },
+    "new_procedural_case": true,
+    "independent_real_world_validation": false,
+    "comparison": {
+      "accepted": false,
+      "before": {
+        "expected_views": 4,
+        "valid_views": 4,
+        "complete": true,
+        "mean_contour_pixels": 4.837039385907871,
+        "mean_iou": 0.9410181674167272,
+        "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+      },
+      "after": {
+        "expected_views": 4,
+        "valid_views": 4,
+        "complete": true,
+        "mean_contour_pixels": 4.927365307749007,
+        "mean_iou": 0.9339594271944444,
+        "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+      },
+      "absolute_gain_pixels": -0.09032592184113586,
+      "all_views_stable": false,
+      "global_promotion": false
+    },
+    "source_unchanged": true,
+    "applied_to_production": false
+  }
+}

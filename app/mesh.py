@@ -14,7 +14,7 @@ def package_asset(folder):
     with zipfile.ZipFile(folder/"godot-asset.zip","w",zipfile.ZIP_DEFLATED) as archive:
         for path in folder.iterdir():
             if faithful and path.name in {f'model-lod{i}{suffix}' for i in (1,2) for suffix in ('.glb','-texture.png','-normal.png')}:continue
-            if path.is_file() and (path.suffix == ".glb" or path.name.endswith(('-texture.png','-normal.png')) or (path.name.startswith('reference-') and path.suffix=='.png') or path.name in ("metadata.json","GODOT.md","reference.png","quality-report.json","head-alignment.json","parts.json","process.json")):
+            if path.is_file() and (path.suffix == ".glb" or path.name.endswith(('-texture.png','-normal.png')) or (path.name.startswith('reference-') and path.suffix=='.png') or path.name in ("metadata.json","GODOT.md","model.tscn","godot_vertex_colors.gd","reference.png","quality-report.json","head-alignment.json","parts.json","process.json")):
                 archive.write(path,path.name)
         for name in ('diagnostics','process'):
             diagnostics=folder/name
@@ -142,21 +142,23 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
                 "size_m":size_m, "source_triangles":len(source.faces),"bounds":normalized.bounds.tolist(),"flat_shading":flat,
                 "lods":lods,"collision":{"file":"collision.glb","type":"convex approximation","triangles":len(hull.faces)},
                 "colors":"UV texture + visible reference projection" if appearance is not None else "vertex colors (COLOR_0), no texture atlas",
-                "high_mesh":"model-high.glb", "rigged":False, "animations":[], "settings":settings or {}}
+                "high_mesh":"model-high.glb", "godot_scene":"model.tscn", "rigged":False, "animations":[], "settings":settings or {}}
     if appearance is not None:
         camera=appearance.camera.copy()
         for key in ('position','target'):camera[key]=trimesh.transform_points([camera[key]],transform)[0].tolist()
         metadata['reference_camera']=camera
     if lod_builder:metadata['high_mesh_stage']='neural source before constrained wheel replacement'
+    from .godot_delivery import write_godot_delivery
+    write_godot_delivery(folder)
     (folder/"metadata.json").write_text(json.dumps(metadata,indent=2,ensure_ascii=False),encoding="utf-8")
     (folder/"GODOT.md").write_text("""# Importar no Godot 4
 
-1. Copie model.glb para a pasta de assets do seu projeto. O Godot importa glTF automaticamente.
-2. Arraste model.glb para uma cena 3D ou instancie a PackedScene pelo código.
+1. Extraia o pacote na pasta de assets do seu projeto, mantendo model.glb, model.tscn e godot_vertex_colors.gd juntos. O Godot importa glTF automaticamente.
+2. Arraste model.tscn para uma cena 3D ou instancie essa PackedScene pelo código. A cena prepara os materiais com cores por vértice; o GLB original permanece disponível.
 3. As dimensões estão em metros, com Y para cima e a base no chão. Ajuste a rotação Y ao escolher a direção frontal do jogo.
 4. model-lod1.glb e model-lod2.glb são alternativas mais leves. A seleção automática de LOD precisa ser configurada no projeto; estes arquivos não a ativam sozinhos.
 5. collision.glb é uma aproximação convexa separada. Gere uma colisão convexa no editor a partir dessa malha, e adicione-a ao corpo físico correto.
-6. No modo refinado, os GLBs incorporam a textura UV; os PNGs também são fornecidos separadamente. No modo rápido, habilite Vertex Color > Use As Albedo caso substitua o material.
+6. No modo refinado, os GLBs incorporam a textura UV; os PNGs também são fornecidos separadamente. A cena fornecida ativa Vertex Color > Use As Albedo nas superfícies com cores por vértice. Ao importar diretamente um GLB colorido ou substituir seu material, confira essa opção.
 
 O modelo é estático: não há esqueleto, rodas separadas nem animações. Revise a silhueta, as costas e a topologia antes de usá-lo no jogo. A imagem única não define as partes ocultas.
 Para mobile e web, comece com a versão menor e o renderizador Compatibility. O orçamento de triângulos é uma meta de redução, não garantia de desempenho do jogo inteiro.

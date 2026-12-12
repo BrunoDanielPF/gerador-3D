@@ -40,14 +40,14 @@ Usar a prancha completa para conferir coerência, quatro vistas compatíveis com
 
 ## 3. Experimentos priorizados
 
-| ID | Hipótese / mudança | Comparação principal | Estado inicial |
+| ID | Hipótese / mudança | Comparação principal | Estado atual |
 | --- | --- | --- | --- |
 | E00 | Um protocolo único permite localizar a origem da perda | Mestre versus LOD; cinza versus pintado; câmeras fixas versus recalibradas | Concluído como diagnóstico em 11/12/2026; [resultados](AUDITORIA-MESTRE-LOD-PINTURA.md) |
-| E01 | Outro reconstrutor oferece um mestre melhor que o atual | Motores com as mesmas referências disponíveis e avaliação equivalente | Planejado; Turbo/Standard anteriores são evidência reutilizável |
-| E02 | Calibrar câmeras e corrigir forma em conjunto reduz incompatibilidades | Câmera apenas, forma apenas e ajuste conjunto | Planejado; ajustes locais anteriores não equivalem a esta integração |
-| E03 | Uma aparência única no mestre reduz deriva entre vistas e LODs | Pintura por LOD atual versus mestre pintado e transferência | Planejado |
-| E04 | Pontos assistidos permitem separar erro de detecção de erro de reconstrução | Automático versus pequeno conjunto de marcações verificadas | Planejado; recurso opcional de revisão |
-| E05 | O ganho se mantém fora dos casos conhecidos e nos exports | Método candidato versus controle no caso reservado e no Godot | Planejado; depende dos candidatos anteriores |
+| E01 | Outro reconstrutor oferece um mestre melhor que o atual | Motores com as mesmas referências disponíveis e avaliação equivalente | Pilotos de perfis e arquiteturas executados; nenhum motor promovido |
+| E02 | Calibrar câmeras e corrigir forma em conjunto reduz incompatibilidades | Câmera apenas, forma apenas e ajuste conjunto | Pilotos conjuntos, faixas e regiões executados; correção de forma não validada |
+| E03 | Uma aparência única no mestre reduz deriva entre vistas e LODs | Pintura por LOD atual versus mestre pintado e transferência | Atlas único executado em quatro controles/três LODs, sem ganho suficiente; aparência contínua pendente |
+| E04 | Pontos assistidos permitem separar erro de detecção de erro de reconstrução | Automático versus pequeno conjunto de marcações verificadas | Marcações assistidas e auditoria epipolar executadas; confirmação semântica pendente |
+| E05 | O ganho se mantém fora dos casos conhecidos e nos exports | Método candidato versus controle no caso reservado e no Godot | Robô reservado e entrega Godot verificados; fidelidade generalizável e topologia continuam pendentes |
 
 ### E00 — Medir a perda por etapa
 
@@ -253,3 +253,14 @@ E02 permanece parcial. Próximo experimento: diagnóstico interno por componente
 Executadas seis deformações regionais de cabeça nos mestres densos de pescador/gato/capivara; baú sem intervenção facial. Sondagens de superfície sob marcações frontais ajustam profundidade pelas laterais, sem utilizar pontos oblíquos na seleção. Exterior e projeção frontal preservados, mas nenhuma variante passou nos critérios de treinamento, sondagens reservadas e contorno local. Capivara em 50% apresentou um triângulo invertido e foi recusada. Não há detector validado do relevo anatômico.
 
 Auditoria independente de malha/textura identificou conflito epipolar, com caixas de incerteza ±2 px, em 0/4 pares laterais do pescador, 4/4 do gato e 4/4 da capivara. Nas oblíquas, 3/6, 1/6 e 6/6. Conclusão condicional às câmeras e identidades assistidas: não distingue erro de câmera, anotação ou desenho. Nenhuma geometria/pintura promovida. Próxima investigação deve resolver consistência e visibilidade antes de utilizar essas correspondências como alvos; E03 mantém geometria congelada e E05 exige caso novo. Comparações densas/LOD cinza/mesmo LOD com pintura publicadas, com fontes por hash. 319 testes Python e 32 JavaScript aprovados. [Método e resultados](DIAGNOSTICO-REGIONAL-E-CONSISTENCIA.md).
+
+
+## Controles 3D coerentes, E03 e Godot — 12/12/2026
+
+Executadas dez inferências Hunyuan MV Turbo: quatro controles conhecidos e um robô procedural reservado, cada um com recorte nativo/canvas preservado. Câmeras exatas, quatro cardinais para geração/enquadramento e quatro oblíquas para avaliação. Uma falha de yaw no baú motivou auditoria secundária com orientação canônica fixa, preservando os resultados anteriores. Canvas preservado passou no critério local do baú, sem transferência consistente às outras classes ou ao robô. Nenhum perfil promovido.
+
+E03: quatro mestres densos pintados em 1.024 px e transferência aos três LODs, comparada à projeção básica independente na mesma geometria. Ganho RGB de 0,7%–1,1%, insuficiente; custos de pintura/gravação do mestre de 37,95–198,45 s. No controle que repinta a própria superfície com câmeras exatas, erro RGB de 0,005–0,022; primeiro raio não reduziu a média. Não há correção facial ou de emendas validada.
+
+Correção de entrega integrada: `model.tscn` e script local ativam cores por vértice no pacote Godot, sem reescrever GLBs. Duas tentativas anteriores falharam em 1/49 materiais e foram preservadas; a cena final passou em 49/49, sem erros registrados. O ZIP do exportador real também foi extraído e carregado com cor e geometria preservadas. A validação não aprova fidelidade, animação, desempenho ou os contatos não manifold conhecidos.
+
+323 testes Python e 32 JavaScript aprovados. Meta de qualidade permanece ativa. Próximo piloto: normalização afim conjunta das vistas, seguida de avaliação nas imagens originais; aparência contínua no mestre permanece alternativa E03. [Relatório e imagens](CONTROLES-COERENTES-E-ATLAS.md) e [meta rastreável](META-CONTROLES-COERENTES.md).

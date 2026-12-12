@@ -40,6 +40,16 @@ Seis deformações regionais de cabeça foram testadas, preservando a frente e o
 
 [Comparações dos quatro controles, testes regionais e auditoria de correspondências](docs/DIAGNOSTICO-REGIONAL-E-CONSISTENCIA.md). A geração padrão permanece preservada. A próxima investigação precisa resolver a consistência dos pares antes de voltar a utilizá-los como alvos de forma. 319 testes Python e 32 JavaScript aprovados nesta rodada.
 
+## Controles coerentes e entrega Godot
+
+A rodada de 11–12/12/2026 executou dez inferências sobre vistas renderizadas de malhas conhecidas, incluindo um robô procedural novo com protocolo congelado. O enquadramento com canvas preservado melhorou o baú no critério local, mas não apresentou ganho consistente nas outras classes. A pintura única no mestre reduziu o erro RGB em apenas 0,7%–1,1%; nenhuma dessas variantes substituiu o padrão.
+
+![Pescador: origem colorida, geometria conhecida e duas reconstruções com orientação fixa](docs/images/coherent-study/fisher-canonical.webp)
+
+**Correção aplicada às novas exportações:** o pacote Godot inclui `model.tscn` e o script que ativa as cores por vértice nas superfícies correspondentes. O GLB original permanece intacto. A conferência final passou em 49/49 arquivos no Godot 4.7.1; um teste separado extraiu o ZIP real e carregou sua cena com as cores ativadas.
+
+[Protocolos, comparações dos quatro controles, robô reservado e limites](docs/CONTROLES-COERENTES-E-ATLAS.md). [Meta e pendências](docs/META-CONTROLES-COERENTES.md). A fidelidade de forma/pintura ainda não atingiu o objetivo de adoção. 323 testes Python e 32 JavaScript aprovados.
+
 ## Como uma referência vira um modelo
 
 A sequência utiliza o **pescador**, com oito vistas, como estudo principal. Os recortes documentam entradas, diagnósticos e renderizações reais, incluindo as limitações observadas no protótipo.
