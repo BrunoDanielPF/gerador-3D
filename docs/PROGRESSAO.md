@@ -8,7 +8,7 @@ Transformação afim comum das vistas: dois de quatro controles coerentes passar
 
 Cabeças geradas da frente ampliada recuperaram relevo facial em alguns casos, porém perderam fidelidade nas outras vistas. Foram executadas seis inferências locais e corrigida uma avaliação com yaw incorreto, sem descartar o registro anterior. Aparência aprendida consultada na mesma superfície mostrou maior continuidade visual em regiões do pescador, mas erro RGB reservado maior que a projeção cardinal. Uma orientação de faces invertida foi corrigida no experimento da capivara; buracos e forma continuam pendentes.
 
-Nenhum perfil substituiu o padrão. O próximo teste separa o posicionamento 3D herdado do mestre antigo da forma da cabeça nova, usando caches, cardinais para ajuste e oblíquas reservadas. [Comparações reais, limites e resultados](ENQUADRAMENTO-E-CABECAS-FRONTAIS.md).
+Nove ajustes posteriores separaram posicionamento e forma usando os mesmos caches: o gato TripoSR melhorou 17,6% no critério local de posicionamento, mas permaneceu inferior ao controle reajustado. Nenhum perfil substituiu o padrão. A próxima investigação confere a preparação dos recortes, calibração de câmeras e viabilidade de outro motor. 333 testes Python e 32 JavaScript aprovados. [Comparações reais, limites e resultados](ENQUADRAMENTO-E-CABECAS-FRONTAIS.md).
 
 | Ciclo | Resultado | Limitação principal |
 |---|---|---|

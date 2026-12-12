@@ -58,7 +58,7 @@ Recortes frontais ampliados, com TripoSR e Hunyuan Mini, recuperaram relevo faci
 
 ![Pescador: referência e três estratégias de pintura sobre a mesma cabeça experimental](docs/images/joint-head-study/fisher-appearance.webp)
 
-[Protocolo, comparações dos quatro modelos, falhas de avaliação corrigidas e próximos experimentos](docs/ENQUADRAMENTO-E-CABECAS-FRONTAIS.md). 332 testes Python e 32 JavaScript aprovados. A meta de qualidade permanece ativa: o próximo teste separa posicionamento 3D da cabeça e erro de forma, usando as malhas armazenadas antes de novas inferências ou montagem no corpo.
+[Protocolo, comparações dos quatro modelos, falhas de avaliação corrigidas e próximos experimentos](docs/ENQUADRAMENTO-E-CABECAS-FRONTAIS.md). Nove ajustes adicionais separaram posicionamento e forma: o TripoSR do gato melhorou 17,6% contra seu próprio encaixe frontal, mas continuou pior que o controle reajustado. Nenhuma cabeça aprovada. 333 testes Python e 32 JavaScript passaram. A meta continua ativa; seguem a conferência dos recortes/câmeras e a investigação de outro motor antes da montagem no corpo.
 
 ## Como uma referência vira um modelo
 

@@ -9,7 +9,7 @@ from app.region_bundle import load_bundle_case
 from scripts.benchmark_stage_quality import CASES,ROLES,board,rgba_image
 from scripts.experiment_projective_bands import sha,save
 
-STUDIES=('joint-canvas-coherent-v1','joint-canvas-original-v1','joint-canvas-depth-v1','projection-family-v1','front-head-priors-v1','front-head-axes-v1','head-color-field-v1','head-color-field-v2')
+STUDIES=('joint-canvas-coherent-v1','joint-canvas-original-v1','joint-canvas-depth-v1','projection-family-v1','front-head-priors-v1','front-head-axes-v1','head-color-field-v1','head-color-field-v2','head-placement-v1')
 
 
 def main():
@@ -40,6 +40,9 @@ def main():
         comparison=paint/'shape-oriented-comparison.jpg';board(comparison,[('reference','Referencia'),('base','Mestre atual: cabeca'),('triposr','TripoSR: orientacao conferida'),('mini','Mini: cabeca frontal')],('front','front_left','front_right'),images,refs,masks)
         publish(comparison,f'{case}-shape.webp');publish(paint/'comparison.jpg',f'{case}-appearance.webp');publish(paint/'all-views.jpg',f'{case}-all-views.webp')
         sources[str((destination/f'{case}-shape.webp').relative_to(ROOT))]['rendered_inputs_sha256']={str(path.relative_to(ROOT)):sha(path) for path in paths.values()}
+    for case in ('fisher','cat','capy'):
+        folder=ROOT/'data/experiments/head-placement-v1'/case
+        publish(folder/'comparison.jpg',f'{case}-placement-mini.webp');publish(folder/'triposr.jpg',f'{case}-placement-triposr.webp')
     save(destination/'sources.json',sources)
 
 

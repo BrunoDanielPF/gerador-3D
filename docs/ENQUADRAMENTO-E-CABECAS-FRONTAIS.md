@@ -104,18 +104,38 @@ No pescador, a variante híbrida reduziu o erro frontal de 0,10466 do campo para
 
 [Gato](images/joint-head-study/cat-appearance.webp) · [Capivara](images/joint-head-study/capy-appearance.webp). Auditorias completas em oito vistas: [pescador](images/joint-head-study/fisher-all-views.webp), [gato](images/joint-head-study/cat-all-views.webp), [capivara](images/joint-head-study/capy-all-views.webp). A aparência traseira inferida não é observação da referência.
 
+## Separação entre posicionamento e forma: teste executado
+
+Nove ajustes adicionais reutilizaram as mesmas malhas: cabeça do mestre, TripoSR e Mini, nos três personagens. Cada superfície recebeu uma similaridade 3D comum, com XYZ livres até 25% da extensão e escala entre 0,6 e 1,4. Máscaras cardinais disponíveis ajustaram a transformação; oblíquas ficaram reservadas. Câmeras, yaw por motor e pintura permaneceram fixos. Nenhuma inferência nova ou deformação da superfície foi executada.
+
+As médias abaixo incluem **somente as oblíquas com máscara disponível**, diferentemente da tabela anterior, que incluía todas as vistas exceto a frente. A comparação válida é entre as duas colunas de cada método:
+
+| Caso | Controle: frontal → posição livre | TripoSR: frontal → posição livre | Mini: frontal → posição livre |
+| --- | ---: | ---: | ---: |
+| Pescador | 5,481 → 5,800 px | 8,346 → 8,396 px | 5,972 → 6,056 px |
+| Gato | 7,396 → 7,277 px | 11,811 → 9,734 px | 12,129 → 13,976 px |
+| Capivara | 12,892 → 11,956 px | 15,233 → 13,195 px | 15,027 → 15,027 px |
+
+No gato TripoSR, o posicionamento reduziu a média em **17,6%**, com estabilidade por vista, passando no critério local contra seu próprio encaixe frontal. Ainda ficou pior que o controle também reajustado, 9,734 contra 7,277 px. Na capivara TripoSR, a média melhorou 13,4%, com regressões individuais. Nenhuma cabeça passou no critério final contra o controle reajustado. O Mini da capivara manteve a transformação inicial porque o otimizador não encontrou objetivo melhor.
+
+![Gato: referência, controle reajustado e efeito do posicionamento na mesma cabeça TripoSR](images/joint-head-study/cat-placement-triposr.webp)
+
+Demais comparações: [pescador Mini](images/joint-head-study/fisher-placement-mini.webp), [pescador TripoSR](images/joint-head-study/fisher-placement-triposr.webp), [gato Mini](images/joint-head-study/cat-placement-mini.webp), [capivara Mini](images/joint-head-study/capy-placement-mini.webp), [capivara TripoSR](images/joint-head-study/capy-placement-triposr.webp). As vistas revelam que mover uma cabeça achatada não recupera seu volume perdido. A melhora de alinhamento não autoriza substituir o mestre.
+
 ## Decisão e próxima etapa
 
 Há ganhos locais de contorno/profundidade em controles coerentes e melhor relevo frontal em alguns recortes. Não há ganho generalizável nas imagens originais, nem correção facial ou de pintura aprovada. O padrão permanece denso e preservado.
 
-A próxima hipótese deve separar **posicionamento 3D da cabeça** de sua forma. O encaixe frontal desta rodada fixa a profundidade do centro usando o mestre anterior; isso pode transmitir seu erro à cabeça nova. Antes de montar ou pintar o corpo, comparar, sobre as malhas já armazenadas: encaixe frontal atual; similaridade 3D compartilhada ajustada só às máscaras cardinais; e eventual correção limitada de profundidade que preserve a projeção frontal. Manter câmeras fixas e oblíquas fora do ajuste, medir acessórios/contornos e recusar regressões. Não repetir inferências sem alterar uma hipótese.
+A liberdade de posicionamento explica parte da perda, mas não recuperou a forma. A próxima etapa prioritária é conferir a preparação dos recortes e calibrar a hipótese de câmera em um controle conhecido antes de repetir deformações nas imagens originais. A metadata dos recortes conserva caixa original e limites do primeiro plano; verificar a transformação inversa, escala e deslocamento comuns deve preceder o uso dos pontos anotados como alvos. Manter oblíquas reservadas e não tratar a malha mestre antiga como verdade geométrica dos desenhos.
 
 Em paralelo, a hipótese paralela precisa de calibração compartilhada e conferência de identidade/visibilidade dos pontos antes de servir como alvo de deformação. Sem candidato estável, não há teste final de generalização: o robô anterior já integra o desenvolvimento e outra entrada deve ser congelada antes da seleção final. Fechamento topológico e nova conferência Godot permanecem necessários antes de entregar cabeças substitutas ou iniciar animação.
+
+Uma arquitetura alternativa continua necessária como comparação independente das correções locais. A triagem do [TripoSG oficial](https://github.com/VAST-AI-Research/TripoSG) informa mínimo de 8 GB de VRAM, acima dos 6 GB locais. O [pipeline publicado](https://github.com/VAST-AI-Research/TripoSG/blob/main/triposg/pipelines/pipeline_triposg.py) separa codificação, transformer e decodificação; isso justifica investigar offload, sem afirmar compatibilidade em 6 GB. Não houve instalação, download de pesos ou inferência TripoSG nesta rodada, nem medição de sua qualidade. Falta de ensaio não prova que hardware explique as falhas atuais.
 
 ## Reprodução e rastreabilidade
 
 Scripts: [enquadramento](../scripts/experiment_joint_canvas.py), [profundidade conhecida](../scripts/audit_joint_canvas_depth.py), [famílias de câmera](../scripts/audit_projection_families.py), [inferências regionais](../scripts/experiment_front_head_priors.py), [correção de eixo](../scripts/audit_head_prior_axes.py), [campo de cor](../scripts/experiment_head_color_field.py), [orientação e avaliação reservada](../scripts/audit_head_color_orientation.py), [publicação](../scripts/publish_joint_head_study.py). Os scripts de ensaio exigem diretórios de saída novos; os pesos são locais e as inferências usam a GPU local.
 
-Oito relatórios em `docs/experimentos/*-2026-12-12.json` registram hashes, parâmetros, cobertura, recusas e fontes locais. [Fontes das imagens](images/joint-head-study/sources.json). Os modelos completos, entradas de teste e pesos permanecem em `data/` e no cache local, sem inclusão no Git.
+Nove relatórios em `docs/experimentos/*-2026-12-12.json` registram hashes, parâmetros, cobertura, recusas e fontes locais. [Teste de posicionamento](../scripts/experiment_head_placement.py). [Fontes das imagens](images/joint-head-study/sources.json). Os modelos completos, entradas de teste e pesos permanecem em `data/` e no cache local, sem inclusão no Git.
 
-Validação: **332 testes Python e 32 JavaScript aprovados**, além da sintaxe JavaScript. Os ensaios GPU e a publicação das renderizações foram executados; o navegador não foi revalidado nesta rodada, pois não houve alteração da interface. O único aviso Python é de depreciação do `BlockingPortal` de uma dependência. A conferência Godot de 49 arquivos pertence à rodada anterior; as novas cabeças recusadas não foram anunciadas como exports aprovados.
+Validação: **333 testes Python e 32 JavaScript aprovados**, além da sintaxe JavaScript. Os ensaios GPU e a publicação das renderizações foram executados; o navegador não foi revalidado nesta rodada, pois não houve alteração da interface. O único aviso Python é de depreciação do `BlockingPortal` de uma dependência. A conferência Godot de 49 arquivos pertence à rodada anterior; as novas cabeças recusadas não foram anunciadas como exports aprovados.

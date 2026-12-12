@@ -41,8 +41,8 @@
   },
   "docs\\images\\joint-head-study\\fisher-shape.webp": {
     "source": "data\\experiments\\head-color-field-v2\\fisher\\shape-oriented-comparison.jpg",
-    "source_sha256": "cc04e5a3081825feac6d7acd6a7a318e5571b5d2894b0ecc1b0627a594332c69",
-    "published_sha256": "922ad04e3c0fc27b1159f22e10478d7aa6eac44fabb72bcc01850f94b6d5d0b4",
+    "source_sha256": "b7ccf8de1317aaa9ac450e05af44f7a5c2d3f38e5c4f75f522836fdcbd78bc76",
+    "published_sha256": "2b8d6ec0b0a32c46aa01f4a8c7eb2987984e6ad70c2d8ed3e29d2eb3e0267c76",
     "rendered_inputs_sha256": {
       "data\\experiments\\front-head-axes-v1\\fisher\\base_front_fit-aligned.glb": "037144a00fe453f106fba26ac0d4fe1815154304198bc163b0372d4f3e9de5d3",
       "data\\experiments\\head-color-field-v2\\fisher\\learned.glb": "c1943ef73abee4b0616c7d185a6fc7f1477fe31d1489da858f845b6e0b313ce8",
@@ -61,8 +61,8 @@
   },
   "docs\\images\\joint-head-study\\cat-shape.webp": {
     "source": "data\\experiments\\head-color-field-v2\\cat\\shape-oriented-comparison.jpg",
-    "source_sha256": "05ac6eb14141e7782ac610d32f883e1a2fcea813f7420ac11d14be79ff15a690",
-    "published_sha256": "6ab97617c7811ea13978d1da5a7937f3a83027597b773d836de442174851eb7f",
+    "source_sha256": "e00c0a6412e6ab0e43fc98a45d042e0bbabdce12d078d7bd9caf0ddb92d9513c",
+    "published_sha256": "27ba62f834b50538b5f33623e208d4f836a2b64240b578af4b46ba7ea5cb5a25",
     "rendered_inputs_sha256": {
       "data\\experiments\\front-head-axes-v1\\cat\\base_front_fit-aligned.glb": "3592b7c76bbb5695059c25f47995bd09d7d4f36b96d9fe774b75bd5330312f79",
       "data\\experiments\\head-color-field-v2\\cat\\learned.glb": "7ebf3c1da6f57645d49ca793a222491893223ad0c55af1e3a6e1bd8caa10973e",
@@ -98,5 +98,35 @@
     "source": "data\\experiments\\head-color-field-v2\\capy\\all-views.jpg",
     "source_sha256": "c4ee6b32aa12661c3eb3a901977005d8dd65f69d0b3d41762d00705c9c104f66",
     "published_sha256": "0bb379b820f9e24cdddd7c81c39946249dc122b3b500c5d55babc2e00418dd37"
+  },
+  "docs\\images\\joint-head-study\\fisher-placement-mini.webp": {
+    "source": "data\\experiments\\head-placement-v1\\fisher\\comparison.jpg",
+    "source_sha256": "ac40a25a7505fee65e46cf0d91f5359c5b441686c2e9b953956b8ed3a807a653",
+    "published_sha256": "cd7b4146ee13461d4f6a4902ea5debc10996f1549deeeffa315254e312d4c100"
+  },
+  "docs\\images\\joint-head-study\\fisher-placement-triposr.webp": {
+    "source": "data\\experiments\\head-placement-v1\\fisher\\triposr.jpg",
+    "source_sha256": "0dd660922111b95c2d6cb08ef067aaf4835ea540fe75ce873fd10d9b449721ad",
+    "published_sha256": "5ae967b72658622c799ff5bc443260b873b82aa9eb88f561645de4bc45fb0f5a"
+  },
+  "docs\\images\\joint-head-study\\cat-placement-mini.webp": {
+    "source": "data\\experiments\\head-placement-v1\\cat\\comparison.jpg",
+    "source_sha256": "62d305acd5df56b8b95fe55d20089cab66f2888d402f0096445dbfc15ad94742",
+    "published_sha256": "032a6146043486987db73088f257a108d8e036e9849f1580bdca263e04ef8736"
+  },
+  "docs\\images\\joint-head-study\\cat-placement-triposr.webp": {
+    "source": "data\\experiments\\head-placement-v1\\cat\\triposr.jpg",
+    "source_sha256": "39f8c480fcff68d0d3bdbd5df2cda9a10a89e374496b7e0f667d537cdf791786",
+    "published_sha256": "690fdf5327124f0b7bc5e16d2f67252b37d3f67fd781486086d5709ab15fbf36"
+  },
+  "docs\\images\\joint-head-study\\capy-placement-mini.webp": {
+    "source": "data\\experiments\\head-placement-v1\\capy\\comparison.jpg",
+    "source_sha256": "b4be09008d97f7c9a8b1d532bb5bbab8f1748c01458e60935655bb62b6a7d9dd",
+    "published_sha256": "e8f083c068c398705cd2d094f17d3cdf43e1d29539007a3278b70e47feb78e5d"
+  },
+  "docs\\images\\joint-head-study\\capy-placement-triposr.webp": {
+    "source": "data\\experiments\\head-placement-v1\\capy\\triposr.jpg",
+    "source_sha256": "e233c2fb4ee29a3ce0df2371fc01259c89bac8d2c31d0eb222391f00895b6f1b",
+    "published_sha256": "911257171159bd9f95f1920d6d54516f444b4cfffbc509c67eb1676ffc2a4747"
   }
 }
