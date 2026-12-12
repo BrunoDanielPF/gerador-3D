@@ -1,0 +1,82 @@
+{
+  "docs\\images\\camera-frames\\fisher-restored.webp": {
+    "source": "data\\experiments\\sheet-coordinates-v2\\fisher\\restored-sheet.jpg",
+    "source_sha256": "c282fc15efe6140ccb24073e9631d9e0a3945be8ea5e8f5f6542a0e8a135a51f",
+    "published_sha256": "fb0c321f0538cf068894cc198fca450618f997de152ae89da2528560a642b30e"
+  },
+  "docs\\images\\camera-frames\\fisher-known-perspective.webp": {
+    "source": "data\\experiments\\shared-orbit-known-v1\\fisher\\perspective\\comparison.jpg",
+    "source_sha256": "de9e17edccb8eea65b9ff9ffe6b98166249f7921ba82fd20801fd374fb468192",
+    "published_sha256": "97029c3c95e041940edfe0a1d9719bbfac5eefe6d8885bb55e6e560b7ff98aad"
+  },
+  "docs\\images\\camera-frames\\fisher-known-parallel.webp": {
+    "source": "data\\experiments\\shared-orbit-known-v1\\fisher\\parallel\\comparison.jpg",
+    "source_sha256": "6a73b19c69601a98ec24f84dd003541b182c6564d07e59bf1329f7282dca96e1",
+    "published_sha256": "bc362ab188aad0d3d3368aceef22b79fac89a2ce82e7809860d2568cafe07bd2"
+  },
+  "docs\\images\\camera-frames\\fisher-original.webp": {
+    "source": "data\\experiments\\shared-orbit-original-v1\\fisher\\drawing\\comparison.jpg",
+    "source_sha256": "34bb8c16c981d8c423fd15e913aa1064191c5e0327c103ea44152b652dd48115",
+    "published_sha256": "151837b70061ca19e25d0c1ac5bced21ccdee46cbb7cedfafdf6bb84ae5ae697"
+  },
+  "docs\\images\\camera-frames\\cat-restored.webp": {
+    "source": "data\\experiments\\sheet-coordinates-v2\\cat\\restored-sheet.jpg",
+    "source_sha256": "b2ab1aa71bc1a2d5095d881b1e335ec833ce806433f3b87fb567c415cc6be7f9",
+    "published_sha256": "422b3042f6eb2d311050a3eba05c96163a8f6fe4f18879e771b59981272fef3e"
+  },
+  "docs\\images\\camera-frames\\cat-known-perspective.webp": {
+    "source": "data\\experiments\\shared-orbit-known-v1\\cat\\perspective\\comparison.jpg",
+    "source_sha256": "2d15a2ad6dee51e1348bad1e058611e669ce0195b1aac30740b5d2c4d19ced4d",
+    "published_sha256": "6e2cb60636387b52dd156aee53d4390c11b70be7d1664c958cbc78854d5233af"
+  },
+  "docs\\images\\camera-frames\\cat-known-parallel.webp": {
+    "source": "data\\experiments\\shared-orbit-known-v1\\cat\\parallel\\comparison.jpg",
+    "source_sha256": "b28a80b92e4de6c9dbe4d2ff58d45d7a7ab3c5a661b8943669fa9d07a72193b5",
+    "published_sha256": "5976da5fea8acf538a301a434091d40156c2b5c738b5ba279a3abc246284f3c2"
+  },
+  "docs\\images\\camera-frames\\cat-original.webp": {
+    "source": "data\\experiments\\shared-orbit-original-v1\\cat\\drawing\\comparison.jpg",
+    "source_sha256": "baa470d6d1bcd0d87505ff4d9a23ab41cea8ce8b5690ab85058b09dea518c226",
+    "published_sha256": "ca759387f624b4ae54ecefaf3f4b139087f7261907c3ac904abd97b907faa495"
+  },
+  "docs\\images\\camera-frames\\capy-restored.webp": {
+    "source": "data\\experiments\\sheet-coordinates-v2\\capy\\restored-sheet.jpg",
+    "source_sha256": "9363e6be1b83ddd7f80ef7b1280d974ef35a5e7bb3380b3049e7c842cd87e08c",
+    "published_sha256": "73c1ae28dd6b066d64f33ae04c134fcfca810df077f6722e73249d2ca6ce4a3a"
+  },
+  "docs\\images\\camera-frames\\capy-known-perspective.webp": {
+    "source": "data\\experiments\\shared-orbit-known-v1\\capy\\perspective\\comparison.jpg",
+    "source_sha256": "58e40bb319c5bbd5170d0edf0e508ddbb1d5d5836e3d55f68522eba8384851a8",
+    "published_sha256": "ea3eb28bc027fe76d56e6fcf10ad9b65a0a67c67acfcc1ff845a7736bb1efa6d"
+  },
+  "docs\\images\\camera-frames\\capy-known-parallel.webp": {
+    "source": "data\\experiments\\shared-orbit-known-v1\\capy\\parallel\\comparison.jpg",
+    "source_sha256": "9ca650c4d3de1fb0cf23da267c32b9d15ed6a63dd6f8d1a128ba6b09ad1cc022",
+    "published_sha256": "aa42f800f8409aeafe2838b8202e64129168adbe862ae1715a865f9af1fe88b0"
+  },
+  "docs\\images\\camera-frames\\capy-original.webp": {
+    "source": "data\\experiments\\shared-orbit-original-v1\\capy\\drawing\\comparison.jpg",
+    "source_sha256": "5b4f078eca4a5bec752d8b4fc1e022633987782fbe25d9a8cfc044cb188972ae",
+    "published_sha256": "f4d8be8ed6396e6f9ca8af80fc93574467520f93e5ce5687cbcac9353168d9fc"
+  },
+  "docs\\images\\camera-frames\\chest-restored.webp": {
+    "source": "data\\experiments\\sheet-coordinates-v2\\chest\\restored-sheet.jpg",
+    "source_sha256": "6c14ca0ae2c429fa0465018900809f0d337b027fb37f846e2aab0d68a4ac74ad",
+    "published_sha256": "b694e0cbe2fd1a5de074af52b8e46455e277d8f9661218d08d201c67dfc87202"
+  },
+  "docs\\images\\camera-frames\\chest-known-perspective.webp": {
+    "source": "data\\experiments\\shared-orbit-known-v1\\chest\\perspective\\comparison.jpg",
+    "source_sha256": "50fddc60a911fe059588ff3fe03dc7e0d5aa069746ffa14885daddbfa6b7c6ce",
+    "published_sha256": "1d74a3fc7324179a39e3c732028377702baef1aa504738900afe6f6503cf910e"
+  },
+  "docs\\images\\camera-frames\\chest-known-parallel.webp": {
+    "source": "data\\experiments\\shared-orbit-known-v1\\chest\\parallel\\comparison.jpg",
+    "source_sha256": "93576d4330add0b5bd8b19b1ab5835607c8d2ee63f597923daec56667672f635",
+    "published_sha256": "0a51f6278eddc9a4b3fc9c55f6ef8b164ce5f4e32565978c72ef0a9b14cd8dfb"
+  },
+  "docs\\images\\camera-frames\\chest-original.webp": {
+    "source": "data\\experiments\\shared-orbit-original-v1\\chest\\drawing\\comparison.jpg",
+    "source_sha256": "609c31da93e8057007a31ddb5ed864288bf674eda17aba292263e1ddc68d29ce",
+    "published_sha256": "4c59651de819c24550ec34ec31c8a9ff30019e60fce8f73987ffa55d95464fac"
+  }
+}

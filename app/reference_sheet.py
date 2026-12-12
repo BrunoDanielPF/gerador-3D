@@ -87,10 +87,13 @@ def prepare_reference_sheet(image_path,output,notify=lambda role:None,roles=None
         cut=Image.fromarray(np.dstack([np.asarray(crop.convert('RGB')),alpha]));bbox=cut.getbbox()
         if not bbox:raise ValueError(f'Empty segmentation: {role}')
         cut=cut.crop(bbox);cut.thumbnail((435,435),Image.Resampling.LANCZOS)
+        from app.sheet_geometry import cell_to_prepared
+        pixel_transform,_=cell_to_prepared({'foreground_bbox_in_cell':bbox},crop_size=cut.size)
         prepared=Image.new('RGBA',(512,512));prepared.alpha_composite(cut,((512-cut.width)//2,(512-cut.height)//2))
         prepared.save(output/f'{role}.png')
         canvas.paste(prepared,(col*512,row*550+30),prepared);draw.text((col*512+15,row*550+10),role,fill='white')
         records.append({'role':role,'file':role+'.png','source_box':box,'foreground_bbox_in_cell':bbox,
+                        'prepared_crop_size':list(cut.size),'source_cell_to_prepared':pixel_transform.tolist(),
                         'use':'shape conditioning' if role in ('front','left','back','right') else 'held out from shape conditioning',
                         'texture_candidate':True,'alpha_refinement':alpha_report})
         notify(role)

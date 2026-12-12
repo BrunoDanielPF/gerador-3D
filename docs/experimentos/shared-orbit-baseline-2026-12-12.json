@@ -1,0 +1,22 @@
+{
+  "fisher": {
+    "source_sha256": "29c9f2f53701742e8d5b136ff6ffff1637817d7c6ec447bd2c55529a354f541f",
+    "reserved_mean_contour_pixels": 5.336600439904735,
+    "limitation": "Existing per-view fitted cameras and original prepared references. Current restoration is exact translation only for all four cases, so contour units match; rasterization can change subpixel rounding. Not an independently calibrated ground truth."
+  },
+  "cat": {
+    "source_sha256": "27fcf4825d36de3528bafeaf99f4d7dc85df2c0f975f0a16e1f77e085c383448",
+    "reserved_mean_contour_pixels": 4.80912697866315,
+    "limitation": "Existing per-view fitted cameras and original prepared references. Current restoration is exact translation only for all four cases, so contour units match; rasterization can change subpixel rounding. Not an independently calibrated ground truth."
+  },
+  "capy": {
+    "source_sha256": "76cc191d542e66706ddc995acf6b5fca5f602c2a151782291b727317d6c6b32b",
+    "reserved_mean_contour_pixels": 5.3307596650685936,
+    "limitation": "Existing per-view fitted cameras and original prepared references. Current restoration is exact translation only for all four cases, so contour units match; rasterization can change subpixel rounding. Not an independently calibrated ground truth."
+  },
+  "chest": {
+    "source_sha256": "1cd1abe1bd34d7f3ab09029a918769bf95a45dc88eac62ae4b7c5953b791ca93",
+    "reserved_mean_contour_pixels": 3.6805138113825255,
+    "limitation": "Existing per-view fitted cameras and original prepared references. Current restoration is exact translation only for all four cases, so contour units match; rasterization can change subpixel rounding. Not an independently calibrated ground truth."
+  }
+}

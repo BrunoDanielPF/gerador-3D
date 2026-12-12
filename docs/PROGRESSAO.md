@@ -4,6 +4,8 @@ O processo deste projeto compara versões reais, preserva os resultados anterior
 
 ## Rodada de 12/12/2026: enquadramento e reconstrução facial
 
+Atualização de recortes/câmeras: as 32 vistas legadas foram restauradas e reproduzidas com RGBA idêntico. Novos uploads registram a transformação de pixels explicitamente. A calibração em malhas conhecidas atingiu 0,64–1,72 px de erro reservado de posição após restauração; o mesmo modelo de órbita não superou as câmeras anteriores nos desenhos originais. Não houve promoção de câmeras ou alteração de forma/pintura. 337 testes Python aprovados. [Método e comparações](RECORTES-E-CALIBRACAO-COMPARTILHADA.md).
+
 Transformação afim comum das vistas: dois de quatro controles coerentes passaram no critério local; nenhum dos quatro desenhos originais passou. Posições de superfície melhoraram na média dos quatro alvos conhecidos, sem autorização de adoção. Hipótese paralela reduziu conflitos laterais, mas deixou erro nas oblíquas e permanece sem calibração.
 
 Cabeças geradas da frente ampliada recuperaram relevo facial em alguns casos, porém perderam fidelidade nas outras vistas. Foram executadas seis inferências locais e corrigida uma avaliação com yaw incorreto, sem descartar o registro anterior. Aparência aprendida consultada na mesma superfície mostrou maior continuidade visual em regiões do pescador, mas erro RGB reservado maior que a projeção cardinal. Uma orientação de faces invertida foi corrigida no experimento da capivara; buracos e forma continuam pendentes.

@@ -60,6 +60,16 @@ Recortes frontais ampliados, com TripoSR e Hunyuan Mini, recuperaram relevo faci
 
 [Protocolo, comparações dos quatro modelos, falhas de avaliação corrigidas e próximos experimentos](docs/ENQUADRAMENTO-E-CABECAS-FRONTAIS.md). Nove ajustes adicionais separaram posicionamento e forma: o TripoSR do gato melhorou 17,6% contra seu próprio encaixe frontal, mas continuou pior que o controle reajustado. Nenhuma cabeça aprovada. 333 testes Python e 32 JavaScript passaram. A meta continua ativa; seguem a conferência dos recortes/câmeras e a investigação de outro motor antes da montagem no corpo.
 
+## Rastreabilidade dos recortes e calibração de câmeras
+
+As 32 vistas dos quatro controles foram restauradas ao canvas comum e reproduzidas de volta com RGBA idêntico. Novos uploads registram explicitamente a transformação entre célula da prancha e referência preparada, sem modificar seus pixels.
+
+Em 32 ajustes sobre malhas e câmeras conhecidas, a restauração reduziu o erro reservado de posição para 0,64–1,72 px quando a família de projeção era correta. Esse é um ganho de calibração no controle conhecido. **Nos desenhos originais, as órbitas comuns continuaram piores em contorno que as câmeras anteriores por vista; nenhuma foi adotada.** Os pontos faciais também não ficaram suficientemente consistentes para autorizar deformações.
+
+![Controle do pescador com câmera conhecida: recortes independentes e coordenadas restauradas](docs/images/camera-frames/fisher-known-perspective.webp)
+
+[Método, tabelas, limites e comparações dos quatro objetos](docs/RECORTES-E-CALIBRACAO-COMPARTILHADA.md). 337 testes Python passaram. O próximo eixo de qualidade é comparar outra arquitetura, mantendo os controles e a preparação rastreável.
+
 ## Como uma referência vira um modelo
 
 A sequência utiliza o **pescador**, com oito vistas, como estudo principal. Os recortes documentam entradas, diagnósticos e renderizações reais, incluindo as limitações observadas no protótipo.

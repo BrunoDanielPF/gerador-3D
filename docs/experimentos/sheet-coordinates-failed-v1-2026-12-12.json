@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "exit_code": 1,
+  "reason": "TypeError: Object of type ndarray is not JSON serializable",
+  "source_sha256": "0aa58191235e9a23ed3cff9c684252457534f28da4359a0ad4ceb67a09dca8a2",
+  "completed_cases": 0
+}

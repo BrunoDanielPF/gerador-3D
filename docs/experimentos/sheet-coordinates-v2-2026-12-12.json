@@ -1,0 +1,4589 @@
+{
+  "manifest": {
+    "status": "completed",
+    "input_sha256": {
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\docs\\annotations\\head-landmarks-v1.json": "d39df3615994c9436054cf211bd6b601067ee09476f176553cda3de6d876913b",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\source.png": "54bf0846cbec174a9ea468dde062d9f1f7d14d448ead699e4a95fe0b18021942",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\references.json": "d6d9ff0bdc7da2adaef874674e8b416be90f535fb5df8e8d6f655b165b2359c1",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\stage-quality-v4\\fisher\\report.json": "29c9f2f53701742e8d5b136ff6ffff1637817d7c6ec447bd2c55529a354f541f",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\front.png": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\front_left.png": "63d9b9cd10da939d63d4011501c5125d80e2eefdea8d749a7ebb867fcf406930",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\left.png": "d390a02453b873845a9178ef91150558130b5e58b3a6cb91328d564134c1c09d",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\back_left.png": "37a34c3edb0ec506716b409715ca309715c23dc094622132b82c6c07eeebeae6",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\back.png": "3ae347db2fde9e1348a4584249e2a5e21373fcd42182082b5e33fe3160611ec9",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\back_right.png": "fd45bbf079ad1f2aefd757477a26b9298a4af821cf2d3411a5507634fa10d43e",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\right.png": "d9cbee255836b3488b97dc9f3e4db55bb330864e4fa66e2d5bf70dc15d025ab4",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\front_right.png": "28e1e327003fb321084e762611cae3cf428d90f7f8a1c67ce2260fd7e81aa102",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\source.png": "92b2b8f53c455f977da4f01931fce293e7f2681b18dee11c367a7324d8e207ed",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\references.json": "4611532c9e8eb4223976ab17f0cf37c3f16249b67bf4c358235d0cc525192d31",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\stage-quality-v4\\cat\\report.json": "27fcf4825d36de3528bafeaf99f4d7dc85df2c0f975f0a16e1f77e085c383448",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\front.png": "7f0ef93615364e50308300e75f377714734250f3d7ecb6473bf2177a65843d17",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\front_left.png": "d1500af5a4c4684d7554e05a2cbd3d260317990773e0bba5893a12d7158795ee",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\left.png": "434a6e957351bc723702389252a85b5cb3451c84ad9839f8fadb6a4e948a6f7c",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\back_left.png": "97dce873f823751a935b9462f2ef6d08c45fce36f84cefc66afaf56109b90fdc",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\back.png": "3a18dfca39d48bc31561e9d7ab665e0575c723e08e141f948369cf8ffebf5038",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\back_right.png": "c81e06d07cd286145f4ed8ff4f79e0e4fde448bd079a2f2783a99a53cb9f635d",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\right.png": "c1ccfc0ad11f291ed059d252e00f3172e14a3987fb95a4555d7d5f5b6859bf32",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\front_right.png": "2e832fccd63e709134825160146dcdbf963b889ba0cf75363c1a56e0f7c93e4f",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\source.png": "0740790c0600548f84e5430023941814b9b4d8aa2fdec6eca50d12c1dad2fa77",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\references.json": "c9aa3f04569c05ada02e9c6a5d488c0488d3584efa011bbf7c4cc799d7cfb009",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\stage-quality-v4\\capy\\report.json": "76cc191d542e66706ddc995acf6b5fca5f602c2a151782291b727317d6c6b32b",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\front.png": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\front_left.png": "96b10a5282e87b33f3fc19d643414ade197a86ddfde3c70b12987e86e748a7c5",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\left.png": "7e7d1a24f7cdf996061fb01ce02e5d39712b1c919c2fbdb026b2a9b2b1a55f7b",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\back_left.png": "e61f920341d0ceb4d8d26af4451e29e6acbc38bb23bf7f9b971e9c9302ba61ae",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\back.png": "f08b5644aa9a3105f9cad30f1e525f1202ab0ee3e0c6f4df9343f86f5cb2c690",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\back_right.png": "72a156d961017a4ee2f567d580cfdf153d97c79882f31e7e278d402f82671f18",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\right.png": "7fe8ae98e17ac40bf9669f8b01c383fb1b47c69ceb30d958e700267d80b02a98",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\front_right.png": "f13e979ad1732680a5b1bd3fa029c92984994067629fe851a298e691c0beed37",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\ab425c5c-d447-4f1c-a1bb-5158c958e35c\\source.png": "2ea81b8d9fae81391f9f622f72cc0b704e2c3524e420b4423d47b4dcac2f10ff",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\ab425c5c-d447-4f1c-a1bb-5158c958e35c\\references\\references.json": "acc100b3056a254831a95733b84e0404034f9fc4c38ec8033722a571d01b0f90",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\stage-quality-v4\\chest\\report.json": "1cd1abe1bd34d7f3ab09029a918769bf95a45dc88eac62ae4b7c5953b791ca93",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\ab425c5c-d447-4f1c-a1bb-5158c958e35c\\references\\front.png": "ed91ea08fdee90d68f2b030eaa76385e962b12ba6d7ecf2d97c6dccf297dd642",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\ab425c5c-d447-4f1c-a1bb-5158c958e35c\\references\\front_left.png": "8d007dae721f49370c2a6aac3bf38562730e7d24c2ac0e3aef9e0e30a7551f84",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\ab425c5c-d447-4f1c-a1bb-5158c958e35c\\references\\left.png": "6d18609096d4db0f805fa3e2b3240ff71d203bb3aa68aeacf68e87e3304b2bdf",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\ab425c5c-d447-4f1c-a1bb-5158c958e35c\\references\\back_left.png": "f3584f5a58079c79aa8eaed2d1db37e7bc4a1076ea57e1dd5ec627532115d3f6",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\ab425c5c-d447-4f1c-a1bb-5158c958e35c\\references\\back.png": "71b32c6491cecd535b5d8cb39ca61c7b179c2c31ebb222bca11298dc6fec7723",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\ab425c5c-d447-4f1c-a1bb-5158c958e35c\\references\\back_right.png": "50a4994afd7118c97b85f32b3bcd36130fa177a840c6b36cd309075c0d1f9582",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\ab425c5c-d447-4f1c-a1bb-5158c958e35c\\references\\right.png": "80753dd12933d380e57d12b28f3822aa57c5f2ec9379c17eca1b3cd5d846593a",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\ab425c5c-d447-4f1c-a1bb-5158c958e35c\\references\\front_right.png": "3f98fd5df3115f3d139bb6c9ffb71a9525ec74e8d2e55b332d317ce2489c4d20"
+    },
+    "code_sha256": {
+      "app/sheet_geometry.py": "908096bc52b0c101f19d8371bba72d859fa4f7f8ba699e0b33ae59e70a73ca5c",
+      "scripts/audit_sheet_coordinates.py": "76d780a5779befe9fd703a4df76b1f0512a51f1a6cfe521aa648faca0e8ff5cf",
+      "app/projection_family.py": "83285471da291ba45039418ac1f3f8d2d1fa56cdb3178e9c0132c11bb7e65447"
+    },
+    "new_inferences": 0,
+    "applied_to_production": false,
+    "limitation": "Reverses recorded preparation, not drawing inconsistencies. Parallel cameras are uncalibrated hypotheses and annotations are assisted identities. No shape or paint changed.",
+    "source_unchanged": true
+  },
+  "results": {
+    "fisher": {
+      "provenance": {
+        "front": {
+          "crop_size": [
+            173,
+            340
+          ],
+          "padding": [
+            169,
+            86
+          ],
+          "original_crop_size": [
+            173,
+            340
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -86.0
+            ],
+            [
+              0.0,
+              1.0,
+              -70.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "front_left": {
+          "crop_size": [
+            169,
+            341
+          ],
+          "padding": [
+            171,
+            85
+          ],
+          "original_crop_size": [
+            169,
+            341
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -97.0
+            ],
+            [
+              0.0,
+              1.0,
+              -68.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "left": {
+          "crop_size": [
+            146,
+            340
+          ],
+          "padding": [
+            183,
+            86
+          ],
+          "original_crop_size": [
+            146,
+            340
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -98.0
+            ],
+            [
+              0.0,
+              1.0,
+              -69.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "back_left": {
+          "crop_size": [
+            161,
+            339
+          ],
+          "padding": [
+            175,
+            86
+          ],
+          "original_crop_size": [
+            161,
+            339
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -98.0
+            ],
+            [
+              0.0,
+              1.0,
+              -68.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "back": {
+          "crop_size": [
+            156,
+            339
+          ],
+          "padding": [
+            178,
+            86
+          ],
+          "original_crop_size": [
+            156,
+            339
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -92.0
+            ],
+            [
+              0.0,
+              1.0,
+              -70.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "back_right": {
+          "crop_size": [
+            157,
+            340
+          ],
+          "padding": [
+            177,
+            86
+          ],
+          "original_crop_size": [
+            157,
+            340
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -96.0
+            ],
+            [
+              0.0,
+              1.0,
+              -70.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "right": {
+          "crop_size": [
+            145,
+            342
+          ],
+          "padding": [
+            183,
+            85
+          ],
+          "original_crop_size": [
+            145,
+            342
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -101.0
+            ],
+            [
+              0.0,
+              1.0,
+              -69.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "front_right": {
+          "crop_size": [
+            167,
+            341
+          ],
+          "padding": [
+            172,
+            85
+          ],
+          "original_crop_size": [
+            167,
+            341
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -94.0
+            ],
+            [
+              0.0,
+              1.0,
+              -69.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        }
+      },
+      "replay": {
+        "front": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 34713,
+          "alpha_pixels_after": 34713
+        },
+        "front_left": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 32527,
+          "alpha_pixels_after": 32527
+        },
+        "left": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 23843,
+          "alpha_pixels_after": 23843
+        },
+        "back_left": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 31330,
+          "alpha_pixels_after": 31330
+        },
+        "back": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 33602,
+          "alpha_pixels_after": 33602
+        },
+        "back_right": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 32375,
+          "alpha_pixels_after": 32375
+        },
+        "right": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 23937,
+          "alpha_pixels_after": 23937
+        },
+        "front_right": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 33592,
+          "alpha_pixels_after": 33592
+        }
+      },
+      "maximum_camera_conjugation_error_pixels": 5.684341886080802e-14,
+      "families": {
+        "prepared_parallel": {
+          "tracks": {
+            "eye_plus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  0.06849315068493146,
+                  0.4422700587084149,
+                  0.06849315068493149
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      273.0,
+                      143.0
+                    ],
+                    "projected": [
+                      273.0,
+                      142.49999999999997
+                    ],
+                    "pixels": 0.5000000000000284,
+                    "normalized": 0.0009765625000000555
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      238.0,
+                      142.0
+                    ],
+                    "projected": [
+                      238.00000000000003,
+                      142.49999999999997
+                    ],
+                    "pixels": 0.4999999999999716,
+                    "normalized": 0.0009765624999999445
+                  }
+                ],
+                "minimum_ray_angle_degrees": 90.67530765360978,
+                "condition_number": 1.4142135623730951,
+                "max_normalized_error": 0.0009765625000000555,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 4.74341649025256
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 12.261409954339271
+                }
+              ]
+            },
+            "eye_minus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  -0.03718199608610566,
+                  0.4481409001956947,
+                  0.08023483365949108
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      246.0,
+                      143.0
+                    ],
+                    "projected": [
+                      246.00000000000003,
+                      141.00000000000003
+                    ],
+                    "pixels": 1.9999999999999716,
+                    "normalized": 0.0039062499999999445
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      276.0,
+                      139.0
+                    ],
+                    "projected": [
+                      276.0,
+                      141.00000000000003
+                    ],
+                    "pixels": 2.0000000000000284,
+                    "normalized": 0.0039062500000000555
+                  }
+                ],
+                "minimum_ray_angle_degrees": 90.55860846443117,
+                "condition_number": 1.4142135623730951,
+                "max_normalized_error": 0.0039062500000000555,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 5.713203435596398
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 7.013054741087608
+                }
+              ]
+            },
+            "nose_tip": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  0.01761252446183959,
+                  0.4050880626223091,
+                  0.11741682974559695
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      260.0,
+                      151.0
+                    ],
+                    "projected": [
+                      260.00000000000006,
+                      152.00000000000003
+                    ],
+                    "pixels": 1.0000000000000284,
+                    "normalized": 0.0019531250000000555
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      227.0,
+                      154.0
+                    ],
+                    "projected": [
+                      225.49999999999997,
+                      152.00000000000003
+                    ],
+                    "pixels": 2.4999999999999942,
+                    "normalized": 0.004882812499999989
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      287.0,
+                      151.0
+                    ],
+                    "projected": [
+                      285.5,
+                      152.00000000000003
+                    ],
+                    "pixels": 1.8027756377320103,
+                    "normalized": 0.0035210461674453327
+                  }
+                ],
+                "minimum_ray_angle_degrees": 90.47367162229297,
+                "condition_number": 1.7320508075688772,
+                "max_normalized_error": 0.004882812499999989,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 3.610043549453479
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 18.13241197884188
+                }
+              ]
+            }
+          },
+          "pairs": [
+            {
+              "role": "left",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 0.9999999999999428,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "left",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 3.000000000000085,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "right",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 3.999999999999914,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "right",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 8.543198764207543e-14,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 1.9999999999999447,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 1.9999999999999447,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 6.040953779195687e-14,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 3.999999999999949,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 3.999999999999949,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 6.040953779195686e-14,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            }
+          ],
+          "reserved_median_pixels": 6.363129088342003,
+          "training_conflicts": 0,
+          "reserved_conflicts": 0
+        },
+        "restored_parallel": {
+          "tracks": {
+            "eye_plus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  0.10763209393346386,
+                  0.4168297455968691,
+                  0.07632093933463804
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      283.0,
+                      149.0
+                    ],
+                    "projected": [
+                      283.0,
+                      148.99999999999997
+                    ],
+                    "pixels": 2.842170943040401e-14,
+                    "normalized": 5.551115123125783e-17
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      236.0,
+                      149.0
+                    ],
+                    "projected": [
+                      236.0,
+                      148.99999999999997
+                    ],
+                    "pixels": 2.842170943040401e-14,
+                    "normalized": 5.551115123125783e-17
+                  }
+                ],
+                "minimum_ray_angle_degrees": 90.96032737734997,
+                "condition_number": 1.4142135623730951,
+                "max_normalized_error": 5.551115123125783e-17,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 2.156854249492369
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 6.060574138304383
+                }
+              ]
+            },
+            "eye_minus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  0.0019569471624264682,
+                  0.42270058708414876,
+                  0.06066536203522511
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      256.0,
+                      149.0
+                    ],
+                    "projected": [
+                      256.0,
+                      147.5
+                    ],
+                    "pixels": 1.5,
+                    "normalized": 0.0029296875
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      271.0,
+                      146.0
+                    ],
+                    "projected": [
+                      271.0,
+                      147.5
+                    ],
+                    "pixels": 1.5,
+                    "normalized": 0.0029296875
+                  }
+                ],
+                "minimum_ray_angle_degrees": 90.23283748400154,
+                "condition_number": 1.4142135623730951,
+                "max_normalized_error": 0.0029296875,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 6.081294542501509
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 5.398853538808321
+                }
+              ]
+            },
+            "nose_tip": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  0.05675146771037172,
+                  0.3789954337899544,
+                  0.11154598825831705
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      270.0,
+                      157.0
+                    ],
+                    "projected": [
+                      270.0,
+                      158.66666666666666
+                    ],
+                    "pixels": 1.6666666666666572,
+                    "normalized": 0.003255208333333315
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      225.0,
+                      161.0
+                    ],
+                    "projected": [
+                      227.0,
+                      158.66666666666666
+                    ],
+                    "pixels": 3.073181485764303,
+                    "normalized": 0.006002307589383404
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      282.0,
+                      158.0
+                    ],
+                    "projected": [
+                      284.0,
+                      158.66666666666666
+                    ],
+                    "pixels": 2.1081851067789166,
+                    "normalized": 0.004117549036677571
+                  }
+                ],
+                "minimum_ray_angle_degrees": 90.22357813379755,
+                "condition_number": 1.7320508075688772,
+                "max_normalized_error": 0.006002307589383404,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 12.604913286634922
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 14.110166293971398
+                }
+              ]
+            }
+          },
+          "pairs": [
+            {
+              "role": "left",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 5.695465842805028e-14,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "left",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 4.000000000000056,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "right",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 2.999999999999914,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "right",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 1.0000000000000566,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 6.040953779195687e-14,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 6.040953779195687e-14,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 2.0000000000000653,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 2.9999999999999365,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 2.9999999999999365,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 1.0000000000000526,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            }
+          ],
+          "reserved_median_pixels": 6.070934340402946,
+          "training_conflicts": 0,
+          "reserved_conflicts": 0
+        },
+        "restored_existing_cameras": {
+          "tracks": {
+            "eye_plus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  0.11074481041320358,
+                  1.6504930858225622,
+                  0.15102020932793253
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      283.0,
+                      149.0
+                    ],
+                    "projected": [
+                      282.7325613182711,
+                      150.21257638421707
+                    ],
+                    "pixels": 1.2417185413956888,
+                    "normalized": 0.0024252315261634547
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      236.0,
+                      149.0
+                    ],
+                    "projected": [
+                      235.91160056501477,
+                      147.7362719412733
+                    ],
+                    "pixels": 1.2668161139324423,
+                    "normalized": 0.0024742502225243014
+                  }
+                ],
+                "minimum_ray_angle_degrees": 82.09849011821906,
+                "condition_number": 1.5439691858702855,
+                "max_normalized_error": 0.0024742502225243014,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 1.520308472253774
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 9.198898683807622
+                }
+              ]
+            },
+            "eye_minus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  -0.04575839414371192,
+                  1.6670189677309135,
+                  0.16048940770070957
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      256.0,
+                      149.0
+                    ],
+                    "projected": [
+                      255.88604184699233,
+                      147.3528607374736
+                    ],
+                    "pixels": 1.6510766822873235,
+                    "normalized": 0.0032247591450924287
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      271.0,
+                      146.0
+                    ],
+                    "projected": [
+                      270.8002988074246,
+                      147.6625943570074
+                    ],
+                    "pixels": 1.6745448821303375,
+                    "normalized": 0.0032705954729108154
+                  }
+                ],
+                "minimum_ray_angle_degrees": 101.73964988766566,
+                "condition_number": 1.606338445650069,
+                "max_normalized_error": 0.0032705954729108154,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 1.3973491647395926
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 7.172244320091348
+                }
+              ]
+            },
+            "nose_tip": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  0.03577152774513132,
+                  1.5998353084877854,
+                  0.22556822981812755
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      270.0,
+                      157.0
+                    ],
+                    "projected": [
+                      269.25073189671656,
+                      157.81823736705238
+                    ],
+                    "pixels": 1.109466123610257,
+                    "normalized": 0.002166926022676283
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      225.0,
+                      161.0
+                    ],
+                    "projected": [
+                      222.56182711869158,
+                      158.5068567515487
+                    ],
+                    "pixels": 3.487183714180558,
+                    "normalized": 0.006810905691758903
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      282.0,
+                      158.0
+                    ],
+                    "projected": [
+                      279.51029033653964,
+                      159.56228965525995
+                    ],
+                    "pixels": 2.939286167636649,
+                    "normalized": 0.00574079329616533
+                  }
+                ],
+                "minimum_ray_angle_degrees": 82.29314120637001,
+                "condition_number": 1.7091790456571971,
+                "max_normalized_error": 0.006810905691758903,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 7.258016588767183
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 10.614854637736842
+                }
+              ]
+            }
+          },
+          "pairs": [
+            {
+              "role": "left",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 2.483940853505651,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "left",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 3.537982677189861,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "right",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 3.3024631375716647,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "right",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 1.0688201500500218,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 2.3870244614226324,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 0.20073035732013855,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 3.1194597626242726,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 7.152527785695418,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 2.2306164566786135,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 8.176952006444353,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 3.191317796770768,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 8.095906025220362,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 3.1617953501136884,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            }
+          ],
+          "reserved_median_pixels": 7.215130454429266,
+          "training_conflicts": 0,
+          "reserved_conflicts": 3
+        }
+      },
+      "prepared_to_restored": {
+        "front": [
+          [
+            1.0,
+            0.0,
+            10.0
+          ],
+          [
+            0.0,
+            1.0,
+            6.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "front_left": [
+          [
+            1.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            8.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "left": [
+          [
+            1.0,
+            0.0,
+            -2.0
+          ],
+          [
+            0.0,
+            1.0,
+            7.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "back_left": [
+          [
+            1.0,
+            0.0,
+            -2.0
+          ],
+          [
+            0.0,
+            1.0,
+            8.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "back": [
+          [
+            1.0,
+            0.0,
+            4.0
+          ],
+          [
+            0.0,
+            1.0,
+            6.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "back_right": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            6.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "right": [
+          [
+            1.0,
+            0.0,
+            -5.0
+          ],
+          [
+            0.0,
+            1.0,
+            7.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "front_right": [
+          [
+            1.0,
+            0.0,
+            2.0
+          ],
+          [
+            0.0,
+            1.0,
+            7.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "all_legacy_inverse_exact": true
+    },
+    "cat": {
+      "provenance": {
+        "front": {
+          "crop_size": [
+            231,
+            330
+          ],
+          "padding": [
+            140,
+            91
+          ],
+          "original_crop_size": [
+            231,
+            330
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -97.0
+            ],
+            [
+              0.0,
+              1.0,
+              -65.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "front_left": {
+          "crop_size": [
+            281,
+            332
+          ],
+          "padding": [
+            115,
+            90
+          ],
+          "original_crop_size": [
+            281,
+            332
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -104.0
+            ],
+            [
+              0.0,
+              1.0,
+              -64.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "left": {
+          "crop_size": [
+            285,
+            327
+          ],
+          "padding": [
+            113,
+            92
+          ],
+          "original_crop_size": [
+            285,
+            327
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -104.0
+            ],
+            [
+              0.0,
+              1.0,
+              -66.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "back_left": {
+          "crop_size": [
+            274,
+            329
+          ],
+          "padding": [
+            119,
+            91
+          ],
+          "original_crop_size": [
+            274,
+            329
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -100.0
+            ],
+            [
+              0.0,
+              1.0,
+              -65.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "back": {
+          "crop_size": [
+            231,
+            332
+          ],
+          "padding": [
+            140,
+            90
+          ],
+          "original_crop_size": [
+            231,
+            332
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -94.0
+            ],
+            [
+              0.0,
+              1.0,
+              -70.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "back_right": {
+          "crop_size": [
+            281,
+            332
+          ],
+          "padding": [
+            115,
+            90
+          ],
+          "original_crop_size": [
+            281,
+            332
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -102.0
+            ],
+            [
+              0.0,
+              1.0,
+              -70.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "right": {
+          "crop_size": [
+            290,
+            331
+          ],
+          "padding": [
+            111,
+            90
+          ],
+          "original_crop_size": [
+            290,
+            331
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -97.0
+            ],
+            [
+              0.0,
+              1.0,
+              -71.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "front_right": {
+          "crop_size": [
+            280,
+            334
+          ],
+          "padding": [
+            116,
+            89
+          ],
+          "original_crop_size": [
+            280,
+            334
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -93.0
+            ],
+            [
+              0.0,
+              1.0,
+              -69.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        }
+      },
+      "replay": {
+        "front": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 49478,
+          "alpha_pixels_after": 49478
+        },
+        "front_left": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 57917,
+          "alpha_pixels_after": 57917
+        },
+        "left": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 53946,
+          "alpha_pixels_after": 53946
+        },
+        "back_left": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 56405,
+          "alpha_pixels_after": 56405
+        },
+        "back": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 50478,
+          "alpha_pixels_after": 50478
+        },
+        "back_right": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 57097,
+          "alpha_pixels_after": 57097
+        },
+        "right": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 56069,
+          "alpha_pixels_after": 56069
+        },
+        "front_right": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 57536,
+          "alpha_pixels_after": 57536
+        }
+      },
+      "maximum_camera_conjugation_error_pixels": 5.684341886080802e-14,
+      "families": {
+        "prepared_parallel": {
+          "tracks": {
+            "eye_plus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  0.09589041095890416,
+                  0.3737769080234834,
+                  0.1037181996086106
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      280.0,
+                      159.0
+                    ],
+                    "projected": [
+                      280.0,
+                      160.0
+                    ],
+                    "pixels": 1.0,
+                    "normalized": 0.001953125
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      229.0,
+                      161.0
+                    ],
+                    "projected": [
+                      229.0,
+                      160.0
+                    ],
+                    "pixels": 1.0,
+                    "normalized": 0.001953125
+                  }
+                ],
+                "minimum_ray_angle_degrees": 91.07194083136163,
+                "condition_number": 1.4142135623730951,
+                "max_normalized_error": 0.001953125,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 5.014927211496842
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 5.3564808333804494
+                }
+              ]
+            },
+            "eye_minus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  -0.09980430528375726,
+                  0.37964774951076324,
+                  0.15851272015655582
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      230.0,
+                      159.0
+                    ],
+                    "projected": [
+                      230.00000000000003,
+                      158.49999999999997
+                    ],
+                    "pixels": 0.5000000000000284,
+                    "normalized": 0.0009765625000000555
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      296.0,
+                      158.0
+                    ],
+                    "projected": [
+                      296.00000000000006,
+                      158.49999999999997
+                    ],
+                    "pixels": 0.4999999999999716,
+                    "normalized": 0.0009765624999999445
+                  }
+                ],
+                "minimum_ray_angle_degrees": 91.41145724995853,
+                "condition_number": 1.4142135623730951,
+                "max_normalized_error": 0.0009765625000000555,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 7.186462474217818
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 10.217308759267397
+                }
+              ]
+            },
+            "nose_tip": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  0.001956947162426778,
+                  0.3620352250489237,
+                  0.22504892367906068
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      256.0,
+                      163.0
+                    ],
+                    "projected": [
+                      256.00000000000006,
+                      163.0
+                    ],
+                    "pixels": 5.684341886080802e-14,
+                    "normalized": 1.1102230246251565e-16
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      205.0,
+                      164.0
+                    ],
+                    "projected": [
+                      198.0,
+                      163.0
+                    ],
+                    "pixels": 7.0710678118654755,
+                    "normalized": 0.013810679320049757
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      320.0,
+                      162.0
+                    ],
+                    "projected": [
+                      313.0,
+                      163.0
+                    ],
+                    "pixels": 7.0710678118654755,
+                    "normalized": 0.013810679320049757
+                  }
+                ],
+                "minimum_ray_angle_degrees": 91.19907743259961,
+                "condition_number": 1.7320508075688772,
+                "max_normalized_error": 0.013810679320049757,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 19.8303164968953
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 15.54439259830354
+                }
+              ]
+            }
+          },
+          "pairs": [
+            {
+              "role": "left",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 2.0000000000000564,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "left",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 1.0000000000000853,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "right",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 0.9999999999999143,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "right",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 0.9999999999999143,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 8.054605038927581e-14,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 0.9999999999999521,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 0.999999999999932,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 1.9999999999999238,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 1.9999999999999443,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 0.999999999999952,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            }
+          ],
+          "reserved_median_pixels": 8.701885616742608,
+          "training_conflicts": 0,
+          "reserved_conflicts": 0
+        },
+        "restored_parallel": {
+          "tracks": {
+            "eye_plus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  0.09197651663405085,
+                  0.33268101761252444,
+                  0.1350293542074364
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      279.0,
+                      170.0
+                    ],
+                    "projected": [
+                      279.0,
+                      170.5
+                    ],
+                    "pixels": 0.5,
+                    "normalized": 0.0009765625
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      221.0,
+                      171.0
+                    ],
+                    "projected": [
+                      221.00000000000003,
+                      170.5
+                    ],
+                    "pixels": 0.5,
+                    "normalized": 0.0009765625
+                  }
+                ],
+                "minimum_ray_angle_degrees": 91.24868006773967,
+                "condition_number": 1.4142135623730951,
+                "max_normalized_error": 0.0009765625,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 3.316086347267187
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 6.959826300467651
+                }
+              ]
+            },
+            "eye_minus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  -0.10371819960861062,
+                  0.3483365949119373,
+                  0.15459882583170256
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      229.0,
+                      170.0
+                    ],
+                    "projected": [
+                      229.0,
+                      166.50000000000003
+                    ],
+                    "pixels": 3.4999999999999716,
+                    "normalized": 0.0068359374999999445
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      295.0,
+                      163.0
+                    ],
+                    "projected": [
+                      295.0,
+                      166.50000000000003
+                    ],
+                    "pixels": 3.5000000000000284,
+                    "normalized": 0.0068359375000000555
+                  }
+                ],
+                "minimum_ray_angle_degrees": 91.42542802852763,
+                "condition_number": 1.4142135623730951,
+                "max_normalized_error": 0.0068359375000000555,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 3.597288139744551
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 6.217176442085576
+                }
+              ]
+            },
+            "nose_tip": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  -0.0019569471624266126,
+                  0.32811480756686234,
+                  0.23874755381604693
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      255.0,
+                      174.0
+                    ],
+                    "projected": [
+                      255.0,
+                      171.66666666666669
+                    ],
+                    "pixels": 2.3333333333333144,
+                    "normalized": 0.00455729166666663
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      197.0,
+                      174.0
+                    ],
+                    "projected": [
+                      194.5,
+                      171.66666666666669
+                    ],
+                    "pixels": 3.419714088113852,
+                    "normalized": 0.0066791290783473675
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      319.0,
+                      167.0
+                    ],
+                    "projected": [
+                      316.49999999999994,
+                      171.66666666666669
+                    ],
+                    "pixels": 5.294126724756241,
+                    "normalized": 0.010340091259289533
+                  }
+                ],
+                "minimum_ray_angle_degrees": 91.29130499639808,
+                "condition_number": 1.7320508075688772,
+                "max_normalized_error": 0.010340091259289533,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 15.167617578083957
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 14.526815762213761
+                }
+              ]
+            }
+          },
+          "pairs": [
+            {
+              "role": "left",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 1.0000000000000566,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "left",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 8.543198764207543e-14,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "right",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 6.999999999999913,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 2.999999999999914,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "right",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 6.999999999999913,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 2.999999999999914,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 1.0000000000000728,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 6.040953779195687e-14,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 4.027302519463791e-14,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 5.999999999999913,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 1.9999999999999238,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 5.999999999999933,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 1.9999999999999443,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 4.999999999999941,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 0.999999999999952,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            }
+          ],
+          "reserved_median_pixels": 6.588501371276614,
+          "training_conflicts": 2,
+          "reserved_conflicts": 3
+        },
+        "restored_existing_cameras": {
+          "tracks": {
+            "eye_plus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  0.15846373070541572,
+                  1.569366506292645,
+                  0.1970688065340722
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      279.0,
+                      170.0
+                    ],
+                    "projected": [
+                      278.96861077779795,
+                      167.25818068674903
+                    ],
+                    "pixels": 2.7419989842788923,
+                    "normalized": 0.005355466766169712
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      221.0,
+                      171.0
+                    ],
+                    "projected": [
+                      221.33054539836218,
+                      173.819393407692
+                    ],
+                    "pixels": 2.838703832335361,
+                    "normalized": 0.005544343422530002
+                  }
+                ],
+                "minimum_ray_angle_degrees": 95.63311748547746,
+                "condition_number": 1.507367807984925,
+                "max_normalized_error": 0.005544343422530002,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 6.534333251778192
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 10.077124591101354
+                }
+              ]
+            },
+            "eye_minus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  -0.15599864662683693,
+                  1.5601977281830162,
+                  0.25089005349106197
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      229.0,
+                      170.0
+                    ],
+                    "projected": [
+                      228.5443642677464,
+                      167.59867423107718
+                    ],
+                    "pixels": 2.444170486893054,
+                    "normalized": 0.004773770482212996
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      295.0,
+                      163.0
+                    ],
+                    "projected": [
+                      294.70267159307537,
+                      165.49581054907998
+                    ],
+                    "pixels": 2.5134586685408684,
+                    "normalized": 0.004909098961993884
+                  }
+                ],
+                "minimum_ray_angle_degrees": 93.10910612570223,
+                "condition_number": 1.473269661711066,
+                "max_normalized_error": 0.004909098961993884,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 1.091164789849771
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 8.740537190480724
+                }
+              ]
+            },
+            "nose_tip": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  -0.004237248271597689,
+                  1.5465508589308046,
+                  0.39099376863026897
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      255.0,
+                      174.0
+                    ],
+                    "projected": [
+                      253.58816968650382,
+                      167.21491944075132
+                    ],
+                    "pixels": 6.930410018866211,
+                    "normalized": 0.013535957068098068
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      197.0,
+                      174.0
+                    ],
+                    "projected": [
+                      193.42322274871134,
+                      176.7920183337861
+                    ],
+                    "pixels": 4.537477480002936,
+                    "normalized": 0.008862260703130734
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      319.0,
+                      167.0
+                    ],
+                    "projected": [
+                      314.65662223060815,
+                      171.8093714603573
+                    ],
+                    "pixels": 6.480353716530198,
+                    "normalized": 0.012656940852598043
+                  }
+                ],
+                "minimum_ray_angle_degrees": 92.7726915544256,
+                "condition_number": 1.61593682186619,
+                "max_normalized_error": 0.013535957068098068,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 16.990532868670797
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 11.627430512978677
+                }
+              ]
+            }
+          },
+          "pairs": [
+            {
+              "role": "left",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 5.487380346342914,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 1.3140570244487364,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "left",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 8.459395677789113,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 4.42434258019496,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "right",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 4.890250077555059,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 0.3926581849078246,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "right",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 11.539938801972966,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 7.201140898810483,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 3.6309372607936887,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 2.5406033621003714,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 0.17430268405701932,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 0.1958365280076538,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 5.105856523338084,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 0.6486888869936246,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "nose_tip",
+              "nominal_gap_pixels": 3.586959110671892,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            }
+          ],
+          "reserved_median_pixels": 9.40883089079104,
+          "training_conflicts": 4,
+          "reserved_conflicts": 1
+        }
+      },
+      "prepared_to_restored": {
+        "front": [
+          [
+            1.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            11.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "front_left": [
+          [
+            1.0,
+            0.0,
+            -8.0
+          ],
+          [
+            0.0,
+            1.0,
+            12.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "left": [
+          [
+            1.0,
+            0.0,
+            -8.0
+          ],
+          [
+            0.0,
+            1.0,
+            10.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "back_left": [
+          [
+            1.0,
+            0.0,
+            -4.0
+          ],
+          [
+            0.0,
+            1.0,
+            11.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "back": [
+          [
+            1.0,
+            0.0,
+            2.0
+          ],
+          [
+            0.0,
+            1.0,
+            6.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "back_right": [
+          [
+            1.0,
+            0.0,
+            -6.0
+          ],
+          [
+            0.0,
+            1.0,
+            6.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "right": [
+          [
+            1.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            5.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "front_right": [
+          [
+            1.0,
+            0.0,
+            3.0
+          ],
+          [
+            0.0,
+            1.0,
+            7.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "all_legacy_inverse_exact": true
+    },
+    "capy": {
+      "provenance": {
+        "front": {
+          "crop_size": [
+            268,
+            393
+          ],
+          "padding": [
+            122,
+            59
+          ],
+          "original_crop_size": [
+            268,
+            393
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -67.0
+            ],
+            [
+              0.0,
+              1.0,
+              -30.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            384,
+            430
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "front_left": {
+          "crop_size": [
+            337,
+            395
+          ],
+          "padding": [
+            87,
+            58
+          ],
+          "original_crop_size": [
+            337,
+            395
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -74.0
+            ],
+            [
+              0.0,
+              1.0,
+              -27.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            384,
+            430
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "left": {
+          "crop_size": [
+            355,
+            381
+          ],
+          "padding": [
+            78,
+            65
+          ],
+          "original_crop_size": [
+            355,
+            381
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -65.0
+            ],
+            [
+              0.0,
+              1.0,
+              -31.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            384,
+            430
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "back_left": {
+          "crop_size": [
+            338,
+            389
+          ],
+          "padding": [
+            87,
+            61
+          ],
+          "original_crop_size": [
+            338,
+            389
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -62.0
+            ],
+            [
+              0.0,
+              1.0,
+              -29.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            384,
+            430
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "back": {
+          "crop_size": [
+            248,
+            392
+          ],
+          "padding": [
+            132,
+            60
+          ],
+          "original_crop_size": [
+            248,
+            392
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -61.0
+            ],
+            [
+              0.0,
+              1.0,
+              -34.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            384,
+            430
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "back_right": {
+          "crop_size": [
+            332,
+            390
+          ],
+          "padding": [
+            90,
+            61
+          ],
+          "original_crop_size": [
+            332,
+            390
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -71.0
+            ],
+            [
+              0.0,
+              1.0,
+              -34.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            384,
+            430
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "right": {
+          "crop_size": [
+            358,
+            381
+          ],
+          "padding": [
+            77,
+            65
+          ],
+          "original_crop_size": [
+            358,
+            381
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -65.0
+            ],
+            [
+              0.0,
+              1.0,
+              -37.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            384,
+            430
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "front_right": {
+          "crop_size": [
+            341,
+            390
+          ],
+          "padding": [
+            85,
+            61
+          ],
+          "original_crop_size": [
+            341,
+            390
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -60.0
+            ],
+            [
+              0.0,
+              1.0,
+              -32.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            384,
+            430
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        }
+      },
+      "replay": {
+        "front": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 65675,
+          "alpha_pixels_after": 65675
+        },
+        "front_left": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 78681,
+          "alpha_pixels_after": 78681
+        },
+        "left": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 79249,
+          "alpha_pixels_after": 79249
+        },
+        "back_left": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 77787,
+          "alpha_pixels_after": 77787
+        },
+        "back": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 64057,
+          "alpha_pixels_after": 64057
+        },
+        "back_right": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 77986,
+          "alpha_pixels_after": 77986
+        },
+        "right": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 78345,
+          "alpha_pixels_after": 78345
+        },
+        "front_right": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 78110,
+          "alpha_pixels_after": 78110
+        }
+      },
+      "maximum_camera_conjugation_error_pixels": 5.684341886080802e-14,
+      "families": {
+        "prepared_parallel": {
+          "tracks": {
+            "eye_plus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  0.1311154598825832,
+                  0.49510763209393344,
+                  0.1350293542074364
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      289.0,
+                      128.0
+                    ],
+                    "projected": [
+                      289.0,
+                      129.00000000000003
+                    ],
+                    "pixels": 1.0000000000000284,
+                    "normalized": 0.0019531250000000555
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      221.0,
+                      130.0
+                    ],
+                    "projected": [
+                      221.00000000000003,
+                      129.00000000000003
+                    ],
+                    "pixels": 0.9999999999999716,
+                    "normalized": 0.0019531249999999445
+                  }
+                ],
+                "minimum_ray_angle_degrees": 91.39756065638221,
+                "condition_number": 1.4142135623730951,
+                "max_normalized_error": 0.0019531250000000555,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 10.475169913649585
+                }
+              ]
+            },
+            "eye_minus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  -0.10763209393346385,
+                  0.4990215264187866,
+                  0.12328767123287664
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      228.0,
+                      128.0
+                    ],
+                    "projected": [
+                      228.0,
+                      128.00000000000003
+                    ],
+                    "pixels": 2.842170943040401e-14,
+                    "normalized": 5.551115123125783e-17
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      287.0,
+                      128.0
+                    ],
+                    "projected": [
+                      287.0,
+                      128.00000000000003
+                    ],
+                    "pixels": 2.842170943040401e-14,
+                    "normalized": 5.551115123125783e-17
+                  }
+                ],
+                "minimum_ray_angle_degrees": 91.18931561255012,
+                "condition_number": 1.4142135676517613,
+                "max_normalized_error": 5.551115123125783e-17,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_right",
+                  "pixels": 3.3372595985017712
+                }
+              ]
+            },
+            "nostril_plus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  0.05283757338551845,
+                  0.45792563600782776,
+                  0.2954990215264188
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      269.0,
+                      138.0
+                    ],
+                    "projected": [
+                      268.99999999999994,
+                      138.5
+                    ],
+                    "pixels": 0.5,
+                    "normalized": 0.0009765625
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      180.0,
+                      139.0
+                    ],
+                    "projected": [
+                      180.0,
+                      138.5
+                    ],
+                    "pixels": 0.5,
+                    "normalized": 0.0009765625
+                  }
+                ],
+                "minimum_ray_angle_degrees": 91.88495576472799,
+                "condition_number": 1.4142135623730951,
+                "max_normalized_error": 0.0009765625,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 5.539384569844443
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 22.703903065908708
+                }
+              ]
+            },
+            "nostril_minus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  -0.029354207436399188,
+                  0.45792563600782776,
+                  0.2720156555772996
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      248.0,
+                      138.0
+                    ],
+                    "projected": [
+                      248.00000000000003,
+                      138.5
+                    ],
+                    "pixels": 0.5,
+                    "normalized": 0.0009765625
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      325.0,
+                      139.0
+                    ],
+                    "projected": [
+                      325.00000000000006,
+                      138.5
+                    ],
+                    "pixels": 0.5,
+                    "normalized": 0.0009765625
+                  }
+                ],
+                "minimum_ray_angle_degrees": 91.60827128267611,
+                "condition_number": 1.4142135623730951,
+                "max_normalized_error": 0.0009765625,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 8.881785838722763
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 12.173377997670913
+                }
+              ]
+            }
+          },
+          "pairs": [
+            {
+              "role": "left",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 2.0000000000000706,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "left",
+              "label": "nostril_plus_x",
+              "nominal_gap_pixels": 1.0000000000000566,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "right",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 7.119332303506286e-14,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "right",
+              "label": "nostril_minus_x",
+              "nominal_gap_pixels": 1.0000000000000853,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 5.999999999999934,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 1.9999999999999447,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "nostril_plus_x",
+              "nominal_gap_pixels": 4.999999999999942,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 0.999999999999932,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "nostril_minus_x",
+              "nominal_gap_pixels": 5.999999999999934,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 1.9999999999999447,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 1.9999999999999443,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "nostril_plus_x",
+              "nominal_gap_pixels": 2.9999999999999365,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "nostril_minus_x",
+              "nominal_gap_pixels": 2.9999999999999365,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            }
+          ],
+          "reserved_median_pixels": 9.678477876186175,
+          "training_conflicts": 0,
+          "reserved_conflicts": 3
+        },
+        "restored_parallel": {
+          "tracks": {
+            "eye_plus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  0.11937377690802349,
+                  0.45401174168297453,
+                  0.13894324853228968
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      286.0,
+                      139.0
+                    ],
+                    "projected": [
+                      286.0,
+                      139.5
+                    ],
+                    "pixels": 0.5,
+                    "normalized": 0.0009765625
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      220.0,
+                      140.0
+                    ],
+                    "projected": [
+                      220.0,
+                      139.5
+                    ],
+                    "pixels": 0.5,
+                    "normalized": 0.0009765625
+                  }
+                ],
+                "minimum_ray_angle_degrees": 91.37507622260435,
+                "condition_number": 1.4142135623730951,
+                "max_normalized_error": 0.0009765625,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 15.368319539900538
+                }
+              ]
+            },
+            "eye_minus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  -0.11937377690802338,
+                  0.4696673189823875,
+                  0.11937377690802344
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      225.0,
+                      139.0
+                    ],
+                    "projected": [
+                      225.00000000000003,
+                      135.5
+                    ],
+                    "pixels": 3.5,
+                    "normalized": 0.0068359375
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      286.0,
+                      132.0
+                    ],
+                    "projected": [
+                      286.0,
+                      135.5
+                    ],
+                    "pixels": 3.5,
+                    "normalized": 0.0068359375
+                  }
+                ],
+                "minimum_ray_angle_degrees": 91.25207784834099,
+                "condition_number": 1.4142135623730951,
+                "max_normalized_error": 0.0068359375,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_right",
+                  "pixels": 9.513148795220223
+                }
+              ]
+            },
+            "nostril_plus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  0.041095890410958846,
+                  0.4168297455968694,
+                  0.29941291585127217
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      266.0,
+                      149.0
+                    ],
+                    "projected": [
+                      266.0,
+                      148.99999999999986
+                    ],
+                    "pixels": 1.4210854715202004e-13,
+                    "normalized": 2.7755575615628914e-16
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      179.0,
+                      149.0
+                    ],
+                    "projected": [
+                      178.99999999999997,
+                      148.99999999999986
+                    ],
+                    "pixels": 1.449228509952941e-13,
+                    "normalized": 2.830524433501838e-16
+                  }
+                ],
+                "minimum_ray_angle_degrees": 91.85839935690741,
+                "condition_number": 1.4142135623730951,
+                "max_normalized_error": 2.830524433501838e-16,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 8.082315023802028
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 17.73759265719451
+                }
+              ]
+            },
+            "nostril_minus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  -0.04109589041095895,
+                  0.4285714285714286,
+                  0.2681017612524462
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      245.0,
+                      149.0
+                    ],
+                    "projected": [
+                      245.0,
+                      146.0
+                    ],
+                    "pixels": 3.0,
+                    "normalized": 0.005859375
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      324.0,
+                      143.0
+                    ],
+                    "projected": [
+                      324.0,
+                      146.0
+                    ],
+                    "pixels": 3.0,
+                    "normalized": 0.005859375
+                  }
+                ],
+                "minimum_ray_angle_degrees": 91.67226220318082,
+                "condition_number": 1.4142135623730951,
+                "max_normalized_error": 0.005859375,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 14.63856428626272
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 18.595671438548525
+                }
+              ]
+            }
+          },
+          "pairs": [
+            {
+              "role": "left",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 1.0000000000000566,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "left",
+              "label": "nostril_plus_x",
+              "nominal_gap_pixels": 5.695465842805028e-14,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "right",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 6.999999999999913,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 2.999999999999914,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "right",
+              "label": "nostril_minus_x",
+              "nominal_gap_pixels": 5.999999999999913,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 1.999999999999914,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 2.999999999999937,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "nostril_plus_x",
+              "nominal_gap_pixels": 1.9999999999999447,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "nostril_minus_x",
+              "nominal_gap_pixels": 2.999999999999937,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 3.999999999999929,
+              "uncertainty_boxes_conflict": false,
+              "conservative_remaining_gap_pixels": 0.0,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "nostril_plus_x",
+              "nominal_gap_pixels": 4.999999999999941,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 0.9999999999999318,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "nostril_minus_x",
+              "nominal_gap_pixels": 4.999999999999941,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 0.9999999999999318,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            }
+          ],
+          "reserved_median_pixels": 15.00344191308163,
+          "training_conflicts": 2,
+          "reserved_conflicts": 2
+        },
+        "restored_existing_cameras": {
+          "tracks": {
+            "eye_plus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  0.17924936115518592,
+                  1.6439207047585978,
+                  0.18753905926165834
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      286.0,
+                      139.0
+                    ],
+                    "projected": [
+                      286.46553683108726,
+                      135.7810694020271
+                    ],
+                    "pixels": 3.252420442634215,
+                    "normalized": 0.006352383677019951
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      220.0,
+                      140.0
+                    ],
+                    "projected": [
+                      220.57082875576657,
+                      143.33207627870905
+                    ],
+                    "pixels": 3.3806179606021116,
+                    "normalized": 0.006602769454300999
+                  }
+                ],
+                "minimum_ray_angle_degrees": 94.59849951346477,
+                "condition_number": 1.5060186389174772,
+                "max_normalized_error": 0.006602769454300999,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 25.971892405633223
+                }
+              ]
+            },
+            "eye_minus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  -0.1535109238005577,
+                  1.6549388046614113,
+                  0.19578449203452322
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      225.0,
+                      139.0
+                    ],
+                    "projected": [
+                      224.2452953274296,
+                      133.4525245569293
+                    ],
+                    "pixels": 5.5985768668718086,
+                    "normalized": 0.010934720443109001
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      286.0,
+                      132.0
+                    ],
+                    "projected": [
+                      284.9535960857115,
+                      137.85968222496606
+                    ],
+                    "pixels": 5.952380778261879,
+                    "normalized": 0.011625743707542732
+                  }
+                ],
+                "minimum_ray_angle_degrees": 96.20540231303953,
+                "condition_number": 1.5357897285568665,
+                "max_normalized_error": 0.011625743707542732,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_right",
+                  "pixels": 16.50525479858475
+                }
+              ]
+            },
+            "nostril_plus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  0.07010217488323917,
+                  1.5775580918424184,
+                  0.4235182307115488
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      266.0,
+                      149.0
+                    ],
+                    "projected": [
+                      267.0089026685991,
+                      141.39743164440625
+                    ],
+                    "pixels": 7.669219660185889,
+                    "normalized": 0.014978944648800565
+                  },
+                  {
+                    "role": "left",
+                    "observed": [
+                      179.0,
+                      149.0
+                    ],
+                    "projected": [
+                      180.37285229929228,
+                      157.63882331531715
+                    ],
+                    "pixels": 8.747227658460671,
+                    "normalized": 0.017084429020431
+                  }
+                ],
+                "minimum_ray_angle_degrees": 96.48767801780855,
+                "condition_number": 1.5724709895019717,
+                "max_normalized_error": 0.017084429020431,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 17.885244092137764
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 8.044041885882512
+                }
+              ]
+            },
+            "nostril_minus_x": {
+              "training": {
+                "accepted": true,
+                "point": [
+                  -0.04559235492209211,
+                  1.5820005001299309,
+                  0.4250140525174298
+                ],
+                "errors": [
+                  {
+                    "role": "front",
+                    "observed": [
+                      245.0,
+                      149.0
+                    ],
+                    "projected": [
+                      243.95690594638592,
+                      140.46032665307362
+                    ],
+                    "pixels": 8.603142802307179,
+                    "normalized": 0.01680301328575621
+                  },
+                  {
+                    "role": "right",
+                    "observed": [
+                      324.0,
+                      143.0
+                    ],
+                    "projected": [
+                      322.37754748079334,
+                      152.902111982234
+                    ],
+                    "pixels": 10.034150381860055,
+                    "normalized": 0.01959794996457042
+                  }
+                ],
+                "minimum_ray_angle_degrees": 97.87915556177377,
+                "condition_number": 1.6039945397674962,
+                "max_normalized_error": 0.01959794996457042,
+                "interpretation": "Agreement with fitted image cameras, not independent 3D ground truth."
+              },
+              "reserved": [
+                {
+                  "role": "front_left",
+                  "pixels": 17.45441584532019
+                },
+                {
+                  "role": "front_right",
+                  "pixels": 23.255857625487423
+                }
+              ]
+            }
+          },
+          "pairs": [
+            {
+              "role": "left",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 6.5098823261221055,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 2.014216268624395,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "left",
+              "label": "nostril_plus_x",
+              "nominal_gap_pixels": 15.471549052401045,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 11.17584283873809,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "right",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 11.218791701092156,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 6.757513548225562,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "right",
+              "label": "nostril_minus_x",
+              "nominal_gap_pixels": 17.410954488618472,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 13.158635971942473,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "eye_plus_x",
+              "nominal_gap_pixels": 5.578182133756553,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 1.2649835482363379,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "nostril_plus_x",
+              "nominal_gap_pixels": 6.095144804307308,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 1.8387696862682037,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_left",
+              "label": "nostril_minus_x",
+              "nominal_gap_pixels": 9.69998686470284,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 5.4760022244293145,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "eye_minus_x",
+              "nominal_gap_pixels": 5.8060836653927055,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 1.575446872366581,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "nostril_plus_x",
+              "nominal_gap_pixels": 11.645413908216952,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 7.483152899427961,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            },
+            {
+              "role": "front_right",
+              "label": "nostril_minus_x",
+              "nominal_gap_pixels": 8.233037484614778,
+              "uncertainty_boxes_conflict": true,
+              "conservative_remaining_gap_pixels": 4.0792346232115495,
+              "numerical_tolerance_pixels": 1e-08,
+              "limitation": "Pairwise compatibility is necessary, not sufficient, for a shared visible 3D feature. Projection family, framing and identity are assumptions."
+            }
+          ],
+          "reserved_median_pixels": 17.669829968728976,
+          "training_conflicts": 4,
+          "reserved_conflicts": 6
+        }
+      },
+      "prepared_to_restored": {
+        "front": [
+          [
+            1.0,
+            0.0,
+            -3.0
+          ],
+          [
+            0.0,
+            1.0,
+            11.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "front_left": [
+          [
+            1.0,
+            0.0,
+            -10.0
+          ],
+          [
+            0.0,
+            1.0,
+            14.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "left": [
+          [
+            1.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            10.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "back_left": [
+          [
+            1.0,
+            0.0,
+            2.0
+          ],
+          [
+            0.0,
+            1.0,
+            12.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "back": [
+          [
+            1.0,
+            0.0,
+            3.0
+          ],
+          [
+            0.0,
+            1.0,
+            7.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "back_right": [
+          [
+            1.0,
+            0.0,
+            -7.0
+          ],
+          [
+            0.0,
+            1.0,
+            7.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "right": [
+          [
+            1.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            4.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "front_right": [
+          [
+            1.0,
+            0.0,
+            4.0
+          ],
+          [
+            0.0,
+            1.0,
+            9.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "all_legacy_inverse_exact": true
+    },
+    "chest": {
+      "provenance": {
+        "front": {
+          "crop_size": [
+            220,
+            133
+          ],
+          "padding": [
+            146,
+            189
+          ],
+          "original_crop_size": [
+            220,
+            133
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -101.0
+            ],
+            [
+              0.0,
+              1.0,
+              -72.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "front_left": {
+          "crop_size": [
+            235,
+            165
+          ],
+          "padding": [
+            138,
+            173
+          ],
+          "original_crop_size": [
+            235,
+            165
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -96.0
+            ],
+            [
+              0.0,
+              1.0,
+              -73.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "left": {
+          "crop_size": [
+            131,
+            169
+          ],
+          "padding": [
+            190,
+            171
+          ],
+          "original_crop_size": [
+            131,
+            169
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -98.0
+            ],
+            [
+              0.0,
+              1.0,
+              -78.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "back_left": {
+          "crop_size": [
+            235,
+            165
+          ],
+          "padding": [
+            138,
+            173
+          ],
+          "original_crop_size": [
+            235,
+            165
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -96.0
+            ],
+            [
+              0.0,
+              1.0,
+              -73.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "back": {
+          "crop_size": [
+            220,
+            132
+          ],
+          "padding": [
+            146,
+            190
+          ],
+          "original_crop_size": [
+            220,
+            132
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -91.0
+            ],
+            [
+              0.0,
+              1.0,
+              -72.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "back_right": {
+          "crop_size": [
+            235,
+            164
+          ],
+          "padding": [
+            138,
+            174
+          ],
+          "original_crop_size": [
+            235,
+            164
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -96.0
+            ],
+            [
+              0.0,
+              1.0,
+              -73.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "right": {
+          "crop_size": [
+            132,
+            168
+          ],
+          "padding": [
+            190,
+            172
+          ],
+          "original_crop_size": [
+            132,
+            168
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -93.0
+            ],
+            [
+              0.0,
+              1.0,
+              -78.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        },
+        "front_right": {
+          "crop_size": [
+            235,
+            165
+          ],
+          "padding": [
+            138,
+            173
+          ],
+          "original_crop_size": [
+            235,
+            165
+          ],
+          "resampled": false,
+          "legacy_inferred": true,
+          "prepared_to_cell": [
+            [
+              1.0,
+              0.0,
+              -96.0
+            ],
+            [
+              0.0,
+              1.0,
+              -73.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "common_cell_size": [
+            320,
+            359
+          ],
+          "photometric_inverse_exact": true,
+          "limitation": "Restores recorded preparation only; does not align inconsistent drawing poses, scales or perspective."
+        }
+      },
+      "replay": {
+        "front": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 26901,
+          "alpha_pixels_after": 26901
+        },
+        "front_left": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 29040,
+          "alpha_pixels_after": 29040
+        },
+        "left": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 19607,
+          "alpha_pixels_after": 19607
+        },
+        "back_left": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 28885,
+          "alpha_pixels_after": 28885
+        },
+        "back": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 26729,
+          "alpha_pixels_after": 26729
+        },
+        "back_right": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 28805,
+          "alpha_pixels_after": 28805
+        },
+        "right": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 19641,
+          "alpha_pixels_after": 19641
+        },
+        "front_right": {
+          "rgba_exact": true,
+          "alpha_pixels_before": 28908,
+          "alpha_pixels_after": 28908
+        }
+      },
+      "maximum_camera_conjugation_error_pixels": 5.684341886080802e-14,
+      "families": {
+        "prepared_parallel": {
+          "tracks": {},
+          "pairs": [],
+          "reserved_median_pixels": null,
+          "training_conflicts": 0,
+          "reserved_conflicts": 0
+        },
+        "restored_parallel": {
+          "tracks": {},
+          "pairs": [],
+          "reserved_median_pixels": null,
+          "training_conflicts": 0,
+          "reserved_conflicts": 0
+        },
+        "restored_existing_cameras": {
+          "tracks": {},
+          "pairs": [],
+          "reserved_median_pixels": null,
+          "training_conflicts": 0,
+          "reserved_conflicts": 0
+        }
+      },
+      "prepared_to_restored": {
+        "front": [
+          [
+            1.0,
+            0.0,
+            -5.0
+          ],
+          [
+            0.0,
+            1.0,
+            4.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "front_left": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            3.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "left": [
+          [
+            1.0,
+            0.0,
+            -2.0
+          ],
+          [
+            0.0,
+            1.0,
+            -2.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "back_left": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            3.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "back": [
+          [
+            1.0,
+            0.0,
+            5.0
+          ],
+          [
+            0.0,
+            1.0,
+            4.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "back_right": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            3.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "right": [
+          [
+            1.0,
+            0.0,
+            3.0
+          ],
+          [
+            0.0,
+            1.0,
+            -2.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "front_right": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            3.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "all_legacy_inverse_exact": true
+    }
+  }
+}
