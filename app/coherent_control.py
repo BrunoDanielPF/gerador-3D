@@ -40,7 +40,7 @@ class PreserveCanvasProcessor:
 
 
 def reconstruct_control(images,framing,notify=print):
-    if set(images)!=set(CARDINALS) or framing not in ('native','preserve_canvas'):raise ValueError('Named cardinal controls and known framing required.')
+    if set(images)!=set(CARDINALS) or framing not in ('native','preserve_canvas','joint_canvas'):raise ValueError('Named cardinal controls and known framing required.')
     import gc,sys,time,torch
     from pathlib import Path
     from huggingface_hub import hf_hub_download
@@ -57,6 +57,9 @@ def reconstruct_control(images,framing,notify=print):
     pipe.vae.volume_decoder=ReportingVolumeDecoder(VanillaVolumeDecoder(),notify)
     pipe.components={'conditioner':pipe.conditioner,'model':pipe.model,'vae':pipe.vae}
     if framing=='preserve_canvas':pipe.image_processor=PreserveCanvasProcessor(pipe.image_processor)
+    elif framing=='joint_canvas':
+        from app.joint_canvas import JointCanvasProcessor
+        pipe.image_processor=JointCanvasProcessor(pipe.image_processor)
     pipe.enable_model_cpu_offload();pipe.device=torch.device('cuda')
     try:
         with torch.inference_mode():
@@ -66,7 +69,7 @@ def reconstruct_control(images,framing,notify=print):
         return mesh,dict(engine='Hunyuan3D-2mv Turbo',weights_revision=HUNYUAN_MV_REVISION,framing=framing,
             steps=8,resolution=256,seed=12345,seconds=round(time.monotonic()-started,2),
             peak_torch_allocated_mib=round(torch.cuda.max_memory_allocated()/1024**2,2),native_triangles=len(mesh.faces),
-            reduction=False,fragment_cleanup=False,coordinate_system='Y-up')
+            reduction=False,fragment_cleanup=False,coordinate_system='Y-up',conditioning_transform=getattr(pipe.image_processor,'last_transform',None))
     finally:
         for hook in getattr(pipe,'_all_hooks',[]):hook.offload()
         from accelerate.hooks import remove_hook_from_module

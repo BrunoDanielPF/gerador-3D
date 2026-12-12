@@ -45,7 +45,7 @@ Usar a prancha completa para conferir coerência, quatro vistas compatíveis com
 | E00 | Um protocolo único permite localizar a origem da perda | Mestre versus LOD; cinza versus pintado; câmeras fixas versus recalibradas | Concluído como diagnóstico em 11/12/2026; [resultados](AUDITORIA-MESTRE-LOD-PINTURA.md) |
 | E01 | Outro reconstrutor oferece um mestre melhor que o atual | Motores com as mesmas referências disponíveis e avaliação equivalente | Pilotos de perfis e arquiteturas executados; nenhum motor promovido |
 | E02 | Calibrar câmeras e corrigir forma em conjunto reduz incompatibilidades | Câmera apenas, forma apenas e ajuste conjunto | Pilotos conjuntos, faixas e regiões executados; correção de forma não validada |
-| E03 | Uma aparência única no mestre reduz deriva entre vistas e LODs | Pintura por LOD atual versus mestre pintado e transferência | Atlas único executado em quatro controles/três LODs, sem ganho suficiente; aparência contínua pendente |
+| E03 | Uma aparência única no mestre reduz deriva entre vistas e LODs | Pintura por LOD atual versus mestre pintado e transferência | Atlas único e piloto de campo aprendido executados; sem ganho reservado suficiente |
 | E04 | Pontos assistidos permitem separar erro de detecção de erro de reconstrução | Automático versus pequeno conjunto de marcações verificadas | Marcações assistidas e auditoria epipolar executadas; confirmação semântica pendente |
 | E05 | O ganho se mantém fora dos casos conhecidos e nos exports | Método candidato versus controle no caso reservado e no Godot | Robô reservado e entrega Godot verificados; fidelidade generalizável e topologia continuam pendentes |
 
@@ -264,3 +264,13 @@ E03: quatro mestres densos pintados em 1.024 px e transferência aos três LODs,
 Correção de entrega integrada: `model.tscn` e script local ativam cores por vértice no pacote Godot, sem reescrever GLBs. Duas tentativas anteriores falharam em 1/49 materiais e foram preservadas; a cena final passou em 49/49, sem erros registrados. O ZIP do exportador real também foi extraído e carregado com cor e geometria preservadas. A validação não aprova fidelidade, animação, desempenho ou os contatos não manifold conhecidos.
 
 323 testes Python e 32 JavaScript aprovados. Meta de qualidade permanece ativa. Próximo piloto: normalização afim conjunta das vistas, seguida de avaliação nas imagens originais; aparência contínua no mestre permanece alternativa E03. [Relatório e imagens](CONTROLES-COERENTES-E-ATLAS.md) e [meta rastreável](META-CONTROLES-COERENTES.md).
+
+## Enquadramento comum, hipótese paralela e cabeça frontal — 12/12/2026
+
+Executadas 18 inferências geométricas: 12 no enquadramento comum e seis em recortes frontais de cabeça. Quatro controles nativos foram reutilizados por hash. A transformação afim única passou nos critérios locais de dois controles coerentes, sem ganho nos quatro desenhos originais; nenhuma mudança geral. A auditoria de posições de superfície apresentou médias melhores nos quatro alvos conhecidos, mas não substitui a avaliação de contorno ou prova fidelidade dos desenhos.
+
+A hipótese paralela eliminou oito conflitos de pares laterais, mantendo erro mediano reservado de 6,36–9,68 px: sem calibração ou adoção. Cabeças frontais recuperaram relevo local reconhecível, sem estabilidade lateral; nenhum motor promovido. Uma primeira avaliação com yaw incorreto do TripoSR foi corrigida usando as mesmas inferências, mantendo o registro anterior.
+
+E03 recebeu um piloto de campo de cor aprendido sobre superfície congelada: três codificações de aparência, sem nova extração. Frente observada melhorou a frente utilizada na pintura, mas não superou a projeção cardinal na média reservada. A orientação invertida de um componente aberto da capivara foi corrigida experimentalmente, sem alterar vértices/triângulos não orientados ou fechar buracos. As comparações finais usam oblíquas fora da projeção. Nenhuma variante aplicada à produção.
+
+Próximo protocolo, antes de outra inferência: separar colocação 3D e forma da cabeça. Comparar frontal atual, similaridade única ajustada nas cardinais com profundidade do centro livre e eventual profundidade limitada preservando a frente. Usar exatamente os mesmos caches e controles; conferir oblíquas, acessórios, integridade e cobertura. Câmeras paralelas exigem calibração/identidades antes de deformação. Manter pendentes fechamento, candidata generalizável, nova entrada congelada e Godot. [Relatório com oito manifestos e imagens reais](ENQUADRAMENTO-E-CABECAS-FRONTAIS.md).

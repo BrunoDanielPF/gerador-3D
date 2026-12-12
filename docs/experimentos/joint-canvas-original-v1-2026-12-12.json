@@ -1,0 +1,3260 @@
+{
+  "manifest": {
+    "status": "completed",
+    "domain": "original",
+    "input_sha256": {
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/metadata.json": "046f5982e5ca6bdb81790abc27dc198875826be52bd13c876e31ff27fbf13b22",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/model-high.glb": "07c98ecbe7316c36f99c33380b287529d1ad5dc2ceea91bc32632395ca751bc0",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/model.glb": "aa373ce8f26bb3ed2d0937c5f1768e219eb71a98fb6d93eac7015e5c8256c81b",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/model-lod1.glb": "71f1c92d78ce09adabb2a2ab212e846991d8c6018d88e902c5763ffa432a4e36",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/model-lod2.glb": "dd0b869bb704eec5e2d178bebfe2e2eaefc2af7ebab5768795d4735bd514b7ce",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/front.png": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/front_left.png": "63d9b9cd10da939d63d4011501c5125d80e2eefdea8d749a7ebb867fcf406930",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/left.png": "d390a02453b873845a9178ef91150558130b5e58b3a6cb91328d564134c1c09d",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/back_left.png": "37a34c3edb0ec506716b409715ca309715c23dc094622132b82c6c07eeebeae6",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/back.png": "3ae347db2fde9e1348a4584249e2a5e21373fcd42182082b5e33fe3160611ec9",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/back_right.png": "fd45bbf079ad1f2aefd757477a26b9298a4af821cf2d3411a5507634fa10d43e",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/right.png": "d9cbee255836b3488b97dc9f3e4db55bb330864e4fa66e2d5bf70dc15d025ab4",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/references/front_right.png": "28e1e327003fb321084e762611cae3cf428d90f7f8a1c67ce2260fd7e81aa102",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/parts.json": "72a3823745e5c0e76231efbf664ed1d975780fd3e3394663f2319814987d3076",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/regions.json": "2e81fef9bc110f3523750d0614f88fbe0604c1566195eca121dbd84e3a85b3b8",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-back.png": "31af02313d7a77fa4e8d34990638b1b9b28b5f158cae5742ccf3529731f71245",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-back_left.png": "ba2fe2e3e92912885e4311a503be7039f5dfbcf9be2c81dc7360a1b09bbbea5d",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-back_right.png": "928a853d164f8deb9bea5f34b9813ebe35f959849f105ed6af9b1edf78a4e1f6",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-front.png": "bae74323f060a012233e7c7dd97cbc4ffc9ff40784d539d6bf9c79564b593b9d",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-front_left.png": "0ac940cfab167023e5c53dde66e5f87aa1d6a41f35a8375ef14105c6d8165a65",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-front_right.png": "fd7af7d85d3d3a7c3838a85403e0ba93f297a69c06ee355921c4dc9af51882a3",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-left.png": "029012f0dc5f1eb1fa19c710c59b8f922bb6328ee290dc9f2c314d2d33a5ba56",
+      "data/models/0cdd7e51-862f-46e7-80d8-4a2642fc30ee/diagnostics/regions/head-right.png": "c7ea80b87eec7e91f0213bde6990fa1f9a1ac634fcaf65958f23f29e5360a0c2",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\stage-quality-v4\\fisher\\report.json": "29c9f2f53701742e8d5b136ff6ffff1637817d7c6ec447bd2c55529a354f541f",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\model-high.glb": "07c98ecbe7316c36f99c33380b287529d1ad5dc2ceea91bc32632395ca751bc0",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\front.png": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\front_left.png": "63d9b9cd10da939d63d4011501c5125d80e2eefdea8d749a7ebb867fcf406930",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\left.png": "d390a02453b873845a9178ef91150558130b5e58b3a6cb91328d564134c1c09d",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\back_left.png": "37a34c3edb0ec506716b409715ca309715c23dc094622132b82c6c07eeebeae6",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\back.png": "3ae347db2fde9e1348a4584249e2a5e21373fcd42182082b5e33fe3160611ec9",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\back_right.png": "fd45bbf079ad1f2aefd757477a26b9298a4af821cf2d3411a5507634fa10d43e",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\right.png": "d9cbee255836b3488b97dc9f3e4db55bb330864e4fa66e2d5bf70dc15d025ab4",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\front_right.png": "28e1e327003fb321084e762611cae3cf428d90f7f8a1c67ce2260fd7e81aa102",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\fisher\\masks\\front.png": "2b2d960a4aacaabd7afcfdc492b8cb58a8613e2ff054d23d994715eada99b33a",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\fisher\\masks\\front_left.png": "443707ba26140fa7a21db98bdbde4c522413827c2f02254d54a1f8fbce9da7a2",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\fisher\\masks\\left.png": "858a60fcf7b2a7d8901b92196f122682e23a55ea31b40dea130daf19dc7dbf72",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\fisher\\masks\\back_left.png": "1610b73ba44d08c606c5720a841eb3c37f48652fdc4a8c9b99f368e8b7b9f5ca",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\fisher\\masks\\back.png": "2e31c527c20b9c1880830d273421b42ebf6f514a041bf4699350681e2c113494",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\fisher\\masks\\back_right.png": "4b2e57aa33dab4921c412ad4eba3ca8508903d198296737af84b82be34f54c5b",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\fisher\\masks\\right.png": "7bca26ee5f20826e0829a22df603ddccc7721641382f998827226a4c9527adcc",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\fisher\\masks\\front_right.png": "622f3d7afea67157a193979130dfc6b04dfdc37513827f535bcd37d7d8b73069",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/metadata.json": "67703c070669bbe7ad8da1fdd15b4218cb07f0db325374529b52d29a553f757a",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/model-high.glb": "4c97342b27a6a1c23f2be5449441dfac4aa282f67a19b891463735f2cc714f28",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/model.glb": "df55f4c4fa1b3881a4f51694a6c901db9ed0a43670a19d49432e53adbd172e93",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/model-lod1.glb": "de9d4fe09d6bb0de66821c14c670deb686fab2025b26a94a5516c9f349543c05",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/model-lod2.glb": "e21332eb5d6d87b7a2db86610c87d4a6a65d2b39e4b45937b7a5c73c2b98015d",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/front.png": "7f0ef93615364e50308300e75f377714734250f3d7ecb6473bf2177a65843d17",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/front_left.png": "d1500af5a4c4684d7554e05a2cbd3d260317990773e0bba5893a12d7158795ee",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/left.png": "434a6e957351bc723702389252a85b5cb3451c84ad9839f8fadb6a4e948a6f7c",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/back_left.png": "97dce873f823751a935b9462f2ef6d08c45fce36f84cefc66afaf56109b90fdc",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/back.png": "3a18dfca39d48bc31561e9d7ab665e0575c723e08e141f948369cf8ffebf5038",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/back_right.png": "c81e06d07cd286145f4ed8ff4f79e0e4fde448bd079a2f2783a99a53cb9f635d",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/right.png": "c1ccfc0ad11f291ed059d252e00f3172e14a3987fb95a4555d7d5f5b6859bf32",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/references/front_right.png": "2e832fccd63e709134825160146dcdbf963b889ba0cf75363c1a56e0f7c93e4f",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/parts.json": "614c37cabfd2a217782ad6ad8169e49268e9059844d555ecda3fa90876f645d8",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/regions.json": "061373836b56457cdfb6b3a6d86153b9579ba8c02e9225ddff4f4be26aa26512",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-back.png": "c85639f09124953036317d871bb119ed81ad755941d76e3a65b2a660af936da2",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-back_left.png": "e9f21dc9bc047a8f60f3f94b300a7e360c55f0a952472799e606ad62eb11ca23",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-front.png": "48780d02ca2a143f2ca9597e44572f6f4ecfa3ff229c51bbfdd03bf265f68aea",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-front_left.png": "2a40706d9687c05fe69d2b776f279cfb4bb3021003cce8ba290ad2f81b5aac1c",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-left.png": "7e42487bdc98587594e58303a7e99584f6058543fff479dca41af78505767918",
+      "data/models/70563453-41f7-4c18-99b0-1822614d8890/diagnostics/regions/head-right.png": "4a632a03547d4584a5be87c3d84d5442494ac7ebe624f7eedeeb291447891f8d",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\stage-quality-v4\\cat\\report.json": "27fcf4825d36de3528bafeaf99f4d7dc85df2c0f975f0a16e1f77e085c383448",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\model-high.glb": "4c97342b27a6a1c23f2be5449441dfac4aa282f67a19b891463735f2cc714f28",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\front.png": "7f0ef93615364e50308300e75f377714734250f3d7ecb6473bf2177a65843d17",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\front_left.png": "d1500af5a4c4684d7554e05a2cbd3d260317990773e0bba5893a12d7158795ee",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\left.png": "434a6e957351bc723702389252a85b5cb3451c84ad9839f8fadb6a4e948a6f7c",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\back_left.png": "97dce873f823751a935b9462f2ef6d08c45fce36f84cefc66afaf56109b90fdc",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\back.png": "3a18dfca39d48bc31561e9d7ab665e0575c723e08e141f948369cf8ffebf5038",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\back_right.png": "c81e06d07cd286145f4ed8ff4f79e0e4fde448bd079a2f2783a99a53cb9f635d",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\right.png": "c1ccfc0ad11f291ed059d252e00f3172e14a3987fb95a4555d7d5f5b6859bf32",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\70563453-41f7-4c18-99b0-1822614d8890\\references\\front_right.png": "2e832fccd63e709134825160146dcdbf963b889ba0cf75363c1a56e0f7c93e4f",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\cat\\masks\\front.png": "988e4252e9e364c8c725ae4b2dc65ed8cd87738cec659cc5410649441ae85128",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\cat\\masks\\front_left.png": "4ceccfa5e9ad31298a847a6612dcfeda8e42122d9ca399ab2f64d79450cc51f3",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\cat\\masks\\left.png": "33c0c7548929a790056c0c0fbb365fd7e82d5dcf68fefd3ea3fb72e1e75b1c8b",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\cat\\masks\\right.png": "2de6428f546f38e2a219c7ebbd6a7ac80b83bad3e66c96f91a91ac2ed90a9264",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\cat\\masks\\front_right.png": "b99974090154923b98f97ce1bef6c4617d43e86db95b461e30ca49354e75e5e0",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/metadata.json": "d28b2929306f75046e0c9fc98cd2ed37cf10d81d6e299c6d651206c28159b09c",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/model-high.glb": "2a050d84d54f341dd85f84e7d4c627feedb040e99044e7836ed260e7c6431535",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/model.glb": "75e59f6a1aa22f1c5f03b64ffca81675d2e78819dc8b17e3a082afdde56b0d2d",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/model-lod1.glb": "171534253cd43619e59ad4a574f66087d8ef4f9d2038754def2aeb1fb8c621e5",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/model-lod2.glb": "76db3454b8619b0ebf2a9c6500f89dfb89a26ff00a6a775f9eb0584e0aaee7c2",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/front.png": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/front_left.png": "96b10a5282e87b33f3fc19d643414ade197a86ddfde3c70b12987e86e748a7c5",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/left.png": "7e7d1a24f7cdf996061fb01ce02e5d39712b1c919c2fbdb026b2a9b2b1a55f7b",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/back_left.png": "e61f920341d0ceb4d8d26af4451e29e6acbc38bb23bf7f9b971e9c9302ba61ae",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/back.png": "f08b5644aa9a3105f9cad30f1e525f1202ab0ee3e0c6f4df9343f86f5cb2c690",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/back_right.png": "72a156d961017a4ee2f567d580cfdf153d97c79882f31e7e278d402f82671f18",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/right.png": "7fe8ae98e17ac40bf9669f8b01c383fb1b47c69ceb30d958e700267d80b02a98",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/references/front_right.png": "f13e979ad1732680a5b1bd3fa029c92984994067629fe851a298e691c0beed37",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/parts.json": "50e4c2b9f5cf95d68470826866a559bee5a8b581d8b4568ad9c5f23d775f1bf0",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/regions.json": "bd7be29a569f71f97314b032bce82ca747b0cedb60171953bfc47ad05bb7913a",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-back_left.png": "0d53b8aa84d599fd2fe9e6992b9d4e74aa6f1f0e2c231fa67a3186660a77461a",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-front.png": "5b2ac215240fb758ef67a029f06ba7e056b3c6055f7298b3b6bd88fd86e177fe",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-front_left.png": "52e92e61ff78ddacebc594cf578b2738360dad1cc83e51c4b9f8af5c7b6a1310",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-front_right.png": "64641c9b6657426b46caac4d457422c01555758c73d0ddc72815fd5dc599b475",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-left.png": "70a4ea65d19fbf9aea2e6699188f0b251856a460c9c256cef9c6e5a02ec57ecc",
+      "data/models/58e682a2-907f-4925-98d4-373c755b190e/diagnostics/regions/head-right.png": "090c40f356c8d41de2d354b5a1e41183b8955694833fc44e45da5baf10ce9a01",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\stage-quality-v4\\capy\\report.json": "76cc191d542e66706ddc995acf6b5fca5f602c2a151782291b727317d6c6b32b",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\model-high.glb": "2a050d84d54f341dd85f84e7d4c627feedb040e99044e7836ed260e7c6431535",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\front.png": "913702799fa9f14ae344691d11e00afe617993462cd7d003411a34f04589280a",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\front_left.png": "96b10a5282e87b33f3fc19d643414ade197a86ddfde3c70b12987e86e748a7c5",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\left.png": "7e7d1a24f7cdf996061fb01ce02e5d39712b1c919c2fbdb026b2a9b2b1a55f7b",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\back_left.png": "e61f920341d0ceb4d8d26af4451e29e6acbc38bb23bf7f9b971e9c9302ba61ae",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\back.png": "f08b5644aa9a3105f9cad30f1e525f1202ab0ee3e0c6f4df9343f86f5cb2c690",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\back_right.png": "72a156d961017a4ee2f567d580cfdf153d97c79882f31e7e278d402f82671f18",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\right.png": "7fe8ae98e17ac40bf9669f8b01c383fb1b47c69ceb30d958e700267d80b02a98",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\58e682a2-907f-4925-98d4-373c755b190e\\references\\front_right.png": "f13e979ad1732680a5b1bd3fa029c92984994067629fe851a298e691c0beed37",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\capy\\masks\\front.png": "8cbd157fd63eda91800132881258e63745930eb74050882492de7e8547dfb7f4",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\capy\\masks\\front_left.png": "11e66c50556d53125f89691b8d2cbcc3a7fc8d3fd01993da5825af98eb438374",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\capy\\masks\\left.png": "a96ac4730c8839ea46e8eaa9d455aff9bedb270ede9ee6c10905785c115e41aa",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\capy\\masks\\back_left.png": "d5ffac0b5657331604d6d401f24e3430aec1ec33e5d21a5e33d4ca0340a9a0d7",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\capy\\masks\\back_right.png": "11dfe1199af27d2728651affa84eb94ca5ec0aa312cfc0de17ef7468bd8f5db1",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\capy\\masks\\right.png": "7e1f05fa54607b7a7279039967d6fa16bf8214844ae8d65eab9c0e1307e00803",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\head-bundles-v1\\capy\\masks\\front_right.png": "b2287ace9d257fd854764ea6a8c1d23b4ab73b079647ff3900e68dab727b6b8a",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/metadata.json": "c73b1a46f1d82f25618d0faba9784499e2f8da2b7c6dfacb4adfcb7f6bf6a3aa",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/model-high.glb": "3261264c761b96334c638bfb19d5e5e779f498177160ee3f621af48983493b46",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/model.glb": "ea79db67300f8a4beaabe1107bdf6d48bc359a26b5c07928f0f75f1887dbd6f7",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/model-lod1.glb": "d10dc8c828610f2e847e587539f36932daac08ae03a96fd3f8127091126a94dc",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/model-lod2.glb": "62322710a709fe0d767aed27e2ab6ade7578c842d9ab4770438f3f03bf98a19e",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/front.png": "ed91ea08fdee90d68f2b030eaa76385e962b12ba6d7ecf2d97c6dccf297dd642",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/front_left.png": "8d007dae721f49370c2a6aac3bf38562730e7d24c2ac0e3aef9e0e30a7551f84",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/left.png": "6d18609096d4db0f805fa3e2b3240ff71d203bb3aa68aeacf68e87e3304b2bdf",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/back_left.png": "f3584f5a58079c79aa8eaed2d1db37e7bc4a1076ea57e1dd5ec627532115d3f6",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/back.png": "71b32c6491cecd535b5d8cb39ca61c7b179c2c31ebb222bca11298dc6fec7723",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/back_right.png": "50a4994afd7118c97b85f32b3bcd36130fa177a840c6b36cd309075c0d1f9582",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/right.png": "80753dd12933d380e57d12b28f3822aa57c5f2ec9379c17eca1b3cd5d846593a",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/references/front_right.png": "3f98fd5df3115f3d139bb6c9ffb71a9525ec74e8d2e55b332d317ce2489c4d20",
+      "data/models/ab425c5c-d447-4f1c-a1bb-5158c958e35c/parts.json": "c87951c2d68b37b5fe5dbb88d1958b4f3a15a5641dbe487fdd9b7baf5dcc9778",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\stage-quality-v4\\chest\\report.json": "1cd1abe1bd34d7f3ab09029a918769bf95a45dc88eac62ae4b7c5953b791ca93",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\ab425c5c-d447-4f1c-a1bb-5158c958e35c\\model-high.glb": "3261264c761b96334c638bfb19d5e5e779f498177160ee3f621af48983493b46",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\ab425c5c-d447-4f1c-a1bb-5158c958e35c\\references\\front.png": "ed91ea08fdee90d68f2b030eaa76385e962b12ba6d7ecf2d97c6dccf297dd642",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\ab425c5c-d447-4f1c-a1bb-5158c958e35c\\references\\front_left.png": "8d007dae721f49370c2a6aac3bf38562730e7d24c2ac0e3aef9e0e30a7551f84",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\ab425c5c-d447-4f1c-a1bb-5158c958e35c\\references\\left.png": "6d18609096d4db0f805fa3e2b3240ff71d203bb3aa68aeacf68e87e3304b2bdf",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\ab425c5c-d447-4f1c-a1bb-5158c958e35c\\references\\back_left.png": "f3584f5a58079c79aa8eaed2d1db37e7bc4a1076ea57e1dd5ec627532115d3f6",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\ab425c5c-d447-4f1c-a1bb-5158c958e35c\\references\\back.png": "71b32c6491cecd535b5d8cb39ca61c7b179c2c31ebb222bca11298dc6fec7723",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\ab425c5c-d447-4f1c-a1bb-5158c958e35c\\references\\back_right.png": "50a4994afd7118c97b85f32b3bcd36130fa177a840c6b36cd309075c0d1f9582",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\ab425c5c-d447-4f1c-a1bb-5158c958e35c\\references\\right.png": "80753dd12933d380e57d12b28f3822aa57c5f2ec9379c17eca1b3cd5d846593a",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\ab425c5c-d447-4f1c-a1bb-5158c958e35c\\references\\front_right.png": "3f98fd5df3115f3d139bb6c9ffb71a9525ec74e8d2e55b332d317ce2489c4d20"
+    },
+    "code_sha256": {
+      "app/joint_canvas.py": "464abfd3272e3387ac2d9881ca8d0f03c1684d8fe8f219b695b2b697bf542d80",
+      "app/coherent_control.py": "5b1b77643968ddad8a96b6f0f4c331bcfa94435d3e06fa52fc078aff6b884028",
+      "app/master_benchmark.py": "5c398294628b0743472e4d12adcebddf7574e29d70d03f282a7443ae2ed91825",
+      "scripts/experiment_joint_canvas.py": "591678e90e8f852527f05b6922bd06e46a8a2fe6261aeca46a98eb7407c6efd0"
+    },
+    "baseline_source": {
+      "app/coherent_control.py": {
+        "manifest_sha256": "87ffb9e949a852a3981118b3402bcc564b7ee47d9a7eb9a34d038c1bd7532e7d",
+        "git_commit": "c2064f520409588ee6894a3a25f7364241065086",
+        "newline_normalization_only": true
+      },
+      "scripts/benchmark_coherent_controls.py": {
+        "manifest_sha256": "a6d27d8640d5696a2c853b6456530530b205fa06e32ef71fdb311790d47c8f10",
+        "git_commit": "c2064f520409588ee6894a3a25f7364241065086",
+        "newline_normalization_only": true
+      },
+      "app/epipolar_audit.py": {
+        "manifest_sha256": "d12449d1a5132f457478f8eadfb481c928811046c07204a28f74cb10e395e08d",
+        "git_commit": "c2064f520409588ee6894a3a25f7364241065086",
+        "newline_normalization_only": true
+      },
+      "app/master_benchmark.py": {
+        "manifest_sha256": "5c398294628b0743472e4d12adcebddf7574e29d70d03f282a7443ae2ed91825",
+        "git_commit": "c2064f520409588ee6894a3a25f7364241065086",
+        "newline_normalization_only": true
+      }
+    },
+    "baseline_generation_reused": false,
+    "baseline_commit": "c2064f520409588ee6894a3a25f7364241065086",
+    "conditioning_roles": [
+      "front",
+      "left",
+      "back",
+      "right"
+    ],
+    "placement_roles": [
+      "front",
+      "left",
+      "back",
+      "right"
+    ],
+    "reserved_roles": [
+      "front_left",
+      "back_left",
+      "back_right",
+      "front_right"
+    ],
+    "fixed_yaw": 0,
+    "border": 0.15,
+    "resolution": 256,
+    "steps": 8,
+    "seed": 12345,
+    "known_development_cases": true,
+    "applied_to_production": false,
+    "criteria": {
+      "per_case_minimum_relative_gain": 0.05,
+      "per_case_minimum_absolute_gain_pixels": 0.2,
+      "maximum_iou_loss": 0.005,
+      "maximum_contour_regression": 0.05,
+      "global_minimum_improved_cases": 3,
+      "global_minimum_relative_gain": 0.1
+    },
+    "limitations": [
+      "One seed; no confirmed anatomical detector or self-intersection certification.",
+      "Original prepared PNGs may already have independent framing; this cannot recover lost original scale.",
+      "Coherent native meshes reused by exact SHA and frozen source commit. Original domain performs both inferences anew."
+    ],
+    "source_unchanged": true,
+    "global_numeric_candidate": false
+  },
+  "results": {
+    "fisher": {
+      "source": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+      "domain": "original",
+      "transform": {
+        "crop": [
+          54,
+          54,
+          457,
+          457
+        ],
+        "scale": 1.2704714640198511,
+        "pixel_affine": [
+          [
+            1.2704714640198511,
+            0.0,
+            -68.47022332506204
+          ],
+          [
+            0.0,
+            1.2704714640198511,
+            -68.47022332506204
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "border": 0.15,
+        "roles": [
+          "front",
+          "left",
+          "back",
+          "right"
+        ],
+        "common_transform": true,
+        "source_canvases": [
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ]
+        ],
+        "limitation": "Preserves relations in supplied canvases; cannot undo previous independent normalizations or inconsistent drawings."
+      },
+      "variants": {
+        "native": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.9100433134813211,
+              "contour_pixels": 1.6633702177452347,
+              "thin_recall": 0.9314285714285714,
+              "thin_samples": 175,
+              "reference_pixels": 34713,
+              "rendered_pixels": 35844,
+              "head_window": {
+                "valid": true,
+                "iou": 0.9091369017504807,
+                "contour_pixels": 1.3884529568485133,
+                "thin_recall": 0.9333333333333333,
+                "thin_samples": 30,
+                "reference_pixels": 9034,
+                "rendered_pixels": 9834
+              }
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.8426355083122866,
+              "contour_pixels": 3.321817887811296,
+              "thin_recall": 0.9859154929577465,
+              "thin_samples": 142,
+              "reference_pixels": 32527,
+              "rendered_pixels": 33865,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8655380634030623,
+                "contour_pixels": 2.515276849399024,
+                "thin_recall": null,
+                "thin_samples": 6,
+                "reference_pixels": 8319,
+                "rendered_pixels": 8982
+              }
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.8478244332876921,
+              "contour_pixels": 2.8295981085117154,
+              "thin_recall": 0.016,
+              "thin_samples": 125,
+              "reference_pixels": 23843,
+              "rendered_pixels": 24740,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8225686711210096,
+                "contour_pixels": 2.3716604732357984,
+                "thin_recall": 0.13333333333333333,
+                "thin_samples": 30,
+                "reference_pixels": 8219,
+                "rendered_pixels": 8966
+              }
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.866727632982777,
+              "contour_pixels": 6.589421470152587,
+              "thin_recall": 0.0,
+              "thin_samples": 129,
+              "reference_pixels": 31330,
+              "rendered_pixels": 29908,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8813600192910538,
+                "contour_pixels": 3.9218942115410966,
+                "thin_recall": null,
+                "thin_samples": 9,
+                "reference_pixels": 7914,
+                "rendered_pixels": 7690
+              }
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.9062179469409254,
+              "contour_pixels": 2.005700411736316,
+              "thin_recall": 0.8152173913043478,
+              "thin_samples": 92,
+              "reference_pixels": 33602,
+              "rendered_pixels": 35161,
+              "head_window": {
+                "valid": true,
+                "iou": 0.875437152849208,
+                "contour_pixels": 1.7701316177373545,
+                "thin_recall": 0.8620689655172413,
+                "thin_samples": 58,
+                "reference_pixels": 8759,
+                "rendered_pixels": 9474
+              }
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.7964057443906614,
+              "contour_pixels": 5.15135893726409,
+              "thin_recall": 0.01639344262295082,
+              "thin_samples": 61,
+              "reference_pixels": 32375,
+              "rendered_pixels": 34798,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8482846546128883,
+                "contour_pixels": 3.7035160041426116,
+                "thin_recall": null,
+                "thin_samples": 7,
+                "reference_pixels": 8089,
+                "rendered_pixels": 7858
+              }
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.825796639091887,
+              "contour_pixels": 2.644094525735495,
+              "thin_recall": 0.31210191082802546,
+              "thin_samples": 157,
+              "reference_pixels": 23937,
+              "rendered_pixels": 25281,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8549489967492434,
+                "contour_pixels": 1.954721843149703,
+                "thin_recall": 0.18518518518518517,
+                "thin_samples": 27,
+                "reference_pixels": 8123,
+                "rendered_pixels": 8425
+              }
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.8312698974177574,
+              "contour_pixels": 6.148950561479285,
+              "thin_recall": 0.0,
+              "thin_samples": 127,
+              "reference_pixels": 33592,
+              "rendered_pixels": 33709,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8325443786982248,
+                "contour_pixels": 3.7819635845236146,
+                "thin_recall": null,
+                "thin_samples": 4,
+                "reference_pixels": 8762,
+                "rendered_pixels": 9820
+              }
+            }
+          },
+          "stats": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "framing": "native",
+            "steps": 8,
+            "resolution": 256,
+            "seed": 12345,
+            "seconds": 121.78,
+            "peak_torch_allocated_mib": 2514.22,
+            "native_triangles": 224166,
+            "reduction": false,
+            "fragment_cleanup": false,
+            "coordinate_system": "Y-up",
+            "conditioning_transform": null
+          },
+          "new_inference_executed": true,
+          "winding": {
+            "changed_face_winding": 0,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "placement": {
+            "chosen": {
+              "yaw": 0,
+              "loss": 0.12402167297263723,
+              "matrix": [
+                [
+                  1.0059183001788343,
+                  0.0,
+                  0.0,
+                  0.007067418912621512
+                ],
+                [
+                  0.0,
+                  1.0059183001788343,
+                  0.0,
+                  1.0131532077111767
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0059183001788343,
+                  0.0020770363898976133
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            "candidates": [
+              {
+                "yaw": 0,
+                "loss": 0.12402167297263723,
+                "matrix": [
+                  [
+                    1.0059183001788343,
+                    0.0,
+                    0.0,
+                    0.007067418912621512
+                  ],
+                  [
+                    0.0,
+                    1.0059183001788343,
+                    0.0,
+                    1.0131532077111767
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0059183001788343,
+                    0.0020770363898976133
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 90,
+                "loss": 0.4642602530417906,
+                "matrix": [
+                  [
+                    6.158095259454792e-17,
+                    0.0,
+                    1.0056932764193396,
+                    0.005407369530826995
+                  ],
+                  [
+                    0.0,
+                    1.0056932764193396,
+                    0.0,
+                    1.0048982546186522
+                  ],
+                  [
+                    -1.0056932764193396,
+                    0.0,
+                    6.158095259454792e-17,
+                    0.001952298515701059
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 180,
+                "loss": 0.272190421327396,
+                "matrix": [
+                  [
+                    -0.9999344005417791,
+                    0.0,
+                    1.224566462980817e-16,
+                    0.04353533606651685
+                  ],
+                  [
+                    0.0,
+                    0.9999344005417791,
+                    0.0,
+                    1.0119769368385845
+                  ],
+                  [
+                    -1.224566462980817e-16,
+                    0.0,
+                    -0.9999344005417791,
+                    -0.02728023659348325
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 270,
+                "loss": 0.4818909688340655,
+                "matrix": [
+                  [
+                    -1.831914359383892e-16,
+                    0.0,
+                    -0.9972477292551302,
+                    0.03678522293939622
+                  ],
+                  [
+                    0.0,
+                    0.9972477292551302,
+                    0.0,
+                    1.017888755418802
+                  ],
+                  [
+                    0.9972477292551302,
+                    0.0,
+                    -1.831914359383892e-16,
+                    0.0089129085406848
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "reserved_used": false,
+            "limitation": "Known source bounds provide scale/center; discrete yaw chosen by training silhouettes, not semantic confirmation."
+          },
+          "native_sha256": "3ba028b3d87a7e0985b7cebc5e282047ff9bbce8f006a100ac2ea9439b34a9e6"
+        },
+        "joint_canvas": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.9134312981238477,
+              "contour_pixels": 1.5756640658995276,
+              "thin_recall": 0.9885714285714285,
+              "thin_samples": 175,
+              "reference_pixels": 34713,
+              "rendered_pixels": 35862,
+              "head_window": {
+                "valid": true,
+                "iou": 0.9008927675794964,
+                "contour_pixels": 1.5277387383270544,
+                "thin_recall": 1.0,
+                "thin_samples": 30,
+                "reference_pixels": 9034,
+                "rendered_pixels": 9916
+              }
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.8460258010819809,
+              "contour_pixels": 3.292910363058194,
+              "thin_recall": 0.7816901408450704,
+              "thin_samples": 142,
+              "reference_pixels": 32527,
+              "rendered_pixels": 34013,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8576615056059798,
+                "contour_pixels": 2.6359048904793507,
+                "thin_recall": null,
+                "thin_samples": 6,
+                "reference_pixels": 8319,
+                "rendered_pixels": 9078
+              }
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.8429761453994699,
+              "contour_pixels": 2.8998074221149626,
+              "thin_recall": 0.024,
+              "thin_samples": 125,
+              "reference_pixels": 23843,
+              "rendered_pixels": 24830,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8105163925840578,
+                "contour_pixels": 2.4633658537341327,
+                "thin_recall": 0.13333333333333333,
+                "thin_samples": 30,
+                "reference_pixels": 8219,
+                "rendered_pixels": 9066
+              }
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.8585177763609315,
+              "contour_pixels": 6.491326706306416,
+              "thin_recall": 0.0,
+              "thin_samples": 129,
+              "reference_pixels": 31330,
+              "rendered_pixels": 29884,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8757681648391372,
+                "contour_pixels": 3.9096467449970795,
+                "thin_recall": null,
+                "thin_samples": 9,
+                "reference_pixels": 7914,
+                "rendered_pixels": 7653
+              }
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.9069877242681775,
+              "contour_pixels": 1.9839795573416281,
+              "thin_recall": 0.6739130434782609,
+              "thin_samples": 92,
+              "reference_pixels": 33602,
+              "rendered_pixels": 35061,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8769025092554504,
+                "contour_pixels": 1.8087959145921415,
+                "thin_recall": 0.6724137931034483,
+                "thin_samples": 58,
+                "reference_pixels": 8759,
+                "rendered_pixels": 9492
+              }
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.794670091507465,
+              "contour_pixels": 5.117474369454698,
+              "thin_recall": 0.01639344262295082,
+              "thin_samples": 61,
+              "reference_pixels": 32375,
+              "rendered_pixels": 34699,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8386500231160425,
+                "contour_pixels": 4.908955528840074,
+                "thin_recall": null,
+                "thin_samples": 7,
+                "reference_pixels": 8089,
+                "rendered_pixels": 7819
+              }
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.8230261459600988,
+              "contour_pixels": 2.7656511291823778,
+              "thin_recall": 0.3057324840764331,
+              "thin_samples": 157,
+              "reference_pixels": 23937,
+              "rendered_pixels": 25498,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8590619052949737,
+                "contour_pixels": 1.962849828292149,
+                "thin_recall": 0.18518518518518517,
+                "thin_samples": 27,
+                "reference_pixels": 8123,
+                "rendered_pixels": 8484
+              }
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.8298098114439637,
+              "contour_pixels": 6.3725715686561495,
+              "thin_recall": 0.0,
+              "thin_samples": 127,
+              "reference_pixels": 33592,
+              "rendered_pixels": 33659,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8251151847858054,
+                "contour_pixels": 4.074529164299143,
+                "thin_recall": null,
+                "thin_samples": 4,
+                "reference_pixels": 8762,
+                "rendered_pixels": 9856
+              }
+            }
+          },
+          "stats": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "framing": "joint_canvas",
+            "steps": 8,
+            "resolution": 256,
+            "seed": 12345,
+            "seconds": 100.25,
+            "peak_torch_allocated_mib": 2514.22,
+            "native_triangles": 226288,
+            "reduction": false,
+            "fragment_cleanup": false,
+            "coordinate_system": "Y-up",
+            "conditioning_transform": {
+              "crop": [
+                54,
+                54,
+                457,
+                457
+              ],
+              "scale": 1.2704714640198511,
+              "pixel_affine": [
+                [
+                  1.2704714640198511,
+                  0.0,
+                  -68.47022332506204
+                ],
+                [
+                  0.0,
+                  1.2704714640198511,
+                  -68.47022332506204
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "border": 0.15,
+              "roles": [
+                "front",
+                "left",
+                "back",
+                "right"
+              ],
+              "common_transform": true,
+              "source_canvases": [
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ]
+              ],
+              "limitation": "Preserves relations in supplied canvases; cannot undo previous independent normalizations or inconsistent drawings."
+            }
+          },
+          "new_inference_executed": true,
+          "winding": {
+            "changed_face_winding": 60,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "placement": {
+            "chosen": {
+              "yaw": 0,
+              "loss": 0.12214752978393034,
+              "matrix": [
+                [
+                  1.0054147159317126,
+                  0.0,
+                  0.0,
+                  0.014150178791957312
+                ],
+                [
+                  0.0,
+                  1.0054147159317126,
+                  0.0,
+                  1.0200942674876785
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0054147159317126,
+                  0.0029863612495230982
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            "candidates": [
+              {
+                "yaw": 0,
+                "loss": 0.12214752978393034,
+                "matrix": [
+                  [
+                    1.0054147159317126,
+                    0.0,
+                    0.0,
+                    0.014150178791957312
+                  ],
+                  [
+                    0.0,
+                    1.0054147159317126,
+                    0.0,
+                    1.0200942674876785
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0054147159317126,
+                    0.0029863612495230982
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 90,
+                "loss": 0.46520988914275213,
+                "matrix": [
+                  [
+                    6.130755768904323e-17,
+                    0.0,
+                    1.0012283987795982,
+                    0.004734666274377221
+                  ],
+                  [
+                    0.0,
+                    1.0012283987795982,
+                    0.0,
+                    1.0082042172821322
+                  ],
+                  [
+                    -1.0012283987795982,
+                    0.0,
+                    6.130755768904323e-17,
+                    0.0014620442654043708
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 180,
+                "loss": 0.27157457322086115,
+                "matrix": [
+                  [
+                    -1.0007451575036517,
+                    0.0,
+                    1.225559353899061e-16,
+                    0.04338555692998946
+                  ],
+                  [
+                    0.0,
+                    1.0007451575036517,
+                    0.0,
+                    1.0124416444567212
+                  ],
+                  [
+                    -1.225559353899061e-16,
+                    0.0,
+                    -1.0007451575036517,
+                    0.0032152212999820903
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 270,
+                "loss": 0.47857848828027044,
+                "matrix": [
+                  [
+                    -1.8349547416773592e-16,
+                    0.0,
+                    -0.9989028362871244,
+                    0.03719057979208165
+                  ],
+                  [
+                    0.0,
+                    0.9989028362871244,
+                    0.0,
+                    1.0246783848260477
+                  ],
+                  [
+                    0.9989028362871244,
+                    0.0,
+                    -1.8349547416773592e-16,
+                    0.017237325477046303
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "reserved_used": false,
+            "limitation": "Known source bounds provide scale/center; discrete yaw chosen by training silhouettes, not semantic confirmation."
+          },
+          "native_sha256": "f993d307abb53deee751639291f795993af2344317a0948dff5ee0537cbbf708"
+        }
+      },
+      "applied_to_final_model": false,
+      "decision": {
+        "accepted": false,
+        "before": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 5.302887214176815,
+          "mean_iou": 0.8342596957758706,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "after": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 5.318570751868864,
+          "mean_iou": 0.8322558700985853,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "absolute_gain_pixels": -0.01568353769204922,
+        "all_views_stable": false,
+        "global_promotion": false,
+        "all_eight_views_stable": false,
+        "head_window_views": 8,
+        "head_window_stable": false
+      },
+      "source_unchanged": true
+    },
+    "cat": {
+      "source": "70563453-41f7-4c18-99b0-1822614d8890",
+      "domain": "original",
+      "transform": {
+        "crop": [
+          60,
+          60,
+          451,
+          451
+        ],
+        "scale": 1.3094629156010231,
+        "pixel_affine": [
+          [
+            1.3094629156010231,
+            0.0,
+            -78.41304347826087
+          ],
+          [
+            0.0,
+            1.3094629156010231,
+            -78.41304347826087
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "border": 0.15,
+        "roles": [
+          "front",
+          "left",
+          "back",
+          "right"
+        ],
+        "common_transform": true,
+        "source_canvases": [
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ]
+        ],
+        "limitation": "Preserves relations in supplied canvases; cannot undo previous independent normalizations or inconsistent drawings."
+      },
+      "variants": {
+        "native": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.9193728787411293,
+              "contour_pixels": 3.3218559541065074,
+              "thin_recall": 0.6363636363636364,
+              "thin_samples": 22,
+              "reference_pixels": 49478,
+              "rendered_pixels": 50053,
+              "head_window": {
+                "valid": true,
+                "iou": 0.9242615012106538,
+                "contour_pixels": 1.4141114913636126,
+                "thin_recall": 0.6363636363636364,
+                "thin_samples": 22,
+                "reference_pixels": 9778,
+                "rendered_pixels": 10090
+              }
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.9032025436785001,
+              "contour_pixels": 4.777618426756325,
+              "thin_recall": null,
+              "thin_samples": 14,
+              "reference_pixels": 57917,
+              "rendered_pixels": 58205,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8254314259763851,
+                "contour_pixels": 3.615396783247122,
+                "thin_recall": null,
+                "thin_samples": 14,
+                "reference_pixels": 9735,
+                "rendered_pixels": 10363
+              }
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.9358831360414492,
+              "contour_pixels": 2.9380205812173172,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 53946,
+              "rendered_pixels": 53662,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8674233825198638,
+                "contour_pixels": 2.5662995314500927,
+                "thin_recall": null,
+                "thin_samples": 1,
+                "reference_pixels": 8180,
+                "rendered_pixels": 8272
+              }
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.8876550403729293,
+              "contour_pixels": 5.340842495448591,
+              "thin_recall": null,
+              "thin_samples": 15,
+              "reference_pixels": 56405,
+              "rendered_pixels": 56977
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.9161243535181969,
+              "contour_pixels": 3.663104921707073,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 50478,
+              "rendered_pixels": 49925
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.9115236218516617,
+              "contour_pixels": 4.313787764734917,
+              "thin_recall": null,
+              "thin_samples": 10,
+              "reference_pixels": 57097,
+              "rendered_pixels": 58338
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.9358171303049544,
+              "contour_pixels": 3.3812133994342464,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 56069,
+              "rendered_pixels": 56733,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8848033770273273,
+                "contour_pixels": 2.2598514334773108,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 8647,
+                "rendered_pixels": 8320
+              }
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.9039681756912253,
+              "contour_pixels": 4.741398745910407,
+              "thin_recall": null,
+              "thin_samples": 9,
+              "reference_pixels": 57536,
+              "rendered_pixels": 58290,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8258154706430568,
+                "contour_pixels": 3.7198992756607283,
+                "thin_recall": null,
+                "thin_samples": 9,
+                "reference_pixels": 9379,
+                "rendered_pixels": 10212
+              }
+            }
+          },
+          "stats": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "framing": "native",
+            "steps": 8,
+            "resolution": 256,
+            "seed": 12345,
+            "seconds": 99.05,
+            "peak_torch_allocated_mib": 2514.22,
+            "native_triangles": 491536,
+            "reduction": false,
+            "fragment_cleanup": false,
+            "coordinate_system": "Y-up",
+            "conditioning_transform": null
+          },
+          "new_inference_executed": true,
+          "winding": {
+            "changed_face_winding": 0,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "placement": {
+            "chosen": {
+              "yaw": 0,
+              "loss": 0.06870917846582286,
+              "matrix": [
+                [
+                  1.0082665704333695,
+                  0.0,
+                  0.0,
+                  0.004141012063918842
+                ],
+                [
+                  0.0,
+                  1.0082665704333695,
+                  0.0,
+                  1.0117439699179607
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0082665704333695,
+                  6.148972774235647e-05
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            "candidates": [
+              {
+                "yaw": 0,
+                "loss": 0.06870917846582286,
+                "matrix": [
+                  [
+                    1.0082665704333695,
+                    0.0,
+                    0.0,
+                    0.004141012063918842
+                  ],
+                  [
+                    0.0,
+                    1.0082665704333695,
+                    0.0,
+                    1.0117439699179607
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0082665704333695,
+                    6.148972774235647e-05
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 90,
+                "loss": 0.23525409307298917,
+                "matrix": [
+                  [
+                    6.229333130038965e-17,
+                    0.0,
+                    1.0173273035745605,
+                    0.054820664270947145
+                  ],
+                  [
+                    0.0,
+                    1.0173273035745605,
+                    0.0,
+                    1.0292299676151957
+                  ],
+                  [
+                    -1.0173273035745605,
+                    0.0,
+                    6.229333130038965e-17,
+                    -0.05825143027051055
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 180,
+                "loss": 0.17455487356702704,
+                "matrix": [
+                  [
+                    -1.012210894555608,
+                    0.0,
+                    1.2396008320796044e-16,
+                    -0.0009601931599016074
+                  ],
+                  [
+                    0.0,
+                    1.012210894555608,
+                    0.0,
+                    1.017965551871848
+                  ],
+                  [
+                    -1.2396008320796044e-16,
+                    0.0,
+                    -1.012210894555608,
+                    -0.01893405263700599
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 270,
+                "loss": 0.23385419637860946,
+                "matrix": [
+                  [
+                    -1.857665495179012e-16,
+                    0.0,
+                    -1.0112659946646883,
+                    -0.03236119667966276
+                  ],
+                  [
+                    0.0,
+                    1.0112659946646883,
+                    0.0,
+                    1.0147930064660011
+                  ],
+                  [
+                    1.0112659946646883,
+                    0.0,
+                    -1.857665495179012e-16,
+                    -0.03822945011391715
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "reserved_used": false,
+            "limitation": "Known source bounds provide scale/center; discrete yaw chosen by training silhouettes, not semantic confirmation."
+          },
+          "native_sha256": "18a53cd8cbbcf93a441a5f847976944999a122592ddad58db6f337f5b897fdbe"
+        },
+        "joint_canvas": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.92511320097527,
+              "contour_pixels": 3.071092891726599,
+              "thin_recall": 0.5909090909090909,
+              "thin_samples": 22,
+              "reference_pixels": 49478,
+              "rendered_pixels": 50008,
+              "head_window": {
+                "valid": true,
+                "iou": 0.9286342751002054,
+                "contour_pixels": 1.405052791027802,
+                "thin_recall": 0.5909090909090909,
+                "thin_samples": 22,
+                "reference_pixels": 9778,
+                "rendered_pixels": 9950
+              }
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.9000212790336045,
+              "contour_pixels": 4.9302739024746485,
+              "thin_recall": null,
+              "thin_samples": 14,
+              "reference_pixels": 57917,
+              "rendered_pixels": 58161,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8252856616291928,
+                "contour_pixels": 3.628996121880894,
+                "thin_recall": null,
+                "thin_samples": 14,
+                "reference_pixels": 9735,
+                "rendered_pixels": 10073
+              }
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.9390195369030391,
+              "contour_pixels": 2.7786783830507717,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 53946,
+              "rendered_pixels": 53243,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8858607034707664,
+                "contour_pixels": 2.190695519637866,
+                "thin_recall": null,
+                "thin_samples": 1,
+                "reference_pixels": 8180,
+                "rendered_pixels": 8012
+              }
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.8852385537368439,
+              "contour_pixels": 5.476628074363564,
+              "thin_recall": null,
+              "thin_samples": 15,
+              "reference_pixels": 56405,
+              "rendered_pixels": 57158
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.9109407533598334,
+              "contour_pixels": 3.8902868241219988,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 50478,
+              "rendered_pixels": 50477
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.9093907164646714,
+              "contour_pixels": 4.453870751032925,
+              "thin_recall": null,
+              "thin_samples": 10,
+              "reference_pixels": 57097,
+              "rendered_pixels": 58698
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.9339583691725443,
+              "contour_pixels": 3.2706458133099225,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 56069,
+              "rendered_pixels": 56352,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8600514598948428,
+                "contour_pixels": 2.8056277981961957,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 8647,
+                "rendered_pixels": 7980
+              }
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.9018117963698428,
+              "contour_pixels": 4.880932048108042,
+              "thin_recall": null,
+              "thin_samples": 9,
+              "reference_pixels": 57536,
+              "rendered_pixels": 58349,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8266490516183825,
+                "contour_pixels": 3.7709607155188825,
+                "thin_recall": null,
+                "thin_samples": 9,
+                "reference_pixels": 9379,
+                "rendered_pixels": 9978
+              }
+            }
+          },
+          "stats": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "framing": "joint_canvas",
+            "steps": 8,
+            "resolution": 256,
+            "seed": 12345,
+            "seconds": 99.31,
+            "peak_torch_allocated_mib": 2514.22,
+            "native_triangles": 496040,
+            "reduction": false,
+            "fragment_cleanup": false,
+            "coordinate_system": "Y-up",
+            "conditioning_transform": {
+              "crop": [
+                60,
+                60,
+                451,
+                451
+              ],
+              "scale": 1.3094629156010231,
+              "pixel_affine": [
+                [
+                  1.3094629156010231,
+                  0.0,
+                  -78.41304347826087
+                ],
+                [
+                  0.0,
+                  1.3094629156010231,
+                  -78.41304347826087
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "border": 0.15,
+              "roles": [
+                "front",
+                "left",
+                "back",
+                "right"
+              ],
+              "common_transform": true,
+              "source_canvases": [
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ]
+              ],
+              "limitation": "Preserves relations in supplied canvases; cannot undo previous independent normalizations or inconsistent drawings."
+            }
+          },
+          "new_inference_executed": true,
+          "winding": {
+            "changed_face_winding": 1268,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "placement": {
+            "chosen": {
+              "yaw": 0,
+              "loss": 0.06881498192976446,
+              "matrix": [
+                [
+                  1.0061750897899557,
+                  0.0,
+                  0.0,
+                  0.003628509477069917
+                ],
+                [
+                  0.0,
+                  1.0061750897899557,
+                  0.0,
+                  1.0064537019688213
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0061750897899557,
+                  -0.002110602042051585
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            "candidates": [
+              {
+                "yaw": 0,
+                "loss": 0.06881498192976446,
+                "matrix": [
+                  [
+                    1.0061750897899557,
+                    0.0,
+                    0.0,
+                    0.003628509477069917
+                  ],
+                  [
+                    0.0,
+                    1.0061750897899557,
+                    0.0,
+                    1.0064537019688213
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0061750897899557,
+                    -0.002110602042051585
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 90,
+                "loss": 0.23426366941084253,
+                "matrix": [
+                  [
+                    6.226223893930766e-17,
+                    0.0,
+                    1.0168195267836744,
+                    0.04920818090735744
+                  ],
+                  [
+                    0.0,
+                    1.0168195267836744,
+                    0.0,
+                    1.009477113821388
+                  ],
+                  [
+                    -1.0168195267836744,
+                    0.0,
+                    6.226223893930766e-17,
+                    -0.04289476237008991
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 180,
+                "loss": 0.17647806080529366,
+                "matrix": [
+                  [
+                    -1.0145412477151614,
+                    0.0,
+                    1.2424546916173343e-16,
+                    -0.0022234295811236846
+                  ],
+                  [
+                    0.0,
+                    1.0145412477151614,
+                    0.0,
+                    1.0167686721271287
+                  ],
+                  [
+                    -1.2424546916173343e-16,
+                    0.0,
+                    -1.0145412477151614,
+                    -0.0014930356892412198
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 270,
+                "loss": 0.23212898102681623,
+                "matrix": [
+                  [
+                    -1.8606241621521478e-16,
+                    0.0,
+                    -1.0128766179481772,
+                    -0.0488140985926988
+                  ],
+                  [
+                    0.0,
+                    1.0128766179481772,
+                    0.0,
+                    1.0165133059442955
+                  ],
+                  [
+                    1.0128766179481772,
+                    0.0,
+                    -1.8606241621521478e-16,
+                    -0.06648157332792443
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "reserved_used": false,
+            "limitation": "Known source bounds provide scale/center; discrete yaw chosen by training silhouettes, not semantic confirmation."
+          },
+          "native_sha256": "736f3056e324bcbc458a0d9074e7c723e264c0924eca8c44a99b793bd39cff66"
+        }
+      },
+      "applied_to_final_model": false,
+      "decision": {
+        "accepted": false,
+        "before": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 4.7934118582125596,
+          "mean_iou": 0.9015873453985791,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "after": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 4.935426193994795,
+          "mean_iou": 0.8991155864012407,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "absolute_gain_pixels": -0.14201433578223543,
+        "all_views_stable": true,
+        "global_promotion": false,
+        "all_eight_views_stable": false,
+        "head_window_views": 5,
+        "head_window_stable": false
+      },
+      "source_unchanged": true
+    },
+    "capy": {
+      "source": "58e682a2-907f-4925-98d4-373c755b190e",
+      "domain": "original",
+      "transform": {
+        "crop": [
+          24,
+          24,
+          487,
+          487
+        ],
+        "scale": 1.1058315334773219,
+        "pixel_affine": [
+          [
+            1.1058315334773219,
+            0.0,
+            -26.487041036717063
+          ],
+          [
+            0.0,
+            1.1058315334773219,
+            -26.487041036717063
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "border": 0.15,
+        "roles": [
+          "front",
+          "left",
+          "back",
+          "right"
+        ],
+        "common_transform": true,
+        "source_canvases": [
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ]
+        ],
+        "limitation": "Preserves relations in supplied canvases; cannot undo previous independent normalizations or inconsistent drawings."
+      },
+      "variants": {
+        "native": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.9490067882964468,
+              "contour_pixels": 2.5698135401771216,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 65675,
+              "rendered_pixels": 66684,
+              "head_window": {
+                "valid": true,
+                "iou": 0.9147019660061095,
+                "contour_pixels": 1.9503573931494818,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 12077,
+                "rendered_pixels": 12368
+              }
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.9101792819136187,
+              "contour_pixels": 5.335702409348105,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 78681,
+              "rendered_pixels": 80712,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8299425758818704,
+                "contour_pixels": 4.434778912077782,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 11101,
+                "rendered_pixels": 11206
+              }
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.9396878902887076,
+              "contour_pixels": 3.464816051125479,
+              "thin_recall": 1.0,
+              "thin_samples": 32,
+              "reference_pixels": 79249,
+              "rendered_pixels": 80719,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8679779580590846,
+                "contour_pixels": 3.180613712764769,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 11870,
+                "rendered_pixels": 12537
+              }
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.9032141393195573,
+              "contour_pixels": 5.563697682939038,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 77787,
+              "rendered_pixels": 80077,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8374013580473482,
+                "contour_pixels": 3.4749193805939798,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 10211,
+                "rendered_pixels": 9813
+              }
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.9300182782488838,
+              "contour_pixels": 3.5406773762030155,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 64057,
+              "rendered_pixels": 64764
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.9100677439926841,
+              "contour_pixels": 5.199857145546135,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 77986,
+              "rendered_pixels": 80754,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8702997021593447,
+                "contour_pixels": 3.716797320633874,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 19829,
+                "rendered_pixels": 20360
+              }
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.9260897263126945,
+              "contour_pixels": 4.361978232326087,
+              "thin_recall": 1.0,
+              "thin_samples": 33,
+              "reference_pixels": 78345,
+              "rendered_pixels": 78874,
+              "head_window": {
+                "valid": true,
+                "iou": 0.856734410014682,
+                "contour_pixels": 3.5142682335161033,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 11847,
+                "rendered_pixels": 12181
+              }
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.9180538713115055,
+              "contour_pixels": 4.874177304066325,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 78110,
+              "rendered_pixels": 78478,
+              "head_window": {
+                "valid": true,
+                "iou": 0.825112488326683,
+                "contour_pixels": 4.395594548006718,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 10583,
+                "rendered_pixels": 10915
+              }
+            }
+          },
+          "stats": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "framing": "native",
+            "steps": 8,
+            "resolution": 256,
+            "seed": 12345,
+            "seconds": 100.09,
+            "peak_torch_allocated_mib": 2514.22,
+            "native_triangles": 499484,
+            "reduction": false,
+            "fragment_cleanup": false,
+            "coordinate_system": "Y-up",
+            "conditioning_transform": null
+          },
+          "new_inference_executed": true,
+          "winding": {
+            "changed_face_winding": 2256,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "placement": {
+            "chosen": {
+              "yaw": 0,
+              "loss": 0.0651222175632828,
+              "matrix": [
+                [
+                  1.0106556162870697,
+                  0.0,
+                  0.0,
+                  0.002026697367187736
+                ],
+                [
+                  0.0,
+                  1.0106556162870697,
+                  0.0,
+                  1.0103421793835217
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0106556162870697,
+                  0.01068898155711434
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            "candidates": [
+              {
+                "yaw": 0,
+                "loss": 0.0651222175632828,
+                "matrix": [
+                  [
+                    1.0106556162870697,
+                    0.0,
+                    0.0,
+                    0.002026697367187736
+                  ],
+                  [
+                    0.0,
+                    1.0106556162870697,
+                    0.0,
+                    1.0103421793835217
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0106556162870697,
+                    0.01068898155711434
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 90,
+                "loss": 0.31206594515642705,
+                "matrix": [
+                  [
+                    6.163405458342182e-17,
+                    0.0,
+                    1.00656049770977,
+                    0.011093831355080748
+                  ],
+                  [
+                    0.0,
+                    1.00656049770977,
+                    0.0,
+                    1.0045633614836067
+                  ],
+                  [
+                    -1.00656049770977,
+                    0.0,
+                    6.163405458342182e-17,
+                    -0.0051280708301809355
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 180,
+                "loss": 0.16686889942685745,
+                "matrix": [
+                  [
+                    -1.0125049193402318,
+                    0.0,
+                    1.2399609085909638e-16,
+                    0.0009475028044168806
+                  ],
+                  [
+                    0.0,
+                    1.0125049193402318,
+                    0.0,
+                    1.0128765635130277
+                  ],
+                  [
+                    -1.2399609085909638e-16,
+                    0.0,
+                    -1.0125049193402318,
+                    -0.010664655343922462
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 270,
+                "loss": 0.3080430387231336,
+                "matrix": [
+                  [
+                    -1.867976623098403e-16,
+                    0.0,
+                    -1.0168791112664546,
+                    -0.008307735490986408
+                  ],
+                  [
+                    0.0,
+                    1.0168791112664546,
+                    0.0,
+                    1.0229621561487807
+                  ],
+                  [
+                    1.0168791112664546,
+                    0.0,
+                    -1.867976623098403e-16,
+                    -0.02197935643748216
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "reserved_used": false,
+            "limitation": "Known source bounds provide scale/center; discrete yaw chosen by training silhouettes, not semantic confirmation."
+          },
+          "native_sha256": "d378fc2a7f14ed4b91859aaa930b8684a5c0f6aca41dad78a4b5e438c67ddf45"
+        },
+        "joint_canvas": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.9495775939871872,
+              "contour_pixels": 2.598746320187498,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 65675,
+              "rendered_pixels": 66095,
+              "head_window": {
+                "valid": true,
+                "iou": 0.9124161597254719,
+                "contour_pixels": 2.0818666301557966,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 12077,
+                "rendered_pixels": 12444
+              }
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.9107778954462309,
+              "contour_pixels": 5.286171299578909,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 78681,
+              "rendered_pixels": 80097,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8292882242379668,
+                "contour_pixels": 4.4459812184808944,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 11101,
+                "rendered_pixels": 11284
+              }
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.9386998334366755,
+              "contour_pixels": 3.5550868632225514,
+              "thin_recall": 1.0,
+              "thin_samples": 32,
+              "reference_pixels": 79249,
+              "rendered_pixels": 80211,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8780487804878049,
+                "contour_pixels": 3.066606982893189,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 11870,
+                "rendered_pixels": 12462
+              }
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.9028639127649029,
+              "contour_pixels": 5.557144788936615,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 77787,
+              "rendered_pixels": 79616,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8438338421685633,
+                "contour_pixels": 3.2927291807636268,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 10211,
+                "rendered_pixels": 9719
+              }
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.9202256244963739,
+              "contour_pixels": 3.973934357905729,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 64057,
+              "rendered_pixels": 64625
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.9071919874502232,
+              "contour_pixels": 5.40842624078155,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 77986,
+              "rendered_pixels": 80063,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8705564861343755,
+                "contour_pixels": 3.8437525134395747,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 19829,
+                "rendered_pixels": 20373
+              }
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.922653697836072,
+              "contour_pixels": 4.476627650211578,
+              "thin_recall": 1.0,
+              "thin_samples": 33,
+              "reference_pixels": 78345,
+              "rendered_pixels": 78209,
+              "head_window": {
+                "valid": true,
+                "iou": 0.8655638397017708,
+                "contour_pixels": 3.2538221630481186,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 11847,
+                "rendered_pixels": 12174
+              }
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.9191977499662249,
+              "contour_pixels": 4.800769016526948,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 78110,
+              "rendered_pixels": 78153,
+              "head_window": {
+                "valid": true,
+                "iou": 0.827638700947226,
+                "contour_pixels": 4.387644821995744,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 10583,
+                "rendered_pixels": 11027
+              }
+            }
+          },
+          "stats": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "framing": "joint_canvas",
+            "steps": 8,
+            "resolution": 256,
+            "seed": 12345,
+            "seconds": 98.38,
+            "peak_torch_allocated_mib": 2514.22,
+            "native_triangles": 488118,
+            "reduction": false,
+            "fragment_cleanup": false,
+            "coordinate_system": "Y-up",
+            "conditioning_transform": {
+              "crop": [
+                24,
+                24,
+                487,
+                487
+              ],
+              "scale": 1.1058315334773219,
+              "pixel_affine": [
+                [
+                  1.1058315334773219,
+                  0.0,
+                  -26.487041036717063
+                ],
+                [
+                  0.0,
+                  1.1058315334773219,
+                  -26.487041036717063
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "border": 0.15,
+              "roles": [
+                "front",
+                "left",
+                "back",
+                "right"
+              ],
+              "common_transform": true,
+              "source_canvases": [
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ]
+              ],
+              "limitation": "Preserves relations in supplied canvases; cannot undo previous independent normalizations or inconsistent drawings."
+            }
+          },
+          "new_inference_executed": true,
+          "winding": {
+            "changed_face_winding": 3624,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "placement": {
+            "chosen": {
+              "yaw": 0,
+              "loss": 0.06617327233712891,
+              "matrix": [
+                [
+                  1.0165765358714438,
+                  0.0,
+                  0.0,
+                  0.00253810980475528
+                ],
+                [
+                  0.0,
+                  1.0165765358714438,
+                  0.0,
+                  1.0063587163365604
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0165765358714438,
+                  0.01665783532609417
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            "candidates": [
+              {
+                "yaw": 0,
+                "loss": 0.06617327233712891,
+                "matrix": [
+                  [
+                    1.0165765358714438,
+                    0.0,
+                    0.0,
+                    0.00253810980475528
+                  ],
+                  [
+                    0.0,
+                    1.0165765358714438,
+                    0.0,
+                    1.0063587163365604
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0165765358714438,
+                    0.01665783532609417
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 90,
+                "loss": 0.30431062978424156,
+                "matrix": [
+                  [
+                    6.284338701027078e-17,
+                    0.0,
+                    1.026310395030221,
+                    0.025898721794153368
+                  ],
+                  [
+                    0.0,
+                    1.026310395030221,
+                    0.0,
+                    1.0083906653285435
+                  ],
+                  [
+                    -1.026310395030221,
+                    0.0,
+                    6.284338701027078e-17,
+                    -0.0169292532741034
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 180,
+                "loss": 0.16853479822001183,
+                "matrix": [
+                  [
+                    -1.0168834892879388,
+                    0.0,
+                    1.245323110262266e-16,
+                    -0.003319461373811357
+                  ],
+                  [
+                    0.0,
+                    1.0168834892879388,
+                    0.0,
+                    1.0060385288343772
+                  ],
+                  [
+                    -1.245323110262266e-16,
+                    0.0,
+                    -1.0168834892879388,
+                    -0.007839465223268127
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 270,
+                "loss": 0.30132527708739615,
+                "matrix": [
+                  [
+                    -1.881232090522507e-16,
+                    0.0,
+                    -1.024095051641172,
+                    -0.01884318244565883
+                  ],
+                  [
+                    0.0,
+                    1.024095051641172,
+                    0.0,
+                    1.0257597061179828
+                  ],
+                  [
+                    1.024095051641172,
+                    0.0,
+                    -1.881232090522507e-16,
+                    -0.012427318610669487
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "reserved_used": false,
+            "limitation": "Known source bounds provide scale/center; discrete yaw chosen by training silhouettes, not semantic confirmation."
+          },
+          "native_sha256": "92c40e624484c18091da71df0b63ba73c8fb65ab5f1d8519bfe1b9cdee8e8bf2"
+        }
+      },
+      "applied_to_final_model": false,
+      "decision": {
+        "accepted": false,
+        "before": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 5.243358635474901,
+          "mean_iou": 0.9103787591343414,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "after": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 5.263127836456006,
+          "mean_iou": 0.9100078864068954,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "absolute_gain_pixels": -0.019769200981104795,
+        "all_views_stable": true,
+        "global_promotion": false,
+        "all_eight_views_stable": false,
+        "head_window_views": 7,
+        "head_window_stable": false
+      },
+      "source_unchanged": true
+    },
+    "chest": {
+      "source": "ab425c5c-d447-4f1c-a1bb-5158c958e35c",
+      "domain": "original",
+      "transform": {
+        "crop": [
+          126,
+          126,
+          385,
+          385
+        ],
+        "scale": 1.9768339768339769,
+        "pixel_affine": [
+          [
+            1.9768339768339769,
+            0.0,
+            -248.5926640926641
+          ],
+          [
+            0.0,
+            1.9768339768339769,
+            -248.5926640926641
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "border": 0.15,
+        "roles": [
+          "front",
+          "left",
+          "back",
+          "right"
+        ],
+        "common_transform": true,
+        "source_canvases": [
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ]
+        ],
+        "limitation": "Preserves relations in supplied canvases; cannot undo previous independent normalizations or inconsistent drawings."
+      },
+      "variants": {
+        "native": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.9455202312138729,
+              "contour_pixels": 2.107906440530683,
+              "thin_recall": null,
+              "thin_samples": 1,
+              "reference_pixels": 26901,
+              "rendered_pixels": 26951
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.9145850656910028,
+              "contour_pixels": 3.9641870883180648,
+              "thin_recall": 0.5576923076923077,
+              "thin_samples": 52,
+              "reference_pixels": 29040,
+              "rendered_pixels": 28522
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.9051269288203087,
+              "contour_pixels": 3.3329097619147015,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 19607,
+              "rendered_pixels": 18667
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.8983431714515696,
+              "contour_pixels": 4.285893228213105,
+              "thin_recall": 0.7045454545454546,
+              "thin_samples": 44,
+              "reference_pixels": 28885,
+              "rendered_pixels": 27716
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.9454803700196664,
+              "contour_pixels": 2.101543143802865,
+              "thin_recall": null,
+              "thin_samples": 1,
+              "reference_pixels": 26729,
+              "rendered_pixels": 26690
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.9029152269448825,
+              "contour_pixels": 4.057117269073207,
+              "thin_recall": 0.6705882352941176,
+              "thin_samples": 85,
+              "reference_pixels": 28805,
+              "rendered_pixels": 27919
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.900883806860738,
+              "contour_pixels": 3.4524866992676344,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 19641,
+              "rendered_pixels": 18428
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.9171663038017083,
+              "contour_pixels": 3.579720096118754,
+              "thin_recall": 0.509090909090909,
+              "thin_samples": 55,
+              "reference_pixels": 28908,
+              "rendered_pixels": 28329
+            }
+          },
+          "stats": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "framing": "native",
+            "steps": 8,
+            "resolution": 256,
+            "seed": 12345,
+            "seconds": 98.94,
+            "peak_torch_allocated_mib": 2514.22,
+            "native_triangles": 373198,
+            "reduction": false,
+            "fragment_cleanup": false,
+            "coordinate_system": "Y-up",
+            "conditioning_transform": null
+          },
+          "new_inference_executed": true,
+          "winding": {
+            "changed_face_winding": 0,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "placement": {
+            "chosen": {
+              "yaw": 0,
+              "loss": 0.07257950922245271,
+              "matrix": [
+                [
+                  0.974358589767724,
+                  0.0,
+                  0.0,
+                  -0.004786915219651439
+                ],
+                [
+                  0.0,
+                  0.974358589767724,
+                  0.0,
+                  0.6106708962562151
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.974358589767724,
+                  0.02525765413473082
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            "candidates": [
+              {
+                "yaw": 0,
+                "loss": 0.07257950922245271,
+                "matrix": [
+                  [
+                    0.974358589767724,
+                    0.0,
+                    0.0,
+                    -0.004786915219651439
+                  ],
+                  [
+                    0.0,
+                    0.974358589767724,
+                    0.0,
+                    0.6106708962562151
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.974358589767724,
+                    0.02525765413473082
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 90,
+                "loss": 0.4597826339435731,
+                "matrix": [
+                  [
+                    6.205640506737738e-17,
+                    0.0,
+                    1.013458004554186,
+                    -0.06322993405621398
+                  ],
+                  [
+                    0.0,
+                    1.013458004554186,
+                    0.0,
+                    0.540465772262025
+                  ],
+                  [
+                    -1.013458004554186,
+                    0.0,
+                    6.205640506737738e-17,
+                    0.06312209209073336
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 180,
+                "loss": 0.0801691738883738,
+                "matrix": [
+                  [
+                    -0.9936202005995989,
+                    0.0,
+                    1.2168337982324496e-16,
+                    0.05206942155957804
+                  ],
+                  [
+                    0.0,
+                    0.9936202005995989,
+                    0.0,
+                    0.6080166611086301
+                  ],
+                  [
+                    -1.2168337982324496e-16,
+                    0.0,
+                    -0.9936202005995989,
+                    -0.023721037083231738
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 270,
+                "loss": 0.4547694050786973,
+                "matrix": [
+                  [
+                    -1.918151178265915e-16,
+                    0.0,
+                    -1.0441928669291458,
+                    -0.085719817863371
+                  ],
+                  [
+                    0.0,
+                    1.0441928669291458,
+                    0.0,
+                    0.6083310047580813
+                  ],
+                  [
+                    1.0441928669291458,
+                    0.0,
+                    -1.918151178265915e-16,
+                    0.0030829704086767894
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "reserved_used": false,
+            "limitation": "Known source bounds provide scale/center; discrete yaw chosen by training silhouettes, not semantic confirmation."
+          },
+          "native_sha256": "3d9050c9b4ffda99dabbabda83ce4a832ccec202b6dd3632f83b5e6af529697f"
+        },
+        "joint_canvas": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.9160824671063992,
+              "contour_pixels": 3.4545436263918554,
+              "thin_recall": null,
+              "thin_samples": 1,
+              "reference_pixels": 26901,
+              "rendered_pixels": 28583
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.9103150824745663,
+              "contour_pixels": 4.193940178383963,
+              "thin_recall": 0.6346153846153846,
+              "thin_samples": 52,
+              "reference_pixels": 29040,
+              "rendered_pixels": 28982
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.9037597779460005,
+              "contour_pixels": 3.340859732706768,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 19607,
+              "rendered_pixels": 18116
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.9022108277285743,
+              "contour_pixels": 4.248159224744997,
+              "thin_recall": 0.75,
+              "thin_samples": 44,
+              "reference_pixels": 28885,
+              "rendered_pixels": 28246
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.9104508550699603,
+              "contour_pixels": 3.6842764150118135,
+              "thin_recall": null,
+              "thin_samples": 1,
+              "reference_pixels": 26729,
+              "rendered_pixels": 28569
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.9038600170391244,
+              "contour_pixels": 4.128662432956395,
+              "thin_recall": 0.6823529411764706,
+              "thin_samples": 85,
+              "reference_pixels": 28805,
+              "rendered_pixels": 29297
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.9135379969803724,
+              "contour_pixels": 2.9092145180473032,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 19641,
+              "rendered_pixels": 18381
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.9092723465514985,
+              "contour_pixels": 3.9615775818274517,
+              "thin_recall": 0.509090909090909,
+              "thin_samples": 55,
+              "reference_pixels": 28908,
+              "rendered_pixels": 29447
+            }
+          },
+          "stats": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "framing": "joint_canvas",
+            "steps": 8,
+            "resolution": 256,
+            "seed": 12345,
+            "seconds": 99.74,
+            "peak_torch_allocated_mib": 2514.22,
+            "native_triangles": 349976,
+            "reduction": false,
+            "fragment_cleanup": false,
+            "coordinate_system": "Y-up",
+            "conditioning_transform": {
+              "crop": [
+                126,
+                126,
+                385,
+                385
+              ],
+              "scale": 1.9768339768339769,
+              "pixel_affine": [
+                [
+                  1.9768339768339769,
+                  0.0,
+                  -248.5926640926641
+                ],
+                [
+                  0.0,
+                  1.9768339768339769,
+                  -248.5926640926641
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "border": 0.15,
+              "roles": [
+                "front",
+                "left",
+                "back",
+                "right"
+              ],
+              "common_transform": true,
+              "source_canvases": [
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ]
+              ],
+              "limitation": "Preserves relations in supplied canvases; cannot undo previous independent normalizations or inconsistent drawings."
+            }
+          },
+          "new_inference_executed": true,
+          "winding": {
+            "changed_face_winding": 444,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "placement": {
+            "chosen": {
+              "yaw": 0,
+              "loss": 0.08195704089320918,
+              "matrix": [
+                [
+                  1.0226798800541217,
+                  0.0,
+                  0.0,
+                  -0.06107658787512952
+                ],
+                [
+                  0.0,
+                  1.0226798800541217,
+                  0.0,
+                  0.6095653179579087
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0226798800541217,
+                  0.022380428234043008
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            "candidates": [
+              {
+                "yaw": 0,
+                "loss": 0.08195704089320918,
+                "matrix": [
+                  [
+                    1.0226798800541217,
+                    0.0,
+                    0.0,
+                    -0.06107658787512952
+                  ],
+                  [
+                    0.0,
+                    1.0226798800541217,
+                    0.0,
+                    0.6095653179579087
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0226798800541217,
+                    0.022380428234043008
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 90,
+                "loss": 0.48310591816018955,
+                "matrix": [
+                  [
+                    6.447676323156368e-17,
+                    0.0,
+                    1.052985453053973,
+                    0.1533233209903818
+                  ],
+                  [
+                    0.0,
+                    1.052985453053973,
+                    0.0,
+                    0.5250290814539049
+                  ],
+                  [
+                    -1.052985453053973,
+                    0.0,
+                    6.447676323156368e-17,
+                    0.06814018696224529
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 180,
+                "loss": 0.0838612370456725,
+                "matrix": [
+                  [
+                    -1.0229819195596044,
+                    0.0,
+                    1.2527915333742845e-16,
+                    0.0783589168810477
+                  ],
+                  [
+                    0.0,
+                    1.0229819195596044,
+                    0.0,
+                    0.6016043607766866
+                  ],
+                  [
+                    -1.2527915333742845e-16,
+                    0.0,
+                    -1.0229819195596044,
+                    -0.030159928598029996
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 270,
+                "loss": 0.4837712069646136,
+                "matrix": [
+                  [
+                    -1.8473889218693692e-16,
+                    0.0,
+                    -1.0056716887163404,
+                    -0.008516419580344183
+                  ],
+                  [
+                    0.0,
+                    1.0056716887163404,
+                    0.0,
+                    0.6044005534727659
+                  ],
+                  [
+                    1.0056716887163404,
+                    0.0,
+                    -1.8473889218693692e-16,
+                    0.004145247764923897
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "reserved_used": false,
+            "limitation": "Known source bounds provide scale/center; discrete yaw chosen by training silhouettes, not semantic confirmation."
+          },
+          "native_sha256": "2c22409e085b1f045845401a894b0453314a6514e20b9a640a495f4a7e6e2b8f"
+        }
+      },
+      "applied_to_final_model": false,
+      "decision": {
+        "accepted": false,
+        "before": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 3.971729420430783,
+          "mean_iou": 0.9082524419722908,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "after": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 4.133084854478201,
+          "mean_iou": 0.9064145684484408,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "absolute_gain_pixels": -0.16135543404741837,
+        "all_views_stable": false,
+        "global_promotion": false,
+        "all_eight_views_stable": false,
+        "head_window_views": 0,
+        "head_window_stable": true
+      },
+      "source_unchanged": true
+    }
+  },
+  "source_summary_sha256": "96aaf888f606f3604174a324434e6912618d818c20b991f33a19b58cdfa85204"
+}

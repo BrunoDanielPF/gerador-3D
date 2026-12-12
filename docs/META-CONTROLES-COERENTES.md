@@ -29,4 +29,12 @@ Registrar o resultado de cada etapa, inclusive hipóteses recusadas; distinguir 
 
 O conjunto com geometria/câmeras exatas apresentou erro RGB de 0,005–0,022 na repintura. Isso confirma uma condição de funcionamento do projetor, sem atribuir quantitativamente a perda dos desenhos originais a uma única causa. Nenhuma correção de rosto ou uniformização da pintura foi aprovada. A meta permanece ativa.
 
-Próxima hipótese: uma transformação afim 2D única para todas as vistas, normalizando a ocupação do canvas sem recortes independentes. Testar primeiro no controle coerente e depois nas imagens originais, com parâmetros congelados e avaliação reservada. E03 também deve investigar uma aparência contínua na superfície, evitando a dupla amostragem do atlas. A identidade das correspondências, revisão visual e fechamento topológico dos exports seguem obrigatórios antes de adoção.
+## Segunda rodada — enquadramento e cabeça frontal
+
+A transformação afim comum foi executada em quatro controles coerentes e nos quatro desenhos originais: 12 inferências novas, além de quatro controles nativos reutilizados por hash. Passou no critério local de pescador/baú coerentes, mas falhou nos quatro desenhos. As quatro médias de posição de superfície melhoraram no alvo conhecido; regressões de contorno impedem adoção geral. A hipótese paralela eliminou oito conflitos laterais entre pares, mas manteve erros oblíquos e não foi calibrada nem adotada.
+
+Seis inferências de cabeça frontal, com dois motores e três personagens, apresentaram detalhes reconhecíveis na frente sem preservar suficientemente as outras vistas. Uma avaliação de yaw incorreto foi corrigida sem novas inferências. O baú permaneceu controle explicitamente sem rosto. Três consultas do campo de cor aprendido e duas avaliações sobre superfície congelada testaram aparência contínua: nenhuma superou a projeção cardinal na média reservada. Uma falha de orientação de faces na capivara foi identificada e corrigida no experimento, sem fechar seus buracos. A geração padrão permanece preservada.
+
+[Relatório da segunda rodada, imagens e recusas](ENQUADRAMENTO-E-CABECAS-FRONTAIS.md).
+
+Próxima hipótese: comparar encaixe frontal com similaridade 3D compartilhada das cabeças armazenadas, usando apenas máscaras cardinais, profundidade do centro livre e oblíquas reservadas. Só depois avaliar correção limitada de forma/pintura. A câmera paralela ainda exige calibração conjunta e revisão semântica das correspondências. Permanecem pendentes uma candidata estável, teste final em outra entrada congelada, fechamento topológico e conferência Godot dos novos exports. A meta continua ativa.

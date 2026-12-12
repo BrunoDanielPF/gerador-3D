@@ -1,0 +1,2797 @@
+{
+  "manifest": {
+    "status": "completed",
+    "domain": "coherent",
+    "input_sha256": {
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\fisher\\source.glb": "8faf1e07d6daa18d8b23bd392a92566f72fc736b871c3cd4f7199c839bc57553",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\fisher\\references\\front.png": "dd70568452fe45841e6c901f01e4ecaffe68fecae662439c72572a08a79f31b3",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\fisher\\references\\front_left.png": "1a5263a7e41aa580e165236a37373b4c97f7b535f7b7ba3b13eb942e54ae2c8e",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\fisher\\references\\left.png": "38e04d340d7549ea2b95f1f3fa9c8d07fa49c55b5cdc4e3e38c9b7daacf4b6e8",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\fisher\\references\\back_left.png": "95a0827ee2d5c8270334323ef650555a935f8531dbae511b64594cfdc9a3b1bf",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\fisher\\references\\back.png": "02576d39a63c1840b69bf109f96a581adb88f6ac00355d45df411bbde3d397f0",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\fisher\\references\\back_right.png": "80a2896c80c702090148994885ab7c85e590be5975c542255a854c885c6d1187",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\fisher\\references\\right.png": "f458ac6ce70e63365e81e2fc540ed0297a8c2b1b87a4011569e9e596c2462291",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\fisher\\references\\front_right.png": "d474dbb0ee3087ab922fa296e4f858afceef3314c96c67456e39438ec61bfd74",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\fisher\\native-native.glb": "1a438c4600f429d12ba6150acfb6b6d9ef19152c13ac0cdfdf5f2d2342929a07",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\cat\\source.glb": "3080b72711315b120fc507bd1503f8bfa8678cbcc947dc2cb782175f1dd61b42",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\cat\\references\\front.png": "850561bcbd1d3fc4dbbf96899ae51e0e0361c1074a468c9f5499b319834edd16",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\cat\\references\\front_left.png": "09e4ba1c225a47c466c21a1ae2f4e5fe41f78b475788a03be5abd78e048cd4a9",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\cat\\references\\left.png": "03e82740e4ee433abdc4f85fde7834ce1a19d82b06092a3e6045437471d4b31b",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\cat\\references\\back_left.png": "78b39a0334bf526cbc8104ffbbc68a3288b5f22e2bcac522fbb9c9f1cb4f5944",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\cat\\references\\back.png": "f328dc83a242080a261214ce4ef8cdc76eef377754070a00bc2bb900e4df49c4",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\cat\\references\\back_right.png": "4dab2e1d339fe13089fef78ba5306db542f631aa4f7fd82b074f50d586e2a9c3",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\cat\\references\\right.png": "273a536cf4c0a32e562da4d9a8f24870124bcb36618be10b9012b014cf8c9c4c",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\cat\\references\\front_right.png": "eb4e814a9fa81a15a5231820fced7184340fe8ec6f022803a8ae04fd037570aa",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\cat\\native-native.glb": "0f28b896925920744a272519d7121c68f5f2d8fa4d44cf82c09178e14e3b73b0",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\capy\\source.glb": "a09dd59ecefcc07539127a6890190f4f3a24e7afb1135b738220d93abae84ca5",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\capy\\references\\front.png": "b65ab2106e5437045e98e2ac3c35b5926c7bea5ec80a1137f2e11e3ae9a8c869",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\capy\\references\\front_left.png": "a1c245894163ec992a1178e4fee4f69f447032f962a6355d1047025ee5f538ce",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\capy\\references\\left.png": "b58a6bdca31a1e8e87434fcf682ee5a21fb1932127dd6813fc2622e058e2d9a7",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\capy\\references\\back_left.png": "6cc021cf4087ba299c3a6d28ec38d37172191bf4272b9270db49aded1e799ce9",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\capy\\references\\back.png": "d061ce4e1931dd1ff3cdaa2a8fd745d2cb2887a0f409e66e83a30732d5f37535",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\capy\\references\\back_right.png": "ff2b7b5b7098ff78315a4756a0b49090b0d2f6c2bd28c19e883e7c493a97c0f6",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\capy\\references\\right.png": "a05b6ab780642319f1a22764e77ba983c83a8e5e7bf7ebab2611f95d8b31f2a0",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\capy\\references\\front_right.png": "1a8a60afa2a531ce2f829b8722894076ba755601b9c7fae0f18d635239fe44a4",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\capy\\native-native.glb": "a862afa67bfe259cad2ef2d40d33fa204f4bcd66e4d53d71f67dfe4b4c73f837",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\chest\\source.glb": "dd927bc6b80b0615a6a1f1c9f935dd827d05e7ca6af0da3f357a24fb970b3ba3",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\chest\\references\\front.png": "fc9191aa065108e99b3d864bf562b190ef8f8e48b3b27319c05604c339b8b944",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\chest\\references\\front_left.png": "69f24831bbeb688cf8b1bba22414806ef24f4a345d52c83af66221c9a6d6da7f",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\chest\\references\\left.png": "f41ffdb1c0fd829571538fd37288c0f883bdc131636eb27c2df3d033a608d314",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\chest\\references\\back_left.png": "80c231b8389c974461def7f350c080b771b4604b2fd8c4aba3b39726eab69167",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\chest\\references\\back.png": "73945afe3c0dad1cc2d1a2ae03fa657c73ad534ed9586429818b61864bb50f23",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\chest\\references\\back_right.png": "331d6ca664afb94fc9db43ff39d82ef4120ac19fd6c6fffc829ab72b60bbb0e9",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\chest\\references\\right.png": "4f23d19690c844a74226105093f0576a78bebb30d290753248ba39875b68145b",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\chest\\references\\front_right.png": "bcb27bcc91f73f90167ff6d9378bd88be996df10651599f33afe37eb9964f697",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\coherent-controls-v1\\chest\\native-native.glb": "af49b6537b6aff782404e126e0501dfdb2b6bad34883d22a06d26f314b8a42f6"
+    },
+    "code_sha256": {
+      "app/joint_canvas.py": "464abfd3272e3387ac2d9881ca8d0f03c1684d8fe8f219b695b2b697bf542d80",
+      "app/coherent_control.py": "5b1b77643968ddad8a96b6f0f4c331bcfa94435d3e06fa52fc078aff6b884028",
+      "app/master_benchmark.py": "5c398294628b0743472e4d12adcebddf7574e29d70d03f282a7443ae2ed91825",
+      "scripts/experiment_joint_canvas.py": "591678e90e8f852527f05b6922bd06e46a8a2fe6261aeca46a98eb7407c6efd0"
+    },
+    "baseline_source": {
+      "app/coherent_control.py": {
+        "manifest_sha256": "87ffb9e949a852a3981118b3402bcc564b7ee47d9a7eb9a34d038c1bd7532e7d",
+        "git_commit": "c2064f520409588ee6894a3a25f7364241065086",
+        "newline_normalization_only": true
+      },
+      "scripts/benchmark_coherent_controls.py": {
+        "manifest_sha256": "a6d27d8640d5696a2c853b6456530530b205fa06e32ef71fdb311790d47c8f10",
+        "git_commit": "c2064f520409588ee6894a3a25f7364241065086",
+        "newline_normalization_only": true
+      },
+      "app/epipolar_audit.py": {
+        "manifest_sha256": "d12449d1a5132f457478f8eadfb481c928811046c07204a28f74cb10e395e08d",
+        "git_commit": "c2064f520409588ee6894a3a25f7364241065086",
+        "newline_normalization_only": true
+      },
+      "app/master_benchmark.py": {
+        "manifest_sha256": "5c398294628b0743472e4d12adcebddf7574e29d70d03f282a7443ae2ed91825",
+        "git_commit": "c2064f520409588ee6894a3a25f7364241065086",
+        "newline_normalization_only": true
+      }
+    },
+    "baseline_generation_reused": true,
+    "baseline_commit": "c2064f520409588ee6894a3a25f7364241065086",
+    "conditioning_roles": [
+      "front",
+      "left",
+      "back",
+      "right"
+    ],
+    "placement_roles": [
+      "front",
+      "left",
+      "back",
+      "right"
+    ],
+    "reserved_roles": [
+      "front_left",
+      "back_left",
+      "back_right",
+      "front_right"
+    ],
+    "fixed_yaw": 0,
+    "border": 0.15,
+    "resolution": 256,
+    "steps": 8,
+    "seed": 12345,
+    "known_development_cases": true,
+    "applied_to_production": false,
+    "criteria": {
+      "per_case_minimum_relative_gain": 0.05,
+      "per_case_minimum_absolute_gain_pixels": 0.2,
+      "maximum_iou_loss": 0.005,
+      "maximum_contour_regression": 0.05,
+      "global_minimum_improved_cases": 3,
+      "global_minimum_relative_gain": 0.1
+    },
+    "limitations": [
+      "One seed; no confirmed anatomical detector or self-intersection certification.",
+      "Original prepared PNGs may already have independent framing; this cannot recover lost original scale.",
+      "Coherent native meshes reused by exact SHA and frozen source commit. Original domain performs both inferences anew."
+    ],
+    "source_unchanged": true,
+    "global_numeric_candidate": false
+  },
+  "results": {
+    "fisher": {
+      "source": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+      "domain": "coherent",
+      "transform": {
+        "crop": [
+          33,
+          40,
+          466,
+          473
+        ],
+        "scale": 1.1824480369515011,
+        "pixel_affine": [
+          [
+            1.1824480369515011,
+            0.0,
+            -38.929561200923786
+          ],
+          [
+            0.0,
+            1.1824480369515011,
+            -47.2066974595843
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "border": 0.15,
+        "roles": [
+          "front",
+          "left",
+          "back",
+          "right"
+        ],
+        "common_transform": true,
+        "source_canvases": [
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ]
+        ],
+        "limitation": "Preserves relations in supplied canvases; cannot undo previous independent normalizations or inconsistent drawings."
+      },
+      "variants": {
+        "native": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.930640034041701,
+              "contour_pixels": 1.4061919905124554,
+              "thin_recall": 1.0,
+              "thin_samples": 48,
+              "reference_pixels": 37927,
+              "rendered_pixels": 39204
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.8906679564199165,
+              "contour_pixels": 2.3731693491101824,
+              "thin_recall": 0.6612903225806451,
+              "thin_samples": 62,
+              "reference_pixels": 36057,
+              "rendered_pixels": 38216
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.8770542354434971,
+              "contour_pixels": 2.861683273567728,
+              "thin_recall": 0.13043478260869565,
+              "thin_samples": 23,
+              "reference_pixels": 25046,
+              "rendered_pixels": 26695
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.9314795843699692,
+              "contour_pixels": 2.3604218574728577,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 32178,
+              "rendered_pixels": 33811
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.9390344970475499,
+              "contour_pixels": 1.4761196677508028,
+              "thin_recall": 0.8333333333333334,
+              "thin_samples": 60,
+              "reference_pixels": 37110,
+              "rendered_pixels": 37760
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.8933909692203531,
+              "contour_pixels": 2.255966257102851,
+              "thin_recall": 0.8352941176470589,
+              "thin_samples": 85,
+              "reference_pixels": 35364,
+              "rendered_pixels": 37346
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.8638645570058512,
+              "contour_pixels": 2.84267725930951,
+              "thin_recall": 0.0,
+              "thin_samples": 55,
+              "reference_pixels": 26194,
+              "rendered_pixels": 27640
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.9173519246812061,
+              "contour_pixels": 2.3374091467515115,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 31255,
+              "rendered_pixels": 33099
+            }
+          },
+          "stats": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "framing": "native",
+            "steps": 8,
+            "resolution": 256,
+            "seed": 12345,
+            "seconds": 90.23,
+            "peak_torch_allocated_mib": 2514.22,
+            "native_triangles": 242182,
+            "reduction": false,
+            "fragment_cleanup": false,
+            "coordinate_system": "Y-up"
+          },
+          "new_inference_executed": false,
+          "winding": {
+            "changed_face_winding": 0,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "placement": {
+            "chosen": {
+              "yaw": 0,
+              "loss": 0.09179404977420483,
+              "matrix": [
+                [
+                  1.006583750236937,
+                  0.0,
+                  0.0,
+                  -0.002066728921348869
+                ],
+                [
+                  0.0,
+                  1.006583750236937,
+                  0.0,
+                  0.016947005608761563
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.006583750236937,
+                  -0.01038033485354565
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            "candidates": [
+              {
+                "yaw": 0,
+                "loss": 0.09179404977420483,
+                "matrix": [
+                  [
+                    1.006583750236937,
+                    0.0,
+                    0.0,
+                    -0.002066728921348869
+                  ],
+                  [
+                    0.0,
+                    1.006583750236937,
+                    0.0,
+                    0.016947005608761563
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.006583750236937,
+                    -0.01038033485354565
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 90,
+                "loss": 0.46511086603650126,
+                "matrix": [
+                  [
+                    6.189705378843602e-17,
+                    0.0,
+                    1.0108556006765568,
+                    -0.0013564410971049143
+                  ],
+                  [
+                    0.0,
+                    1.0108556006765568,
+                    0.0,
+                    0.004440033741124189
+                  ],
+                  [
+                    -1.0108556006765568,
+                    0.0,
+                    6.189705378843602e-17,
+                    0.06391737230441093
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 180,
+                "loss": 0.2319748140250737,
+                "matrix": [
+                  [
+                    -1.0051010980777844,
+                    0.0,
+                    1.2308938425804487e-16,
+                    0.04911452304055126
+                  ],
+                  [
+                    0.0,
+                    1.0051010980777844,
+                    0.0,
+                    0.011178098669933165
+                  ],
+                  [
+                    -1.2308938425804487e-16,
+                    0.0,
+                    -1.0051010980777844,
+                    0.03895277472730188
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 270,
+                "loss": 0.46920377768334903,
+                "matrix": [
+                  [
+                    -1.8306516766370677e-16,
+                    0.0,
+                    -0.9965603567829455,
+                    0.04832569560141543
+                  ],
+                  [
+                    0.0,
+                    0.9965603567829455,
+                    0.0,
+                    0.0038581639987029562
+                  ],
+                  [
+                    0.9965603567829455,
+                    0.0,
+                    -1.8306516766370677e-16,
+                    -0.057820416255060576
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "reserved_used": false,
+            "limitation": "Known source bounds provide scale/center; discrete yaw chosen by training silhouettes, not semantic confirmation."
+          },
+          "native_sha256": "d2a1b1ea2fae794a7cc5f525e07bcf2ee4253b07de13f8b62a4d6066c017df41"
+        },
+        "joint_canvas": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.9406264254219249,
+              "contour_pixels": 1.2500360692382322,
+              "thin_recall": 1.0,
+              "thin_samples": 48,
+              "reference_pixels": 37927,
+              "rendered_pixels": 38654
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.9131927415399705,
+              "contour_pixels": 1.894082670593376,
+              "thin_recall": 0.6290322580645161,
+              "thin_samples": 62,
+              "reference_pixels": 36057,
+              "rendered_pixels": 38062
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.8950896968357461,
+              "contour_pixels": 2.360435108308334,
+              "thin_recall": 0.34782608695652173,
+              "thin_samples": 23,
+              "reference_pixels": 25046,
+              "rendered_pixels": 26400
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.9505430392244861,
+              "contour_pixels": 1.5658566367794218,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 32178,
+              "rendered_pixels": 33015
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.9440118746907633,
+              "contour_pixels": 1.3855178741146437,
+              "thin_recall": 1.0,
+              "thin_samples": 60,
+              "reference_pixels": 37110,
+              "rendered_pixels": 37542
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.9117190990564799,
+              "contour_pixels": 1.904360598797695,
+              "thin_recall": 0.8705882352941177,
+              "thin_samples": 85,
+              "reference_pixels": 35364,
+              "rendered_pixels": 37375
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.8744603815624565,
+              "contour_pixels": 2.5521680277409606,
+              "thin_recall": 0.07272727272727272,
+              "thin_samples": 55,
+              "reference_pixels": 26194,
+              "rendered_pixels": 27648
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.9419998170341232,
+              "contour_pixels": 1.615626883447808,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 31255,
+              "rendered_pixels": 32429
+            }
+          },
+          "stats": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "framing": "joint_canvas",
+            "steps": 8,
+            "resolution": 256,
+            "seed": 12345,
+            "seconds": 109.55,
+            "peak_torch_allocated_mib": 2514.22,
+            "native_triangles": 237252,
+            "reduction": false,
+            "fragment_cleanup": false,
+            "coordinate_system": "Y-up",
+            "conditioning_transform": {
+              "crop": [
+                33,
+                40,
+                466,
+                473
+              ],
+              "scale": 1.1824480369515011,
+              "pixel_affine": [
+                [
+                  1.1824480369515011,
+                  0.0,
+                  -38.929561200923786
+                ],
+                [
+                  0.0,
+                  1.1824480369515011,
+                  -47.2066974595843
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "border": 0.15,
+              "roles": [
+                "front",
+                "left",
+                "back",
+                "right"
+              ],
+              "common_transform": true,
+              "source_canvases": [
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ]
+              ],
+              "limitation": "Preserves relations in supplied canvases; cannot undo previous independent normalizations or inconsistent drawings."
+            }
+          },
+          "new_inference_executed": true,
+          "winding": {
+            "changed_face_winding": 0,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "placement": {
+            "chosen": {
+              "yaw": 0,
+              "loss": 0.08289752084228422,
+              "matrix": [
+                [
+                  1.010479469615095,
+                  0.0,
+                  0.0,
+                  -0.004125067490006914
+                ],
+                [
+                  0.0,
+                  1.010479469615095,
+                  0.0,
+                  0.011579725758063226
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.010479469615095,
+                  -0.010369291142405354
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            "candidates": [
+              {
+                "yaw": 0,
+                "loss": 0.08289752084228422,
+                "matrix": [
+                  [
+                    1.010479469615095,
+                    0.0,
+                    0.0,
+                    -0.004125067490006914
+                  ],
+                  [
+                    0.0,
+                    1.010479469615095,
+                    0.0,
+                    0.011579725758063226
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.010479469615095,
+                    -0.010369291142405354
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 90,
+                "loss": 0.46623695816751387,
+                "matrix": [
+                  [
+                    6.259908961588225e-17,
+                    0.0,
+                    1.0223207158090997,
+                    -0.003617421348240997
+                  ],
+                  [
+                    0.0,
+                    1.0223207158090997,
+                    0.0,
+                    0.01720711728360881
+                  ],
+                  [
+                    -1.0223207158090997,
+                    0.0,
+                    6.259908961588225e-17,
+                    0.07084119242649822
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 180,
+                "loss": 0.23181213355051403,
+                "matrix": [
+                  [
+                    -1.002891394938606,
+                    0.0,
+                    1.228187736703988e-16,
+                    0.05077545283449421
+                  ],
+                  [
+                    0.0,
+                    1.002891394938606,
+                    0.0,
+                    0.020276989308135675
+                  ],
+                  [
+                    -1.228187736703988e-16,
+                    0.0,
+                    -1.002891394938606,
+                    0.02603071517840579
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 270,
+                "loss": 0.4677668930247356,
+                "matrix": [
+                  [
+                    -1.842578031705937e-16,
+                    0.0,
+                    -1.0030527620909755,
+                    0.07248724693073633
+                  ],
+                  [
+                    0.0,
+                    1.0030527620909755,
+                    0.0,
+                    0.025050480941746358
+                  ],
+                  [
+                    1.0030527620909755,
+                    0.0,
+                    -1.842578031705937e-16,
+                    -0.029674617418744807
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "reserved_used": false,
+            "limitation": "Known source bounds provide scale/center; discrete yaw chosen by training silhouettes, not semantic confirmation."
+          },
+          "native_sha256": "b59df7ba8e853593569f2293fac8ccd5f9eb0fe7a4fbfb8b69188a55871dde7c"
+        }
+      },
+      "applied_to_final_model": false,
+      "decision": {
+        "accepted": true,
+        "before": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 2.3317416526093506,
+          "mean_iou": 0.9082226086728613,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "after": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 1.744981697404575,
+          "mean_iou": 0.929363674213765,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "absolute_gain_pixels": 0.5867599552047755,
+        "all_views_stable": true,
+        "global_promotion": false,
+        "all_eight_views_stable": true,
+        "head_window_views": 0,
+        "head_window_stable": true
+      },
+      "source_unchanged": true
+    },
+    "cat": {
+      "source": "70563453-41f7-4c18-99b0-1822614d8890",
+      "domain": "coherent",
+      "transform": {
+        "crop": [
+          56,
+          66,
+          456,
+          466
+        ],
+        "scale": 1.28,
+        "pixel_affine": [
+          [
+            1.28,
+            0.0,
+            -71.54
+          ],
+          [
+            0.0,
+            1.28,
+            -84.34
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "border": 0.15,
+        "roles": [
+          "front",
+          "left",
+          "back",
+          "right"
+        ],
+        "common_transform": true,
+        "source_canvases": [
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ]
+        ],
+        "limitation": "Preserves relations in supplied canvases; cannot undo previous independent normalizations or inconsistent drawings."
+      },
+      "variants": {
+        "native": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.9506781287033728,
+              "contour_pixels": 2.056108123101186,
+              "thin_recall": 0.3333333333333333,
+              "thin_samples": 24,
+              "reference_pixels": 52233,
+              "rendered_pixels": 51467
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.9539011141379704,
+              "contour_pixels": 2.381659563120108,
+              "thin_recall": null,
+              "thin_samples": 10,
+              "reference_pixels": 59694,
+              "rendered_pixels": 60086
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.9418454760544994,
+              "contour_pixels": 2.878117902184073,
+              "thin_recall": null,
+              "thin_samples": 9,
+              "reference_pixels": 59034,
+              "rendered_pixels": 59972
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.9534780317502141,
+              "contour_pixels": 2.4343835795329047,
+              "thin_recall": null,
+              "thin_samples": 16,
+              "reference_pixels": 59162,
+              "rendered_pixels": 59461
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.949220948056736,
+              "contour_pixels": 2.179293593369138,
+              "thin_recall": null,
+              "thin_samples": 11,
+              "reference_pixels": 50486,
+              "rendered_pixels": 49971
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.9516344174557431,
+              "contour_pixels": 2.54318450522894,
+              "thin_recall": null,
+              "thin_samples": 14,
+              "reference_pixels": 58984,
+              "rendered_pixels": 59529
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.944473797179936,
+              "contour_pixels": 2.8694752019762273,
+              "thin_recall": null,
+              "thin_samples": 9,
+              "reference_pixels": 58533,
+              "rendered_pixels": 59236
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.9537138466066085,
+              "contour_pixels": 2.3839639499754997,
+              "thin_recall": null,
+              "thin_samples": 17,
+              "reference_pixels": 59616,
+              "rendered_pixels": 59879
+            }
+          },
+          "stats": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "framing": "native",
+            "steps": 8,
+            "resolution": 256,
+            "seed": 12345,
+            "seconds": 89.58,
+            "peak_torch_allocated_mib": 2514.22,
+            "native_triangles": 542498,
+            "reduction": false,
+            "fragment_cleanup": false,
+            "coordinate_system": "Y-up"
+          },
+          "new_inference_executed": false,
+          "winding": {
+            "changed_face_winding": 568,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "placement": {
+            "chosen": {
+              "yaw": 0,
+              "loss": 0.04981022485775715,
+              "matrix": [
+                [
+                  0.9931872611678267,
+                  0.0,
+                  0.0,
+                  0.0030804002219858035
+                ],
+                [
+                  0.0,
+                  0.9931872611678267,
+                  0.0,
+                  0.00038155670755284435
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.9931872611678267,
+                  -0.021824414875633136
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            "candidates": [
+              {
+                "yaw": 0,
+                "loss": 0.04981022485775715,
+                "matrix": [
+                  [
+                    0.9931872611678267,
+                    0.0,
+                    0.0,
+                    0.0030804002219858035
+                  ],
+                  [
+                    0.0,
+                    0.9931872611678267,
+                    0.0,
+                    0.00038155670755284435
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.9931872611678267,
+                    -0.021824414875633136
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 90,
+                "loss": 0.25567578807446184,
+                "matrix": [
+                  [
+                    6.15478522670415e-17,
+                    0.0,
+                    1.005152707048163,
+                    0.019251687243766642
+                  ],
+                  [
+                    0.0,
+                    1.005152707048163,
+                    0.0,
+                    0.008103991848645627
+                  ],
+                  [
+                    -1.005152707048163,
+                    0.0,
+                    6.15478522670415e-17,
+                    -0.0463855419176892
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 180,
+                "loss": 0.17656435872757995,
+                "matrix": [
+                  [
+                    -1.0052046478827223,
+                    0.0,
+                    1.2310206545176182e-16,
+                    -0.002571368092307323
+                  ],
+                  [
+                    0.0,
+                    1.0052046478827223,
+                    0.0,
+                    0.014775233232449312
+                  ],
+                  [
+                    -1.2310206545176182e-16,
+                    0.0,
+                    -1.0052046478827223,
+                    0.014245355662486886
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 270,
+                "loss": 0.2547209757505918,
+                "matrix": [
+                  [
+                    -1.8410994889423455e-16,
+                    0.0,
+                    -1.0022478808987705,
+                    -0.016962780234800592
+                  ],
+                  [
+                    0.0,
+                    1.0022478808987705,
+                    0.0,
+                    0.021953960978973733
+                  ],
+                  [
+                    1.0022478808987705,
+                    0.0,
+                    -1.8410994889423455e-16,
+                    -0.040943028412186805
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "reserved_used": false,
+            "limitation": "Known source bounds provide scale/center; discrete yaw chosen by training silhouettes, not semantic confirmation."
+          },
+          "native_sha256": "124eff8b10b935c1cc98405cf8eb0d2a47982f26006474d7d91274e66f650779"
+        },
+        "joint_canvas": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.951507159005275,
+              "contour_pixels": 1.9908653422575093,
+              "thin_recall": 0.5,
+              "thin_samples": 24,
+              "reference_pixels": 52233,
+              "rendered_pixels": 51353
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.9536329808068938,
+              "contour_pixels": 2.3549630038429354,
+              "thin_recall": null,
+              "thin_samples": 10,
+              "reference_pixels": 59694,
+              "rendered_pixels": 60009
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.9493735407280739,
+              "contour_pixels": 2.459726827839832,
+              "thin_recall": null,
+              "thin_samples": 9,
+              "reference_pixels": 59034,
+              "rendered_pixels": 59523
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.9507625775782385,
+              "contour_pixels": 2.468462697568605,
+              "thin_recall": null,
+              "thin_samples": 16,
+              "reference_pixels": 59162,
+              "rendered_pixels": 59023
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.9426496710847372,
+              "contour_pixels": 2.4965227589689944,
+              "thin_recall": null,
+              "thin_samples": 11,
+              "reference_pixels": 50486,
+              "rendered_pixels": 49034
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.9532728870029339,
+              "contour_pixels": 2.3770363786410025,
+              "thin_recall": null,
+              "thin_samples": 14,
+              "reference_pixels": 58984,
+              "rendered_pixels": 58855
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.9486920362485711,
+              "contour_pixels": 2.7489584906092315,
+              "thin_recall": null,
+              "thin_samples": 9,
+              "reference_pixels": 58533,
+              "rendered_pixels": 59092
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.9527667304954093,
+              "contour_pixels": 2.423535673208762,
+              "thin_recall": null,
+              "thin_samples": 17,
+              "reference_pixels": 59616,
+              "rendered_pixels": 59700
+            }
+          },
+          "stats": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "framing": "joint_canvas",
+            "steps": 8,
+            "resolution": 256,
+            "seed": 12345,
+            "seconds": 116.86,
+            "peak_torch_allocated_mib": 2514.22,
+            "native_triangles": 543134,
+            "reduction": false,
+            "fragment_cleanup": false,
+            "coordinate_system": "Y-up",
+            "conditioning_transform": {
+              "crop": [
+                56,
+                66,
+                456,
+                466
+              ],
+              "scale": 1.28,
+              "pixel_affine": [
+                [
+                  1.28,
+                  0.0,
+                  -71.54
+                ],
+                [
+                  0.0,
+                  1.28,
+                  -84.34
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "border": 0.15,
+              "roles": [
+                "front",
+                "left",
+                "back",
+                "right"
+              ],
+              "common_transform": true,
+              "source_canvases": [
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ]
+              ],
+              "limitation": "Preserves relations in supplied canvases; cannot undo previous independent normalizations or inconsistent drawings."
+            }
+          },
+          "new_inference_executed": true,
+          "winding": {
+            "changed_face_winding": 428,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "placement": {
+            "chosen": {
+              "yaw": 0,
+              "loss": 0.04727945679724732,
+              "matrix": [
+                [
+                  0.9956403732639327,
+                  0.0,
+                  0.0,
+                  0.006827231287954667
+                ],
+                [
+                  0.0,
+                  0.9956403732639327,
+                  0.0,
+                  0.0004980633661747719
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.9956403732639327,
+                  -0.012272450724664642
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            "candidates": [
+              {
+                "yaw": 0,
+                "loss": 0.04727945679724732,
+                "matrix": [
+                  [
+                    0.9956403732639327,
+                    0.0,
+                    0.0,
+                    0.006827231287954667
+                  ],
+                  [
+                    0.0,
+                    0.9956403732639327,
+                    0.0,
+                    0.0004980633661747719
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.9956403732639327,
+                    -0.012272450724664642
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 90,
+                "loss": 0.2531770955016472,
+                "matrix": [
+                  [
+                    6.149249862910696e-17,
+                    0.0,
+                    1.004248713537984,
+                    0.018422916542679097
+                  ],
+                  [
+                    0.0,
+                    1.004248713537984,
+                    0.0,
+                    0.015976000524402865
+                  ],
+                  [
+                    -1.004248713537984,
+                    0.0,
+                    6.149249862910696e-17,
+                    -0.041783397765451286
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 180,
+                "loss": 0.17686609937087275,
+                "matrix": [
+                  [
+                    -0.9971161137384216,
+                    0.0,
+                    1.2211150570680061e-16,
+                    -0.0025614571187269576
+                  ],
+                  [
+                    0.0,
+                    0.9971161137384216,
+                    0.0,
+                    0.005047741003798607
+                  ],
+                  [
+                    -1.2211150570680061e-16,
+                    0.0,
+                    -0.9971161137384216,
+                    0.019070030659114928
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 270,
+                "loss": 0.25278226496594547,
+                "matrix": [
+                  [
+                    -1.8475293986267838e-16,
+                    0.0,
+                    -1.0057481607013037,
+                    -0.024069338604101053
+                  ],
+                  [
+                    0.0,
+                    1.0057481607013037,
+                    0.0,
+                    0.01582113877271591
+                  ],
+                  [
+                    1.0057481607013037,
+                    0.0,
+                    -1.8475293986267838e-16,
+                    -0.032627293927399166
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "reserved_used": false,
+            "limitation": "Known source bounds provide scale/center; discrete yaw chosen by training silhouettes, not semantic confirmation."
+          },
+          "native_sha256": "898370de0012ddf2e49aba62471f8aee2dad80b5f3ca80fe1b5f3dbbdcd7795b"
+        }
+      },
+      "applied_to_final_model": false,
+      "decision": {
+        "accepted": false,
+        "before": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 2.4357978994643634,
+          "mean_iou": 0.953181852487634,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "after": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 2.4059994383153263,
+          "mean_iou": 0.952608793970869,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "absolute_gain_pixels": 0.02979846114903717,
+        "all_views_stable": true,
+        "global_promotion": false,
+        "all_eight_views_stable": false,
+        "head_window_views": 0,
+        "head_window_stable": true
+      },
+      "source_unchanged": true
+    },
+    "capy": {
+      "source": "58e682a2-907f-4925-98d4-373c755b190e",
+      "domain": "coherent",
+      "transform": {
+        "crop": [
+          56,
+          68,
+          455,
+          467
+        ],
+        "scale": 1.2832080200501252,
+        "pixel_affine": [
+          [
+            1.2832080200501252,
+            0.0,
+            -71.71804511278195
+          ],
+          [
+            0.0,
+            1.2832080200501252,
+            -87.11654135338345
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "border": 0.15,
+        "roles": [
+          "front",
+          "left",
+          "back",
+          "right"
+        ],
+        "common_transform": true,
+        "source_canvases": [
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ]
+        ],
+        "limitation": "Preserves relations in supplied canvases; cannot undo previous independent normalizations or inconsistent drawings."
+      },
+      "variants": {
+        "native": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.9561387522021748,
+              "contour_pixels": 1.8149764460697981,
+              "thin_recall": null,
+              "thin_samples": 3,
+              "reference_pixels": 47961,
+              "rendered_pixels": 48639
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.9617710616731184,
+              "contour_pixels": 2.0440482229421977,
+              "thin_recall": null,
+              "thin_samples": 2,
+              "reference_pixels": 62733,
+              "rendered_pixels": 63454
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.9505041386802123,
+              "contour_pixels": 2.4593274538654857,
+              "thin_recall": null,
+              "thin_samples": 2,
+              "reference_pixels": 62795,
+              "rendered_pixels": 64688
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.9599476274608784,
+              "contour_pixels": 2.206724632604092,
+              "thin_recall": null,
+              "thin_samples": 5,
+              "reference_pixels": 61969,
+              "rendered_pixels": 62276
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.953290343915344,
+              "contour_pixels": 2.0515389571120832,
+              "thin_recall": null,
+              "thin_samples": 2,
+              "reference_pixels": 47504,
+              "rendered_pixels": 47004
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.9587365633767299,
+              "contour_pixels": 2.29102762874295,
+              "thin_recall": null,
+              "thin_samples": 3,
+              "reference_pixels": 61927,
+              "rendered_pixels": 62347
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.9518512267349977,
+              "contour_pixels": 2.34713141655759,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 62677,
+              "rendered_pixels": 64531
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.9627584916253392,
+              "contour_pixels": 1.9455272191489468,
+              "thin_recall": null,
+              "thin_samples": 11,
+              "reference_pixels": 62665,
+              "rendered_pixels": 63191
+            }
+          },
+          "stats": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "framing": "native",
+            "steps": 8,
+            "resolution": 256,
+            "seed": 12345,
+            "seconds": 90.67,
+            "peak_torch_allocated_mib": 2514.22,
+            "native_triangles": 575262,
+            "reduction": false,
+            "fragment_cleanup": false,
+            "coordinate_system": "Y-up"
+          },
+          "new_inference_executed": false,
+          "winding": {
+            "changed_face_winding": 0,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "placement": {
+            "chosen": {
+              "yaw": 0,
+              "loss": 0.04453589363891104,
+              "matrix": [
+                [
+                  1.0007090953782873,
+                  0.0,
+                  0.0,
+                  0.004119359876240685
+                ],
+                [
+                  0.0,
+                  1.0007090953782873,
+                  0.0,
+                  -0.0006441891985533507
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0007090953782873,
+                  -0.008041971883428218
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            "candidates": [
+              {
+                "yaw": 0,
+                "loss": 0.04453589363891104,
+                "matrix": [
+                  [
+                    1.0007090953782873,
+                    0.0,
+                    0.0,
+                    0.004119359876240685
+                  ],
+                  [
+                    0.0,
+                    1.0007090953782873,
+                    0.0,
+                    -0.0006441891985533507
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0007090953782873,
+                    -0.008041971883428218
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 90,
+                "loss": 0.32454062777101866,
+                "matrix": [
+                  [
+                    6.163323368784537e-17,
+                    0.0,
+                    1.0065470914676269,
+                    -0.0021897831895960956
+                  ],
+                  [
+                    0.0,
+                    1.0065470914676269,
+                    0.0,
+                    0.004587238662669688
+                  ],
+                  [
+                    -1.0065470914676269,
+                    0.0,
+                    6.163323368784537e-17,
+                    -0.00503678031227156
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 180,
+                "loss": 0.16223069736180312,
+                "matrix": [
+                  [
+                    -0.9990296013978547,
+                    0.0,
+                    1.2234584036053388e-16,
+                    -0.001495574608360072
+                  ],
+                  [
+                    0.0,
+                    0.9990296013978547,
+                    0.0,
+                    -0.007086530725740388
+                  ],
+                  [
+                    -1.2234584036053388e-16,
+                    0.0,
+                    -0.9990296013978547,
+                    0.03184792151238151
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 270,
+                "loss": 0.32384545775647533,
+                "matrix": [
+                  [
+                    -1.837752643786981e-16,
+                    0.0,
+                    -1.0004259432550926,
+                    0.003623152268358471
+                  ],
+                  [
+                    0.0,
+                    1.0004259432550926,
+                    0.0,
+                    -0.0021153501177125014
+                  ],
+                  [
+                    1.0004259432550926,
+                    0.0,
+                    -1.837752643786981e-16,
+                    -0.0011651494093866798
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "reserved_used": false,
+            "limitation": "Known source bounds provide scale/center; discrete yaw chosen by training silhouettes, not semantic confirmation."
+          },
+          "native_sha256": "332d9f542bb0415ed214635c2b32d4d34fc0e0d7d8737589244b42a410af6d2d"
+        },
+        "joint_canvas": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.956803720019579,
+              "contour_pixels": 1.7022512693169287,
+              "thin_recall": null,
+              "thin_samples": 3,
+              "reference_pixels": 47961,
+              "rendered_pixels": 47985
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.9607085900121956,
+              "contour_pixels": 2.082609245496669,
+              "thin_recall": null,
+              "thin_samples": 2,
+              "reference_pixels": 62733,
+              "rendered_pixels": 62670
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.9524977251345641,
+              "contour_pixels": 2.2751404674265405,
+              "thin_recall": null,
+              "thin_samples": 2,
+              "reference_pixels": 62795,
+              "rendered_pixels": 63803
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.957876706897372,
+              "contour_pixels": 2.334090944599893,
+              "thin_recall": null,
+              "thin_samples": 5,
+              "reference_pixels": 61969,
+              "rendered_pixels": 61481
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.9512164846077458,
+              "contour_pixels": 2.124621132270001,
+              "thin_recall": null,
+              "thin_samples": 2,
+              "reference_pixels": 47504,
+              "rendered_pixels": 46810
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.9579350509590429,
+              "contour_pixels": 2.3132743654147614,
+              "thin_recall": null,
+              "thin_samples": 3,
+              "reference_pixels": 61927,
+              "rendered_pixels": 61791
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.9536668210591324,
+              "contour_pixels": 2.198230878520337,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 62677,
+              "rendered_pixels": 63862
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.9608535895986433,
+              "contour_pixels": 2.0211027908924555,
+              "thin_recall": null,
+              "thin_samples": 11,
+              "reference_pixels": 62665,
+              "rendered_pixels": 62210
+            }
+          },
+          "stats": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "framing": "joint_canvas",
+            "steps": 8,
+            "resolution": 256,
+            "seed": 12345,
+            "seconds": 110.92,
+            "peak_torch_allocated_mib": 2514.22,
+            "native_triangles": 532726,
+            "reduction": false,
+            "fragment_cleanup": false,
+            "coordinate_system": "Y-up",
+            "conditioning_transform": {
+              "crop": [
+                56,
+                68,
+                455,
+                467
+              ],
+              "scale": 1.2832080200501252,
+              "pixel_affine": [
+                [
+                  1.2832080200501252,
+                  0.0,
+                  -71.71804511278195
+                ],
+                [
+                  0.0,
+                  1.2832080200501252,
+                  -87.11654135338345
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "border": 0.15,
+              "roles": [
+                "front",
+                "left",
+                "back",
+                "right"
+              ],
+              "common_transform": true,
+              "source_canvases": [
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ]
+              ],
+              "limitation": "Preserves relations in supplied canvases; cannot undo previous independent normalizations or inconsistent drawings."
+            }
+          },
+          "new_inference_executed": true,
+          "winding": {
+            "changed_face_winding": 0,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "placement": {
+            "chosen": {
+              "yaw": 0,
+              "loss": 0.0458864088706138,
+              "matrix": [
+                [
+                  0.9983055447950449,
+                  0.0,
+                  0.0,
+                  0.0025563830082709553
+                ],
+                [
+                  0.0,
+                  0.9983055447950449,
+                  0.0,
+                  -0.008462124926098241
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.9983055447950449,
+                  -0.00523774807961814
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            "candidates": [
+              {
+                "yaw": 0,
+                "loss": 0.0458864088706138,
+                "matrix": [
+                  [
+                    0.9983055447950449,
+                    0.0,
+                    0.0,
+                    0.0025563830082709553
+                  ],
+                  [
+                    0.0,
+                    0.9983055447950449,
+                    0.0,
+                    -0.008462124926098241
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.9983055447950449,
+                    -0.00523774807961814
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 90,
+                "loss": 0.3210711876157401,
+                "matrix": [
+                  [
+                    6.153306382945363e-17,
+                    0.0,
+                    1.0049111935342556,
+                    -0.001847209641547744
+                  ],
+                  [
+                    0.0,
+                    1.0049111935342556,
+                    0.0,
+                    -0.0002088177569397739
+                  ],
+                  [
+                    -1.0049111935342556,
+                    0.0,
+                    6.153306382945363e-17,
+                    -0.003820640042411021
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 180,
+                "loss": 0.162983415712612,
+                "matrix": [
+                  [
+                    -1.0052112848189727,
+                    0.0,
+                    1.2310287824203532e-16,
+                    0.0017882530524278126
+                  ],
+                  [
+                    0.0,
+                    1.0052112848189727,
+                    0.0,
+                    -0.004350197745545838
+                  ],
+                  [
+                    -1.2310287824203532e-16,
+                    0.0,
+                    -1.0052112848189727,
+                    0.02299214695421957
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 270,
+                "loss": 0.3204646915955192,
+                "matrix": [
+                  [
+                    -1.8430982242527396e-16,
+                    0.0,
+                    -1.0033359417240282,
+                    0.0020188641720764807
+                  ],
+                  [
+                    0.0,
+                    1.0033359417240282,
+                    0.0,
+                    -0.0029817433138448575
+                  ],
+                  [
+                    1.0033359417240282,
+                    0.0,
+                    -1.8430982242527396e-16,
+                    0.005754221447403621
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "reserved_used": false,
+            "limitation": "Known source bounds provide scale/center; discrete yaw chosen by training silhouettes, not semantic confirmation."
+          },
+          "native_sha256": "1a81952121a9773f00b55ba49f3e4af08d29319d4bac67fd0cbe3ff28af0c2a4"
+        }
+      },
+      "applied_to_final_model": false,
+      "decision": {
+        "accepted": false,
+        "before": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 2.1218319258595466,
+          "mean_iou": 0.9608034360340164,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "after": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 2.1877693366009447,
+          "mean_iou": 0.9593434843668135,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "absolute_gain_pixels": -0.06593741074139814,
+        "all_views_stable": false,
+        "global_promotion": false,
+        "all_eight_views_stable": false,
+        "head_window_views": 0,
+        "head_window_stable": true
+      },
+      "source_unchanged": true
+    },
+    "chest": {
+      "source": "ab425c5c-d447-4f1c-a1bb-5158c958e35c",
+      "domain": "coherent",
+      "transform": {
+        "crop": [
+          51,
+          75,
+          460,
+          484
+        ],
+        "scale": 1.2518337408312958,
+        "pixel_affine": [
+          [
+            1.2518337408312958,
+            0.0,
+            -63.71760391198044
+          ],
+          [
+            0.0,
+            1.2518337408312958,
+            -93.76161369193154
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "border": 0.15,
+        "roles": [
+          "front",
+          "left",
+          "back",
+          "right"
+        ],
+        "common_transform": true,
+        "source_canvases": [
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ]
+        ],
+        "limitation": "Preserves relations in supplied canvases; cannot undo previous independent normalizations or inconsistent drawings."
+      },
+      "variants": {
+        "native": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.9359518754423213,
+              "contour_pixels": 3.9174439988335856,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 64169,
+              "rendered_pixels": 61664
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.9320274361984799,
+              "contour_pixels": 4.316851958342947,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 62836,
+              "rendered_pixels": 62228
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.8429001127960898,
+              "contour_pixels": 8.86042428343658,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 41542,
+              "rendered_pixels": 46685
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.9222979640791291,
+              "contour_pixels": 4.976962887278551,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 63456,
+              "rendered_pixels": 63160
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.9375141944372947,
+              "contour_pixels": 3.8391824625743842,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 64902,
+              "rendered_pixels": 63065
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.9184987017074514,
+              "contour_pixels": 5.112318853462565,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 61044,
+              "rendered_pixels": 60867
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.8487079160863895,
+              "contour_pixels": 8.259297829623911,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 39462,
+              "rendered_pixels": 44168
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.9350705511155244,
+              "contour_pixels": 4.048673976432076,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 60706,
+              "rendered_pixels": 60114
+            }
+          },
+          "stats": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "framing": "native",
+            "steps": 8,
+            "resolution": 256,
+            "seed": 12345,
+            "seconds": 91.19,
+            "peak_torch_allocated_mib": 2514.22,
+            "native_triangles": 442356,
+            "reduction": false,
+            "fragment_cleanup": false,
+            "coordinate_system": "Y-up"
+          },
+          "new_inference_executed": false,
+          "winding": {
+            "changed_face_winding": 32,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "placement": {
+            "chosen": {
+              "yaw": 180,
+              "loss": 0.10660238058878128,
+              "matrix": [
+                [
+                  -0.9570151522324566,
+                  0.0,
+                  1.172005542916995e-16,
+                  0.07461407727902032
+                ],
+                [
+                  0.0,
+                  0.9570151522324566,
+                  0.0,
+                  0.01337745639676968
+                ],
+                [
+                  -1.172005542916995e-16,
+                  0.0,
+                  -0.9570151522324566,
+                  -0.012715655399919128
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            "candidates": [
+              {
+                "yaw": 0,
+                "loss": 0.10783044256902846,
+                "matrix": [
+                  [
+                    0.9571869854899019,
+                    0.0,
+                    0.0,
+                    0.025542060213864168
+                  ],
+                  [
+                    0.0,
+                    0.9571869854899019,
+                    0.0,
+                    -0.007041819177362232
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.9571869854899019,
+                    -0.018969790752756194
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 90,
+                "loss": 0.4251711123366576,
+                "matrix": [
+                  [
+                    5.842727505814476e-17,
+                    0.0,
+                    0.9541898137295439,
+                    0.043213831479404226
+                  ],
+                  [
+                    0.0,
+                    0.9541898137295439,
+                    0.0,
+                    0.04240434256491582
+                  ],
+                  [
+                    -0.9541898137295439,
+                    0.0,
+                    5.842727505814476e-17,
+                    -0.10768200919655031
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 180,
+                "loss": 0.10660238058878128,
+                "matrix": [
+                  [
+                    -0.9570151522324566,
+                    0.0,
+                    1.172005542916995e-16,
+                    0.07461407727902032
+                  ],
+                  [
+                    0.0,
+                    0.9570151522324566,
+                    0.0,
+                    0.01337745639676968
+                  ],
+                  [
+                    -1.172005542916995e-16,
+                    0.0,
+                    -0.9570151522324566,
+                    -0.012715655399919128
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 270,
+                "loss": 0.4248244812306918,
+                "matrix": [
+                  [
+                    -1.8451838264554268e-16,
+                    0.0,
+                    -1.0044712906829494,
+                    0.08559686565147977
+                  ],
+                  [
+                    0.0,
+                    1.0044712906829494,
+                    0.0,
+                    0.021058082338034897
+                  ],
+                  [
+                    1.0044712906829494,
+                    0.0,
+                    -1.8451838264554268e-16,
+                    0.011770345885287097
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "reserved_used": false,
+            "limitation": "Known source bounds provide scale/center; discrete yaw chosen by training silhouettes, not semantic confirmation."
+          },
+          "native_sha256": "afcd8f5ad919b5c61534d214c549ee989e35ac0bc17bf3c23ab3ac8bdc5819c3"
+        },
+        "joint_canvas": {
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.9559475448324863,
+              "contour_pixels": 2.6448609445174416,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 64169,
+              "rendered_pixels": 62461
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.9584411078165416,
+              "contour_pixels": 2.556354366021427,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 62836,
+              "rendered_pixels": 61337
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.941075607665037,
+              "contour_pixels": 3.1090869729726007,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 41542,
+              "rendered_pixels": 42229
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.9588705014610973,
+              "contour_pixels": 2.5628732872294235,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 63456,
+              "rendered_pixels": 61898
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.9576838437557308,
+              "contour_pixels": 2.555348520127344,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 64902,
+              "rendered_pixels": 63201
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.958340734042725,
+              "contour_pixels": 2.5558313320060058,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 61044,
+              "rendered_pixels": 60238
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.9458929004119215,
+              "contour_pixels": 2.760854482908039,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 39462,
+              "rendered_pixels": 40845
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.9596762396996441,
+              "contour_pixels": 2.457244386091306,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 60706,
+              "rendered_pixels": 59867
+            }
+          },
+          "stats": {
+            "engine": "Hunyuan3D-2mv Turbo",
+            "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+            "framing": "joint_canvas",
+            "steps": 8,
+            "resolution": 256,
+            "seed": 12345,
+            "seconds": 113.67,
+            "peak_torch_allocated_mib": 2514.22,
+            "native_triangles": 379140,
+            "reduction": false,
+            "fragment_cleanup": false,
+            "coordinate_system": "Y-up",
+            "conditioning_transform": {
+              "crop": [
+                51,
+                75,
+                460,
+                484
+              ],
+              "scale": 1.2518337408312958,
+              "pixel_affine": [
+                [
+                  1.2518337408312958,
+                  0.0,
+                  -63.71760391198044
+                ],
+                [
+                  0.0,
+                  1.2518337408312958,
+                  -93.76161369193154
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "border": 0.15,
+              "roles": [
+                "front",
+                "left",
+                "back",
+                "right"
+              ],
+              "common_transform": true,
+              "source_canvases": [
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ],
+                [
+                  512,
+                  512
+                ]
+              ],
+              "limitation": "Preserves relations in supplied canvases; cannot undo previous independent normalizations or inconsistent drawings."
+            }
+          },
+          "new_inference_executed": true,
+          "winding": {
+            "changed_face_winding": 64,
+            "vertices_exact": true,
+            "triangle_surfaces_exact": true,
+            "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+          },
+          "placement": {
+            "chosen": {
+              "yaw": 0,
+              "loss": 0.04551336206021391,
+              "matrix": [
+                [
+                  1.004114060805232,
+                  0.0,
+                  0.0,
+                  0.004625757230898741
+                ],
+                [
+                  0.0,
+                  1.004114060805232,
+                  0.0,
+                  -0.0024524923626302506
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.004114060805232,
+                  -0.008111108282032119
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "optimizer_success": true
+            },
+            "candidates": [
+              {
+                "yaw": 0,
+                "loss": 0.04551336206021391,
+                "matrix": [
+                  [
+                    1.004114060805232,
+                    0.0,
+                    0.0,
+                    0.004625757230898741
+                  ],
+                  [
+                    0.0,
+                    1.004114060805232,
+                    0.0,
+                    -0.0024524923626302506
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.004114060805232,
+                    -0.008111108282032119
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 90,
+                "loss": 0.4646829185540046,
+                "matrix": [
+                  [
+                    6.258608601130006e-17,
+                    0.0,
+                    1.0221083508302138,
+                    0.16808891625083455
+                  ],
+                  [
+                    0.0,
+                    1.0221083508302138,
+                    0.0,
+                    0.028529146269847903
+                  ],
+                  [
+                    -1.0221083508302138,
+                    0.0,
+                    6.258608601130006e-17,
+                    -0.07143434657732366
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 180,
+                "loss": 0.052846123377595706,
+                "matrix": [
+                  [
+                    -1.0028435623980891,
+                    0.0,
+                    1.228129158736349e-16,
+                    0.06412537995375518
+                  ],
+                  [
+                    0.0,
+                    1.0028435623980891,
+                    0.0,
+                    -0.0010923119230219019
+                  ],
+                  [
+                    -1.228129158736349e-16,
+                    0.0,
+                    -1.0028435623980891,
+                    -0.01564466799881321
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              },
+              {
+                "yaw": 270,
+                "loss": 0.46633890042825893,
+                "matrix": [
+                  [
+                    -1.9353866274625743e-16,
+                    0.0,
+                    -1.0535754084688287,
+                    0.04103553018485838
+                  ],
+                  [
+                    0.0,
+                    1.0535754084688287,
+                    0.0,
+                    0.011259060157776212
+                  ],
+                  [
+                    1.0535754084688287,
+                    0.0,
+                    -1.9353866274625743e-16,
+                    0.07440992541242038
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "optimizer_success": true
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "reserved_used": false,
+            "limitation": "Known source bounds provide scale/center; discrete yaw chosen by training silhouettes, not semantic confirmation."
+          },
+          "native_sha256": "fd49b6d7022ff95fc8043343dbe6a575edaed653db1718c4d7951debdf6efc5b"
+        }
+      },
+      "applied_to_final_model": false,
+      "decision": {
+        "accepted": true,
+        "before": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 4.613701918879034,
+          "mean_iou": 0.9269736632751462,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "after": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 2.533075842837041,
+          "mean_iou": 0.958832145755002,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "absolute_gain_pixels": 2.0806260760419932,
+        "all_views_stable": true,
+        "global_promotion": false,
+        "all_eight_views_stable": true,
+        "head_window_views": 0,
+        "head_window_stable": true
+      },
+      "source_unchanged": true
+    }
+  },
+  "source_summary_sha256": "5d830c1958e289296541547c492348ad489d00a41c349acfcdabde2cc7db061f"
+}

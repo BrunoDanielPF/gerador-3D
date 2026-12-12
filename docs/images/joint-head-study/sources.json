@@ -1,0 +1,102 @@
+{
+  "docs\\images\\joint-head-study\\fisher-coherent.webp": {
+    "source": "data\\experiments\\joint-canvas-coherent-v1\\fisher\\comparison.jpg",
+    "source_sha256": "2409180d69c83933a0c4e8e2555c41de2fd0132ca96a7846e345ffad1e624f78",
+    "published_sha256": "3d578d741d8e45229bff88dae950032c353570fbae6d0b22b56340b81c90fd07"
+  },
+  "docs\\images\\joint-head-study\\cat-coherent.webp": {
+    "source": "data\\experiments\\joint-canvas-coherent-v1\\cat\\comparison.jpg",
+    "source_sha256": "f16af693db27f7d5f3055352fe9e9073f997e8b825762161491bf5e4c5fc858b",
+    "published_sha256": "351d0a95477c242aa35982be3c136fa76baa1a9b9e9a8b7713c24dba8391e770"
+  },
+  "docs\\images\\joint-head-study\\capy-coherent.webp": {
+    "source": "data\\experiments\\joint-canvas-coherent-v1\\capy\\comparison.jpg",
+    "source_sha256": "e99879d722405e3a8993798227dca9c77e75a2535b39c5119db4bef5779367d3",
+    "published_sha256": "56a56b85672ec2e070e3cf9ae9a3c40ce4bb0ebf73e49c130f94c62193000a83"
+  },
+  "docs\\images\\joint-head-study\\chest-coherent.webp": {
+    "source": "data\\experiments\\joint-canvas-coherent-v1\\chest\\comparison.jpg",
+    "source_sha256": "0951ffdc636aa979b5d83d28282ed6285d4757ca2b828f54b7068cb399db2c5d",
+    "published_sha256": "0a39b427d8c1e1c80459127ae47ccad14448f3675bfbb790ae42f5af7047aca2"
+  },
+  "docs\\images\\joint-head-study\\fisher-original.webp": {
+    "source": "data\\experiments\\joint-canvas-original-v1\\fisher\\comparison.jpg",
+    "source_sha256": "0f2194eb86e3732791859964d704734e5ed55d2a42a73f907ed54af8c06a102e",
+    "published_sha256": "cb41c7b55c50c6f5487a3602fce702ecb33b89d8d9734f97a983f960fe5bf998"
+  },
+  "docs\\images\\joint-head-study\\cat-original.webp": {
+    "source": "data\\experiments\\joint-canvas-original-v1\\cat\\comparison.jpg",
+    "source_sha256": "c427e25962813e4058b724ab53784667fdbd5fd004f03bac50182ea58c0428e2",
+    "published_sha256": "5ed71cbc7711e466a455a1a29dbaad93e57b80abd497eb9a1f61979267fdc915"
+  },
+  "docs\\images\\joint-head-study\\capy-original.webp": {
+    "source": "data\\experiments\\joint-canvas-original-v1\\capy\\comparison.jpg",
+    "source_sha256": "2a0bae27366fc9e3d17d973c3ea2a419f05ecaa9483a9c745b612e39be3ca976",
+    "published_sha256": "852684b177bb18e4bd63c0a66a1f7d852539bf49a063a794822988918757f65b"
+  },
+  "docs\\images\\joint-head-study\\chest-original.webp": {
+    "source": "data\\experiments\\joint-canvas-original-v1\\chest\\comparison.jpg",
+    "source_sha256": "fc26c501cbfc0fdfe3ec363ffedbf100e59cca4c9a73d7c8c793980bd1993ca6",
+    "published_sha256": "c3fb036dced32cf54a74b09308703d6a18058ac43eed7cea1bb65ff84c36343f"
+  },
+  "docs\\images\\joint-head-study\\fisher-shape.webp": {
+    "source": "data\\experiments\\head-color-field-v2\\fisher\\shape-oriented-comparison.jpg",
+    "source_sha256": "cc04e5a3081825feac6d7acd6a7a318e5571b5d2894b0ecc1b0627a594332c69",
+    "published_sha256": "922ad04e3c0fc27b1159f22e10478d7aa6eac44fabb72bcc01850f94b6d5d0b4",
+    "rendered_inputs_sha256": {
+      "data\\experiments\\front-head-axes-v1\\fisher\\base_front_fit-aligned.glb": "037144a00fe453f106fba26ac0d4fe1815154304198bc163b0372d4f3e9de5d3",
+      "data\\experiments\\head-color-field-v2\\fisher\\learned.glb": "c1943ef73abee4b0616c7d185a6fc7f1477fe31d1489da858f845b6e0b313ce8",
+      "data\\experiments\\front-head-axes-v1\\fisher\\hunyuan-mini-single-aligned.glb": "4a33376da765b782585a8f1132f9fc91e8fca76848ce1f360ef85ee82caf9ad5"
+    }
+  },
+  "docs\\images\\joint-head-study\\fisher-appearance.webp": {
+    "source": "data\\experiments\\head-color-field-v2\\fisher\\comparison.jpg",
+    "source_sha256": "315648295dbbfbba97d6f14a8a8e90da07ce7931e07bd7a0b5e90e6388e06a94",
+    "published_sha256": "a5e6ae31a272c05f119e2f09f12085d81f3be8ca24b985dddbe4869e2263d5b0"
+  },
+  "docs\\images\\joint-head-study\\fisher-all-views.webp": {
+    "source": "data\\experiments\\head-color-field-v2\\fisher\\all-views.jpg",
+    "source_sha256": "abb262b6943c4fa8d0df5014ba35d744211e93e4f93fc469bc8a7a5b3aa710ae",
+    "published_sha256": "79f7f1c5bcc5857bf11077abdd65e619f45b8eba2bfba92048274c0ea0b2f6d6"
+  },
+  "docs\\images\\joint-head-study\\cat-shape.webp": {
+    "source": "data\\experiments\\head-color-field-v2\\cat\\shape-oriented-comparison.jpg",
+    "source_sha256": "05ac6eb14141e7782ac610d32f883e1a2fcea813f7420ac11d14be79ff15a690",
+    "published_sha256": "6ab97617c7811ea13978d1da5a7937f3a83027597b773d836de442174851eb7f",
+    "rendered_inputs_sha256": {
+      "data\\experiments\\front-head-axes-v1\\cat\\base_front_fit-aligned.glb": "3592b7c76bbb5695059c25f47995bd09d7d4f36b96d9fe774b75bd5330312f79",
+      "data\\experiments\\head-color-field-v2\\cat\\learned.glb": "7ebf3c1da6f57645d49ca793a222491893223ad0c55af1e3a6e1bd8caa10973e",
+      "data\\experiments\\front-head-axes-v1\\cat\\hunyuan-mini-single-aligned.glb": "8c65b59b6d454aed17ee217e9cb1095f6b7e86dfa7954ee23a59d5a5335d3210"
+    }
+  },
+  "docs\\images\\joint-head-study\\cat-appearance.webp": {
+    "source": "data\\experiments\\head-color-field-v2\\cat\\comparison.jpg",
+    "source_sha256": "1b661ee0ee20647ec966538fd6fbf9b47d513ef74ce6cf1ff69f5288229d0181",
+    "published_sha256": "68fb0a4a72885ff273070497140fb64c4dee120f3129b40fb9e27e4ad64d0696"
+  },
+  "docs\\images\\joint-head-study\\cat-all-views.webp": {
+    "source": "data\\experiments\\head-color-field-v2\\cat\\all-views.jpg",
+    "source_sha256": "e971c64591f6e665e694a06e192127dca313bd5fbf0e9e0a0f4c60b2a284b009",
+    "published_sha256": "687be51a597c86a717b61b0357725df55ceaca7b67f8642153f55b7dbda36811"
+  },
+  "docs\\images\\joint-head-study\\capy-shape.webp": {
+    "source": "data\\experiments\\head-color-field-v2\\capy\\shape-oriented-comparison.jpg",
+    "source_sha256": "e7027db56f2fd5fb007847d541df0e8d34969498bd35b14ab3bdd1dc8d1fd2c5",
+    "published_sha256": "903d8dbe587df10c67721be31d461cc887c7ed4a42e8d2b5ea5839bc026943ba",
+    "rendered_inputs_sha256": {
+      "data\\experiments\\front-head-axes-v1\\capy\\base_front_fit-aligned.glb": "ca531f31a65ea1ff8e871541a558c4cef9a66acca3293c6d1d6c39800633d659",
+      "data\\experiments\\head-color-field-v2\\capy\\learned.glb": "78e43eb5798ee58ac0be313fb5a7356d9cd6e3e6c16301efe03672fd04441c87",
+      "data\\experiments\\front-head-axes-v1\\capy\\hunyuan-mini-single-aligned.glb": "c7b18fdc2667494ce631302ff4835ce29eb02a63a467f74ac30526297ff3dfa3"
+    }
+  },
+  "docs\\images\\joint-head-study\\capy-appearance.webp": {
+    "source": "data\\experiments\\head-color-field-v2\\capy\\comparison.jpg",
+    "source_sha256": "c577cde85523b14f53d689c17c76599f7183cf33467257ccdd6210945b6ecb87",
+    "published_sha256": "5c19d57acc5d362e43ea10f38578153b76d200de05b19303c2f4eb29caf0cc6a"
+  },
+  "docs\\images\\joint-head-study\\capy-all-views.webp": {
+    "source": "data\\experiments\\head-color-field-v2\\capy\\all-views.jpg",
+    "source_sha256": "c4ee6b32aa12661c3eb3a901977005d8dd65f69d0b3d41762d00705c9c104f66",
+    "published_sha256": "0bb379b820f9e24cdddd7c81c39946249dc122b3b500c5d55babc2e00418dd37"
+  }
+}

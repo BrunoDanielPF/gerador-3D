@@ -2,6 +2,14 @@
 
 O processo deste projeto compara versões reais, preserva os resultados anteriores e separa aparência de geometria. Melhorias não são aprovadas apenas por uma imagem renderizada na vista usada pela projeção.
 
+## Rodada de 12/12/2026: enquadramento e reconstrução facial
+
+Transformação afim comum das vistas: dois de quatro controles coerentes passaram no critério local; nenhum dos quatro desenhos originais passou. Posições de superfície melhoraram na média dos quatro alvos conhecidos, sem autorização de adoção. Hipótese paralela reduziu conflitos laterais, mas deixou erro nas oblíquas e permanece sem calibração.
+
+Cabeças geradas da frente ampliada recuperaram relevo facial em alguns casos, porém perderam fidelidade nas outras vistas. Foram executadas seis inferências locais e corrigida uma avaliação com yaw incorreto, sem descartar o registro anterior. Aparência aprendida consultada na mesma superfície mostrou maior continuidade visual em regiões do pescador, mas erro RGB reservado maior que a projeção cardinal. Uma orientação de faces invertida foi corrigida no experimento da capivara; buracos e forma continuam pendentes.
+
+Nenhum perfil substituiu o padrão. O próximo teste separa o posicionamento 3D herdado do mestre antigo da forma da cabeça nova, usando caches, cardinais para ajuste e oblíquas reservadas. [Comparações reais, limites e resultados](ENQUADRAMENTO-E-CABECAS-FRONTAIS.md).
+
 | Ciclo | Resultado | Limitação principal |
 |---|---|---|
 | TripoSR + cores nos vértices | Pipeline local e importação Godot funcionais | Perda forte de detalhes e volume aproximado |

@@ -1,0 +1,503 @@
+{
+  "manifest": {
+    "status": "completed",
+    "input_sha256": {
+      "data\\experiments\\coherent-controls-v1\\fisher\\source.glb": "8faf1e07d6daa18d8b23bd392a92566f72fc736b871c3cd4f7199c839bc57553",
+      "data\\experiments\\coherent-controls-v1\\fisher\\report.json": "d493ce6bd012db1b1f107aeab19338b777eb73212dbf1f09417d11b1b7833743",
+      "data\\experiments\\joint-canvas-coherent-v1\\fisher\\report.json": "ec3dc714992f66b845b7c538c876b0909802368856fe9846acd7446d1543e63d",
+      "data\\experiments\\joint-canvas-coherent-v1\\fisher\\native-aligned.glb": "8397d4dddaafef66eadc06b22a6f05316253dcea260ce26a27d645d567af1046",
+      "data\\experiments\\joint-canvas-coherent-v1\\fisher\\joint_canvas-aligned.glb": "49a67e3995b10ff764453984dbd4afebef81995294c0dfc6eed236bdfb378eaa",
+      "data\\experiments\\coherent-controls-v1\\cat\\source.glb": "3080b72711315b120fc507bd1503f8bfa8678cbcc947dc2cb782175f1dd61b42",
+      "data\\experiments\\coherent-controls-v1\\cat\\report.json": "ca4e9e1072a40bfada74386abcbb4f2a55b687dca09c4d2f0ac63098d8d491f9",
+      "data\\experiments\\joint-canvas-coherent-v1\\cat\\report.json": "4625fae3bcc9f8e4d5294316edadd2460ab501a4635790b7845d5215e6b469b6",
+      "data\\experiments\\joint-canvas-coherent-v1\\cat\\native-aligned.glb": "6c82a17a7c8a361037a1d52d174d0d4eef79c2bcb5fbce70a1fc52a2e6e10c18",
+      "data\\experiments\\joint-canvas-coherent-v1\\cat\\joint_canvas-aligned.glb": "b582e460ed78b0b12e5f5bd3099704bbe011ec73286ab8e750f2b269dabd8984",
+      "data\\experiments\\coherent-controls-v1\\capy\\source.glb": "a09dd59ecefcc07539127a6890190f4f3a24e7afb1135b738220d93abae84ca5",
+      "data\\experiments\\coherent-controls-v1\\capy\\report.json": "7cb9b40941039de3deeaebbd96553ebff7b8dbf0fc1f7f05284d2c74352e5af1",
+      "data\\experiments\\joint-canvas-coherent-v1\\capy\\report.json": "c5b19775b1058155d789bb5f566ccbad071d1da0d872e04bbe1a63cc2a5e2047",
+      "data\\experiments\\joint-canvas-coherent-v1\\capy\\native-aligned.glb": "3af38d91f3fc867d5bf5f01a2c5a4ff61793e9314a16ca34fd74b2f0ddc5d614",
+      "data\\experiments\\joint-canvas-coherent-v1\\capy\\joint_canvas-aligned.glb": "770a09e2e442d2429d8f14a4ff7144cee03316f56425d081932796a33a85dfa2",
+      "data\\experiments\\coherent-controls-v1\\chest\\source.glb": "dd927bc6b80b0615a6a1f1c9f935dd827d05e7ca6af0da3f357a24fb970b3ba3",
+      "data\\experiments\\coherent-controls-v1\\chest\\report.json": "82e2e7b9d766e5a1cb82ed44c03dfa8484ada6174eb6841210902892cff8f8f3",
+      "data\\experiments\\joint-canvas-coherent-v1\\chest\\report.json": "1f3ff1c154ff409c9e98b81e22caa1aaf43abcc8d6c6b435b691efbf88117cc4",
+      "data\\experiments\\joint-canvas-coherent-v1\\chest\\native-aligned.glb": "c5a637b17c2a1de4b9a18a74935b3ad37210583d1ba02ecdead033041a935961",
+      "data\\experiments\\joint-canvas-coherent-v1\\chest\\joint_canvas-aligned.glb": "bb9b1d61b1a148e62b63b6ca3b97b09c4870f2bcacfc926bf55780c1c7dc5453"
+    },
+    "code_sha256": {
+      "scripts/audit_joint_canvas_depth.py": "35dd86bcde4b2dc026575327d5feb1ad7ad15ee8a370bafc38421641b63aa96e"
+    },
+    "reserved_roles": [
+      "front_left",
+      "back_left",
+      "back_right",
+      "front_right"
+    ],
+    "new_inference": false,
+    "applied_to_production": false,
+    "limitation": "Secondary audit of shared visible pixels. Known mesh/cameras only; coverage changes and concavities require joint silhouette review. No anatomical semantic certification.",
+    "source_unchanged": true
+  },
+  "results": {
+    "fisher": {
+      "metrics": {
+        "front": {
+          "shared_pixels": 33361,
+          "target_pixels": 37927,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.018783951178193092,
+            "p95_relative": 0.03691677376627922
+          },
+          "joint_canvas": {
+            "mean_relative": 0.01603962481021881,
+            "p95_relative": 0.033978093415498734
+          }
+        },
+        "front_left": {
+          "shared_pixels": 31542,
+          "target_pixels": 36057,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.021364107728004456,
+            "p95_relative": 0.058653611689805984
+          },
+          "joint_canvas": {
+            "mean_relative": 0.017191698774695396,
+            "p95_relative": 0.05390771105885506
+          }
+        },
+        "left": {
+          "shared_pixels": 21757,
+          "target_pixels": 25046,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.0243679266422987,
+            "p95_relative": 0.10075602680444717
+          },
+          "joint_canvas": {
+            "mean_relative": 0.018422795459628105,
+            "p95_relative": 0.06476946920156479
+          }
+        },
+        "back_left": {
+          "shared_pixels": 29683,
+          "target_pixels": 32178,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.008839565329253674,
+            "p95_relative": 0.023345738649368286
+          },
+          "joint_canvas": {
+            "mean_relative": 0.00763274310156703,
+            "p95_relative": 0.021097321063280106
+          }
+        },
+        "back": {
+          "shared_pixels": 32785,
+          "target_pixels": 37110,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.007442816160619259,
+            "p95_relative": 0.02105768397450447
+          },
+          "joint_canvas": {
+            "mean_relative": 0.006490898784250021,
+            "p95_relative": 0.01865304633975029
+          }
+        },
+        "back_right": {
+          "shared_pixels": 30828,
+          "target_pixels": 35364,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.006217659451067448,
+            "p95_relative": 0.017706532031297684
+          },
+          "joint_canvas": {
+            "mean_relative": 0.006447731517255306,
+            "p95_relative": 0.018348954617977142
+          }
+        },
+        "right": {
+          "shared_pixels": 22100,
+          "target_pixels": 26194,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.009914710186421871,
+            "p95_relative": 0.03347169607877731
+          },
+          "joint_canvas": {
+            "mean_relative": 0.00920107588171959,
+            "p95_relative": 0.031752340495586395
+          }
+        },
+        "front_right": {
+          "shared_pixels": 28651,
+          "target_pixels": 31255,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.02533704973757267,
+            "p95_relative": 0.11152665317058563
+          },
+          "joint_canvas": {
+            "mean_relative": 0.02263103798031807,
+            "p95_relative": 0.08838731050491333
+          }
+        }
+      },
+      "reserved_means": {
+        "native": 0.015439595561474562,
+        "joint_canvas": 0.01347580284345895
+      },
+      "all_views_valid": true,
+      "mean_depth_improved": true,
+      "global_promotion": false
+    },
+    "cat": {
+      "metrics": {
+        "front": {
+          "shared_pixels": 48067,
+          "target_pixels": 52233,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.008256208151578903,
+            "p95_relative": 0.01981375366449356
+          },
+          "joint_canvas": {
+            "mean_relative": 0.008767717517912388,
+            "p95_relative": 0.023974640294909477
+          }
+        },
+        "front_left": {
+          "shared_pixels": 56118,
+          "target_pixels": 59694,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.012578567489981651,
+            "p95_relative": 0.04301414638757706
+          },
+          "joint_canvas": {
+            "mean_relative": 0.011754175648093224,
+            "p95_relative": 0.033889174461364746
+          }
+        },
+        "left": {
+          "shared_pixels": 55004,
+          "target_pixels": 59034,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.014938831329345703,
+            "p95_relative": 0.04433676600456238
+          },
+          "joint_canvas": {
+            "mean_relative": 0.013030246831476688,
+            "p95_relative": 0.04167310148477554
+          }
+        },
+        "back_left": {
+          "shared_pixels": 55358,
+          "target_pixels": 59162,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.021747875958681107,
+            "p95_relative": 0.06456611305475235
+          },
+          "joint_canvas": {
+            "mean_relative": 0.01694847270846367,
+            "p95_relative": 0.05693076178431511
+          }
+        },
+        "back": {
+          "shared_pixels": 46076,
+          "target_pixels": 50486,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.023976998403668404,
+            "p95_relative": 0.09295807033777237
+          },
+          "joint_canvas": {
+            "mean_relative": 0.019090116024017334,
+            "p95_relative": 0.084175705909729
+          }
+        },
+        "back_right": {
+          "shared_pixels": 55300,
+          "target_pixels": 58984,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.020847389474511147,
+            "p95_relative": 0.06730229407548904
+          },
+          "joint_canvas": {
+            "mean_relative": 0.016767749562859535,
+            "p95_relative": 0.05783463642001152
+          }
+        },
+        "right": {
+          "shared_pixels": 54539,
+          "target_pixels": 58533,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.013503232039511204,
+            "p95_relative": 0.03739820420742035
+          },
+          "joint_canvas": {
+            "mean_relative": 0.011578936129808426,
+            "p95_relative": 0.037051644176244736
+          }
+        },
+        "front_right": {
+          "shared_pixels": 55842,
+          "target_pixels": 59616,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.012465088628232479,
+            "p95_relative": 0.0410737507045269
+          },
+          "joint_canvas": {
+            "mean_relative": 0.011431756429374218,
+            "p95_relative": 0.03627249225974083
+          }
+        }
+      },
+      "reserved_means": {
+        "native": 0.016909730387851596,
+        "joint_canvas": 0.014225538587197661
+      },
+      "all_views_valid": true,
+      "mean_depth_improved": true,
+      "global_promotion": false
+    },
+    "capy": {
+      "metrics": {
+        "front": {
+          "shared_pixels": 44490,
+          "target_pixels": 47961,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.014871050603687763,
+            "p95_relative": 0.04154393449425697
+          },
+          "joint_canvas": {
+            "mean_relative": 0.013970899395644665,
+            "p95_relative": 0.03823591768741608
+          }
+        },
+        "front_left": {
+          "shared_pixels": 59233,
+          "target_pixels": 62733,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.012510907836258411,
+            "p95_relative": 0.03983702510595322
+          },
+          "joint_canvas": {
+            "mean_relative": 0.011782662943005562,
+            "p95_relative": 0.03346654400229454
+          }
+        },
+        "left": {
+          "shared_pixels": 59196,
+          "target_pixels": 62795,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.009673971682786942,
+            "p95_relative": 0.03365778923034668
+          },
+          "joint_canvas": {
+            "mean_relative": 0.009997019544243813,
+            "p95_relative": 0.03407946228981018
+          }
+        },
+        "back_left": {
+          "shared_pixels": 58084,
+          "target_pixels": 61969,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.013502778485417366,
+            "p95_relative": 0.03554794192314148
+          },
+          "joint_canvas": {
+            "mean_relative": 0.012646807357668877,
+            "p95_relative": 0.03383474424481392
+          }
+        },
+        "back": {
+          "shared_pixels": 43814,
+          "target_pixels": 47504,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.014521115459501743,
+            "p95_relative": 0.0386551208794117
+          },
+          "joint_canvas": {
+            "mean_relative": 0.013088321313261986,
+            "p95_relative": 0.046959735453128815
+          }
+        },
+        "back_right": {
+          "shared_pixels": 58322,
+          "target_pixels": 61927,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.013894734904170036,
+            "p95_relative": 0.03508726507425308
+          },
+          "joint_canvas": {
+            "mean_relative": 0.013236242346465588,
+            "p95_relative": 0.03423105925321579
+          }
+        },
+        "right": {
+          "shared_pixels": 59187,
+          "target_pixels": 62677,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.010869240388274193,
+            "p95_relative": 0.03561180830001831
+          },
+          "joint_canvas": {
+            "mean_relative": 0.010831842198967934,
+            "p95_relative": 0.03309730440378189
+          }
+        },
+        "front_right": {
+          "shared_pixels": 58905,
+          "target_pixels": 62665,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.01305608730763197,
+            "p95_relative": 0.039895523339509964
+          },
+          "joint_canvas": {
+            "mean_relative": 0.012494297698140144,
+            "p95_relative": 0.035660501569509506
+          }
+        }
+      },
+      "reserved_means": {
+        "native": 0.013241127133369446,
+        "joint_canvas": 0.012540002586320043
+      },
+      "all_views_valid": true,
+      "mean_depth_improved": true,
+      "global_promotion": false
+    },
+    "chest": {
+      "metrics": {
+        "front": {
+          "shared_pixels": 58383,
+          "target_pixels": 64169,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.03734211623668671,
+            "p95_relative": 0.05192270874977112
+          },
+          "joint_canvas": {
+            "mean_relative": 0.009503910318017006,
+            "p95_relative": 0.017568523064255714
+          }
+        },
+        "front_left": {
+          "shared_pixels": 58080,
+          "target_pixels": 62836,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.04837276414036751,
+            "p95_relative": 0.07868806272745132
+          },
+          "joint_canvas": {
+            "mean_relative": 0.012200446799397469,
+            "p95_relative": 0.028407197445631027
+          }
+        },
+        "left": {
+          "shared_pixels": 38729,
+          "target_pixels": 41542,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.025868836790323257,
+            "p95_relative": 0.035998620092868805
+          },
+          "joint_canvas": {
+            "mean_relative": 0.006285117007791996,
+            "p95_relative": 0.022509248927235603
+          }
+        },
+        "back_left": {
+          "shared_pixels": 58588,
+          "target_pixels": 63456,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.05922530218958855,
+            "p95_relative": 0.09391272813081741
+          },
+          "joint_canvas": {
+            "mean_relative": 0.013592762872576714,
+            "p95_relative": 0.030440621078014374
+          }
+        },
+        "back": {
+          "shared_pixels": 59336,
+          "target_pixels": 64902,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.048945289105176926,
+            "p95_relative": 0.0601712167263031
+          },
+          "joint_canvas": {
+            "mean_relative": 0.010898779146373272,
+            "p95_relative": 0.018737562000751495
+          }
+        },
+        "back_right": {
+          "shared_pixels": 56216,
+          "target_pixels": 61044,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.06161396577954292,
+            "p95_relative": 0.10431519150733948
+          },
+          "joint_canvas": {
+            "mean_relative": 0.016727501526474953,
+            "p95_relative": 0.03680860251188278
+          }
+        },
+        "right": {
+          "shared_pixels": 36925,
+          "target_pixels": 39462,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.02728850767016411,
+            "p95_relative": 0.05666821077466011
+          },
+          "joint_canvas": {
+            "mean_relative": 0.011705417186021805,
+            "p95_relative": 0.0398118756711483
+          }
+        },
+        "front_right": {
+          "shared_pixels": 56153,
+          "target_pixels": 60706,
+          "valid": true,
+          "native": {
+            "mean_relative": 0.05114690959453583,
+            "p95_relative": 0.08916231244802475
+          },
+          "joint_canvas": {
+            "mean_relative": 0.01501663401722908,
+            "p95_relative": 0.036199238151311874
+          }
+        }
+      },
+      "reserved_means": {
+        "native": 0.0550897354260087,
+        "joint_canvas": 0.014384336303919554
+      },
+      "all_views_valid": true,
+      "mean_depth_improved": true,
+      "global_promotion": false
+    }
+  },
+  "source_summary_sha256": "b093dbf17f2fc7cdf369dff25e6d7054f01def1add7f1bb7d83b55234e738af8"
+}

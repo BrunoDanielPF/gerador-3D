@@ -50,6 +50,16 @@ A rodada de 11–12/12/2026 executou dez inferências sobre vistas renderizadas 
 
 [Protocolos, comparações dos quatro controles, robô reservado e limites](docs/CONTROLES-COERENTES-E-ATLAS.md). [Meta e pendências](docs/META-CONTROLES-COERENTES.md). A fidelidade de forma/pintura ainda não atingiu o objetivo de adoção. 323 testes Python e 32 JavaScript aprovados.
 
+## Enquadramento conjunto e reconstrução facial ampliada
+
+A rodada seguinte executou 18 inferências geométricas e três consultas de aparência. A normalização comum das quatro vistas melhorou contorno e posições de superfície em parte dos controles 3D conhecidos, mas não transferiu o ganho às quatro imagens originais. A hipótese de câmera paralela reduziu incompatibilidades entre pares anotados, sem validar as câmeras ou resolver as oblíquas.
+
+Recortes frontais ampliados, com TripoSR e Hunyuan Mini, recuperaram relevo facial reconhecível em alguns casos, mas perderam fidelidade nas laterais. Uma avaliação de aparência na mesma malha comparou projeção cardinal, campo de cor aprendido e combinação com pixels frontais. A combinação melhorou a frente do pescador, utilizada na pintura, mas não a média das vistas reservadas. Nenhum candidato foi promovido.
+
+![Pescador: referência e três estratégias de pintura sobre a mesma cabeça experimental](docs/images/joint-head-study/fisher-appearance.webp)
+
+[Protocolo, comparações dos quatro modelos, falhas de avaliação corrigidas e próximos experimentos](docs/ENQUADRAMENTO-E-CABECAS-FRONTAIS.md). 332 testes Python e 32 JavaScript aprovados. A meta de qualidade permanece ativa: o próximo teste separa posicionamento 3D da cabeça e erro de forma, usando as malhas armazenadas antes de novas inferências ou montagem no corpo.
+
 ## Como uma referência vira um modelo
 
 A sequência utiliza o **pescador**, com oito vistas, como estudo principal. Os recortes documentam entradas, diagnósticos e renderizações reais, incluindo as limitações observadas no protótipo.
