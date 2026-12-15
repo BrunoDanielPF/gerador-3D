@@ -403,3 +403,5 @@ O [plano de evolução](docs/PLANO-EVOLUCAO-RECONSTRUCAO.md) define hipóteses e
 O projeto integra modelos e bibliotecas de terceiros; não treinou um modelo fundacional próprio. Pesos, ambientes virtuais, uploads, anexos pessoais e resultados completos não são enviados ao Git.
 
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) reúne fontes, avisos e termos dos motores e pesos. O manifesto npm declara ISC; não há arquivo LICENSE próprio na raiz. Essa declaração não substitui as licenças dos componentes externos.
+
+Em 32 projeções pareadas, o plano indevido do gato e o achatamento do baú já aparecem antes do remesh. A próxima investigação concentra-se nas etapas até a decodificação. [Sobreposição das silhuetas e medidas](docs/FORMA-APARENCIA-NATIVA-E-UV.md#comparação-direta-do-decodificador-com-o-glb).

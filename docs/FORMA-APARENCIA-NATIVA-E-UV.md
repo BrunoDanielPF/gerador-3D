@@ -6,7 +6,7 @@ Estudo E01/E03 publicado em **15/12/2026**. O experimento avalia geração conju
 
 Implementação comunitária [trellis.cpp](https://github.com/pwilkin/trellis.cpp), tag `v0.8.1`, código `c0bed38c1578f7e36e3e50c8ff1e38fa0d47583f`. Runtime portátil CUDA 12 verificado por SHA-256; nenhum instalador de sistema executado. Pesos [ilintar/trellis2-gguf](https://huggingface.co/ilintar/trellis2-gguf), revisão `b351a711f70feb136c98297c501a69b28586e594`. Pesos e executáveis permanecem fora do repositório do projeto; licenças e termos dos modelos de origem devem ser consultados nas fontes. A implementação e os checkpoints são externos, não modelos treinados por este projeto.
 
-Configuração congelada: frente RGBA única, seed 12345, 12 passos, forma e textura 512, atlas 1024, Box UV, sem WebP, oito threads e atenção convencional. `--decim 0` desativa o orçamento de faces; `TRELLIS_RETOPO_KEEP_COMPONENTS=1` preserva componentes. O pós-processamento nativo ainda executa weld, preenchimento e remesh: os dados anteriores ao pós-processamento, a malha decodificada, os latentes e os arquivos finais foram preservados separadamente. Mais triângulos não demonstram recuperação de detalhes.
+Configuração congelada: frente RGBA única, seed 12345, 12 passos, forma e textura 512, atlas 1024, Box UV, sem WebP, oito threads e atenção convencional. `--decim 0` desativa o orçamento de faces; `TRELLIS_RETOPO_KEEP_COMPONENTS=1` preserva componentes. O pós-processamento nativo ainda executa weld, preenchimento e remesh: os dados anteriores ao pós-processamento, a malha decodificada e os arquivos finais foram preservados separadamente. Correção do registro inicial — o parâmetro --dump-slat só grava latentes na cascata de alta resolução desta versão. As execuções 512 não produziram esse arquivo. Mais triângulos não demonstram recuperação de detalhes.
 
 O primeiro piloto Q8 utilizou FlashAttention e apresentou um aviso sobre acumulação FP16 nesse hardware. O segundo desativou esse caminho; o terceiro usou os tensores-base, mantendo as demais opções. O perfil-base GGUF contém tipos mistos e não equivale à declaração de que todo tensor é FP16. O tamanho dos pesos no disco também não corresponde ao pico de VRAM.
 
@@ -102,3 +102,13 @@ Evidências: [pilotos](experimentos/native-appearance-pilots-2026-12-15.json), [
 Scripts de preparação: `prefetch_trellis_cpp.py` e `prefetch_trellis_cpp_f16.py`. Inferência: `smoke_trellis_cpp.py --attention plain`; ensaio congelado entre classes: `run_trellis_native_cases.py`. Diagnósticos: `audit_native_appearance.py`, `experiment_frozen_native_uv.py`, `evaluate_frozen_native_uv.py` e `evaluate_trellis_native_cases.py`.
 
 Os comandos exigem diretórios de saída novos e verificam hashes antes de reutilizar evidências. O replay local requer a compilação do código fixado com o alvo `post-replay`; neste ensaio foi usado MSVC/CMake, backend CPU, sem alterar o runtime de inferência. Os manifestos publicados incluem argumentos, fontes, versões e hashes, mas não redistribuem binários ou checkpoints. Imagens são renders reais, com origem registrada em [sources.json](images/native-appearance/sources.json).
+
+## Comparação direta do decodificador com o GLB
+
+O [ensaio reproduzível](../scripts/audit_decoder_surface.py) confere os hashes das duas malhas e projeta ambas nas mesmas oito câmeras por objeto, sem ajuste individual. A menor interseção sobre união (IoU) das silhuetas foi 0,9077 no pescador, 0,9623 no gato, 0,9801 na capivara e 0,9739 no baú. A medida indica concordância entre etapas. Não mede proximidade com o desenho nem detecta diferenças internas de profundidade.
+
+O plano sob o gato e a tampa achatada do baú já aparecem na malha decodificada. A investigação desses dois defeitos deve alcançar a entrada, a amostragem e o próprio decodificador. O pós-processamento também altera bordas, com maior diferença relativa no pescador.
+
+![Cinza claro indica sobreposição, laranja indica apenas a malha bruta e azul indica apenas o GLB](images/native-appearance/decoder.png)
+
+[Medidas das 32 comparações e hashes das malhas](images/native-appearance/decoder.json)
