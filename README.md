@@ -80,6 +80,16 @@ O ensaio congelado gerou pescador, gato, capivara e baú com TripoSG, 50 passos 
 
 [Configuração, custos, falha de precisão recuperada, recortes faciais e comparações dos quatro objetos](docs/TRIPOSG-E-CALIBRACAO-EQUIVALENTE.md). A próxima hipótese compara geração conjunta de forma e aparência em 3D, mantendo a avaliação da pintura separada da forma. A meta permanece ativa.
 
+## Forma e aparência conjuntas: perdas isoladas
+
+O ensaio com trellis.cpp/TRELLIS.2 gerou os quatro controles na GPU de 6 GB, preservando saídas densas de 272 mil a 5,58 milhões de triângulos. **Nenhum candidato superou os controles**, tanto com câmeras fixas quanto com orçamento equivalente de calibração. Plano indevido no gato, achatamento do baú e perda de detalhes entre vistas impediram a adoção; aumentar o número de faces não resolveu a fidelidade.
+
+Sobre a mesma superfície do pescador, um controle de bake reduziu em **64,7%** o erro RGB entre campo 3D e UV ao substituir Box UV por Xatlas, mantendo exatamente os triângulos e o tamanho do atlas. Esse ganho é restrito ao piloto comunitário: o projetor padrão já utiliza Xatlas. Detalhes ausentes no campo não são recuperados pela troca de UV.
+
+![Mesmo campo e mesma geometria do pescador: comparação real de métodos UV](docs/images/native-appearance/frozen-uv.webp)
+
+[Configuração, dez comparações reais, memória, topologia, recusas e próximas hipóteses](docs/FORMA-APARENCIA-NATIVA-E-UV.md). 340 testes Python passaram. Seguem pendentes a validação da implementação contra uma referência equivalente, o condicionamento multivista do novo motor e a qualidade necessária para congelar um candidato, transferir aparência aos LODs e validar outra entrada no Godot.
+
 ## Como uma referência vira um modelo
 
 A sequência utiliza o **pescador**, com oito vistas, como estudo principal. Os recortes documentam entradas, diagnósticos e renderizações reais, incluindo as limitações observadas no protótipo.

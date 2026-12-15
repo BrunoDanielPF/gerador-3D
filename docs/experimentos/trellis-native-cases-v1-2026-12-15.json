@@ -1,0 +1,68 @@
+{
+  "manifest": {
+    "status": "completed",
+    "conditioning_roles": [
+      "front"
+    ],
+    "placement_roles": [
+      "front",
+      "left",
+      "back",
+      "right"
+    ],
+    "reserved_roles": [
+      "front_left",
+      "back_left",
+      "back_right",
+      "front_right"
+    ],
+    "steps": 12,
+    "seed": 12345,
+    "resolution": 512,
+    "texture_resolution": 512,
+    "atlas": 1024,
+    "uv": "box",
+    "reduction": false,
+    "keep_components": true,
+    "storage_profile": "base-f16",
+    "attention": "plain",
+    "existing_fisher_reused": true,
+    "known_development_cases": true,
+    "applied_to_production": false,
+    "criteria": {
+      "minimum_gain_fraction": 0.1,
+      "minimum_gain_pixels": 0.2,
+      "maximum_per_view_iou_loss": 0.005,
+      "maximum_per_view_contour_regression": 0.05,
+      "minimum_improved_cases": 3
+    },
+    "input_sha256": {
+      "data\\experiments\\trellis-cpp-fisher-v3\\report.json": "84045b8ed4cb27f89d7a8b7e3f00cda73f7e6f7e6cc27684ba7128b03eb8aaf4",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-cpp-prefetch-f16-v1\\report.json": "59934d584ce782818605aa1842baebe9f57f7f74741cdf04c24af084499335a8"
+    },
+    "code_sha256": {
+      "scripts/run_trellis_native_cases.py": "04fef1602c5e7bf33505bf1ec1d44c42cf8ce726b625debff83a00e065dce2f5",
+      "scripts/smoke_trellis_cpp.py": "cba4c8e5fec728854a8ec75e585e696bc50c1bd64fce2a8048c83a66403fc5a3"
+    },
+    "limitation": "Single-front native generator versus previous four-view masters; pragmatic comparison, not equal conditioning. Existing fixed cameras favor previous masters. Color comparisons across different shapes conflate registration, geometry and appearance. No candidate adoption from successful execution.",
+    "source_unchanged": true
+  },
+  "summary": {
+    "fisher": {
+      "folder": "data\\experiments\\trellis-cpp-fisher-v3",
+      "report_sha256": "84045b8ed4cb27f89d7a8b7e3f00cda73f7e6f7e6cc27684ba7128b03eb8aaf4"
+    },
+    "cat": {
+      "folder": "data\\experiments\\trellis-native-cases-v1\\cat",
+      "report_sha256": "277782e7df872d665e44ee325fd5194938b26f78d161b174e3c50c850f5ea758"
+    },
+    "capy": {
+      "folder": "data\\experiments\\trellis-native-cases-v1\\capy",
+      "report_sha256": "2abc13aa5b970a4b21aef2f42d8fe21d188f889737c59fd49f1c65c762a6e376"
+    },
+    "chest": {
+      "folder": "data\\experiments\\trellis-native-cases-v1\\chest",
+      "report_sha256": "c58fd9b0d65f52bb61d3d2af5c3af6c74ae67c99d08ed3b6baa1f34e2c094d6d"
+    }
+  }
+}

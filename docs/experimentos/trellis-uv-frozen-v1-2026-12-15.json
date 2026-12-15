@@ -1,0 +1,66 @@
+{
+  "manifest": {
+    "status": "completed",
+    "input_sha256": {
+      "data\\experiments\\trellis-cpp-fisher-v2\\model.glb": "d5c43079b194ca96381d25bf376c443784520f1b86882894d14c276ae7dfa084",
+      "data\\experiments\\trellis-cpp-fisher-v2\\raw.post": "babcdaf8852edeb9a01f5344ef9a52301388851048d6e25b872c4fa4d5989896",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-uv-frozen-v1\\frozen.post": "5cce49bcccd4ff267195fe3cdb65eb811266961c03fcbc927a0eb78b31051199",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\vendor\\trellis-cpp-build-v1\\post-replay.exe": "8b31ef27420eb69b907073bfcb83c142b5739b1218951c65628192df7a6a2e71",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\vendor\\trellis-cpp-build-v1\\ggml-base.dll": "f38bfe3d1dcecee39151b10b9b288b90ae854e679eb8d4014ee17ede12ccbb72",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\vendor\\trellis-cpp-build-v1\\ggml-cpu.dll": "751f7de28270202cb0482a99aa2341e21c29f6f691cc41625880f6a68a65d3b9",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\vendor\\trellis-cpp-build-v1\\ggml.dll": "002dced67c2c74f96626364e61c3a9a6a6804f12aba1a791b387585d5989c596",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\vendor\\trellis-cpp\\src\\post_replay.cpp": "1d9a4b3ac76a317689c0d359907e8a45844cb9ed525c2c7aee3b96f2b0a9cd55",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\vendor\\trellis-cpp\\src\\uv_bake.cpp": "d439fbe221286324c553cda5622bcaa29806c457d51b55efb5bb43ae63c349ae"
+    },
+    "code_sha256": {
+      "scripts/experiment_frozen_native_uv.py": "cdf38e2c130b30d3d572826bdb1e4a19865863f069dd90f47a90591a1c7012f0"
+    },
+    "atlas": 1024,
+    "surface_signature": "c26138a8ae5cb00385af1a9f108472ce2b10539f724d91b35e13b85dc3c9a72c",
+    "new_neural_inferences": 0,
+    "applied_to_production": false,
+    "limitation": "Box/xatlas on identical final geometry, same field and replay sampler. Original native UV used a different BVH guide, so it is not an isolated layout baseline. Normals/material serialization can differ; this test certifies triangle surface identity and unlit appearance, not byte-identical normals.",
+    "source_unchanged": true
+  },
+  "summary": {
+    "box": {
+      "seconds": 6.55,
+      "triangles": 272652,
+      "surface_exact": true,
+      "sha256": "d77c5fdb88abc1bf1e7e89ff2e37a872b586509501f9a79a2ba4cf6ffa00da29",
+      "argv": [
+        "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\vendor\\trellis-cpp-build-v1\\post-replay.exe",
+        "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-uv-frozen-v1\\frozen.post",
+        "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-uv-frozen-v1\\box.glb",
+        "--atlas",
+        "1024",
+        "--decim",
+        "0",
+        "--no-weld",
+        "--no-fill",
+        "--no-remesh",
+        "--keep-components",
+        "--box-uv"
+      ]
+    },
+    "xatlas": {
+      "seconds": 51.02,
+      "triangles": 272652,
+      "surface_exact": true,
+      "sha256": "75155a18596400c789cdeb0dc21f70557e6add0250902a9b8829905f33287f09",
+      "argv": [
+        "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\vendor\\trellis-cpp-build-v1\\post-replay.exe",
+        "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-uv-frozen-v1\\frozen.post",
+        "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-uv-frozen-v1\\xatlas.glb",
+        "--atlas",
+        "1024",
+        "--decim",
+        "0",
+        "--no-weld",
+        "--no-fill",
+        "--no-remesh",
+        "--keep-components"
+      ]
+    }
+  }
+}

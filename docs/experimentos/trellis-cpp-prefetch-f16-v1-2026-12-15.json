@@ -1,0 +1,40 @@
+{
+  "runtime_cli": "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\vendor\\trellis-cpp-runtime-v0.8.1-cuda12\\trellis-cli.exe",
+  "runtime_tag": "v0.8.1",
+  "runtime_sha256": "8b948b62fc857cab0e064d0962b9f7961a246620bddabbc8a0c00521db78dfb5",
+  "runtime_files_sha256": {
+    "cublas64_12.dll": "90052a83efd1b57a8e3616a6590b335855f81b814a4f16eecb7b5bf6d1b1d4eb",
+    "cublasLt64_12.dll": "c3a05ea244c937314afec09f87b91f814c7e27977681f6c67eb51bb06ced3a4a",
+    "cudart64_12.dll": "760c38928bbe5759f7b31ed6692599eb7ec83cedd5702e84c2b72028a89837e1",
+    "ggml-base.dll": "a145091b0f2f8114f7134dd9b2e86d8d086402ecce869ec362109d95ebe3300c",
+    "ggml-cpu.dll": "2fc337f0d1ca094cc9581f8e40419f8c271e62630e2cbf9722811eec811514d2",
+    "ggml-cuda.dll": "909a8998f136eef2365bc93457c95a2fd7f3ff7b974c7d7f3d26e9b73c2f15e0",
+    "ggml.dll": "4d46a2155df193cdaadac028ead27345cbb34c4ea0a5652d1c3d592e8acd82da",
+    "trellis-cli.exe": "ccf4f1bede0bd2afceb6e30819a78b5bd74d90986d283ca83f4c870df84fa094",
+    "trellis-server.exe": "780d9e50ca21bedc304e3c9ed97e8a9b00a01b3254d4d8a4e12cab10315c2ad1"
+  },
+  "source_revision": "c0bed38c1578f7e36e3e50c8ff1e38fa0d47583f",
+  "model_repo": "ilintar/trellis2-gguf",
+  "model_revision": "b351a711f70feb136c98297c501a69b28586e594",
+  "status": "completed",
+  "quantization": "f16",
+  "model_bytes": 10411471710,
+  "parent_report_sha256": "ec1d4df90bc7a167f85fedc391e0e58497c599d834fff77219c37a2414a8c2dc",
+  "model_license": "other",
+  "code_sha256": {
+    "scripts\\prefetch_trellis_cpp_f16.py": "aa1f4b68a671d49276509eef83b70f12391ef89df484e094bc4ea4696697e653"
+  },
+  "production_dependencies_changed": false,
+  "system_installer_executed": false,
+  "model_directory": "C:\\Users\\frand\\.cache\\huggingface\\hub\\models--ilintar--trellis2-gguf\\snapshots\\b351a711f70feb136c98297c501a69b28586e594",
+  "model_sha256": {
+    "README.md": "0ff3eb3894c99b6df196458a1d445573612e5716b0ed624ea1bab9a7f8c4d785",
+    "dinov3.gguf": "b2e84087aebeb06440da4f5970413153f7f27f71ede7bab993e82accd839d936",
+    "shape_dec.gguf": "d3230b649031b55728da2d8818f092eab9ad6f1e72fd01f6cbff6bfada5d7d47",
+    "shape_flow_512.gguf": "fef397f3600e2fab327a98b3edd3cc8377e9741eef870f3ea3f40235875828fb",
+    "ss_dec.gguf": "2790b5eecb261cc877d9bf175ce2bd6dd48cd65be8c042c5f5bc023dfca01cf7",
+    "ss_flow.gguf": "1dfbef1b80ddea422a6189ff9ac29a244c4482cfbaa01870a0c0ea76d3fb9ae6",
+    "tex_dec.gguf": "858d1e0079254e1d1f0596d7fa3a747d21bfe80f83d810e735a1e0b9db550322",
+    "tex_flow_512.gguf": "0e81b8213191369dc023eb270650f0ccded29f39bf0bbb7a1fe5d4bcefc15b79"
+  }
+}

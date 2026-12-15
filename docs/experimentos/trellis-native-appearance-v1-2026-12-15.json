@@ -1,0 +1,152 @@
+{
+  "manifest": {
+    "status": "completed",
+    "input_sha256": {
+      "data\\experiments\\trellis-cpp-fisher-v2\\report.json": "a8f7c6e0388c9fbd0d25f4d8da4a3cbb215f5c246e90a17863f5700137848b0b",
+      "data\\experiments\\trellis-cpp-fisher-v2\\raw.post": "babcdaf8852edeb9a01f5344ef9a52301388851048d6e25b872c4fa4d5989896",
+      "data\\experiments\\trellis-cpp-fisher-v2\\model.glb": "d5c43079b194ca96381d25bf376c443784520f1b86882894d14c276ae7dfa084"
+    },
+    "code_sha256": {
+      "app/sparse_appearance.py": "d17e45572def780bb7684f1b3f73f39ceeca0cfd37a833e34ddf37e56a037307",
+      "scripts/audit_native_appearance.py": "3344c9a10bfea390e7797b3598a6a66be736e54c3e423399575f307b9427d886",
+      "app/texturing.py": "e434739dbb5146be831d2ab4146ac4fc8af5ea136ab810f60b2bf2e75e8a4506"
+    },
+    "new_inferences": 0,
+    "applied_to_production": false,
+    "limitation": "Native generated PBR field versus native UV, not original-image fidelity. Post geometry frozen for per-pixel field/UV comparison. Raw geometry uses per-vertex field colors, a different sampling representation. Fallback is bounded nearest voxel; no source-surface BVH snap or unbounded inpaint. Unknown samples are gray and excluded from interpolation-only metrics.",
+    "source_unchanged": true
+  },
+  "report": {
+    "metrics": {
+      "front": {
+        "valid": true,
+        "pixels": 35910,
+        "rgb_mae": 0.01103731204143454,
+        "surface_pixels": 47610,
+        "interpolated_pixels": 39122,
+        "nearest_pixels": 8488,
+        "unknown_pixels": 0,
+        "alpha_exact": true,
+        "upper_window": {
+          "valid": true,
+          "pixels": 10915,
+          "rgb_mae": 0.012980901936043818
+        }
+      },
+      "front_left": {
+        "valid": true,
+        "pixels": 34791,
+        "rgb_mae": 0.014302086605507434,
+        "surface_pixels": 44886,
+        "interpolated_pixels": 37451,
+        "nearest_pixels": 7435,
+        "unknown_pixels": 0,
+        "alpha_exact": true,
+        "upper_window": {
+          "valid": true,
+          "pixels": 10766,
+          "rgb_mae": 0.011660397050919433
+        }
+      },
+      "left": {
+        "valid": true,
+        "pixels": 24231,
+        "rgb_mae": 0.007907120934670707,
+        "surface_pixels": 30360,
+        "interpolated_pixels": 26469,
+        "nearest_pixels": 3891,
+        "unknown_pixels": 0,
+        "alpha_exact": true,
+        "upper_window": {
+          "valid": true,
+          "pixels": 9614,
+          "rgb_mae": 0.009033756176777383
+        }
+      },
+      "back_left": {
+        "valid": true,
+        "pixels": 32493,
+        "rgb_mae": 0.013150374975378881,
+        "surface_pixels": 40266,
+        "interpolated_pixels": 34450,
+        "nearest_pixels": 5816,
+        "unknown_pixels": 0,
+        "alpha_exact": true,
+        "upper_window": {
+          "valid": true,
+          "pixels": 10459,
+          "rgb_mae": 0.008023930389707052
+        }
+      },
+      "back": {
+        "valid": true,
+        "pixels": 35957,
+        "rgb_mae": 0.005937147201601683,
+        "surface_pixels": 45005,
+        "interpolated_pixels": 38981,
+        "nearest_pixels": 6024,
+        "unknown_pixels": 0,
+        "alpha_exact": true,
+        "upper_window": {
+          "valid": true,
+          "pixels": 11517,
+          "rgb_mae": 0.006324139939182964
+        }
+      },
+      "back_right": {
+        "valid": true,
+        "pixels": 34333,
+        "rgb_mae": 0.008270620808940933,
+        "surface_pixels": 43253,
+        "interpolated_pixels": 36963,
+        "nearest_pixels": 6290,
+        "unknown_pixels": 0,
+        "alpha_exact": true,
+        "upper_window": {
+          "valid": true,
+          "pixels": 11025,
+          "rgb_mae": 0.007281896997291034
+        }
+      },
+      "right": {
+        "valid": true,
+        "pixels": 24607,
+        "rgb_mae": 0.0077858846410819305,
+        "surface_pixels": 31215,
+        "interpolated_pixels": 26993,
+        "nearest_pixels": 4222,
+        "unknown_pixels": 0,
+        "alpha_exact": true,
+        "upper_window": {
+          "valid": true,
+          "pixels": 9967,
+          "rgb_mae": 0.008855835165199175
+        }
+      },
+      "front_right": {
+        "valid": true,
+        "pixels": 32174,
+        "rgb_mae": 0.011294469760601916,
+        "surface_pixels": 41503,
+        "interpolated_pixels": 34196,
+        "nearest_pixels": 7307,
+        "unknown_pixels": 0,
+        "alpha_exact": true,
+        "upper_window": {
+          "valid": true,
+          "pixels": 10004,
+          "rgb_mae": 0.012350248350132136
+        }
+      }
+    },
+    "raw_triangles": 164796,
+    "post_triangles": 272652,
+    "native_voxels": 79635,
+    "resolution": 512,
+    "raw_vertex_interpolation_fraction": 1.0,
+    "raw_vertex_unknown_fraction": 0.0,
+    "same_surface_field_uv": true,
+    "mean_uv_vs_field_rgb": 0.009960627121152253,
+    "accepted": false
+  }
+}

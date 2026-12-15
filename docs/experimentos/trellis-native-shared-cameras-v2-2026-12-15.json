@@ -1,0 +1,4573 @@
+{
+  "manifest": {
+    "status": "completed",
+    "input_sha256": {
+      "data\\experiments\\trellis-native-shared-cameras-v2\\protocol.json": "3cda93ed663f1f8d2a3bc2625ece7f0b94c9f1eba125f28c8ad5d38bfbf4574e",
+      "data\\experiments\\trellis-native-cases-v1\\manifest.json": "82b56b5e48c6eadc6af80ade9d310573a9a070c8c30b2b0d32cd52db5e0c94c1",
+      "data\\experiments\\trellis-native-cases-v1\\summary.json": "3584193f62897d044b535193a25cf886b89685788f91daf381d856da4db2d4bb",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\shared-orbit-original-v1\\manifest.json": "479347060cc3a6cc87f451ccdb93023454afda085a2bb473e1f958cf6a4f8a71",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\shared-orbit-original-v1\\fisher\\drawing\\report.json": "7df22b1238becaeae4197433ea85270b926ebb87361d44e21680128e90df917f",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-cpp-fisher-v3\\model.glb": "eecf4bcb176dc8bc2b1281f201b8c5a18b663321e4b38de8b522ea125b24d0bd",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\shared-orbit-original-v1\\cat\\drawing\\report.json": "27bc753b7dfbdc089d80fb48ef0d92c013592de2ba60b605523aa03892c63449",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-native-cases-v1\\cat\\model.glb": "409d20e5d023c9657e428eb342ce4f59c2ae20d8a91f6f7707f16393727293a6",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\shared-orbit-original-v1\\capy\\drawing\\report.json": "b217b822e1454bc78748fcc2515aa7fa633162fb7acb93b82f2f07578f212f93",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-native-cases-v1\\capy\\model.glb": "089d8bca37d10aaf3fbbd81784597ac9ece6827116d1643e12976004e676e472",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\shared-orbit-original-v1\\chest\\drawing\\report.json": "54579f28a4b421c809526403bf0ca50edeac9a42595ccf67554d3a682c932043",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-native-cases-v1\\chest\\model.glb": "23e904e01e5f028e74445cbf0422bc56bc6e47dd88fafeff925c2e57599d9357"
+    },
+    "code_sha256": {
+      "app/shared_orbit.py": "1168b7a7af3f6101c22667effaa00a7d7cc041a4445413b1309e4ba1ea74be1e",
+      "app/master_benchmark.py": "5c398294628b0743472e4d12adcebddf7574e29d70d03f282a7443ae2ed91825",
+      "scripts/audit_trellis_shared_cameras.py": "036b93d6bd3f36aabf14fd3321da0103b8a9df31e1438042e60543df2d6003a0"
+    },
+    "new_inferences": 0,
+    "applied_to_production": false,
+    "source_unchanged": true
+  },
+  "summary": {
+    "fisher": {
+      "status": "completed",
+      "variants": {
+        "perspective": {
+          "fit": {
+            "family": "perspective",
+            "parameters": [
+              2.124498720344865,
+              1.3043986974659045,
+              9.840409337854206,
+              -0.0548394418235687
+            ],
+            "training_loss": 0.3093195837754872,
+            "grid_loss": 0.3522528227398162,
+            "optimizer_runs": [
+              {
+                "parameters": [
+                  2.1320580305609917,
+                  -0.4887131872938322,
+                  8.348697309831454,
+                  0.39521337646696303
+                ],
+                "loss": 0.31092603639242383,
+                "success": true,
+                "evaluations": 380
+              },
+              {
+                "parameters": [
+                  2.124498720344865,
+                  1.3043986974659045,
+                  9.840409337854206,
+                  -0.0548394418235687
+                ],
+                "loss": 0.3093195837754872,
+                "success": true,
+                "evaluations": 277
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "heldout_used": false,
+            "fixed_yaw": true,
+            "fixed_center": [
+              -0.0017438791692256927,
+              0.0011636465787887573,
+              0.4276477098464966
+            ],
+            "fixed_perspective_fov": 40,
+            "proxy_triangles": 8000,
+            "limitation": "Known geometry and fixed object axes/center are supplied. One elevation, scale/distance and principal point for all views; not arbitrary pose recovery. Original drawings have no verified camera ground truth."
+          },
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.8036456272259597,
+              "contour_pixels": 3.8110479979827003,
+              "thin_recall": 0.8628571428571429,
+              "thin_samples": 175,
+              "reference_pixels": 34713,
+              "rendered_pixels": 38212
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.80016477967363,
+              "contour_pixels": 5.360612858735291,
+              "thin_recall": 0.176056338028169,
+              "thin_samples": 142,
+              "reference_pixels": 32527,
+              "rendered_pixels": 35206
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.7839352659515237,
+              "contour_pixels": 5.063430224584184,
+              "thin_recall": 0.0,
+              "thin_samples": 125,
+              "reference_pixels": 23843,
+              "rendered_pixels": 24218
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.7537562148281702,
+              "contour_pixels": 8.332143067852941,
+              "thin_recall": 0.0,
+              "thin_samples": 129,
+              "reference_pixels": 31330,
+              "rendered_pixels": 32868
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.7755870227639362,
+              "contour_pixels": 4.963939360930588,
+              "thin_recall": 0.2826086956521739,
+              "thin_samples": 92,
+              "reference_pixels": 33602,
+              "rendered_pixels": 35740
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.5643745171033223,
+              "contour_pixels": 14.636601014743487,
+              "thin_recall": 0.32786885245901637,
+              "thin_samples": 61,
+              "reference_pixels": 32375,
+              "rendered_pixels": 34441
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.414493920142582,
+              "contour_pixels": 15.226748440580552,
+              "thin_recall": 0.3885350318471338,
+              "thin_samples": 157,
+              "reference_pixels": 23937,
+              "rendered_pixels": 25269
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.8035536946077247,
+              "contour_pixels": 7.537472506155847,
+              "thin_recall": 0.0,
+              "thin_samples": 127,
+              "reference_pixels": 33592,
+              "rendered_pixels": 33603
+            }
+          },
+          "versus_same_family": {
+            "accepted": false,
+            "before": {
+              "expected_views": 4,
+              "valid_views": 4,
+              "complete": true,
+              "mean_contour_pixels": 7.584720609675341,
+              "mean_iou": 0.7595690889963803,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "after": {
+              "expected_views": 4,
+              "valid_views": 4,
+              "complete": true,
+              "mean_contour_pixels": 8.96670736187189,
+              "mean_iou": 0.7304623015532118,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "absolute_gain_pixels": -1.381986752196549,
+            "all_views_stable": false,
+            "global_promotion": false
+          },
+          "cameras": {
+            "front": {
+              "matrix": [
+                [
+                  2.7474774194546225,
+                  -0.0008767433249040564,
+                  -0.03850434183851553,
+                  0.052007478806221294
+                ],
+                [
+                  0.0,
+                  2.7467605648900593,
+                  -0.06275839104370157,
+                  0.023813583645815532
+                ],
+                [
+                  0.0,
+                  -0.022786860972328727,
+                  -1.0007411056152478,
+                  1.2071555589011675
+                ],
+                [
+                  0.0,
+                  -0.022764085499093013,
+                  -0.999740864630125,
+                  1.2259390116159088
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  -0.0017438791692256927,
+                  0.019337937704782756,
+                  1.2258164535487102
+                ],
+                "target": [
+                  -0.0017438791692256927,
+                  0.0011636465787887573,
+                  0.4276477098464966
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  9.840409337854206,
+                  -0.0548394418235687
+                ],
+                "elevation_degrees": 1.3043986974659045,
+                "size_relative": 2.124498720344865,
+                "projection_enabled": true
+              }
+            },
+            "front_left": {
+              "matrix": [
+                [
+                  1.9155332332341408,
+                  -0.0008767433249040562,
+                  -1.9699865956724194,
+                  0.8765506311311316
+                ],
+                [
+                  -0.044376883883358455,
+                  2.7467605648900593,
+                  -0.044376883883358455,
+                  0.015875386281768482
+                ],
+                [
+                  -0.7076308219926647,
+                  -0.022786860972328724,
+                  -0.7076308219926647,
+                  1.080573594727538
+                ],
+                [
+                  -0.7069235448092637,
+                  -0.02276408549909301,
+                  -0.7069235448092637,
+                  1.0994835661471003
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  0.5626466520337571,
+                  0.019337937704782756,
+                  0.9920382410494794
+                ],
+                "target": [
+                  -0.0017438791692256927,
+                  0.0011636465787887573,
+                  0.4276477098464966
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  9.840409337854206,
+                  -0.0548394418235687
+                ],
+                "elevation_degrees": 1.3043986974659045,
+                "size_relative": 2.124498720344865,
+                "projection_enabled": true
+              }
+            },
+            "left": {
+              "matrix": [
+                [
+                  -0.038504341838515345,
+                  -0.0008767433249040562,
+                  -2.7474774194546225,
+                  1.2056351959252032
+                ],
+                [
+                  -0.06275839104370155,
+                  2.7467605648900593,
+                  -4.3647293429434135e-18,
+                  -0.0031343416085095554
+                ],
+                [
+                  -1.0007411056152478,
+                  -0.022786860972328724,
+                  -6.95996821417377e-17,
+                  0.7774457453676855
+                ],
+                [
+                  -0.999740864630125,
+                  -0.02276408549909301,
+                  -6.953011724204581e-17,
+                  0.7966586931484274
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  0.796424864532988,
+                  0.019337937704782756,
+                  0.42764770984649664
+                ],
+                "target": [
+                  -0.0017438791692256927,
+                  0.0011636465787887573,
+                  0.4276477098464966
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  9.840409337854206,
+                  -0.0548394418235687
+                ],
+                "elevation_degrees": 1.3043986974659045,
+                "size_relative": 2.124498720344865,
+                "projection_enabled": true
+              }
+            },
+            "back_left": {
+              "matrix": [
+                [
+                  -1.9699865956724194,
+                  -0.0008767433249040562,
+                  -1.9155332332341413,
+                  0.846487898299717
+                ],
+                [
+                  -0.04437688388335847,
+                  2.7467605648900593,
+                  0.044376883883358455,
+                  -0.022079959243915818
+                ],
+                [
+                  -0.7076308219926647,
+                  -0.022786860972328724,
+                  0.7076308219926646,
+                  0.4753401938436238
+                ],
+                [
+                  -0.7069235448092637,
+                  -0.02276408549909301,
+                  0.7069235448092636,
+                  0.49485509619860263
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  0.5626466520337571,
+                  0.019337937704782756,
+                  -0.13674282135648608
+                ],
+                "target": [
+                  -0.0017438791692256927,
+                  0.0011636465787887573,
+                  0.4276477098464966
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  9.840409337854206,
+                  -0.0548394418235687
+                ],
+                "elevation_degrees": 1.3043986974659045,
+                "size_relative": 2.124498720344865,
+                "projection_enabled": true
+              }
+            },
+            "back": {
+              "matrix": [
+                [
+                  -2.7474774194546225,
+                  -0.0008767433249040562,
+                  0.0385043418385152,
+                  0.009492354314036064
+                ],
+                [
+                  -7.689425522138593e-18,
+                  2.7467605648900593,
+                  0.06275839104370155,
+                  -0.02986338076116418
+                ],
+                [
+                  -1.226150650231395e-16,
+                  -0.022786860972328724,
+                  1.0007411056152478,
+                  0.3512262749699442
+                ],
+                [
+                  -1.224925112350104e-16,
+                  -0.02276408549909301,
+                  0.999740864630125,
+                  0.37086522921785026
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  -0.001743879169225595,
+                  0.019337937704782756,
+                  -0.3705210338557171
+                ],
+                "target": [
+                  -0.0017438791692256927,
+                  0.0011636465787887573,
+                  0.4276477098464966
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  9.840409337854206,
+                  -0.0548394418235687
+                ],
+                "elevation_degrees": 1.3043986974659045,
+                "size_relative": 2.124498720344865,
+                "projection_enabled": true
+              }
+            },
+            "back_right": {
+              "matrix": [
+                [
+                  -1.9155332332341413,
+                  -0.0008767433249040562,
+                  1.9699865956724192,
+                  -0.8150507980108741
+                ],
+                [
+                  0.04437688388335845,
+                  2.7467605648900593,
+                  0.04437688388335847,
+                  -0.021925183397117146
+                ],
+                [
+                  0.7076308219926646,
+                  -0.022786860972328724,
+                  0.7076308219926648,
+                  0.477808239143574
+                ],
+                [
+                  0.7069235448092636,
+                  -0.02276408549909301,
+                  0.7069235448092638,
+                  0.49732067468665886
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  -0.5661344103722084,
+                  0.019337937704782756,
+                  -0.1367428213564863
+                ],
+                "target": [
+                  -0.0017438791692256927,
+                  0.0011636465787887573,
+                  0.4276477098464966
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  9.840409337854206,
+                  -0.0548394418235687
+                ],
+                "elevation_degrees": 1.3043986974659045,
+                "size_relative": 2.124498720344865,
+                "projection_enabled": true
+              }
+            },
+            "right": {
+              "matrix": [
+                [
+                  0.03850434183851496,
+                  -0.0008767433249040562,
+                  2.7474774194546225,
+                  -1.144135362804946
+                ],
+                [
+                  0.06275839104370155,
+                  2.7467605648900593,
+                  1.3094188028830244e-17,
+                  -0.0029154555068390993
+                ],
+                [
+                  1.0007411056152478,
+                  -0.022786860972328724,
+                  2.0879904642521314e-16,
+                  0.7809360885034261
+                ],
+                [
+                  0.999740864630125,
+                  -0.02276408549909301,
+                  2.0859035172613743e-16,
+                  0.8001455476853316
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  -0.7999126228714394,
+                  0.019337937704782756,
+                  0.4276477098464964
+                ],
+                "target": [
+                  -0.0017438791692256927,
+                  0.0011636465787887573,
+                  0.4276477098464966
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  9.840409337854206,
+                  -0.0548394418235687
+                ],
+                "elevation_degrees": 1.3043986974659045,
+                "size_relative": 2.124498720344865,
+                "projection_enabled": true
+              }
+            },
+            "front_right": {
+              "matrix": [
+                [
+                  1.9699865956724187,
+                  -0.0008767433249040562,
+                  1.9155332332341413,
+                  -0.7849880651794598
+                ],
+                [
+                  0.04437688388335847,
+                  2.746760564890059,
+                  -0.04437688388335845,
+                  0.016030162128567164
+                ],
+                [
+                  0.7076308219926648,
+                  -0.022786860972328724,
+                  -0.7076308219926645,
+                  1.083041640027488
+                ],
+                [
+                  0.7069235448092638,
+                  -0.02276408549909301,
+                  -0.7069235448092634,
+                  1.1019491446351564
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  -0.5661344103722086,
+                  0.019337937704782756,
+                  0.9920382410494791
+                ],
+                "target": [
+                  -0.0017438791692256927,
+                  0.0011636465787887573,
+                  0.4276477098464966
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  9.840409337854206,
+                  -0.0548394418235687
+                ],
+                "elevation_degrees": 1.3043986974659045,
+                "size_relative": 2.124498720344865,
+                "projection_enabled": true
+              }
+            }
+          }
+        },
+        "parallel": {
+          "fit": {
+            "family": "parallel",
+            "parameters": [
+              0.7564515844247078,
+              -2.9917227125613444,
+              10.047317166009172,
+              0.9178072044957122
+            ],
+            "training_loss": 0.2992140069357013,
+            "grid_loss": 0.36212430342643975,
+            "optimizer_runs": [
+              {
+                "parameters": [
+                  0.7449428986211036,
+                  -1.0547399525926813,
+                  9.19666521596153,
+                  -0.6496387735512292
+                ],
+                "loss": 0.308748359697841,
+                "success": true,
+                "evaluations": 193
+              },
+              {
+                "parameters": [
+                  0.7564515844247078,
+                  -2.9917227125613444,
+                  10.047317166009172,
+                  0.9178072044957122
+                ],
+                "loss": 0.2992140069357013,
+                "success": true,
+                "evaluations": 481
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "heldout_used": false,
+            "fixed_yaw": true,
+            "fixed_center": [
+              -0.0017438791692256927,
+              0.0011636465787887573,
+              0.4276477098464966
+            ],
+            "fixed_perspective_fov": 40,
+            "proxy_triangles": 8000,
+            "limitation": "Known geometry and fixed object axes/center are supplied. One elevation, scale/distance and principal point for all views; not arbitrary pose recovery. Original drawings have no verified camera ground truth."
+          },
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.8059875776397516,
+              "contour_pixels": 3.8237036298906304,
+              "thin_recall": 0.9085714285714286,
+              "thin_samples": 175,
+              "reference_pixels": 34713,
+              "rendered_pixels": 37978
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.778530308161192,
+              "contour_pixels": 6.417966008216131,
+              "thin_recall": 0.1056338028169014,
+              "thin_samples": 142,
+              "reference_pixels": 32527,
+              "rendered_pixels": 35749
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.808542029204812,
+              "contour_pixels": 4.152963380138356,
+              "thin_recall": 0.296,
+              "thin_samples": 125,
+              "reference_pixels": 23843,
+              "rendered_pixels": 23964
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.7634414424170232,
+              "contour_pixels": 8.040417513313294,
+              "thin_recall": 0.0,
+              "thin_samples": 129,
+              "reference_pixels": 31330,
+              "rendered_pixels": 33808
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.7715009059544788,
+              "contour_pixels": 5.664104228744479,
+              "thin_recall": 0.03260869565217391,
+              "thin_samples": 92,
+              "reference_pixels": 33602,
+              "rendered_pixels": 37770
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.591880692060965,
+              "contour_pixels": 14.007176435870651,
+              "thin_recall": 0.39344262295081966,
+              "thin_samples": 61,
+              "reference_pixels": 32375,
+              "rendered_pixels": 35619
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.418996048587736,
+              "contour_pixels": 14.843916763931695,
+              "thin_recall": 0.4713375796178344,
+              "thin_samples": 157,
+              "reference_pixels": 23937,
+              "rendered_pixels": 24543
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.8048298338408933,
+              "contour_pixels": 7.475429975294972,
+              "thin_recall": 0.0,
+              "thin_samples": 127,
+              "reference_pixels": 33592,
+              "rendered_pixels": 33970
+            }
+          },
+          "versus_same_family": {
+            "accepted": false,
+            "before": {
+              "expected_views": 4,
+              "valid_views": 4,
+              "complete": true,
+              "mean_contour_pixels": 7.348249628055179,
+              "mean_iou": 0.7609191285662757,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "after": {
+              "expected_views": 4,
+              "valid_views": 4,
+              "complete": true,
+              "mean_contour_pixels": 8.985247483173762,
+              "mean_iou": 0.7346705691200184,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "absolute_gain_pixels": -1.636997855118583,
+            "all_views_stable": false,
+            "global_promotion": false
+          },
+          "cameras": {
+            "front": {
+              "matrix": [
+                [
+                  3.517775051591361,
+                  0.0,
+                  0.0,
+                  0.04545871227053571
+                ],
+                [
+                  0.0,
+                  3.5129806235434313,
+                  0.18359861711626532,
+                  -0.08619559643367738
+                ],
+                [
+                  0.0,
+                  0.00522177966622231,
+                  -0.09991366534223713,
+                  -0.8454838805858659
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  -0.0017438791692256927,
+                  -0.057676452390300566,
+                  1.553495664544824
+                ],
+                "target": [
+                  -0.0017438791692256927,
+                  0.0011636465787887573,
+                  0.4276477098464966
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  10.047317166009172,
+                  0.9178072044957122
+                ],
+                "elevation_degrees": -2.9917227125613444,
+                "size_relative": 0.7564515844247078,
+                "projection_enabled": true
+              }
+            },
+            "front_left": {
+              "matrix": [
+                [
+                  2.4874425936691087,
+                  0.0,
+                  -2.4874425936691087,
+                  1.1074110655170122
+                ],
+                [
+                  0.12982382717938376,
+                  3.512980623543432,
+                  0.12982382717938376,
+                  -0.0629725336018063
+                ],
+                [
+                  -0.07064963029669921,
+                  0.00522177966622231,
+                  -0.07064963029669921,
+                  -0.8581217825725457
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  0.7943508441829666,
+                  -0.057676452390300566,
+                  1.223742433198689
+                ],
+                "target": [
+                  -0.0017438791692256927,
+                  0.0011636465787887573,
+                  0.4276477098464966
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  10.047317166009172,
+                  0.9178072044957122
+                ],
+                "elevation_degrees": -2.9917227125613444,
+                "size_relative": 0.7564515844247078,
+                "projection_enabled": true
+              }
+            },
+            "left": {
+              "matrix": [
+                [
+                  2.1540159785258877e-16,
+                  0.0,
+                  -3.517775051591361,
+                  1.5436925822042307
+                ],
+                [
+                  0.18359861711626532,
+                  3.5129806235434313,
+                  1.1242172938965739e-17,
+                  -0.007359894489035042
+                ],
+                [
+                  -0.09991366534223713,
+                  0.00522177966622231,
+                  -6.1179475226225266e-18,
+                  -0.8883859681115542
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  1.1241040755291016,
+                  -0.057676452390300566,
+                  0.42764770984649664
+                ],
+                "target": [
+                  -0.0017438791692256927,
+                  0.0011636465787887573,
+                  0.4276477098464966
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  10.047317166009172,
+                  0.9178072044957122
+                ],
+                "elevation_degrees": -2.9917227125613444,
+                "size_relative": 0.7564515844247078,
+                "projection_enabled": true
+              }
+            },
+            "back_left": {
+              "matrix": [
+                [
+                  -2.4874425936691082,
+                  0.0,
+                  -2.4874425936691087,
+                  1.0987354668695235
+                ],
+                [
+                  0.12982382717938376,
+                  3.5129806235434318,
+                  -0.12982382717938373,
+                  0.04806519115173537
+                ],
+                [
+                  -0.07064963029669921,
+                  0.00522177966622231,
+                  0.0706496302966992,
+                  -0.9185480877683159
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  0.7943508441829666,
+                  -0.057676452390300566,
+                  -0.36844701350569564
+                ],
+                "target": [
+                  -0.0017438791692256927,
+                  0.0011636465787887573,
+                  0.4276477098464966
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  10.047317166009172,
+                  0.9178072044957122
+                ],
+                "elevation_degrees": -2.9917227125613444,
+                "size_relative": 0.7564515844247078,
+                "projection_enabled": true
+              }
+            },
+            "back": {
+              "matrix": [
+                [
+                  -3.517775051591361,
+                  0.0,
+                  -4.3080319570517754e-16,
+                  0.033189563001551875
+                ],
+                [
+                  2.2484345877931478e-17,
+                  3.5129806235434313,
+                  -0.18359861711626532,
+                  0.07083545984783192
+                ],
+                [
+                  -1.2235895045245053e-17,
+                  0.00522177966622231,
+                  0.09991366534223713,
+                  -0.9309395809178198
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  -0.0017438791692255548,
+                  -0.057676452390300566,
+                  -0.6982002448518307
+                ],
+                "target": [
+                  -0.0017438791692256927,
+                  0.0011636465787887573,
+                  0.4276477098464966
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  10.047317166009172,
+                  0.9178072044957122
+                ],
+                "elevation_degrees": -2.9917227125613444,
+                "size_relative": 0.7564515844247078,
+                "projection_enabled": true
+              }
+            },
+            "back_right": {
+              "matrix": [
+                [
+                  -2.4874425936691087,
+                  0.0,
+                  2.4874425936691082,
+                  -1.0287627902449241
+                ],
+                [
+                  -0.12982382717938373,
+                  3.5129806235434318,
+                  -0.1298238271793838,
+                  0.04761239701596078
+                ],
+                [
+                  0.0706496302966992,
+                  0.00522177966622231,
+                  0.07064963029669923,
+                  -0.91830167893114
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  -0.7978386025214179,
+                  -0.057676452390300566,
+                  -0.36844701350569586
+                ],
+                "target": [
+                  -0.0017438791692256927,
+                  0.0011636465787887573,
+                  0.4276477098464966
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  10.047317166009172,
+                  0.9178072044957122
+                ],
+                "elevation_degrees": -2.9917227125613444,
+                "size_relative": 0.7564515844247078,
+                "projection_enabled": true
+              }
+            },
+            "right": {
+              "matrix": [
+                [
+                  -6.462047935577663e-16,
+                  0.0,
+                  3.517775051591361,
+                  -1.465044306932143
+                ],
+                [
+                  -0.18359861711626532,
+                  3.5129806235434313,
+                  -3.3726518816897216e-17,
+                  -0.008000242096810422
+                ],
+                [
+                  0.09991366534223713,
+                  0.00522177966622231,
+                  1.8353842567867577e-17,
+                  -0.8880374933921316
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  -1.127591833867553,
+                  -0.057676452390300566,
+                  0.42764770984649636
+                ],
+                "target": [
+                  -0.0017438791692256927,
+                  0.0011636465787887573,
+                  0.4276477098464966
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  10.047317166009172,
+                  0.9178072044957122
+                ],
+                "elevation_degrees": -2.9917227125613444,
+                "size_relative": 0.7564515844247078,
+                "projection_enabled": true
+              }
+            },
+            "front_right": {
+              "matrix": [
+                [
+                  2.487442593669108,
+                  0.0,
+                  2.4874425936691087,
+                  -1.0200871915974359
+                ],
+                [
+                  -0.1298238271793838,
+                  3.5129806235434313,
+                  0.1298238271793837,
+                  -0.06342532773758083
+                ],
+                [
+                  0.07064963029669923,
+                  0.00522177966622231,
+                  -0.07064963029669918,
+                  -0.8578753737353699
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  -0.7978386025214181,
+                  -0.057676452390300566,
+                  1.2237424331986886
+                ],
+                "target": [
+                  -0.0017438791692256927,
+                  0.0011636465787887573,
+                  0.4276477098464966
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  10.047317166009172,
+                  0.9178072044957122
+                ],
+                "elevation_degrees": -2.9917227125613444,
+                "size_relative": 0.7564515844247078,
+                "projection_enabled": true
+              }
+            }
+          }
+        }
+      },
+      "selected_baseline_family": "perspective",
+      "selected_native_family": "parallel",
+      "decision": {
+        "accepted": false,
+        "before": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 7.584720609675341,
+          "mean_iou": 0.7595690889963803,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "after": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 8.985247483173762,
+          "mean_iou": 0.7346705691200184,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "absolute_gain_pixels": -1.4005268734984204,
+        "all_views_stable": false,
+        "global_promotion": false,
+        "all_eight_stable": false,
+        "geometry_gate": false,
+        "exact_position_weld_closed": false,
+        "limitation": "Camera/contour study only. UV-indexed closure is not a topology criterion. Exact-position welding is inspection only. No semantic anatomy or texture approval."
+      },
+      "winding": {
+        "changed_face_winding": 0,
+        "vertices_exact": true,
+        "triangle_surfaces_exact": true,
+        "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+      },
+      "indexed_closed": false,
+      "exact_position_weld_closed": false
+    },
+    "cat": {
+      "status": "completed",
+      "variants": {
+        "perspective": {
+          "fit": {
+            "family": "perspective",
+            "parameters": [
+              2.4010294179550704,
+              27.853868209087935,
+              -2.2005408057973757,
+              24.69979655446876
+            ],
+            "training_loss": 0.46236531007904613,
+            "grid_loss": 0.563776024308762,
+            "optimizer_runs": [
+              {
+                "parameters": [
+                  2.4010294179550704,
+                  27.853868209087935,
+                  -2.2005408057973757,
+                  24.69979655446876
+                ],
+                "loss": 0.46236531007904613,
+                "success": true,
+                "evaluations": 545
+              },
+              {
+                "parameters": [
+                  1.1000873238137205,
+                  -3.9936861075926324,
+                  -0.25416536975479737,
+                  -21.524978264292034
+                ],
+                "loss": 0.5116391595817886,
+                "success": true,
+                "evaluations": 217
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "heldout_used": false,
+            "fixed_yaw": true,
+            "fixed_center": [
+              6.258487701416016e-07,
+              0.0028852224349975586,
+              4.172325134277344e-07
+            ],
+            "fixed_perspective_fov": 40,
+            "proxy_triangles": 7999,
+            "limitation": "Known geometry and fixed object axes/center are supplied. One elevation, scale/distance and principal point for all views; not arbitrary pose recovery. Original drawings have no verified camera ground truth."
+          },
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.49174933081404504,
+              "contour_pixels": 38.24084885790278,
+              "thin_recall": 0.0,
+              "thin_samples": 22,
+              "reference_pixels": 49478,
+              "rendered_pixels": 45263
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.5457951518981627,
+              "contour_pixels": 35.160314077120475,
+              "thin_recall": null,
+              "thin_samples": 14,
+              "reference_pixels": 57917,
+              "rendered_pixels": 44815
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.5741688385989447,
+              "contour_pixels": 29.871861111065282,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 53946,
+              "rendered_pixels": 45107
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.5420341513198983,
+              "contour_pixels": 34.97047463199166,
+              "thin_recall": null,
+              "thin_samples": 15,
+              "reference_pixels": 56405,
+              "rendered_pixels": 44828
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.4915806034549901,
+              "contour_pixels": 37.72071087628453,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 50478,
+              "rendered_pixels": 45277
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.5395780157375663,
+              "contour_pixels": 36.11324322924101,
+              "thin_recall": null,
+              "thin_samples": 10,
+              "reference_pixels": 57097,
+              "rendered_pixels": 44840
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.5784827500155967,
+              "contour_pixels": 30.123992656053037,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 56069,
+              "rendered_pixels": 45137
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.5400318931279335,
+              "contour_pixels": 36.42817748579141,
+              "thin_recall": null,
+              "thin_samples": 9,
+              "reference_pixels": 57536,
+              "rendered_pixels": 44833
+            }
+          },
+          "versus_same_family": {
+            "accepted": false,
+            "before": {
+              "expected_views": 4,
+              "valid_views": 4,
+              "complete": true,
+              "mean_contour_pixels": 5.654190691312996,
+              "mean_iou": 0.8865364434324832,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "after": {
+              "expected_views": 4,
+              "valid_views": 4,
+              "complete": true,
+              "mean_contour_pixels": 35.668052356036135,
+              "mean_iou": 0.5418598030208902,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "absolute_gain_pixels": -30.013861664723137,
+            "all_views_stable": false,
+            "global_promotion": false
+          },
+          "cameras": {
+            "front": {
+              "matrix": [
+                [
+                  2.7474774194546225,
+                  0.00402400191136809,
+                  0.007614836653133436,
+                  -0.020752843928498264
+                ],
+                [
+                  0.0,
+                  2.4743275417552586,
+                  -1.1981990394758908,
+                  -0.23992749054312765
+                ],
+                [
+                  0.0,
+                  -0.4676855491409042,
+                  -0.8850266824371861,
+                  2.3917684272361823
+                ],
+                [
+                  0.0,
+                  -0.46721809731767483,
+                  -0.8841420980469439,
+                  2.409367859093017
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  6.258487701416016e-07,
+                  1.127955493804363,
+                  2.129031796559448
+                ],
+                "target": [
+                  6.258487701416016e-07,
+                  0.0028852224349975586,
+                  4.172325134277344e-07
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -2.2005408057973757,
+                  24.69979655446876
+                ],
+                "elevation_degrees": 27.853868209087935,
+                "size_relative": 2.4010294179550704,
+                "projection_enabled": true
+              }
+            },
+            "front_left": {
+              "matrix": [
+                [
+                  1.9481444170883386,
+                  0.004024001911368089,
+                  -1.9373754118182216,
+                  -0.020751532153752104
+                ],
+                [
+                  -0.8472546660246101,
+                  2.4743275417552586,
+                  -0.8472546660246101,
+                  -0.23992710671523987
+                ],
+                [
+                  -0.6258083686823673,
+                  -0.46768554914090416,
+                  -0.6258083686823673,
+                  2.3917687107432717
+                ],
+                [
+                  -0.6251828730614953,
+                  -0.4672180973176748,
+                  -0.6251828730614953,
+                  2.4093681423167412
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  1.5054531515297944,
+                  1.127955493804363,
+                  1.5054529429135377
+                ],
+                "target": [
+                  6.258487701416016e-07,
+                  0.0028852224349975586,
+                  4.172325134277344e-07
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -2.2005408057973757,
+                  24.69979655446876
+                ],
+                "elevation_degrees": 27.853868209087935,
+                "size_relative": 2.4010294179550704,
+                "projection_enabled": true
+              }
+            },
+            "left": {
+              "matrix": [
+                [
+                  0.007614836653133604,
+                  0.00402400191136809,
+                  -2.7474774194546225,
+                  -0.02074997967480372
+                ],
+                [
+                  -1.1981990394758908,
+                  2.4743275417552586,
+                  -7.336852932550114e-17,
+                  -0.23992724057932924
+                ],
+                [
+                  -0.8850266824371861,
+                  -0.4676855491409042,
+                  -5.4192253511275e-17,
+                  2.391768611867136
+                ],
+                [
+                  -0.8841420980469439,
+                  -0.46721809731767483,
+                  -5.413808834034918e-17,
+                  2.4093680435394322
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  2.129032005175705,
+                  1.127955493804363,
+                  4.1723251355809995e-07
+                ],
+                "target": [
+                  6.258487701416016e-07,
+                  0.0028852224349975586,
+                  4.172325134277344e-07
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -2.2005408057973757,
+                  24.69979655446876
+                ],
+                "elevation_degrees": 27.853868209087935,
+                "size_relative": 2.4010294179550704,
+                "projection_enabled": true
+              }
+            },
+            "back_left": {
+              "matrix": [
+                [
+                  -1.9373754118182214,
+                  0.00402400191136809,
+                  -1.9481444170883386,
+                  -0.020749095912766333
+                ],
+                [
+                  -0.8472546660246102,
+                  2.4743275417552586,
+                  0.8472546660246101,
+                  -0.23992781371962757
+                ],
+                [
+                  -0.6258083686823674,
+                  -0.4676855491409042,
+                  0.6258083686823673,
+                  2.391768188528075
+                ],
+                [
+                  -0.6251828730614954,
+                  -0.46721809731767483,
+                  0.6251828730614953,
+                  2.4093676206234984
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  1.5054531515297944,
+                  1.127955493804363,
+                  -1.5054521084485106
+                ],
+                "target": [
+                  6.258487701416016e-07,
+                  0.0028852224349975586,
+                  4.172325134277344e-07
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -2.2005408057973757,
+                  24.69979655446876
+                ],
+                "elevation_degrees": 27.853868209087935,
+                "size_relative": 2.4010294179550704,
+                "projection_enabled": true
+              }
+            },
+            "back": {
+              "matrix": [
+                [
+                  -2.7474774194546225,
+                  0.00402400191136809,
+                  -0.007614836653133773,
+                  -0.02074939856345548
+                ],
+                [
+                  -1.4673705865100228e-16,
+                  2.4743275417552586,
+                  1.1981990394758908,
+                  -0.23992849039832131
+                ],
+                [
+                  -1.0838450702255e-16,
+                  -0.4676855491409042,
+                  0.8850266824371861,
+                  2.3917676887123682
+                ],
+                [
+                  -1.0827617668069836e-16,
+                  -0.46721809731767483,
+                  0.8841420980469439,
+                  2.409367121307358
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  6.258487704023327e-07,
+                  1.127955493804363,
+                  -2.129030962094421
+                ],
+                "target": [
+                  6.258487701416016e-07,
+                  0.0028852224349975586,
+                  4.172325134277344e-07
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -2.2005408057973757,
+                  24.69979655446876
+                ],
+                "elevation_degrees": 27.853868209087935,
+                "size_relative": 2.4010294179550704,
+                "projection_enabled": true
+              }
+            },
+            "back_right": {
+              "matrix": [
+                [
+                  -1.948144417088339,
+                  0.004024001911368089,
+                  1.9373754118182214,
+                  -0.020750710338201292
+                ],
+                [
+                  0.8472546660246099,
+                  2.4743275417552586,
+                  0.8472546660246102,
+                  -0.23992887422620887
+                ],
+                [
+                  0.6258083686823672,
+                  -0.46768554914090416,
+                  0.6258083686823674,
+                  2.391767405205279
+                ],
+                [
+                  0.6251828730614952,
+                  -0.4672180973176748,
+                  0.6251828730614954,
+                  2.409366838083634
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  -1.505451899832254,
+                  1.127955493804363,
+                  -1.5054521084485113
+                ],
+                "target": [
+                  6.258487701416016e-07,
+                  0.0028852224349975586,
+                  4.172325134277344e-07
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -2.2005408057973757,
+                  24.69979655446876
+                ],
+                "elevation_degrees": 27.853868209087935,
+                "size_relative": 2.4010294179550704,
+                "projection_enabled": true
+              }
+            },
+            "right": {
+              "matrix": [
+                [
+                  -0.007614836653133941,
+                  0.00402400191136809,
+                  2.7474774194546225,
+                  -0.020752262817150022
+                ],
+                [
+                  1.1981990394758908,
+                  2.4743275417552586,
+                  2.201055879765034e-16,
+                  -0.23992874036211972
+                ],
+                [
+                  0.8850266824371861,
+                  -0.4676855491409042,
+                  1.62576760533825e-16,
+                  2.3917675040814146
+                ],
+                [
+                  0.8841420980469439,
+                  -0.46721809731767483,
+                  1.6241426502104753e-16,
+                  2.409366936860943
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  -2.1290307534781645,
+                  1.127955493804363,
+                  4.1723251303663766e-07
+                ],
+                "target": [
+                  6.258487701416016e-07,
+                  0.0028852224349975586,
+                  4.172325134277344e-07
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -2.2005408057973757,
+                  24.69979655446876
+                ],
+                "elevation_degrees": 27.853868209087935,
+                "size_relative": 2.4010294179550704,
+                "projection_enabled": true
+              }
+            },
+            "front_right": {
+              "matrix": [
+                [
+                  1.937375411818221,
+                  0.004024001911368089,
+                  1.948144417088339,
+                  -0.02075314657918713
+                ],
+                [
+                  0.8472546660246102,
+                  2.4743275417552577,
+                  -0.8472546660246097,
+                  -0.23992816722182103
+                ],
+                [
+                  0.6258083686823674,
+                  -0.46768554914090416,
+                  -0.6258083686823671,
+                  2.3917679274204757
+                ],
+                [
+                  0.6251828730614954,
+                  -0.4672180973176748,
+                  -0.6251828730614951,
+                  2.4093673597768768
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  -1.5054518998322546,
+                  1.127955493804363,
+                  1.5054529429135373
+                ],
+                "target": [
+                  6.258487701416016e-07,
+                  0.0028852224349975586,
+                  4.172325134277344e-07
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -2.2005408057973757,
+                  24.69979655446876
+                ],
+                "elevation_degrees": 27.853868209087935,
+                "size_relative": 2.4010294179550704,
+                "projection_enabled": true
+              }
+            }
+          }
+        },
+        "parallel": {
+          "fit": {
+            "family": "parallel",
+            "parameters": [
+              0.6104386432707567,
+              28.906554848192666,
+              91.47997640994856,
+              -2.0682657339743873
+            ],
+            "training_loss": 0.5464358521944965,
+            "grid_loss": 0.6059482301244747,
+            "optimizer_runs": [
+              {
+                "parameters": [
+                  0.6104386432707567,
+                  28.906554848192666,
+                  91.47997640994856,
+                  -2.0682657339743873
+                ],
+                "loss": 0.5464358521944965,
+                "success": true,
+                "evaluations": 294
+              },
+              {
+                "parameters": [
+                  0.610438643262416,
+                  28.906554848192666,
+                  91.47997640994856,
+                  -2.0682657339743873
+                ],
+                "loss": 0.5464358521944965,
+                "success": true,
+                "evaluations": 294
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "heldout_used": false,
+            "fixed_yaw": true,
+            "fixed_center": [
+              6.258487701416016e-07,
+              0.0028852224349975586,
+              4.172325134277344e-07
+            ],
+            "fixed_perspective_fov": 40,
+            "proxy_triangles": 7999,
+            "limitation": "Known geometry and fixed object axes/center are supplied. One elevation, scale/distance and principal point for all views; not arbitrary pose recovery. Original drawings have no verified camera ground truth."
+          },
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.4366637389211448,
+              "contour_pixels": 47.98025333185592,
+              "thin_recall": 0.0,
+              "thin_samples": 22,
+              "reference_pixels": 49478,
+              "rendered_pixels": 76470
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.4366471942691455,
+              "contour_pixels": 49.564355422748775,
+              "thin_recall": null,
+              "thin_samples": 14,
+              "reference_pixels": 57917,
+              "rendered_pixels": 76852
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.46507154427645786,
+              "contour_pixels": 44.55902150927473,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 53946,
+              "rendered_pixels": 76293
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.4474084372420385,
+              "contour_pixels": 48.502364730013895,
+              "thin_recall": null,
+              "thin_samples": 15,
+              "reference_pixels": 56405,
+              "rendered_pixels": 76855
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.4370635306900884,
+              "contour_pixels": 47.67314233381939,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 50478,
+              "rendered_pixels": 76488
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.4108527131782946,
+              "contour_pixels": 51.04992002440811,
+              "thin_recall": null,
+              "thin_samples": 10,
+              "reference_pixels": 57097,
+              "rendered_pixels": 76855
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.47151381804847153,
+              "contour_pixels": 43.0600307472299,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 56069,
+              "rendered_pixels": 76354
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.4282829571058113,
+              "contour_pixels": 48.851590014032574,
+              "thin_recall": null,
+              "thin_samples": 9,
+              "reference_pixels": 57536,
+              "rendered_pixels": 76854
+            }
+          },
+          "versus_same_family": {
+            "accepted": false,
+            "before": {
+              "expected_views": 4,
+              "valid_views": 4,
+              "complete": true,
+              "mean_contour_pixels": 6.347360336628019,
+              "mean_iou": 0.875441882185268,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "after": {
+              "expected_views": 4,
+              "valid_views": 4,
+              "complete": true,
+              "mean_contour_pixels": 49.49205754780084,
+              "mean_iou": 0.4307978254488225,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "absolute_gain_pixels": -43.14469721117282,
+            "all_views_stable": false,
+            "global_promotion": false
+          },
+          "cameras": {
+            "front": {
+              "matrix": [
+                [
+                  1.6334109778519132,
+                  0.0,
+                  0.0,
+                  0.35804193824035324
+                ],
+                [
+                  0.0,
+                  1.4299030496396126,
+                  -0.7895623415528878,
+                  0.003969714590879293
+                ],
+                [
+                  0.0,
+                  -0.04836243486326151,
+                  -0.08758471555642523,
+                  -0.6998370344790034
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  6.258487701416016e-07,
+                  1.4572546025544975,
+                  2.6338737702159345
+                ],
+                "target": [
+                  6.258487701416016e-07,
+                  0.0028852224349975586,
+                  4.172325134277344e-07
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  91.47997640994856,
+                  -2.0682657339743873
+                ],
+                "elevation_degrees": 28.906554848192666,
+                "size_relative": 0.6104386432707567,
+                "projection_enabled": true
+              }
+            },
+            "front_left": {
+              "matrix": [
+                [
+                  1.1549959789036375,
+                  0.0,
+                  -1.1549959789036375,
+                  0.3580427195576672
+                ],
+                [
+                  -0.558304885881576,
+                  1.4299030496396128,
+                  -0.558304885881576,
+                  0.003969967517176169
+                ],
+                [
+                  -0.06193174629824318,
+                  -0.04836243486326151,
+                  -0.06193174629824318,
+                  -0.6998370064223489
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  1.8624303345298965,
+                  1.4572546025544975,
+                  1.8624301259136398
+                ],
+                "target": [
+                  6.258487701416016e-07,
+                  0.0028852224349975586,
+                  4.172325134277344e-07
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  91.47997640994856,
+                  -2.0682657339743873
+                ],
+                "elevation_degrees": 28.906554848192666,
+                "size_relative": 0.6104386432707567,
+                "projection_enabled": true
+              }
+            },
+            "left": {
+              "matrix": [
+                [
+                  1.0001757628592469e-16,
+                  0.0,
+                  -1.6334109778519132,
+                  0.3580436420207726
+                ],
+                [
+                  -0.7895623415528878,
+                  1.4299030496396126,
+                  -4.8346749715501665e-17,
+                  0.003969879306419431
+                ],
+                [
+                  -0.08758471555642523,
+                  -0.04836243486326151,
+                  -5.363017078020377e-18,
+                  -0.6998370162074079
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  2.633873978832191,
+                  1.4572546025544975,
+                  4.172325135890126e-07
+                ],
+                "target": [
+                  6.258487701416016e-07,
+                  0.0028852224349975586,
+                  4.172325134277344e-07
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  91.47997640994856,
+                  -2.0682657339743873
+                ],
+                "elevation_degrees": 28.906554848192666,
+                "size_relative": 0.6104386432707567,
+                "projection_enabled": true
+              }
+            },
+            "back_left": {
+              "matrix": [
+                [
+                  -1.1549959789036373,
+                  0.0,
+                  -1.1549959789036375,
+                  0.3580441652632929
+                ],
+                [
+                  -0.558304885881576,
+                  1.4299030496396126,
+                  0.5583048858815759,
+                  0.003969501631274648
+                ],
+                [
+                  -0.06193174629824318,
+                  -0.04836243486326151,
+                  0.061931746298243176,
+                  -0.6998370581022253
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  1.8624303345298965,
+                  1.4572546025544975,
+                  -1.8624292914486127
+                ],
+                "target": [
+                  6.258487701416016e-07,
+                  0.0028852224349975586,
+                  4.172325134277344e-07
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  91.47997640994856,
+                  -2.0682657339743873
+                ],
+                "elevation_degrees": 28.906554848192666,
+                "size_relative": 0.6104386432707567,
+                "projection_enabled": true
+              }
+            },
+            "back": {
+              "matrix": [
+                [
+                  -1.6334109778519132,
+                  0.0,
+                  -2.0003515257184938e-16,
+                  0.35804398277685645
+                ],
+                [
+                  -9.669349943100333e-17,
+                  1.4299030496396126,
+                  0.7895623415528878,
+                  0.003969055728718745
+                ],
+                [
+                  -1.0726034156040755e-17,
+                  -0.04836243486326151,
+                  0.08758471555642523,
+                  -0.6998371075653854
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  6.258487704641581e-07,
+                  1.4572546025544975,
+                  -2.6338729357509076
+                ],
+                "target": [
+                  6.258487701416016e-07,
+                  0.0028852224349975586,
+                  4.172325134277344e-07
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  91.47997640994856,
+                  -2.0682657339743873
+                ],
+                "elevation_degrees": 28.906554848192666,
+                "size_relative": 0.6104386432707567,
+                "projection_enabled": true
+              }
+            },
+            "back_right": {
+              "matrix": [
+                [
+                  -1.1549959789036375,
+                  0.0,
+                  1.1549959789036373,
+                  0.3580432014595426
+                ],
+                [
+                  0.5583048858815758,
+                  1.4299030496396126,
+                  0.558304885881576,
+                  0.003968802802422235
+                ],
+                [
+                  0.061931746298243176,
+                  -0.04836243486326151,
+                  0.0619317462982432,
+                  -0.6998371356220398
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  -1.862429082832356,
+                  1.4572546025544975,
+                  -1.8624292914486134
+                ],
+                "target": [
+                  6.258487701416016e-07,
+                  0.0028852224349975586,
+                  4.172325134277344e-07
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  91.47997640994856,
+                  -2.0682657339743873
+                ],
+                "elevation_degrees": 28.906554848192666,
+                "size_relative": 0.6104386432707567,
+                "projection_enabled": true
+              }
+            },
+            "right": {
+              "matrix": [
+                [
+                  -3.0005272885777404e-16,
+                  0.0,
+                  1.6334109778519132,
+                  0.3580422789964371
+                ],
+                [
+                  0.7895623415528878,
+                  1.4299030496396126,
+                  1.4504024914650498e-16,
+                  0.003968891013178608
+                ],
+                [
+                  0.08758471555642523,
+                  -0.04836243486326151,
+                  1.608905123406113e-17,
+                  -0.6998371258369809
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  -2.633872727134651,
+                  1.4572546025544975,
+                  4.172325129438997e-07
+                ],
+                "target": [
+                  6.258487701416016e-07,
+                  0.0028852224349975586,
+                  4.172325134277344e-07
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  91.47997640994856,
+                  -2.0682657339743873
+                ],
+                "elevation_degrees": 28.906554848192666,
+                "size_relative": 0.6104386432707567,
+                "projection_enabled": true
+              }
+            },
+            "front_right": {
+              "matrix": [
+                [
+                  1.1549959789036373,
+                  0.0,
+                  1.1549959789036377,
+                  0.3580417557539168
+                ],
+                [
+                  0.5583048858815761,
+                  1.4299030496396126,
+                  -0.5583048858815758,
+                  0.003969268688323775
+                ],
+                [
+                  0.0619317462982432,
+                  -0.04836243486326151,
+                  -0.06193174629824316,
+                  -0.6998370839421635
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  -1.8624290828323566,
+                  1.4572546025544975,
+                  1.862430125913639
+                ],
+                "target": [
+                  6.258487701416016e-07,
+                  0.0028852224349975586,
+                  4.172325134277344e-07
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  91.47997640994856,
+                  -2.0682657339743873
+                ],
+                "elevation_degrees": 28.906554848192666,
+                "size_relative": 0.6104386432707567,
+                "projection_enabled": true
+              }
+            }
+          }
+        }
+      },
+      "selected_baseline_family": "perspective",
+      "selected_native_family": "perspective",
+      "decision": {
+        "accepted": false,
+        "before": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 5.654190691312996,
+          "mean_iou": 0.8865364434324832,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "after": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 35.668052356036135,
+          "mean_iou": 0.5418598030208902,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "absolute_gain_pixels": -30.013861664723137,
+        "all_views_stable": false,
+        "global_promotion": false,
+        "all_eight_stable": false,
+        "geometry_gate": false,
+        "exact_position_weld_closed": false,
+        "limitation": "Camera/contour study only. UV-indexed closure is not a topology criterion. Exact-position welding is inspection only. No semantic anatomy or texture approval."
+      },
+      "winding": {
+        "changed_face_winding": 0,
+        "vertices_exact": true,
+        "triangle_surfaces_exact": true,
+        "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+      },
+      "indexed_closed": false,
+      "exact_position_weld_closed": false
+    },
+    "capy": {
+      "status": "completed",
+      "variants": {
+        "perspective": {
+          "fit": {
+            "family": "perspective",
+            "parameters": [
+              1.791581879088894,
+              6.0594296257609495,
+              -1.2279925231782634,
+              -9.50557494199338
+            ],
+            "training_loss": 0.19298929025928258,
+            "grid_loss": 0.31610105260027327,
+            "optimizer_runs": [
+              {
+                "parameters": [
+                  1.791581879088894,
+                  6.0594296257609495,
+                  -1.2279925231782634,
+                  -9.50557494199338
+                ],
+                "loss": 0.19298929025928258,
+                "success": true,
+                "evaluations": 556
+              },
+              {
+                "parameters": [
+                  1.8081051930066883,
+                  5.803248824566523,
+                  -0.9418680500631353,
+                  -4.447363419760206
+                ],
+                "loss": 0.19633553814001808,
+                "success": true,
+                "evaluations": 344
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "heldout_used": false,
+            "fixed_yaw": true,
+            "fixed_center": [
+              -5.9157609939575195e-05,
+              0.0014359503984451294,
+              0.013745397329330444
+            ],
+            "fixed_perspective_fov": 40,
+            "proxy_triangles": 52545,
+            "limitation": "Known geometry and fixed object axes/center are supplied. One elevation, scale/distance and principal point for all views; not arbitrary pose recovery. Original drawings have no verified camera ground truth."
+          },
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.9043157847627288,
+              "contour_pixels": 4.735588190075627,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 65675,
+              "rendered_pixels": 61977
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.7435780072564889,
+              "contour_pixels": 16.965579179163274,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 78681,
+              "rendered_pixels": 77500
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.6989640072626295,
+              "contour_pixels": 19.551158710502058,
+              "thin_recall": 0.625,
+              "thin_samples": 32,
+              "reference_pixels": 79249,
+              "rendered_pixels": 79825
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.7131975899495769,
+              "contour_pixels": 19.424116210446506,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 77787,
+              "rendered_pixels": 82582
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.8939864421605074,
+              "contour_pixels": 5.658069074355609,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 64057,
+              "rendered_pixels": 65861
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.746336528105656,
+              "contour_pixels": 16.92952337201395,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 77986,
+              "rendered_pixels": 82539
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.7265974065698774,
+              "contour_pixels": 17.273324081115113,
+              "thin_recall": 0.3333333333333333,
+              "thin_samples": 33,
+              "reference_pixels": 78345,
+              "rendered_pixels": 79706
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.7852707116242698,
+              "contour_pixels": 13.801660713412048,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 78110,
+              "rendered_pixels": 77130
+            }
+          },
+          "versus_same_family": {
+            "accepted": false,
+            "before": {
+              "expected_views": 4,
+              "valid_views": 4,
+              "complete": true,
+              "mean_contour_pixels": 8.438108201138967,
+              "mean_iou": 0.8651969229216568,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "after": {
+              "expected_views": 4,
+              "valid_views": 4,
+              "complete": true,
+              "mean_contour_pixels": 16.780219868758945,
+              "mean_iou": 0.7470957092339979,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "absolute_gain_pixels": -8.342111667619978,
+            "all_views_stable": false,
+            "global_promotion": false
+          },
+          "cameras": {
+            "front": {
+              "matrix": [
+                [
+                  2.7474774194546225,
+                  0.0005073457952244866,
+                  0.004779380250751736,
+                  -0.008240585550226016
+                ],
+                [
+                  0.0,
+                  2.72819986198414,
+                  -0.3270195825853777,
+                  0.06510968419249641
+                ],
+                [
+                  0.0,
+                  -0.10566558014583828,
+                  -0.9954078494132164,
+                  1.730118864766324
+                ],
+                [
+                  0.0,
+                  -0.1055599673720793,
+                  -0.9944129390190001,
+                  1.7483796155261773
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  -5.9157609939575195e-05,
+                  0.18453598783510158,
+                  1.7386137436796725
+                ],
+                "target": [
+                  -5.9157609939575195e-05,
+                  0.0014359503984451294,
+                  0.013745397329330444
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -1.2279925231782634,
+                  -9.50557494199338
+                ],
+                "elevation_degrees": 6.0594296257609495,
+                "size_relative": 1.791581879088894,
+                "projection_enabled": true
+              }
+            },
+            "front_left": {
+              "matrix": [
+                [
+                  1.9461394466384556,
+                  0.0005073457952244865,
+                  -1.9393803822681046,
+                  0.018435257618066647
+                ],
+                [
+                  -0.2312377644269148,
+                  2.72819986198414,
+                  -0.2312377644269148,
+                  0.06377944557151138
+                ],
+                [
+                  -0.7038596403664029,
+                  -0.10566558014583827,
+                  -0.7038596403664029,
+                  1.7260697801382636
+                ],
+                [
+                  -0.7031561324799797,
+                  -0.10555996737207929,
+                  -0.7031561324799797,
+                  1.7443345779592145
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  1.2196069467484139,
+                  0.18453598783510158,
+                  1.2334115016876839
+                ],
+                "target": [
+                  -5.9157609939575195e-05,
+                  0.0014359503984451294,
+                  0.013745397329330444
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -1.2279925231782634,
+                  -9.50557494199338
+                ],
+                "elevation_degrees": 6.0594296257609495,
+                "size_relative": 1.791581879088894,
+                "projection_enabled": true
+              }
+            },
+            "left": {
+              "matrix": [
+                [
+                  0.004779380250751904,
+                  0.0005073457952244866,
+                  -2.7474774194546225,
+                  0.02942802625329053
+                ],
+                [
+                  -0.3270195825853777,
+                  2.72819986198414,
+                  -2.0062169638126016e-17,
+                  0.06059532439847941
+                ],
+                [
+                  -0.9954078494132164,
+                  -0.10566558014583828,
+                  -6.106680516245962e-17,
+                  1.7163777024221185
+                ],
+                [
+                  -0.9944129390190001,
+                  -0.1055599673720793,
+                  -6.100576887544067e-17,
+                  1.7346521874771685
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  1.7248091887404025,
+                  0.18453598783510158,
+                  0.01374539732933055
+                ],
+                "target": [
+                  -5.9157609939575195e-05,
+                  0.0014359503984451294,
+                  0.013745397329330444
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -1.2279925231782634,
+                  -9.50557494199338
+                ],
+                "elevation_degrees": 6.0594296257609495,
+                "size_relative": 1.791581879088894,
+                "projection_enabled": true
+              }
+            },
+            "back_left": {
+              "matrix": [
+                [
+                  -1.9393803822681044,
+                  0.0005073457952244866,
+                  -1.9461394466384556,
+                  0.018298305576960744
+                ],
+                [
+                  -0.23123776442691485,
+                  2.72819986198414,
+                  0.2312377644269148,
+                  0.05742253567232327
+                ],
+                [
+                  -0.703859640366403,
+                  -0.10566558014583828,
+                  0.7038596403664029,
+                  1.706720119296432
+                ],
+                [
+                  -0.7031561324799798,
+                  -0.1055599673720793,
+                  0.7031561324799797,
+                  1.7250042571082294
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  1.2196069467484139,
+                  0.18453598783510158,
+                  -1.2059207070290228
+                ],
+                "target": [
+                  -5.9157609939575195e-05,
+                  0.0014359503984451294,
+                  0.013745397329330444
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -1.2279925231782634,
+                  -9.50557494199338
+                ],
+                "elevation_degrees": 6.0594296257609495,
+                "size_relative": 1.791581879088894,
+                "projection_enabled": true
+              }
+            },
+            "back": {
+              "matrix": [
+                [
+                  -2.7474774194546225,
+                  0.0005073457952244866,
+                  -0.0047793802507520725,
+                  -0.008434264984152711
+                ],
+                [
+                  -4.00485408638129e-17,
+                  2.72819986198414,
+                  0.3270195825853777,
+                  0.056119655998280796
+                ],
+                [
+                  -1.2190288917324245e-16,
+                  -0.10566558014583828,
+                  0.9954078494132164,
+                  1.702754311976486
+                ],
+                [
+                  -1.2178104720505328e-16,
+                  -0.1055599673720793,
+                  0.9944129390190001,
+                  1.7210424136136906
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  -5.915760993936396e-05,
+                  0.18453598783510158,
+                  -1.7111229490210116
+                ],
+                "target": [
+                  -5.9157609939575195e-05,
+                  0.0014359503984451294,
+                  0.013745397329330444
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -1.2279925231782634,
+                  -9.50557494199338
+                ],
+                "elevation_degrees": 6.0594296257609495,
+                "size_relative": 1.791581879088894,
+                "projection_enabled": true
+              }
+            },
+            "back_right": {
+              "matrix": [
+                [
+                  -1.9461394466384556,
+                  0.0005073457952244866,
+                  1.939380382268104,
+                  -0.035110108152445425
+                ],
+                [
+                  0.23123776442691477,
+                  2.72819986198414,
+                  0.23123776442691488,
+                  0.057449894619265814
+                ],
+                [
+                  0.7038596403664029,
+                  -0.10566558014583828,
+                  0.7038596403664031,
+                  1.7068033966045462
+                ],
+                [
+                  0.7031561324799797,
+                  -0.1055599673720793,
+                  0.7031561324799799,
+                  1.7250874511806533
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  -1.2197252619682928,
+                  0.18453598783510158,
+                  -1.2059207070290232
+                ],
+                "target": [
+                  -5.9157609939575195e-05,
+                  0.0014359503984451294,
+                  0.013745397329330444
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -1.2279925231782634,
+                  -9.50557494199338
+                ],
+                "elevation_degrees": 6.0594296257609495,
+                "size_relative": 1.791581879088894,
+                "projection_enabled": true
+              }
+            },
+            "right": {
+              "matrix": [
+                [
+                  -0.004779380250752242,
+                  0.0005073457952244866,
+                  2.7474774194546225,
+                  -0.046102876787669264
+                ],
+                [
+                  0.3270195825853777,
+                  2.72819986198414,
+                  6.018650891437803e-17,
+                  0.06063401579229779
+                ],
+                [
+                  0.9954078494132164,
+                  -0.10566558014583828,
+                  1.8320041548737885e-16,
+                  1.7164954743206913
+                ],
+                [
+                  0.9944129390190001,
+                  -0.1055599673720793,
+                  1.8301730662632198e-16,
+                  1.7347698416626993
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  -1.7249275039602816,
+                  0.18453598783510158,
+                  0.013745397329330127
+                ],
+                "target": [
+                  -5.9157609939575195e-05,
+                  0.0014359503984451294,
+                  0.013745397329330444
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -1.2279925231782634,
+                  -9.50557494199338
+                ],
+                "elevation_degrees": 6.0594296257609495,
+                "size_relative": 1.791581879088894,
+                "projection_enabled": true
+              }
+            },
+            "front_right": {
+              "matrix": [
+                [
+                  1.939380382268104,
+                  0.0005073457952244866,
+                  1.946139446638456,
+                  -0.03497315611133942
+                ],
+                [
+                  0.2312377644269149,
+                  2.72819986198414,
+                  -0.23123776442691477,
+                  0.06380680451845391
+                ],
+                [
+                  0.7038596403664031,
+                  -0.10566558014583828,
+                  -0.7038596403664028,
+                  1.7261530574463777
+                ],
+                [
+                  0.7031561324799799,
+                  -0.1055599673720793,
+                  -0.7031561324799795,
+                  1.7444177720316383
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  -1.2197252619682932,
+                  0.18453598783510158,
+                  1.2334115016876834
+                ],
+                "target": [
+                  -5.9157609939575195e-05,
+                  0.0014359503984451294,
+                  0.013745397329330444
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -1.2279925231782634,
+                  -9.50557494199338
+                ],
+                "elevation_degrees": 6.0594296257609495,
+                "size_relative": 1.791581879088894,
+                "projection_enabled": true
+              }
+            }
+          }
+        },
+        "parallel": {
+          "fit": {
+            "family": "parallel",
+            "parameters": [
+              0.5888476046978148,
+              7.990402735706475,
+              -0.667968424228966,
+              3.4787492967994065
+            ],
+            "training_loss": 0.19575053568619133,
+            "grid_loss": 0.2723998368560473,
+            "optimizer_runs": [
+              {
+                "parameters": [
+                  0.6099160527446734,
+                  12.201317126985527,
+                  -0.19312403234148368,
+                  1.535901648049179
+                ],
+                "loss": 0.19705875368667713,
+                "success": true,
+                "evaluations": 292
+              },
+              {
+                "parameters": [
+                  0.5888476046978148,
+                  7.990402735706475,
+                  -0.667968424228966,
+                  3.4787492967994065
+                ],
+                "loss": 0.19575053568619133,
+                "success": true,
+                "evaluations": 496
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "heldout_used": false,
+            "fixed_yaw": true,
+            "fixed_center": [
+              -5.9157609939575195e-05,
+              0.0014359503984451294,
+              0.013745397329330444
+            ],
+            "fixed_perspective_fov": 40,
+            "proxy_triangles": 52545,
+            "limitation": "Known geometry and fixed object axes/center are supplied. One elevation, scale/distance and principal point for all views; not arbitrary pose recovery. Original drawings have no verified camera ground truth."
+          },
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.89058081357407,
+              "contour_pixels": 5.691816813292286,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 65675,
+              "rendered_pixels": 64690
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.7166673423058213,
+              "contour_pixels": 19.85908073283651,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 78681,
+              "rendered_pixels": 90706
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.7053809215329405,
+              "contour_pixels": 19.52690538282499,
+              "thin_recall": 0.1875,
+              "thin_samples": 32,
+              "reference_pixels": 79249,
+              "rendered_pixels": 86601
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.7207266223705691,
+              "contour_pixels": 19.267625934669297,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 77787,
+              "rendered_pixels": 87697
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.8933925181963562,
+              "contour_pixels": 5.395227045917448,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 64057,
+              "rendered_pixels": 62628
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.7361806157735825,
+              "contour_pixels": 18.060187740774325,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 77986,
+              "rendered_pixels": 88196
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.7140499299320081,
+              "contour_pixels": 18.68194140306315,
+              "thin_recall": 0.0,
+              "thin_samples": 33,
+              "reference_pixels": 78345,
+              "rendered_pixels": 86778
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.7555955215036437,
+              "contour_pixels": 16.70275396651831,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 78110,
+              "rendered_pixels": 90766
+            }
+          },
+          "versus_same_family": {
+            "accepted": false,
+            "before": {
+              "expected_views": 4,
+              "valid_views": 4,
+              "complete": true,
+              "mean_contour_pixels": 10.09781092230407,
+              "mean_iou": 0.8422558346377567,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "after": {
+              "expected_views": 4,
+              "valid_views": 4,
+              "complete": true,
+              "mean_contour_pixels": 18.47241209369961,
+              "mean_iou": 0.7322925254884042,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "absolute_gain_pixels": -8.37460117139554,
+            "all_views_stable": false,
+            "global_promotion": false
+          },
+          "cameras": {
+            "front": {
+              "matrix": [
+                [
+                  1.7540604751795619,
+                  0.0,
+                  0.0,
+                  -0.0025105917993697205
+                ],
+                [
+                  0.0,
+                  1.7370309455574864,
+                  -0.24382707963393893,
+                  -0.012758247319496338
+                ],
+                [
+                  0.0,
+                  -0.013907676366520178,
+                  -0.09907867602611202,
+                  -0.7090217511686889
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  -5.9157609939575195e-05,
+                  0.4051846660876523,
+                  2.8900625579751127
+                ],
+                "target": [
+                  -5.9157609939575195e-05,
+                  0.0014359503984451294,
+                  0.013745397329330444
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  -0.667968424228966,
+                  3.4787492967994065
+                ],
+                "elevation_degrees": 7.990402735706475,
+                "size_relative": 0.5888476046978148,
+                "projection_enabled": true
+              }
+            },
+            "front_left": {
+              "matrix": [
+                [
+                  1.240308056610766,
+                  0.0,
+                  -1.240308056610766,
+                  0.014507542884331759
+                ],
+                [
+                  -0.17241178144607058,
+                  1.7370309455574866,
+                  -0.17241178144607058,
+                  -0.01375007843739702
+                ],
+                [
+                  -0.07005920368904882,
+                  -0.013907676366520178,
+                  -0.07005920368904882,
+                  -0.7094247798812938
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  2.033804211525929,
+                  0.4051846660876523,
+                  2.047608766465199
+                ],
+                "target": [
+                  -5.9157609939575195e-05,
+                  0.0014359503984451294,
+                  0.013745397329330444
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  -0.667968424228966,
+                  3.4787492967994065
+                ],
+                "elevation_degrees": 7.990402735706475,
+                "size_relative": 0.5888476046978148,
+                "projection_enabled": true
+              }
+            },
+            "left": {
+              "matrix": [
+                [
+                  1.0740522732197679e-16,
+                  0.0,
+                  -1.7540604751795619,
+                  0.021495900346246422
+                ],
+                [
+                  -0.24382707963393893,
+                  1.7370309455574864,
+                  -1.4930102630957505e-17,
+                  -0.016124171635984813
+                ],
+                [
+                  -0.09907867602611202,
+                  -0.013907676366520178,
+                  -6.0668191729567835e-18,
+                  -0.7103894881952014
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  2.8762580030358427,
+                  0.4051846660876523,
+                  0.013745397329330621
+                ],
+                "target": [
+                  -5.9157609939575195e-05,
+                  0.0014359503984451294,
+                  0.013745397329330444
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  -0.667968424228966,
+                  3.4787492967994065
+                ],
+                "elevation_degrees": 7.990402735706475,
+                "size_relative": 0.5888476046978148,
+                "projection_enabled": true
+              }
+            },
+            "back_left": {
+              "matrix": [
+                [
+                  -1.2403080566107658,
+                  0.0,
+                  -1.240308056610766,
+                  0.014360795563896082
+                ],
+                [
+                  -0.17241178144607058,
+                  1.7370309455574862,
+                  0.17241178144607056,
+                  -0.018489815317864797
+                ],
+                [
+                  -0.07005920368904882,
+                  -0.013907676366520178,
+                  0.07005920368904882,
+                  -0.7113507630638588
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  2.033804211525929,
+                  0.4051846660876523,
+                  -2.020117971806538
+                ],
+                "target": [
+                  -5.9157609939575195e-05,
+                  0.0014359503984451294,
+                  0.013745397329330444
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  -0.667968424228966,
+                  3.4787492967994065
+                ],
+                "elevation_degrees": 7.990402735706475,
+                "size_relative": 0.5888476046978148,
+                "projection_enabled": true
+              }
+            },
+            "back": {
+              "matrix": [
+                [
+                  -1.7540604751795619,
+                  0.0,
+                  -2.1481045464395357e-16,
+                  -0.0027181238501719144
+                ],
+                [
+                  -2.986020526191501e-17,
+                  1.7370309455574864,
+                  0.24382707963393893,
+                  -0.01946124749793391
+                ],
+                [
+                  -1.2133638345913567e-17,
+                  -0.013907676366520178,
+                  0.09907867602611202,
+                  -0.7117455027063746
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  -5.9157609939222945e-05,
+                  0.4051846660876523,
+                  -2.862571763316452
+                ],
+                "target": [
+                  -5.9157609939575195e-05,
+                  0.0014359503984451294,
+                  0.013745397329330444
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  -0.667968424228966,
+                  3.4787492967994065
+                ],
+                "elevation_degrees": 7.990402735706475,
+                "size_relative": 0.5888476046978148,
+                "projection_enabled": true
+              }
+            },
+            "back_right": {
+              "matrix": [
+                [
+                  -1.2403080566107663,
+                  0.0,
+                  1.2403080566107658,
+                  -0.019736258533873074
+                ],
+                [
+                  0.17241178144607056,
+                  1.7370309455574866,
+                  0.1724117814460706,
+                  -0.018469416380033327
+                ],
+                [
+                  0.07005920368904882,
+                  -0.013907676366520178,
+                  0.07005920368904883,
+                  -0.7113424739937697
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  -2.033922526745808,
+                  0.4051846660876523,
+                  -2.0201179718065387
+                ],
+                "target": [
+                  -5.9157609939575195e-05,
+                  0.0014359503984451294,
+                  0.013745397329330444
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  -0.667968424228966,
+                  3.4787492967994065
+                ],
+                "elevation_degrees": 7.990402735706475,
+                "size_relative": 0.5888476046978148,
+                "projection_enabled": true
+              }
+            },
+            "right": {
+              "matrix": [
+                [
+                  -3.2221568196593035e-16,
+                  0.0,
+                  1.7540604751795619,
+                  -0.02672461599578806
+                ],
+                [
+                  0.24382707963393893,
+                  1.7370309455574864,
+                  4.4790307892872517e-17,
+                  -0.016095323181445433
+                ],
+                [
+                  0.09907867602611202,
+                  -0.013907676366520178,
+                  1.820045751887035e-17,
+                  -0.710377765679862
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  -2.876376318255722,
+                  0.4051846660876523,
+                  0.013745397329329915
+                ],
+                "target": [
+                  -5.9157609939575195e-05,
+                  0.0014359503984451294,
+                  0.013745397329330444
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  -0.667968424228966,
+                  3.4787492967994065
+                ],
+                "elevation_degrees": 7.990402735706475,
+                "size_relative": 0.5888476046978148,
+                "projection_enabled": true
+              }
+            },
+            "front_right": {
+              "matrix": [
+                [
+                  1.2403080566107658,
+                  0.0,
+                  1.2403080566107663,
+                  -0.01958951121343757
+                ],
+                [
+                  0.1724117814460706,
+                  1.7370309455574862,
+                  -0.17241178144607053,
+                  -0.013729679499565344
+                ],
+                [
+                  0.07005920368904883,
+                  -0.013907676366520178,
+                  -0.0700592036890488,
+                  -0.7094164908112048
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  -2.0339225267458088,
+                  0.4051846660876523,
+                  2.0476087664651987
+                ],
+                "target": [
+                  -5.9157609939575195e-05,
+                  0.0014359503984451294,
+                  0.013745397329330444
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  -0.667968424228966,
+                  3.4787492967994065
+                ],
+                "elevation_degrees": 7.990402735706475,
+                "size_relative": 0.5888476046978148,
+                "projection_enabled": true
+              }
+            }
+          }
+        }
+      },
+      "selected_baseline_family": "perspective",
+      "selected_native_family": "perspective",
+      "decision": {
+        "accepted": false,
+        "before": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 8.438108201138967,
+          "mean_iou": 0.8651969229216568,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "after": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 16.780219868758945,
+          "mean_iou": 0.7470957092339979,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "absolute_gain_pixels": -8.342111667619978,
+        "all_views_stable": false,
+        "global_promotion": false,
+        "all_eight_stable": false,
+        "geometry_gate": false,
+        "exact_position_weld_closed": false,
+        "limitation": "Camera/contour study only. UV-indexed closure is not a topology criterion. Exact-position welding is inspection only. No semantic anatomy or texture approval."
+      },
+      "winding": {
+        "changed_face_winding": 0,
+        "vertices_exact": true,
+        "triangle_surfaces_exact": true,
+        "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+      },
+      "indexed_closed": false,
+      "exact_position_weld_closed": false
+    },
+    "chest": {
+      "status": "completed",
+      "variants": {
+        "perspective": {
+          "fit": {
+            "family": "perspective",
+            "parameters": [
+              1.8936209437014733,
+              5.575223750891518,
+              -0.24772255214903066,
+              -9.861969436789238
+            ],
+            "training_loss": 0.29770428784397357,
+            "grid_loss": 0.3946157660386742,
+            "optimizer_runs": [
+              {
+                "parameters": [
+                  1.756407167721883,
+                  0.9391627556566499,
+                  -0.3251746073164639,
+                  0.15954475873738108
+                ],
+                "loss": 0.31486697631959565,
+                "success": true,
+                "evaluations": 284
+              },
+              {
+                "parameters": [
+                  1.8936209437014733,
+                  5.575223750891518,
+                  -0.24772255214903066,
+                  -9.861969436789238
+                ],
+                "loss": 0.29770428784397357,
+                "success": true,
+                "evaluations": 567
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "heldout_used": false,
+            "fixed_yaw": true,
+            "fixed_center": [
+              -4.082918167114258e-06,
+              -0.002910599112510681,
+              0.00020708143711090088
+            ],
+            "fixed_perspective_fov": 40,
+            "proxy_triangles": 7999,
+            "limitation": "Known geometry and fixed object axes/center are supplied. One elevation, scale/distance and principal point for all views; not arbitrary pose recovery. Original drawings have no verified camera ground truth."
+          },
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.5172651229215546,
+              "contour_pixels": 24.383334539918746,
+              "thin_recall": null,
+              "thin_samples": 1,
+              "reference_pixels": 26901,
+              "rendered_pixels": 32594
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.5772587874498702,
+              "contour_pixels": 20.04416173880582,
+              "thin_recall": 0.28846153846153844,
+              "thin_samples": 52,
+              "reference_pixels": 29040,
+              "rendered_pixels": 31134
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.8420616344841038,
+              "contour_pixels": 5.632493851176891,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 19607,
+              "rendered_pixels": 18170
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.5758633357825128,
+              "contour_pixels": 19.969143607698033,
+              "thin_recall": 0.38636363636363635,
+              "thin_samples": 44,
+              "reference_pixels": 28885,
+              "rendered_pixels": 31168
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.5180384752768281,
+              "contour_pixels": 24.332448908674927,
+              "thin_recall": null,
+              "thin_samples": 1,
+              "reference_pixels": 26729,
+              "rendered_pixels": 32769
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.5738630395966811,
+              "contour_pixels": 20.001835545535513,
+              "thin_recall": 0.3176470588235294,
+              "thin_samples": 85,
+              "reference_pixels": 28805,
+              "rendered_pixels": 31134
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.8396075193083014,
+              "contour_pixels": 5.740744869618653,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 19641,
+              "rendered_pixels": 18231
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.5747934426229508,
+              "contour_pixels": 19.99125852311852,
+              "thin_recall": 0.3090909090909091,
+              "thin_samples": 55,
+              "reference_pixels": 28908,
+              "rendered_pixels": 31131
+            }
+          },
+          "versus_same_family": {
+            "accepted": false,
+            "before": {
+              "expected_views": 4,
+              "valid_views": 4,
+              "complete": true,
+              "mean_contour_pixels": 6.183470005741901,
+              "mean_iou": 0.8563386590060386,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "after": {
+              "expected_views": 4,
+              "valid_views": 4,
+              "complete": true,
+              "mean_contour_pixels": 20.00159985378947,
+              "mean_iou": 0.5754446513630038,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "absolute_gain_pixels": -13.81812984804757,
+            "all_views_stable": false,
+            "global_promotion": false
+          },
+          "cameras": {
+            "front": {
+              "matrix": [
+                [
+                  2.7474774194546225,
+                  9.41951938053204e-05,
+                  0.0009649733922180054,
+                  -0.0018319160988163163
+                ],
+                [
+                  0.0,
+                  2.7307305278133827,
+                  -0.3053404902763535,
+                  0.08139041084672641
+                ],
+                [
+                  0.0,
+                  -0.09724972845524217,
+                  -0.996265271810868,
+                  1.8828924327687544
+                ],
+                [
+                  0.0,
+                  -0.09715252732735086,
+                  -0.9952695044227511,
+                  1.9010004863092151
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  -4.082918167114258e-06,
+                  0.18178385128864769,
+                  1.8922912008858814
+                ],
+                "target": [
+                  -4.082918167114258e-06,
+                  -0.002910599112510681,
+                  0.00020708143711090088
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -0.24772255214903066,
+                  -9.861969436789238
+                ],
+                "elevation_degrees": 5.575223750891518,
+                "size_relative": 1.8936209437014733,
+                "projection_enabled": true
+              }
+            },
+            "front_left": {
+              "matrix": [
+                [
+                  1.943442253682582,
+                  9.419519380532039e-05,
+                  -1.9420775752239783,
+                  -0.0014328308652666263
+                ],
+                [
+                  -0.21590833124523465,
+                  2.7307305278133827,
+                  -0.21590833124523465,
+                  0.08137100957066219
+                ],
+                [
+                  -0.7044659295581237,
+                  -0.09724972845524216,
+                  -0.7044659295581237,
+                  1.8828291302648708
+                ],
+                [
+                  -0.7037618156855018,
+                  -0.09715252732735084,
+                  -0.7037618156855018,
+                  1.9009372470761998
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  1.3379014285194362,
+                  0.18178385128864769,
+                  1.3381125928747142
+                ],
+                "target": [
+                  -4.082918167114258e-06,
+                  -0.002910599112510681,
+                  0.00020708143711090088
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -0.24772255214903066,
+                  -9.861969436789238
+                ],
+                "elevation_degrees": 5.575223750891518,
+                "size_relative": 1.8936209437014733,
+                "projection_enabled": true
+              }
+            },
+            "left": {
+              "matrix": [
+                [
+                  0.0009649733922181737,
+                  9.41951938053204e-05,
+                  -2.7474774194546225,
+                  -0.001273978483851303
+                ],
+                [
+                  -0.3053404902763535,
+                  2.7307305278133827,
+                  -1.8695141544630973e-17,
+                  0.08132593381895692
+                ],
+                [
+                  -0.996265271810868,
+                  -0.09724972845524217,
+                  -6.099852743292339e-17,
+                  1.8826820570549465
+                ],
+                [
+                  -0.9952695044227511,
+                  -0.09715252732735086,
+                  -6.093755938951216e-17,
+                  1.9007903208659858
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  1.8920800365306034,
+                  0.18178385128864769,
+                  0.00020708143711101673
+                ],
+                "target": [
+                  -4.082918167114258e-06,
+                  -0.002910599112510681,
+                  0.00020708143711090088
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -0.24772255214903066,
+                  -9.861969436789238
+                ],
+                "elevation_degrees": 5.575223750891518,
+                "size_relative": 1.8936209437014733,
+                "projection_enabled": true
+              }
+            },
+            "back_left": {
+              "matrix": [
+                [
+                  -1.942077575223978,
+                  9.41951938053204e-05,
+                  -1.9434422536825824,
+                  -0.0014484125251888358
+                ],
+                [
+                  -0.2159083312452347,
+                  2.7307305278133827,
+                  0.21590833124523462,
+                  0.0812815883556253
+                ],
+                [
+                  -0.7044659295581238,
+                  -0.09724972845524217,
+                  0.7044659295581236,
+                  1.8825373666306935
+                ],
+                [
+                  -0.7037618156855019,
+                  -0.09715252732735086,
+                  0.7037618156855017,
+                  1.9006457750598478
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  1.3379014285194362,
+                  0.18178385128864769,
+                  -1.3376984300004922
+                ],
+                "target": [
+                  -4.082918167114258e-06,
+                  -0.002910599112510681,
+                  0.00020708143711090088
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -0.24772255214903066,
+                  -9.861969436789238
+                ],
+                "elevation_degrees": 5.575223750891518,
+                "size_relative": 1.8936209437014733,
+                "projection_enabled": true
+              }
+            },
+            "back": {
+              "matrix": [
+                [
+                  -2.7474774194546225,
+                  9.41951938053204e-05,
+                  -0.0009649733922183418,
+                  -0.0018539518936019027
+                ],
+                [
+                  -3.739342701368525e-17,
+                  2.7307305278133827,
+                  0.3053404902763535,
+                  0.08126395015165726
+                ],
+                [
+                  -1.220073128657514e-16,
+                  -0.09724972845524217,
+                  0.996265271810868,
+                  1.882479816680294
+                ],
+                [
+                  -1.2188536652605548e-16,
+                  -0.09715252732735086,
+                  0.9952695044227511,
+                  1.9005882826306382
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  -4.082918166882544e-06,
+                  0.18178385128864769,
+                  -1.8918770380116596
+                ],
+                "target": [
+                  -4.082918167114258e-06,
+                  -0.002910599112510681,
+                  0.00020708143711090088
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -0.24772255214903066,
+                  -9.861969436789238
+                ],
+                "elevation_degrees": 5.575223750891518,
+                "size_relative": 1.8936209437014733,
+                "projection_enabled": true
+              }
+            },
+            "back_right": {
+              "matrix": [
+                [
+                  -1.9434422536825824,
+                  9.419519380532039e-05,
+                  1.942077575223978,
+                  -0.0022530371271516423
+                ],
+                [
+                  0.21590833124523456,
+                  2.7307305278133827,
+                  0.21590833124523467,
+                  0.08128335142772139
+                ],
+                [
+                  0.7044659295581236,
+                  -0.09724972845524216,
+                  0.7044659295581238,
+                  1.8825431191841775
+                ],
+                [
+                  0.7037618156855017,
+                  -0.09715252732735084,
+                  0.7037618156855019,
+                  1.9006515218636533
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  -1.3379095943557702,
+                  0.18178385128864769,
+                  -1.3376984300004926
+                ],
+                "target": [
+                  -4.082918167114258e-06,
+                  -0.002910599112510681,
+                  0.00020708143711090088
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -0.24772255214903066,
+                  -9.861969436789238
+                ],
+                "elevation_degrees": 5.575223750891518,
+                "size_relative": 1.8936209437014733,
+                "projection_enabled": true
+              }
+            },
+            "right": {
+              "matrix": [
+                [
+                  -0.0009649733922185101,
+                  9.41951938053204e-05,
+                  2.7474774194546225,
+                  -0.002411889508566916
+                ],
+                [
+                  0.3053404902763535,
+                  2.7307305278133827,
+                  5.60897987896123e-17,
+                  0.08132842717942673
+                ],
+                [
+                  0.996265271810868,
+                  -0.09724972845524217,
+                  1.830098542986375e-16,
+                  1.8826901923941017
+                ],
+                [
+                  0.9952695044227511,
+                  -0.09715252732735086,
+                  1.8282693590353637e-16,
+                  1.9007984480738673
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  -1.8920882023669376,
+                  0.18178385128864769,
+                  0.0002070814371105533
+                ],
+                "target": [
+                  -4.082918167114258e-06,
+                  -0.002910599112510681,
+                  0.00020708143711090088
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -0.24772255214903066,
+                  -9.861969436789238
+                ],
+                "elevation_degrees": 5.575223750891518,
+                "size_relative": 1.8936209437014733,
+                "projection_enabled": true
+              }
+            },
+            "front_right": {
+              "matrix": [
+                [
+                  1.9420775752239774,
+                  9.41951938053204e-05,
+                  1.9434422536825824,
+                  -0.002237455467230357
+                ],
+                [
+                  0.2159083312452347,
+                  2.730730527813382,
+                  -0.21590833124523454,
+                  0.08137277264275844
+                ],
+                [
+                  0.7044659295581239,
+                  -0.09724972845524217,
+                  -0.7044659295581235,
+                  1.8828348828183543
+                ],
+                [
+                  0.703761815685502,
+                  -0.09715252732735086,
+                  -0.7037618156855016,
+                  1.9009429938800049
+                ]
+              ],
+              "camera": {
+                "projection": "perspective",
+                "position": [
+                  -1.3379095943557706,
+                  0.18178385128864769,
+                  1.3381125928747137
+                ],
+                "target": [
+                  -4.082918167114258e-06,
+                  -0.002910599112510681,
+                  0.00020708143711090088
+                ],
+                "fov": 40,
+                "pixel_principal_offset": [
+                  -0.24772255214903066,
+                  -9.861969436789238
+                ],
+                "elevation_degrees": 5.575223750891518,
+                "size_relative": 1.8936209437014733,
+                "projection_enabled": true
+              }
+            }
+          }
+        },
+        "parallel": {
+          "fit": {
+            "family": "parallel",
+            "parameters": [
+              0.5865805539834108,
+              5.3398335160190324,
+              -0.5309701878855535,
+              -2.8092475993164894
+            ],
+            "training_loss": 0.28416044928676465,
+            "grid_loss": 0.35602410423928743,
+            "optimizer_runs": [
+              {
+                "parameters": [
+                  0.5865805539834108,
+                  5.3398335160190324,
+                  -0.5309701878855535,
+                  -2.8092475993164894
+                ],
+                "loss": 0.28416044928676465,
+                "success": true,
+                "evaluations": 469
+              },
+              {
+                "parameters": [
+                  0.603803777369513,
+                  0.7440655482883061,
+                  -0.03026777865195005,
+                  5.065818485835107
+                ],
+                "loss": 0.3234051237838758,
+                "success": true,
+                "evaluations": 307
+              }
+            ],
+            "training_roles": [
+              "front",
+              "left",
+              "back",
+              "right"
+            ],
+            "heldout_used": false,
+            "fixed_yaw": true,
+            "fixed_center": [
+              -4.082918167114258e-06,
+              -0.002910599112510681,
+              0.00020708143711090088
+            ],
+            "fixed_perspective_fov": 40,
+            "proxy_triangles": 7999,
+            "limitation": "Known geometry and fixed object axes/center are supplied. One elevation, scale/distance and principal point for all views; not arbitrary pose recovery. Original drawings have no verified camera ground truth."
+          },
+          "metrics": {
+            "front": {
+              "valid": true,
+              "iou": 0.50944349277463,
+              "contour_pixels": 29.694828462926214,
+              "thin_recall": null,
+              "thin_samples": 1,
+              "reference_pixels": 26901,
+              "rendered_pixels": 41830
+            },
+            "front_left": {
+              "valid": true,
+              "iou": 0.5823682290716761,
+              "contour_pixels": 21.73524737874287,
+              "thin_recall": 0.3076923076923077,
+              "thin_samples": 52,
+              "reference_pixels": 29040,
+              "rendered_pixels": 40369
+            },
+            "left": {
+              "valid": true,
+              "iou": 0.8987109568666336,
+              "contour_pixels": 3.559427289841393,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 19607,
+              "rendered_pixels": 18690
+            },
+            "back_left": {
+              "valid": true,
+              "iou": 0.5807188199296708,
+              "contour_pixels": 21.681789286093988,
+              "thin_recall": 0.4318181818181818,
+              "thin_samples": 44,
+              "reference_pixels": 28885,
+              "rendered_pixels": 40341
+            },
+            "back": {
+              "valid": true,
+              "iou": 0.5067577961892622,
+              "contour_pixels": 29.845905485827103,
+              "thin_recall": null,
+              "thin_samples": 1,
+              "reference_pixels": 26729,
+              "rendered_pixels": 41833
+            },
+            "back_right": {
+              "valid": true,
+              "iou": 0.5760919120999362,
+              "contour_pixels": 21.633092391993927,
+              "thin_recall": 0.47058823529411764,
+              "thin_samples": 85,
+              "reference_pixels": 28805,
+              "rendered_pixels": 40335
+            },
+            "right": {
+              "valid": true,
+              "iou": 0.895236212690255,
+              "contour_pixels": 3.7102817386723084,
+              "thin_recall": null,
+              "thin_samples": 0,
+              "reference_pixels": 19641,
+              "rendered_pixels": 18711
+            },
+            "front_right": {
+              "valid": true,
+              "iou": 0.5803300390295117,
+              "contour_pixels": 21.528023261555916,
+              "thin_recall": 0.41818181818181815,
+              "thin_samples": 55,
+              "reference_pixels": 28908,
+              "rendered_pixels": 40331
+            }
+          },
+          "versus_same_family": {
+            "accepted": false,
+            "before": {
+              "expected_views": 4,
+              "valid_views": 4,
+              "complete": true,
+              "mean_contour_pixels": 10.59879492484685,
+              "mean_iou": 0.7796784917564894,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "after": {
+              "expected_views": 4,
+              "valid_views": 4,
+              "complete": true,
+              "mean_contour_pixels": 21.644538079596675,
+              "mean_iou": 0.5798772500326987,
+              "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+            },
+            "absolute_gain_pixels": -11.045743154749825,
+            "all_views_stable": false,
+            "global_promotion": false
+          },
+          "cameras": {
+            "front": {
+              "matrix": [
+                [
+                  1.6981093120604067,
+                  0.0,
+                  0.0,
+                  -0.0020712279636716127
+                ],
+                [
+                  0.0,
+                  1.6907399236957283,
+                  -0.15803083916638214,
+                  0.015948889610750104
+                ],
+                [
+                  0.0,
+                  -0.009310937346053164,
+                  -0.09961583182778229,
+                  -0.6996750433705872
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  -4.082918167114258e-06,
+                  0.2773771736040002,
+                  2.9989491621307542
+                ],
+                "target": [
+                  -4.082918167114258e-06,
+                  -0.002910599112510681,
+                  0.00020708143711090088
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  -0.5309701878855535,
+                  -2.8092475993164894
+                ],
+                "elevation_degrees": 5.3398335160190324,
+                "size_relative": 0.5865805539834108,
+                "projection_enabled": true
+              }
+            },
+            "front_left": {
+              "matrix": [
+                [
+                  1.200744609753937,
+                  0.0,
+                  -1.200744609753937,
+                  -0.001824606743659399
+                ],
+                [
+                  -0.11174467801114947,
+                  1.6907399236957286,
+                  -0.11174467801114947,
+                  0.015938848361603735
+                ],
+                [
+                  -0.07043903019896357,
+                  -0.009310937346053164,
+                  -0.07043903019896357,
+                  -0.6996813729413949
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  2.120426777369765,
+                  0.2773771736040002,
+                  2.120637941725043
+                ],
+                "target": [
+                  -4.082918167114258e-06,
+                  -0.002910599112510681,
+                  0.00020708143711090088
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  -0.5309701878855535,
+                  -2.8092475993164894
+                ],
+                "elevation_degrees": 5.3398335160190324,
+                "size_relative": 0.5865805539834108,
+                "projection_enabled": true
+              }
+            },
+            "left": {
+              "matrix": [
+                [
+                  1.0397920668085455e-16,
+                  0.0,
+                  -1.6981093120604067,
+                  -0.0017265142883186979
+                ],
+                [
+                  -0.15803083916638214,
+                  1.6907399236957283,
+                  -9.676598067584003e-18,
+                  0.01591551913048349
+                ],
+                [
+                  -0.09961583182778229,
+                  -0.009310937346053164,
+                  -6.0997104796147305e-18,
+                  -0.6996960786834907
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  2.9987379977754762,
+                  0.2773771736040002,
+                  0.0002070814371110845
+                ],
+                "target": [
+                  -4.082918167114258e-06,
+                  -0.002910599112510681,
+                  0.00020708143711090088
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  -0.5309701878855535,
+                  -2.8092475993164894
+                ],
+                "elevation_degrees": 5.3398335160190324,
+                "size_relative": 0.5865805539834108,
+                "projection_enabled": true
+              }
+            },
+            "back_left": {
+              "matrix": [
+                [
+                  -1.2007446097539367,
+                  0.0,
+                  -1.200744609753937,
+                  -0.001834411827621559
+                ],
+                [
+                  -0.11174467801114947,
+                  1.6907399236957281,
+                  0.11174467801114944,
+                  0.01589256786457964
+                ],
+                [
+                  -0.07043903019896357,
+                  -0.009310937346053164,
+                  0.07043903019896355,
+                  -0.6997105461725996
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  2.120426777369765,
+                  0.2773771736040002,
+                  -2.120223778850821
+                ],
+                "target": [
+                  -4.082918167114258e-06,
+                  -0.002910599112510681,
+                  0.00020708143711090088
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  -0.5309701878855535,
+                  -2.8092475993164894
+                ],
+                "elevation_degrees": 5.3398335160190324,
+                "size_relative": 0.5865805539834108,
+                "projection_enabled": true
+              }
+            },
+            "back": {
+              "matrix": [
+                [
+                  -1.6981093120604067,
+                  0.0,
+                  -2.079584133617091e-16,
+                  -0.0020850944463915275
+                ],
+                [
+                  -1.9353196135168005e-17,
+                  1.6907399236957283,
+                  0.15803083916638214,
+                  0.01588343910418527
+                ],
+                [
+                  -1.2199420959229461e-17,
+                  -0.009310937346053164,
+                  0.09961583182778229,
+                  -0.699716300549815
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  -4.082918166747018e-06,
+                  0.2773771736040002,
+                  -2.9985349992565324
+                ],
+                "target": [
+                  -4.082918167114258e-06,
+                  -0.002910599112510681,
+                  0.00020708143711090088
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  -0.5309701878855535,
+                  -2.8092475993164894
+                ],
+                "elevation_degrees": 5.3398335160190324,
+                "size_relative": 0.5865805539834108,
+                "projection_enabled": true
+              }
+            },
+            "back_right": {
+              "matrix": [
+                [
+                  -1.200744609753937,
+                  0.0,
+                  1.2007446097539367,
+                  -0.0023317156664037324
+                ],
+                [
+                  0.11174467801114944,
+                  1.6907399236957286,
+                  0.1117446780111495,
+                  0.01589348035333154
+                ],
+                [
+                  0.07043903019896355,
+                  -0.009310937346053164,
+                  0.07043903019896358,
+                  -0.6997099709790073
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  -2.120434943206099,
+                  0.2773771736040002,
+                  -2.120223778850822
+                ],
+                "target": [
+                  -4.082918167114258e-06,
+                  -0.002910599112510681,
+                  0.00020708143711090088
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  -0.5309701878855535,
+                  -2.8092475993164894
+                ],
+                "elevation_degrees": 5.3398335160190324,
+                "size_relative": 0.5865805539834108,
+                "projection_enabled": true
+              }
+            },
+            "right": {
+              "matrix": [
+                [
+                  -3.119376200425636e-16,
+                  0.0,
+                  1.6981093120604067,
+                  -0.0024298081217444425
+                ],
+                [
+                  0.15803083916638214,
+                  1.6907399236957283,
+                  2.9029794202752006e-17,
+                  0.015916809584451883
+                ],
+                [
+                  0.09961583182778229,
+                  -0.009310937346053164,
+                  1.8299131438844188e-17,
+                  -0.6996952652369117
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  -2.9987461636118105,
+                  0.2773771736040002,
+                  0.00020708143711035002
+                ],
+                "target": [
+                  -4.082918167114258e-06,
+                  -0.002910599112510681,
+                  0.00020708143711090088
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  -0.5309701878855535,
+                  -2.8092475993164894
+                ],
+                "elevation_degrees": 5.3398335160190324,
+                "size_relative": 0.5865805539834108,
+                "projection_enabled": true
+              }
+            },
+            "front_right": {
+              "matrix": [
+                [
+                  1.2007446097539365,
+                  0.0,
+                  1.200744609753937,
+                  -0.002321910582441544
+                ],
+                [
+                  0.1117446780111495,
+                  1.6907399236957281,
+                  -0.11174467801114941,
+                  0.015939760850355658
+                ],
+                [
+                  0.07043903019896358,
+                  -0.009310937346053164,
+                  -0.07043903019896354,
+                  -0.6996807977478028
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "camera": {
+                "projection": "parallel",
+                "position": [
+                  -2.1204349432061,
+                  0.2773771736040002,
+                  2.1206379417250427
+                ],
+                "target": [
+                  -4.082918167114258e-06,
+                  -0.002910599112510681,
+                  0.00020708143711090088
+                ],
+                "fov": null,
+                "pixel_principal_offset": [
+                  -0.5309701878855535,
+                  -2.8092475993164894
+                ],
+                "elevation_degrees": 5.3398335160190324,
+                "size_relative": 0.5865805539834108,
+                "projection_enabled": true
+              }
+            }
+          }
+        }
+      },
+      "selected_baseline_family": "parallel",
+      "selected_native_family": "parallel",
+      "decision": {
+        "accepted": false,
+        "before": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 10.59879492484685,
+          "mean_iou": 0.7796784917564894,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "after": {
+          "expected_views": 4,
+          "valid_views": 4,
+          "complete": true,
+          "mean_contour_pixels": 21.644538079596675,
+          "mean_iou": 0.5798772500326987,
+          "limitation": "Means include valid views only; incomplete coverage cannot pass the screen."
+        },
+        "absolute_gain_pixels": -11.045743154749825,
+        "all_views_stable": false,
+        "global_promotion": false,
+        "all_eight_stable": false,
+        "geometry_gate": false,
+        "exact_position_weld_closed": false,
+        "limitation": "Camera/contour study only. UV-indexed closure is not a topology criterion. Exact-position welding is inspection only. No semantic anatomy or texture approval."
+      },
+      "winding": {
+        "changed_face_winding": 0,
+        "vertices_exact": true,
+        "triangle_surfaces_exact": true,
+        "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+      },
+      "indexed_closed": false,
+      "exact_position_weld_closed": false
+    }
+  },
+  "protocol": {
+    "status": "registered",
+    "code_sha256": {
+      "app/shared_orbit.py": "1168b7a7af3f6101c22667effaa00a7d7cc041a4445413b1309e4ba1ea74be1e",
+      "app/master_benchmark.py": "5c398294628b0743472e4d12adcebddf7574e29d70d03f282a7443ae2ed91825",
+      "scripts/audit_trellis_shared_cameras.py": "036b93d6bd3f36aabf14fd3321da0103b8a9df31e1438042e60543df2d6003a0"
+    },
+    "cases": [
+      "fisher",
+      "cat",
+      "capy",
+      "chest"
+    ],
+    "training_roles": [
+      "front",
+      "left",
+      "back",
+      "right"
+    ],
+    "reserved_roles": [
+      "front_left",
+      "back_left",
+      "back_right",
+      "front_right"
+    ],
+    "families": [
+      "perspective",
+      "parallel"
+    ],
+    "select_family_by": "Lowest cardinal training loss, separately for each master; never reserved score.",
+    "fixed_yaw": 0,
+    "maximum_evaluations_per_start": 900,
+    "starts": 2,
+    "applied_to_production": false,
+    "limitation": "Secondary camera protocol frozen before observing Native benchmark scores. Baseline shared-orbit fits reused only with exact input and algorithm hashes. Masters are supplied; drawing cameras are unknown. No shape changes or texture evaluation."
+  }
+}

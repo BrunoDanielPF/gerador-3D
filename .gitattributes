@@ -1,0 +1,14 @@
+# Preserve exact bytes of newly hashed research code and archived protocols.
+app/sparse_appearance.py -text
+tests/test_sparse_appearance.py -text
+scripts/audit_native_appearance.py -text
+scripts/audit_trellis_shared_cameras.py -text whitespace=cr-at-eol,-blank-at-eof
+scripts/evaluate_frozen_native_uv.py -text
+scripts/evaluate_trellis_native_cases.py -text
+scripts/experiment_frozen_native_uv.py -text
+scripts/prefetch_trellis_cpp.py -text
+scripts/prefetch_trellis_cpp_f16.py -text
+scripts/publish_trellis_native_study.py -text
+scripts/run_trellis_native_cases.py -text
+scripts/smoke_trellis_cpp.py -text
+docs/experimentos/sources/trellis*.py.txt -text whitespace=cr-at-eol,-blank-at-eof

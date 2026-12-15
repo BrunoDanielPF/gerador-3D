@@ -1,0 +1,2055 @@
+{
+  "trellis-cpp-fisher-v1": {
+    "status": "completed",
+    "case": "fisher",
+    "source": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+    "input_sha256": {
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\front.png": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-cpp-fisher-v1\\conditioning.png": "3c7ab3659cff254bd0ee83f287e8c79bd076c846311bb58e3d0f0f04a0e91192",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-cpp-prefetch-v1\\report.json": "ec1d4df90bc7a167f85fedc391e0e58497c599d834fff77219c37a2414a8c2dc"
+    },
+    "code_sha256": {
+      "scripts\\smoke_trellis_cpp.py": "9139b809b20d34461db10c5a39231315568b4176827c8e288bd5a3aeffe3c93d"
+    },
+    "argv": [
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\vendor\\trellis-cpp-runtime-v0.8.1-cuda12\\trellis-cli.exe",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-cpp-fisher-v1\\conditioning.png",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-cpp-fisher-v1\\model.glb",
+      "--models",
+      "C:\\Users\\frand\\.cache\\huggingface\\hub\\models--ilintar--trellis2-gguf\\snapshots\\b351a711f70feb136c98297c501a69b28586e594\\q8",
+      "--model",
+      "trellis",
+      "--res",
+      "512",
+      "--tex-res",
+      "512",
+      "--steps",
+      "12",
+      "--seed",
+      "12345",
+      "--decim",
+      "0",
+      "--atlas",
+      "1024",
+      "--webp",
+      "off",
+      "--box-uv",
+      "--dump-bg",
+      "--dump-slat",
+      "--gpu",
+      "0",
+      "--require-gpu",
+      "--threads",
+      "8",
+      "--verbose"
+    ],
+    "child_environment": {
+      "TRELLIS_DUMP_POST": "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-cpp-fisher-v1\\raw.post",
+      "TRELLIS_DUMP_DECMESH": "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-cpp-fisher-v1\\decoded-mesh.bin",
+      "TRELLIS_RETOPO_KEEP_COMPONENTS": "1"
+    },
+    "applied_to_production": false,
+    "compatibility_pilot_only": true,
+    "limitation": "Native shape and appearance generation in a community TRELLIS.2 runtime. Full face count retained; native weld/hole-fill/remesh still occurs and raw outputs are saved separately. Box UV/1024 atlas is a compatibility pilot, not final texture quality, anatomy approval or equivalent reference-view fitting.",
+    "pid": 30368,
+    "process_creation_time": 1797358002.4680407,
+    "exit_code": 0,
+    "seconds": 260.62,
+    "resource_samples": [
+      {
+        "seconds": 1.0,
+        "rss_bytes": 320737280,
+        "device_memory_mib": 625
+      },
+      {
+        "seconds": 2.6,
+        "rss_bytes": 530968576,
+        "device_memory_mib": 661
+      },
+      {
+        "seconds": 3.7,
+        "rss_bytes": 534802432,
+        "device_memory_mib": 672
+      },
+      {
+        "seconds": 5.3,
+        "rss_bytes": 537305088,
+        "device_memory_mib": 678
+      },
+      {
+        "seconds": 6.4,
+        "rss_bytes": 540782592,
+        "device_memory_mib": 683
+      },
+      {
+        "seconds": 7.5,
+        "rss_bytes": 539676672,
+        "device_memory_mib": 683
+      },
+      {
+        "seconds": 8.6,
+        "rss_bytes": 542171136,
+        "device_memory_mib": 683
+      },
+      {
+        "seconds": 9.7,
+        "rss_bytes": 544657408,
+        "device_memory_mib": 674
+      },
+      {
+        "seconds": 10.8,
+        "rss_bytes": 547233792,
+        "device_memory_mib": 671
+      },
+      {
+        "seconds": 11.9,
+        "rss_bytes": 425017344,
+        "device_memory_mib": 667
+      },
+      {
+        "seconds": 13.0,
+        "rss_bytes": 521072640,
+        "device_memory_mib": 662
+      },
+      {
+        "seconds": 14.1,
+        "rss_bytes": 541114368,
+        "device_memory_mib": 1562
+      },
+      {
+        "seconds": 15.2,
+        "rss_bytes": 543944704,
+        "device_memory_mib": 1769
+      },
+      {
+        "seconds": 16.3,
+        "rss_bytes": 639803392,
+        "device_memory_mib": 1777
+      },
+      {
+        "seconds": 17.4,
+        "rss_bytes": 726650880,
+        "device_memory_mib": 1777
+      },
+      {
+        "seconds": 18.5,
+        "rss_bytes": 810184704,
+        "device_memory_mib": 1777
+      },
+      {
+        "seconds": 19.6,
+        "rss_bytes": 876298240,
+        "device_memory_mib": 1777
+      },
+      {
+        "seconds": 20.7,
+        "rss_bytes": 876748800,
+        "device_memory_mib": 1777
+      },
+      {
+        "seconds": 21.8,
+        "rss_bytes": 877096960,
+        "device_memory_mib": 1777
+      },
+      {
+        "seconds": 22.9,
+        "rss_bytes": 878137344,
+        "device_memory_mib": 1777
+      },
+      {
+        "seconds": 24.0,
+        "rss_bytes": 885460992,
+        "device_memory_mib": 1777
+      },
+      {
+        "seconds": 25.1,
+        "rss_bytes": 883499008,
+        "device_memory_mib": 1777
+      },
+      {
+        "seconds": 26.2,
+        "rss_bytes": 890945536,
+        "device_memory_mib": 1775
+      },
+      {
+        "seconds": 27.3,
+        "rss_bytes": 890245120,
+        "device_memory_mib": 1775
+      },
+      {
+        "seconds": 28.4,
+        "rss_bytes": 892186624,
+        "device_memory_mib": 1775
+      },
+      {
+        "seconds": 29.5,
+        "rss_bytes": 893947904,
+        "device_memory_mib": 1775
+      },
+      {
+        "seconds": 30.6,
+        "rss_bytes": 896090112,
+        "device_memory_mib": 1775
+      },
+      {
+        "seconds": 31.7,
+        "rss_bytes": 893784064,
+        "device_memory_mib": 1775
+      },
+      {
+        "seconds": 32.8,
+        "rss_bytes": 900943872,
+        "device_memory_mib": 1775
+      },
+      {
+        "seconds": 33.9,
+        "rss_bytes": 901754880,
+        "device_memory_mib": 1775
+      },
+      {
+        "seconds": 35.0,
+        "rss_bytes": 903106560,
+        "device_memory_mib": 1775
+      },
+      {
+        "seconds": 36.6,
+        "rss_bytes": 905392128,
+        "device_memory_mib": 1775
+      },
+      {
+        "seconds": 37.8,
+        "rss_bytes": 908009472,
+        "device_memory_mib": 1775
+      },
+      {
+        "seconds": 39.4,
+        "rss_bytes": 913317888,
+        "device_memory_mib": 1775
+      },
+      {
+        "seconds": 40.5,
+        "rss_bytes": 916639744,
+        "device_memory_mib": 1775
+      },
+      {
+        "seconds": 41.6,
+        "rss_bytes": 575954944,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 42.7,
+        "rss_bytes": 655003648,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 43.8,
+        "rss_bytes": 730673152,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 44.9,
+        "rss_bytes": 849096704,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 46.5,
+        "rss_bytes": 867233792,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 47.6,
+        "rss_bytes": 895623168,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 48.7,
+        "rss_bytes": 895623168,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 49.8,
+        "rss_bytes": 895623168,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 51.4,
+        "rss_bytes": 895688704,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 52.6,
+        "rss_bytes": 898437120,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 53.7,
+        "rss_bytes": 938561536,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 54.8,
+        "rss_bytes": 943448064,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 56.4,
+        "rss_bytes": 859803648,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 57.5,
+        "rss_bytes": 884285440,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 58.7,
+        "rss_bytes": 884486144,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 59.8,
+        "rss_bytes": 911446016,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 60.9,
+        "rss_bytes": 911380480,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 62.1,
+        "rss_bytes": 911380480,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 63.2,
+        "rss_bytes": 911380480,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 64.3,
+        "rss_bytes": 911380480,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 65.5,
+        "rss_bytes": 920363008,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 66.6,
+        "rss_bytes": 951693312,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 67.7,
+        "rss_bytes": 800534528,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 68.9,
+        "rss_bytes": 885800960,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 70.0,
+        "rss_bytes": 887357440,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 71.6,
+        "rss_bytes": 914190336,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 72.7,
+        "rss_bytes": 942223360,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 73.8,
+        "rss_bytes": 944918528,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 74.9,
+        "rss_bytes": 944918528,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 76.0,
+        "rss_bytes": 944918528,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 77.2,
+        "rss_bytes": 944918528,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 78.3,
+        "rss_bytes": 944988160,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 79.4,
+        "rss_bytes": 971792384,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 80.5,
+        "rss_bytes": 971804672,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 81.6,
+        "rss_bytes": 884969472,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 82.8,
+        "rss_bytes": 884969472,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 84.4,
+        "rss_bytes": 911716352,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 86.0,
+        "rss_bytes": 916516864,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 87.1,
+        "rss_bytes": 941084672,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 88.3,
+        "rss_bytes": 941084672,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 89.4,
+        "rss_bytes": 941084672,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 90.5,
+        "rss_bytes": 941084672,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 91.7,
+        "rss_bytes": 941137920,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 92.8,
+        "rss_bytes": 945278976,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 93.9,
+        "rss_bytes": 962109440,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 95.1,
+        "rss_bytes": 877555712,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 96.2,
+        "rss_bytes": 899166208,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 97.4,
+        "rss_bytes": 899801088,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 98.5,
+        "rss_bytes": 924323840,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 99.6,
+        "rss_bytes": 924323840,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 100.7,
+        "rss_bytes": 924323840,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 101.9,
+        "rss_bytes": 924323840,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 103.0,
+        "rss_bytes": 929644544,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 104.1,
+        "rss_bytes": 945713152,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 105.2,
+        "rss_bytes": 866795520,
+        "device_memory_mib": 1817
+      },
+      {
+        "seconds": 106.3,
+        "rss_bytes": 884629504,
+        "device_memory_mib": 1819
+      },
+      {
+        "seconds": 107.5,
+        "rss_bytes": 903589888,
+        "device_memory_mib": 1819
+      },
+      {
+        "seconds": 108.5,
+        "rss_bytes": 903593984,
+        "device_memory_mib": 1820
+      },
+      {
+        "seconds": 109.7,
+        "rss_bytes": 903593984,
+        "device_memory_mib": 1820
+      },
+      {
+        "seconds": 110.8,
+        "rss_bytes": 904896512,
+        "device_memory_mib": 1820
+      },
+      {
+        "seconds": 111.9,
+        "rss_bytes": 830042112,
+        "device_memory_mib": 1821
+      },
+      {
+        "seconds": 113.0,
+        "rss_bytes": 872423424,
+        "device_memory_mib": 1821
+      },
+      {
+        "seconds": 114.1,
+        "rss_bytes": 887517184,
+        "device_memory_mib": 1821
+      },
+      {
+        "seconds": 115.2,
+        "rss_bytes": 887517184,
+        "device_memory_mib": 1820
+      },
+      {
+        "seconds": 116.4,
+        "rss_bytes": 887558144,
+        "device_memory_mib": 1821
+      },
+      {
+        "seconds": 117.5,
+        "rss_bytes": 788471808,
+        "device_memory_mib": 1821
+      },
+      {
+        "seconds": 118.5,
+        "rss_bytes": 857284608,
+        "device_memory_mib": 1820
+      },
+      {
+        "seconds": 119.6,
+        "rss_bytes": 869203968,
+        "device_memory_mib": 1820
+      },
+      {
+        "seconds": 120.7,
+        "rss_bytes": 869240832,
+        "device_memory_mib": 1820
+      },
+      {
+        "seconds": 121.8,
+        "rss_bytes": 576692224,
+        "device_memory_mib": 1820
+      },
+      {
+        "seconds": 122.9,
+        "rss_bytes": 566788096,
+        "device_memory_mib": 1858
+      },
+      {
+        "seconds": 124.0,
+        "rss_bytes": 566788096,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 125.1,
+        "rss_bytes": 566788096,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 126.2,
+        "rss_bytes": 566788096,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 127.2,
+        "rss_bytes": 567107584,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 128.3,
+        "rss_bytes": 567377920,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 129.4,
+        "rss_bytes": 567377920,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 130.5,
+        "rss_bytes": 567377920,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 131.6,
+        "rss_bytes": 567377920,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 132.6,
+        "rss_bytes": 567377920,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 133.7,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 134.8,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 135.8,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 136.9,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 138.0,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 139.1,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 140.2,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 141.2,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 142.3,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 143.4,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 144.5,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 145.6,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 146.6,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 147.7,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 148.8,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 149.8,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 150.9,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 152.0,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 153.1,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 154.2,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 155.2,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 156.3,
+        "rss_bytes": 567562240,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 157.9,
+        "rss_bytes": 567562240,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 159.0,
+        "rss_bytes": 567562240,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 160.1,
+        "rss_bytes": 567562240,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 161.2,
+        "rss_bytes": 567562240,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 162.2,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 163.3,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 164.9,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1907
+      },
+      {
+        "seconds": 166.0,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 167.5,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 168.6,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 169.7,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 170.8,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 171.9,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 173.0,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 174.5,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 175.7,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 176.8,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 178.3,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 179.6,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 180.7,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 181.8,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 183.4,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 184.4,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 185.5,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 186.6,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 187.7,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 188.8,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 189.9,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 191.0,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 192.1,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 193.2,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 194.3,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 195.8,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 196.9,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 198.0,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 199.1,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 200.2,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 201.3,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 202.4,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 204.0,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 205.1,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 206.2,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 207.8,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 208.8,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 209.9,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 211.0,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 212.1,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 213.1,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 214.2,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 215.3,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 216.4,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 217.5,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 218.5,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 219.6,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 220.7,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 221.8,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 222.9,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 223.9,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 225.0,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 226.1,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 227.1,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 228.2,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 229.3,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 230.4,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 231.4,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 232.5,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 233.6,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 234.7,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 235.8,
+        "rss_bytes": 567562240,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 236.8,
+        "rss_bytes": 567562240,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 237.9,
+        "rss_bytes": 567562240,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 239.5,
+        "rss_bytes": 567562240,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 240.6,
+        "rss_bytes": 567562240,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 241.7,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 242.8,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 243.9,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 245.0,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 246.1,
+        "rss_bytes": 567566336,
+        "device_memory_mib": 1906
+      },
+      {
+        "seconds": 247.2,
+        "rss_bytes": 661356544,
+        "device_memory_mib": 1050
+      },
+      {
+        "seconds": 248.2,
+        "rss_bytes": 565649408,
+        "device_memory_mib": 1728
+      },
+      {
+        "seconds": 249.3,
+        "rss_bytes": 565698560,
+        "device_memory_mib": 1728
+      },
+      {
+        "seconds": 250.4,
+        "rss_bytes": 565698560,
+        "device_memory_mib": 1728
+      },
+      {
+        "seconds": 251.5,
+        "rss_bytes": 565698560,
+        "device_memory_mib": 1728
+      },
+      {
+        "seconds": 252.6,
+        "rss_bytes": 787279872,
+        "device_memory_mib": 1222
+      },
+      {
+        "seconds": 253.7,
+        "rss_bytes": 577138688,
+        "device_memory_mib": 1222
+      },
+      {
+        "seconds": 255.2,
+        "rss_bytes": 594006016,
+        "device_memory_mib": 1728
+      },
+      {
+        "seconds": 256.4,
+        "rss_bytes": 594006016,
+        "device_memory_mib": 1728
+      },
+      {
+        "seconds": 257.4,
+        "rss_bytes": 594006016,
+        "device_memory_mib": 1222
+      },
+      {
+        "seconds": 259.0,
+        "rss_bytes": 594636800,
+        "device_memory_mib": 380
+      },
+      {
+        "seconds": 260.1,
+        "rss_bytes": 663326720,
+        "device_memory_mib": 380
+      }
+    ],
+    "peak_device_memory_mib": 1907,
+    "peak_process_rss_bytes": 971804672,
+    "triangles": 272556,
+    "mesh_primitives": 1,
+    "textured_primitives": 1,
+    "output_sha256": {
+      "conditioning.png": "3c7ab3659cff254bd0ee83f287e8c79bd076c846311bb58e3d0f0f04a0e91192",
+      "decoded-mesh.bin": "8263b1ab65033deb7ad6283422de481f4634ac5d11b3df7afa116019ee9fd319",
+      "model.glb": "23606d594de1eb9cbf8d6443a71e12c858cd3c64d8b3354f6c82a0f26ab87617",
+      "model_base.png": "5289c2f7f4d682b4f0b0e979da825af5ad8a20e69e56d343cd814d93bdd132c9",
+      "model_cutout.png": "4129cfdfa5322086bb16b631181ce9a18a7df8e67533b45e30c2fc456e5f9fd4",
+      "raw.post": "5b574d3a8211939b2c9d8fd293c00c3f4036b2a4d7ab9be6cf9344562315476c"
+    },
+    "source_unchanged": true,
+    "code_snapshot_sha256": "9139b809b20d34461db10c5a39231315568b4176827c8e288bd5a3aeffe3c93d",
+    "attention_backend": "flash"
+  },
+  "trellis-cpp-fisher-v2": {
+    "status": "completed",
+    "case": "fisher",
+    "source": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+    "input_sha256": {
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\front.png": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-cpp-fisher-v2\\conditioning.png": "3c7ab3659cff254bd0ee83f287e8c79bd076c846311bb58e3d0f0f04a0e91192",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-cpp-prefetch-v1\\report.json": "ec1d4df90bc7a167f85fedc391e0e58497c599d834fff77219c37a2414a8c2dc"
+    },
+    "code_sha256": {
+      "scripts\\smoke_trellis_cpp.py": "33cbdd290fa6fd302cfb1c33605469a95909f1ea68760cc31d17142366cfd310"
+    },
+    "code_snapshot_sha256": "33cbdd290fa6fd302cfb1c33605469a95909f1ea68760cc31d17142366cfd310",
+    "attention_backend": "plain",
+    "argv": [
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\vendor\\trellis-cpp-runtime-v0.8.1-cuda12\\trellis-cli.exe",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-cpp-fisher-v2\\conditioning.png",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-cpp-fisher-v2\\model.glb",
+      "--models",
+      "C:\\Users\\frand\\.cache\\huggingface\\hub\\models--ilintar--trellis2-gguf\\snapshots\\b351a711f70feb136c98297c501a69b28586e594\\q8",
+      "--model",
+      "trellis",
+      "--res",
+      "512",
+      "--tex-res",
+      "512",
+      "--steps",
+      "12",
+      "--seed",
+      "12345",
+      "--decim",
+      "0",
+      "--atlas",
+      "1024",
+      "--webp",
+      "off",
+      "--box-uv",
+      "--dump-bg",
+      "--dump-slat",
+      "--gpu",
+      "0",
+      "--require-gpu",
+      "--threads",
+      "8",
+      "--verbose",
+      "--no-fa"
+    ],
+    "child_environment": {
+      "TRELLIS_DUMP_POST": "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-cpp-fisher-v2\\raw.post",
+      "TRELLIS_DUMP_DECMESH": "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-cpp-fisher-v2\\decoded-mesh.bin",
+      "TRELLIS_RETOPO_KEEP_COMPONENTS": "1"
+    },
+    "applied_to_production": false,
+    "compatibility_pilot_only": true,
+    "limitation": "Native shape and appearance generation in a community TRELLIS.2 runtime. Full face count retained; native weld/hole-fill/remesh still occurs and raw outputs are saved separately. Box UV/1024 atlas is a compatibility pilot, not final texture quality, anatomy approval or equivalent reference-view fitting.",
+    "pid": 9696,
+    "process_creation_time": 1797358475.7639332,
+    "exit_code": 0,
+    "seconds": 77.08,
+    "resource_samples": [
+      {
+        "seconds": 1.1,
+        "rss_bytes": 528932864,
+        "device_memory_mib": 2599
+      },
+      {
+        "seconds": 2.6,
+        "rss_bytes": 548474880,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 3.7,
+        "rss_bytes": 549343232,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 4.8,
+        "rss_bytes": 549625856,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 5.9,
+        "rss_bytes": 549625856,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 7.0,
+        "rss_bytes": 549625856,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 8.1,
+        "rss_bytes": 549888000,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 9.2,
+        "rss_bytes": 566984704,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 10.3,
+        "rss_bytes": 566984704,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 11.4,
+        "rss_bytes": 566984704,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 12.5,
+        "rss_bytes": 566984704,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 13.5,
+        "rss_bytes": 566984704,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 14.6,
+        "rss_bytes": 566984704,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 15.7,
+        "rss_bytes": 566984704,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 17.3,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 18.9,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 20.0,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 21.1,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 22.2,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 23.3,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 24.4,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 25.5,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 26.6,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 28.1,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 29.7,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 30.8,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 31.9,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 33.0,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 34.0,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 35.1,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 36.2,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 37.3,
+        "rss_bytes": 666607616,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 38.3,
+        "rss_bytes": 666607616,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 39.4,
+        "rss_bytes": 666607616,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 40.5,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 41.6,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 42.6,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 43.7,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 44.8,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 45.9,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 47.0,
+        "rss_bytes": 666611712,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 48.0,
+        "rss_bytes": 666628096,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 49.1,
+        "rss_bytes": 666886144,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 50.2,
+        "rss_bytes": 666886144,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 51.3,
+        "rss_bytes": 666882048,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 52.3,
+        "rss_bytes": 666882048,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 53.4,
+        "rss_bytes": 666882048,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 54.5,
+        "rss_bytes": 666886144,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 55.6,
+        "rss_bytes": 666886144,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 56.6,
+        "rss_bytes": 666886144,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 57.7,
+        "rss_bytes": 666886144,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 58.8,
+        "rss_bytes": 666886144,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 60.4,
+        "rss_bytes": 666824704,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 61.4,
+        "rss_bytes": 666824704,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 62.5,
+        "rss_bytes": 666824704,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 63.6,
+        "rss_bytes": 666824704,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 64.7,
+        "rss_bytes": 666824704,
+        "device_memory_mib": 2637
+      },
+      {
+        "seconds": 65.8,
+        "rss_bytes": 666824704,
+        "device_memory_mib": 545
+      },
+      {
+        "seconds": 66.9,
+        "rss_bytes": 675323904,
+        "device_memory_mib": 1757
+      },
+      {
+        "seconds": 68.5,
+        "rss_bytes": 664850432,
+        "device_memory_mib": 1757
+      },
+      {
+        "seconds": 69.6,
+        "rss_bytes": 664850432,
+        "device_memory_mib": 1757
+      },
+      {
+        "seconds": 70.7,
+        "rss_bytes": 886788096,
+        "device_memory_mib": 1261
+      },
+      {
+        "seconds": 71.7,
+        "rss_bytes": 692736000,
+        "device_memory_mib": 1757
+      },
+      {
+        "seconds": 73.3,
+        "rss_bytes": 682438656,
+        "device_memory_mib": 1757
+      },
+      {
+        "seconds": 74.4,
+        "rss_bytes": 904216576,
+        "device_memory_mib": 1245
+      },
+      {
+        "seconds": 76.0,
+        "rss_bytes": 733777920,
+        "device_memory_mib": 403
+      }
+    ],
+    "peak_device_memory_mib": 2637,
+    "peak_process_rss_bytes": 904216576,
+    "triangles": 272652,
+    "mesh_primitives": 1,
+    "textured_primitives": 1,
+    "output_sha256": {
+      "conditioning.png": "3c7ab3659cff254bd0ee83f287e8c79bd076c846311bb58e3d0f0f04a0e91192",
+      "decoded-mesh.bin": "31585a0e5ede2cb9fa93c5b0b62eda6310faabdc8bf5aa974afa01bf9897bbe3",
+      "model.glb": "d5c43079b194ca96381d25bf376c443784520f1b86882894d14c276ae7dfa084",
+      "model_base.png": "01160a06369db74303144c90e11b8a5e23e5fe5b1c216c0324a8ea23a636bb94",
+      "model_cutout.png": "4129cfdfa5322086bb16b631181ce9a18a7df8e67533b45e30c2fc456e5f9fd4",
+      "raw.post": "babcdaf8852edeb9a01f5344ef9a52301388851048d6e25b872c4fa4d5989896"
+    },
+    "source_unchanged": true
+  },
+  "trellis-cpp-fisher-v3": {
+    "status": "completed",
+    "case": "fisher",
+    "source": "0cdd7e51-862f-46e7-80d8-4a2642fc30ee",
+    "input_sha256": {
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\front.png": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-cpp-fisher-v3\\conditioning.png": "3c7ab3659cff254bd0ee83f287e8c79bd076c846311bb58e3d0f0f04a0e91192",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-cpp-prefetch-f16-v1\\report.json": "59934d584ce782818605aa1842baebe9f57f7f74741cdf04c24af084499335a8"
+    },
+    "code_sha256": {
+      "scripts\\smoke_trellis_cpp.py": "cba4c8e5fec728854a8ec75e585e696bc50c1bd64fce2a8048c83a66403fc5a3"
+    },
+    "code_snapshot_sha256": "cba4c8e5fec728854a8ec75e585e696bc50c1bd64fce2a8048c83a66403fc5a3",
+    "attention_backend": "plain",
+    "storage_precision": "f16",
+    "argv": [
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\vendor\\trellis-cpp-runtime-v0.8.1-cuda12\\trellis-cli.exe",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-cpp-fisher-v3\\conditioning.png",
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-cpp-fisher-v3\\model.glb",
+      "--models",
+      "C:\\Users\\frand\\.cache\\huggingface\\hub\\models--ilintar--trellis2-gguf\\snapshots\\b351a711f70feb136c98297c501a69b28586e594",
+      "--model",
+      "trellis",
+      "--res",
+      "512",
+      "--tex-res",
+      "512",
+      "--steps",
+      "12",
+      "--seed",
+      "12345",
+      "--decim",
+      "0",
+      "--atlas",
+      "1024",
+      "--webp",
+      "off",
+      "--box-uv",
+      "--dump-bg",
+      "--dump-slat",
+      "--gpu",
+      "0",
+      "--require-gpu",
+      "--threads",
+      "8",
+      "--verbose",
+      "--no-fa"
+    ],
+    "child_environment": {
+      "TRELLIS_DUMP_POST": "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-cpp-fisher-v3\\raw.post",
+      "TRELLIS_DUMP_DECMESH": "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\experiments\\trellis-cpp-fisher-v3\\decoded-mesh.bin",
+      "TRELLIS_RETOPO_KEEP_COMPONENTS": "1"
+    },
+    "applied_to_production": false,
+    "compatibility_pilot_only": true,
+    "limitation": "Native shape and appearance generation in a community TRELLIS.2 runtime. Full face count retained; native weld/hole-fill/remesh still occurs and raw outputs are saved separately. Box UV/1024 atlas is a compatibility pilot, not final texture quality, anatomy approval or equivalent reference-view fitting.",
+    "pid": 26380,
+    "process_creation_time": 1797359979.7049627,
+    "exit_code": 0,
+    "seconds": 86.7,
+    "resource_samples": [
+      {
+        "seconds": 1.0,
+        "rss_bytes": 286793728,
+        "device_memory_mib": 2708
+      },
+      {
+        "seconds": 2.6,
+        "rss_bytes": 542035968,
+        "device_memory_mib": 2708
+      },
+      {
+        "seconds": 3.7,
+        "rss_bytes": 782184448,
+        "device_memory_mib": 3630
+      },
+      {
+        "seconds": 5.2,
+        "rss_bytes": 787054592,
+        "device_memory_mib": 3630
+      },
+      {
+        "seconds": 6.2,
+        "rss_bytes": 794406912,
+        "device_memory_mib": 3630
+      },
+      {
+        "seconds": 7.8,
+        "rss_bytes": 802689024,
+        "device_memory_mib": 3630
+      },
+      {
+        "seconds": 9.4,
+        "rss_bytes": 808062976,
+        "device_memory_mib": 3630
+      },
+      {
+        "seconds": 11.0,
+        "rss_bytes": 817352704,
+        "device_memory_mib": 3630
+      },
+      {
+        "seconds": 12.0,
+        "rss_bytes": 551718912,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 13.1,
+        "rss_bytes": 551723008,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 14.2,
+        "rss_bytes": 552345600,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 15.3,
+        "rss_bytes": 552488960,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 16.4,
+        "rss_bytes": 552488960,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 17.5,
+        "rss_bytes": 552488960,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 18.5,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 19.6,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 21.2,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 22.3,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 23.4,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 25.0,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 26.1,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 27.7,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 29.3,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 30.4,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 31.5,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 32.8,
+        "rss_bytes": 552599552,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 34.4,
+        "rss_bytes": 552599552,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 35.5,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 36.6,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 37.7,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 38.8,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 39.8,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 40.9,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 42.0,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 43.1,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 44.1,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 45.2,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 46.3,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 47.4,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 48.5,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 49.6,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 50.7,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 51.8,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 52.8,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3692
+      },
+      {
+        "seconds": 53.9,
+        "rss_bytes": 552603648,
+        "device_memory_mib": 3700
+      },
+      {
+        "seconds": 55.0,
+        "rss_bytes": 573632512,
+        "device_memory_mib": 3699
+      },
+      {
+        "seconds": 56.1,
+        "rss_bytes": 573632512,
+        "device_memory_mib": 3699
+      },
+      {
+        "seconds": 57.2,
+        "rss_bytes": 576712704,
+        "device_memory_mib": 3699
+      },
+      {
+        "seconds": 58.3,
+        "rss_bytes": 673845248,
+        "device_memory_mib": 3699
+      },
+      {
+        "seconds": 59.4,
+        "rss_bytes": 673845248,
+        "device_memory_mib": 3699
+      },
+      {
+        "seconds": 60.5,
+        "rss_bytes": 673845248,
+        "device_memory_mib": 3699
+      },
+      {
+        "seconds": 61.5,
+        "rss_bytes": 673779712,
+        "device_memory_mib": 3699
+      },
+      {
+        "seconds": 62.6,
+        "rss_bytes": 673779712,
+        "device_memory_mib": 3699
+      },
+      {
+        "seconds": 63.7,
+        "rss_bytes": 673779712,
+        "device_memory_mib": 3699
+      },
+      {
+        "seconds": 64.8,
+        "rss_bytes": 673779712,
+        "device_memory_mib": 3699
+      },
+      {
+        "seconds": 65.9,
+        "rss_bytes": 673779712,
+        "device_memory_mib": 3699
+      },
+      {
+        "seconds": 67.0,
+        "rss_bytes": 673779712,
+        "device_memory_mib": 3699
+      },
+      {
+        "seconds": 68.1,
+        "rss_bytes": 673779712,
+        "device_memory_mib": 3699
+      },
+      {
+        "seconds": 69.2,
+        "rss_bytes": 673779712,
+        "device_memory_mib": 3699
+      },
+      {
+        "seconds": 70.8,
+        "rss_bytes": 673779712,
+        "device_memory_mib": 3699
+      },
+      {
+        "seconds": 71.9,
+        "rss_bytes": 673779712,
+        "device_memory_mib": 3699
+      },
+      {
+        "seconds": 73.0,
+        "rss_bytes": 673779712,
+        "device_memory_mib": 3699
+      },
+      {
+        "seconds": 74.1,
+        "rss_bytes": 673779712,
+        "device_memory_mib": 3699
+      },
+      {
+        "seconds": 75.2,
+        "rss_bytes": 673779712,
+        "device_memory_mib": 3699
+      },
+      {
+        "seconds": 76.2,
+        "rss_bytes": 695525376,
+        "device_memory_mib": 2779
+      },
+      {
+        "seconds": 77.3,
+        "rss_bytes": 671715328,
+        "device_memory_mib": 2819
+      },
+      {
+        "seconds": 78.4,
+        "rss_bytes": 671715328,
+        "device_memory_mib": 2819
+      },
+      {
+        "seconds": 80.0,
+        "rss_bytes": 723841024,
+        "device_memory_mib": 1259
+      },
+      {
+        "seconds": 81.6,
+        "rss_bytes": 708665344,
+        "device_memory_mib": 2779
+      },
+      {
+        "seconds": 83.1,
+        "rss_bytes": 685690880,
+        "device_memory_mib": 2819
+      },
+      {
+        "seconds": 84.7,
+        "rss_bytes": 696602624,
+        "device_memory_mib": 311
+      },
+      {
+        "seconds": 86.3,
+        "rss_bytes": 764907520,
+        "device_memory_mib": 311
+      }
+    ],
+    "peak_device_memory_mib": 3700,
+    "peak_process_rss_bytes": 817352704,
+    "triangles": 272276,
+    "mesh_primitives": 1,
+    "textured_primitives": 1,
+    "output_sha256": {
+      "conditioning.png": "3c7ab3659cff254bd0ee83f287e8c79bd076c846311bb58e3d0f0f04a0e91192",
+      "decoded-mesh.bin": "9f414a0c2c6513494e1280258df838b03caaba2716d986784d5042df4ba6ac5b",
+      "model.glb": "eecf4bcb176dc8bc2b1281f201b8c5a18b663321e4b38de8b522ea125b24d0bd",
+      "model_base.png": "8db64e63fe8346a8beec9fb9df277116942be7a534cf99c5d5f720141dd8c681",
+      "model_cutout.png": "4129cfdfa5322086bb16b631181ce9a18a7df8e67533b45e30c2fc456e5f9fd4",
+      "raw.post": "718c7c4621e71ebf54b326d4d03e3c58ba78d8ba1b065cc802978e7b45472b26"
+    },
+    "source_unchanged": true
+  }
+}

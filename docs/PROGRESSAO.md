@@ -2,6 +2,12 @@
 
 O processo deste projeto compara versões reais, preserva os resultados anteriores e separa aparência de geometria. Melhorias não são aprovadas apenas por uma imagem renderizada na vista usada pela projeção.
 
+## Aparência nativa e controle de UV — 15/12/2026
+
+Seis execuções nativas concluíram: três pilotos do pescador e três classes adicionais sob o perfil-base congelado. Oito ajustes equivalentes de câmera não aprovaram substituição dos controles. Forma, aparência combinada e topologia foram medidas separadamente; plano indevido no gato, perda de volume do baú e detalhes insuficientes permanecem. Os campos intermediários e saídas brutas foram preservados, sem orçamento de faces.
+
+O replay de pintura sobre 272.652 triângulos idênticos reduziu o erro campo→UV em 64,7% com Xatlas contra Box UV no pescador. Trata-se de perda de representação no piloto, não de melhoria sobre o projetor padrão, que já utiliza Xatlas. Boca/barba insuficientes já aparecem no campo 3D. Nenhuma variante promovida. 340 testes Python passaram. [Protocolos, dez imagens reais, métricas e investigação seguinte](FORMA-APARENCIA-NATIVA-E-UV.md).
+
 ## TripoSG e comparação equivalente — publicação de 15/12/2026
 
 Nova arquitetura executada na GPU local de 6 GB com offload: quatro saídas fechadas, sem redução de faces, em cerca de dois minutos cada. Os quatro casos perderam no critério de contorno com câmeras anteriores. Oito ajustes de câmera sob protocolo comum também não aprovaram substituição; o ganho oblíquo do baú veio acompanhado de regressões nas cardinais. A falha de precisão inicial foi registrada e recuperada sem repetir a difusão do piloto; o benchmark final utilizou configuração uniforme nos quatro objetos. [Resultados, custos, recortes e recusas](TRIPOSG-E-CALIBRACAO-EQUIVALENTE.md).

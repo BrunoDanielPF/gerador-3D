@@ -1,0 +1,40 @@
+{
+  "protocol": {
+    "status": "registered",
+    "code_sha256": {
+      "app/shared_orbit.py": "1168b7a7af3f6101c22667effaa00a7d7cc041a4445413b1309e4ba1ea74be1e",
+      "app/master_benchmark.py": "5c398294628b0743472e4d12adcebddf7574e29d70d03f282a7443ae2ed91825",
+      "scripts/audit_trellis_shared_cameras.py": "5f311b90004a13b50907d2e5904e3167cf3b8e783291898cfab1c2ffa3163b63"
+    },
+    "cases": [
+      "fisher",
+      "cat",
+      "capy",
+      "chest"
+    ],
+    "training_roles": [
+      "front",
+      "left",
+      "back",
+      "right"
+    ],
+    "reserved_roles": [
+      "front_left",
+      "back_left",
+      "back_right",
+      "front_right"
+    ],
+    "families": [
+      "perspective",
+      "parallel"
+    ],
+    "select_family_by": "Lowest cardinal training loss, separately for each master; never reserved score.",
+    "fixed_yaw": 0,
+    "maximum_evaluations_per_start": 900,
+    "starts": 2,
+    "applied_to_production": false,
+    "limitation": "Secondary camera protocol frozen before observing Native benchmark scores. Baseline shared-orbit fits reused only with exact input and algorithm hashes. Masters are supplied; drawing cameras are unknown. No shape changes or texture evaluation."
+  },
+  "status": "superseded_without_execution",
+  "reason": "Before score inspection, review identified indexed UV closure as an invalid topology gate. V2 separates exact-position topology inspection from the silhouette gate and keeps adoption false. No inference or camera fit was executed by V1."
+}

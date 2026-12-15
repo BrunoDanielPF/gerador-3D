@@ -1,0 +1,52 @@
+{
+  "docs\\images\\native-appearance\\field-versus-native-uv.webp": {
+    "source": "data\\experiments\\trellis-native-appearance-v1\\comparison.jpg",
+    "source_sha256": "64acf3d5db9fe57910da74b1cc68b305df5273d0fb20cc5927802ede66dcb960",
+    "published_sha256": "6e0df8e2292a8c30f897003967f67b28e91d3a1c0e47c6efb46427cb01f77047"
+  },
+  "docs\\images\\native-appearance\\frozen-uv.webp": {
+    "source": "data\\experiments\\trellis-uv-measured-v1\\comparison.jpg",
+    "source_sha256": "36b3cdbdaca7c7acf71b8a7867e4dafa84bc4faf3f2650745a8012f0c36dfb7b",
+    "published_sha256": "d02c81f42718bf97f162298bec5253ee5eed0c50be97c695ed0a5a40d2ffbfaf"
+  },
+  "docs\\images\\native-appearance\\fisher-geometry-color.webp": {
+    "source": "data\\experiments\\trellis-native-evaluated-v1\\fisher\\comparison.jpg",
+    "source_sha256": "3b2cdf93048c9e0d544fbe122d9ce469c90c1891d95ae63e627324aba5489c47",
+    "published_sha256": "9d417c1be50918e01b3b862a883d3238cf1629c6f4e8fb12cd3b36bf475b33ac"
+  },
+  "docs\\images\\native-appearance\\fisher-shared-cameras.webp": {
+    "source": "data\\experiments\\trellis-native-shared-cameras-v2\\fisher\\comparison.jpg",
+    "source_sha256": "8a4f28f6538bedba012874e8afd96c50e16202a59c75ac57f9a967304a7c82e0",
+    "published_sha256": "be947ca76c0dcd7d1e399e94e0b47dadd52b40e797eaefcba6a86a69ac1d7bbb"
+  },
+  "docs\\images\\native-appearance\\cat-geometry-color.webp": {
+    "source": "data\\experiments\\trellis-native-evaluated-v1\\cat\\comparison.jpg",
+    "source_sha256": "8a994fafbd080e1f839bf1655e194b74576f599fb4be0204d19eda55683f1bea",
+    "published_sha256": "b89625c0202bfa448f665a0b1e70970479b4fe4ea883fe036277fed3652bc20d"
+  },
+  "docs\\images\\native-appearance\\cat-shared-cameras.webp": {
+    "source": "data\\experiments\\trellis-native-shared-cameras-v2\\cat\\comparison.jpg",
+    "source_sha256": "a063c6bb5539e5392772b93ce2da0cbc582017e80dc39a95d8542ce831ce2439",
+    "published_sha256": "133774fc180445a886501a55db94c8aa62112e1bce8218cffb07c58d32091fb2"
+  },
+  "docs\\images\\native-appearance\\capy-geometry-color.webp": {
+    "source": "data\\experiments\\trellis-native-evaluated-v1\\capy\\comparison.jpg",
+    "source_sha256": "c6b417b01df211b08b155cfe4236d99d9361b2422bef9b02da059fbe10adaf80",
+    "published_sha256": "2c236fa2bd364a0b3639ab4ee0dd2f140f9032ef58099c3a4e2e24fc45e67d8e"
+  },
+  "docs\\images\\native-appearance\\capy-shared-cameras.webp": {
+    "source": "data\\experiments\\trellis-native-shared-cameras-v2\\capy\\comparison.jpg",
+    "source_sha256": "9175db7203e0175a52250d65a8ba11f35e87d3912ec27b05a7348a8c158ce5cb",
+    "published_sha256": "870e993ce335aa620b47ba26893f0dfd4337d29f058236fae2db07ff190f94d4"
+  },
+  "docs\\images\\native-appearance\\chest-geometry-color.webp": {
+    "source": "data\\experiments\\trellis-native-evaluated-v1\\chest\\comparison.jpg",
+    "source_sha256": "80563febebdbc49ccc81dab313ee6a45a455c2ecf47f2fce28658953604295ae",
+    "published_sha256": "1d7b4507f92873dcb026d796f380ab3b7298bcd3695a19882746857e91b43007"
+  },
+  "docs\\images\\native-appearance\\chest-shared-cameras.webp": {
+    "source": "data\\experiments\\trellis-native-shared-cameras-v2\\chest\\comparison.jpg",
+    "source_sha256": "b9a8371048ec27016157696ede168d3d765dfd88c568a7f46510dc4428981505",
+    "published_sha256": "789422dc0288be5064171cb6495480891804398030bcd4d014e608407dd42a5d"
+  }
+}

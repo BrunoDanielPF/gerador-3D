@@ -1,0 +1,161 @@
+{
+  "report": {
+    "status": "completed",
+    "metrics": {
+      "box": {
+        "front": {
+          "valid": true,
+          "pixels": 35910,
+          "rgb_mae": 0.011082389521754287,
+          "interpolated_pixels": 39122,
+          "nearest_pixels": 8488,
+          "unknown_pixels": 0
+        },
+        "front_left": {
+          "valid": true,
+          "pixels": 34791,
+          "rgb_mae": 0.014357958620263392,
+          "interpolated_pixels": 37451,
+          "nearest_pixels": 7435,
+          "unknown_pixels": 0
+        },
+        "left": {
+          "valid": true,
+          "pixels": 24231,
+          "rgb_mae": 0.00801289767113406,
+          "interpolated_pixels": 26469,
+          "nearest_pixels": 3891,
+          "unknown_pixels": 0
+        },
+        "back_left": {
+          "valid": true,
+          "pixels": 32493,
+          "rgb_mae": 0.01318478415946587,
+          "interpolated_pixels": 34450,
+          "nearest_pixels": 5816,
+          "unknown_pixels": 0
+        },
+        "back": {
+          "valid": true,
+          "pixels": 35957,
+          "rgb_mae": 0.005938331335497058,
+          "interpolated_pixels": 38981,
+          "nearest_pixels": 6024,
+          "unknown_pixels": 0
+        },
+        "back_right": {
+          "valid": true,
+          "pixels": 34333,
+          "rgb_mae": 0.008259233288432715,
+          "interpolated_pixels": 36963,
+          "nearest_pixels": 6290,
+          "unknown_pixels": 0
+        },
+        "right": {
+          "valid": true,
+          "pixels": 24607,
+          "rgb_mae": 0.007746637656272836,
+          "interpolated_pixels": 26993,
+          "nearest_pixels": 4222,
+          "unknown_pixels": 0
+        },
+        "front_right": {
+          "valid": true,
+          "pixels": 32174,
+          "rgb_mae": 0.011314308248542577,
+          "interpolated_pixels": 34196,
+          "nearest_pixels": 7307,
+          "unknown_pixels": 0
+        }
+      },
+      "xatlas": {
+        "front": {
+          "valid": true,
+          "pixels": 35910,
+          "rgb_mae": 0.0034983241508556567,
+          "interpolated_pixels": 39122,
+          "nearest_pixels": 8488,
+          "unknown_pixels": 0
+        },
+        "front_left": {
+          "valid": true,
+          "pixels": 34791,
+          "rgb_mae": 0.003616875319036578,
+          "interpolated_pixels": 37451,
+          "nearest_pixels": 7435,
+          "unknown_pixels": 0
+        },
+        "left": {
+          "valid": true,
+          "pixels": 24231,
+          "rgb_mae": 0.00362341582626295,
+          "interpolated_pixels": 26469,
+          "nearest_pixels": 3891,
+          "unknown_pixels": 0
+        },
+        "back_left": {
+          "valid": true,
+          "pixels": 32493,
+          "rgb_mae": 0.0034910139083143225,
+          "interpolated_pixels": 34450,
+          "nearest_pixels": 5816,
+          "unknown_pixels": 0
+        },
+        "back": {
+          "valid": true,
+          "pixels": 35957,
+          "rgb_mae": 0.003545650947678125,
+          "interpolated_pixels": 38981,
+          "nearest_pixels": 6024,
+          "unknown_pixels": 0
+        },
+        "back_right": {
+          "valid": true,
+          "pixels": 34333,
+          "rgb_mae": 0.003454122295617388,
+          "interpolated_pixels": 36963,
+          "nearest_pixels": 6290,
+          "unknown_pixels": 0
+        },
+        "right": {
+          "valid": true,
+          "pixels": 24607,
+          "rgb_mae": 0.0034452701124896468,
+          "interpolated_pixels": 26993,
+          "nearest_pixels": 4222,
+          "unknown_pixels": 0
+        },
+        "front_right": {
+          "valid": true,
+          "pixels": 32174,
+          "rgb_mae": 0.0035136081671995633,
+          "interpolated_pixels": 34196,
+          "nearest_pixels": 7307,
+          "unknown_pixels": 0
+        }
+      }
+    },
+    "mean_rgb_vs_field": {
+      "box": 0.00998706756267035,
+      "xatlas": 0.003523535090931779
+    },
+    "relative_xatlas_gain": 0.6471902218723298,
+    "surface_exact": true,
+    "new_inferences": 0,
+    "accepted": false,
+    "applied_to_production": false,
+    "limitation": "Representation error only, not source-image fidelity. Same replay sampler, field, triangle surface and atlas size. Interpolation-only metrics exclude bounded nearest fallback. One compatibility case; no generalization claim.",
+    "input_sha256": {
+      "data\\experiments\\trellis-uv-frozen-v1\\manifest.json": "b22a5772de6d09d3259bc5095ccf8366e0fc877ff9a7a912728ab924024e9648",
+      "data\\experiments\\trellis-uv-frozen-v1\\summary.json": "82092c42248a40c8b74d4879eeb1834a808a7855a9280ac54ced0996187677dc",
+      "data\\experiments\\trellis-uv-frozen-v1\\box.glb": "d77c5fdb88abc1bf1e7e89ff2e37a872b586509501f9a79a2ba4cf6ffa00da29",
+      "data\\experiments\\trellis-uv-frozen-v1\\xatlas.glb": "75155a18596400c789cdeb0dc21f70557e6add0250902a9b8829905f33287f09",
+      "data\\experiments\\trellis-uv-frozen-v1\\frozen.post": "5cce49bcccd4ff267195fe3cdb65eb811266961c03fcbc927a0eb78b31051199"
+    },
+    "code_sha256": {
+      "scripts/evaluate_frozen_native_uv.py": "6c4984870ea1f5c48d77e7542cb45770400d479bf62d7f8fbe514c2ba4be912f",
+      "app/sparse_appearance.py": "d17e45572def780bb7684f1b3f73f39ceeca0cfd37a833e34ddf37e56a037307",
+      "app/texturing.py": "e434739dbb5146be831d2ab4146ac4fc8af5ea136ab810f60b2bf2e75e8a4506"
+    }
+  }
+}
