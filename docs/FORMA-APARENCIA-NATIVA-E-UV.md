@@ -112,3 +112,20 @@ O plano sob o gato e a tampa achatada do baú já aparecem na malha decodificada
 ![Cinza claro indica sobreposição, laranja indica apenas a malha bruta e azul indica apenas o GLB](images/native-appearance/decoder.png)
 
 [Medidas das 32 comparações e hashes das malhas](images/native-appearance/decoder.json)
+
+## Regeneração com duas sementes
+
+Quatro novas inferências no motor experimental mantiveram pesos, recortes, resolução e câmeras de avaliação. Os hashes dos recortes antes e depois do preparo nativo coincidiram em cada par. A escolha entre 12345 e 42 usou a maior IoU média das quatro silhuetas cardinais. As diagonais ficaram reservadas para medir o erro médio de contorno em pixels. Valores menores indicam melhor encaixe.
+
+| Objeto | Mestre atual | 12345 | 42 | Semente escolhida |
+| --- | ---: | ---: | ---: | ---: |
+| Pescador | 5,29 | 6,92 | 46,97 | 12345 |
+| Gato | 4,79 | 45,73 | 29,12 | 42 |
+| Capivara | 5,25 | 10,70 | 10,74 | 42 |
+| Baú | 3,74 | 15,72 | 29,00 | 12345 |
+
+A escolha reduziu o erro do gato em 36,3% em relação à primeira tentativa experimental e piorou ligeiramente a capivara. Nenhuma escolha superou o mestre atual, que recebeu quatro imagens enquanto o motor experimental recebeu só a frente. As câmeras existentes podem favorecer o mestre. Duas sementes não permitem estimar a taxa de sucesso em novas entradas. A seleção automática permanece fora da produção.
+
+![Referências e duas gerações por objeto](images/native-appearance/seeds.jpg)
+
+[Resultados por ângulo e topologia](images/native-appearance/seeds.json). O ensaio utiliza scripts/benchmark_native_seed.py, scripts/evaluate_trellis_native_cases.py e scripts/compare_native_seeds.py.

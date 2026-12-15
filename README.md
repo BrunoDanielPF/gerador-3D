@@ -90,6 +90,8 @@ Sobre a mesma superfície do pescador, um controle de bake reduziu em **64,7%** 
 
 [Configuração, dez comparações reais, memória, topologia, recusas e próximas hipóteses](docs/FORMA-APARENCIA-NATIVA-E-UV.md). 340 testes Python passaram. Seguem pendentes a validação da implementação contra uma referência equivalente, o condicionamento multivista do novo motor e a qualidade necessária para congelar um candidato, transferir aparência aos LODs e validar outra entrada no Godot.
 
+A seleção entre duas sementes pela silhueta cardinal reduziu o erro oblíquo do gato experimental de 45,73 para 29,12 px, mas o mestre atual atingiu 4,79 px. A capivara regrediu ligeiramente. Nenhuma substituição aprovada. [Comparação das quatro classes](docs/FORMA-APARENCIA-NATIVA-E-UV.md#regeneração-com-duas-sementes).
+
 ## Como uma referência vira um modelo
 
 A sequência utiliza o **pescador**, com oito vistas, como estudo principal. Os recortes documentam entradas, diagnósticos e renderizações reais, incluindo as limitações observadas no protótipo.

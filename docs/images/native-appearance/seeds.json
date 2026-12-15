@@ -1,0 +1,580 @@
+{
+  "results": {
+    "fisher": {
+      "selected": "12345",
+      "scores": {
+        "12345": {
+          "triangles": 272276,
+          "seconds": 86.7,
+          "model_sha256": "eecf4bcb176dc8bc2b1281f201b8c5a18b663321e4b38de8b522ea125b24d0bd",
+          "topology": {
+            "indexed_closed": false,
+            "exact_position_weld_closed": false,
+            "boundary_edges": 0,
+            "nonmanifold_edges": 1506,
+            "inspection_only": true,
+            "source_surface_changed": false
+          },
+          "gate": false,
+          "cardinal_iou": 0.8004735500319177,
+          "reserved_contour": 6.918397191707183,
+          "views": {
+            "front": {
+              "iou": 0.8260769112286286,
+              "contour_pixels": 3.397751954766698
+            },
+            "front_left": {
+              "iou": 0.7797864921409796,
+              "contour_pixels": 4.9095772110639135
+            },
+            "left": {
+              "iou": 0.8082278481012658,
+              "contour_pixels": 4.360691309844083
+            },
+            "back_left": {
+              "iou": 0.7868040198191641,
+              "contour_pixels": 8.139717543041856
+            },
+            "back": {
+              "iou": 0.7974920985687489,
+              "contour_pixels": 4.570260467037787
+            },
+            "back_right": {
+              "iou": 0.7529092319627618,
+              "contour_pixels": 7.179755901274516
+            },
+            "right": {
+              "iou": 0.7700973422290277,
+              "contour_pixels": 4.106796772279485
+            },
+            "front_right": {
+              "iou": 0.7990048212029803,
+              "contour_pixels": 7.444538111448448
+            }
+          }
+        },
+        "42": {
+          "triangles": 1062280,
+          "seconds": 98.36,
+          "model_sha256": "1fd6b331ef52f13413ece27e2745a9b027c91a456702cc133f82de44eb108b49",
+          "topology": {
+            "indexed_closed": false,
+            "exact_position_weld_closed": false,
+            "boundary_edges": 0,
+            "nonmanifold_edges": 21,
+            "inspection_only": true,
+            "source_surface_changed": false
+          },
+          "gate": false,
+          "cardinal_iou": 0.395216726016993,
+          "reserved_contour": 46.97059066469748,
+          "views": {
+            "front": {
+              "iou": 0.33176731785158536,
+              "contour_pixels": 58.920320411735005
+            },
+            "front_left": {
+              "iou": 0.4064134342110386,
+              "contour_pixels": 40.311607335619215
+            },
+            "left": {
+              "iou": 0.5311307251908397,
+              "contour_pixels": 18.08327366688635
+            },
+            "back_left": {
+              "iou": 0.3807507726324782,
+              "contour_pixels": 46.29911713275381
+            },
+            "back": {
+              "iou": 0.3160112359550562,
+              "contour_pixels": 62.69864353994078
+            },
+            "back_right": {
+              "iou": 0.3683371244987454,
+              "contour_pixels": 49.658073637869165
+            },
+            "right": {
+              "iou": 0.4019576250704906,
+              "contour_pixels": 19.0815009525909
+            },
+            "front_right": {
+              "iou": 0.36673946817373293,
+              "contour_pixels": 51.61356455254776
+            }
+          }
+        },
+        "control": {
+          "cardinal_iou": 0.87230118502959,
+          "reserved_contour": 5.286769525859947,
+          "views": {
+            "front": {
+              "iou": 0.9109676369259149,
+              "contour_pixels": 1.6325188984979921
+            },
+            "front_left": {
+              "iou": 0.84020518508249,
+              "contour_pixels": 3.3865988244912097
+            },
+            "left": {
+              "iou": 0.8451057046343037,
+              "contour_pixels": 2.8536011691021113
+            },
+            "back_left": {
+              "iou": 0.8679676779996951,
+              "contour_pixels": 6.575250363633152
+            },
+            "back": {
+              "iou": 0.9068975069252078,
+              "contour_pixels": 2.0548717335866185
+            },
+            "back_right": {
+              "iou": 0.7971262676263613,
+              "contour_pixels": 5.045319626045506
+            },
+            "right": {
+              "iou": 0.8262338916329335,
+              "contour_pixels": 2.620264454543249
+            },
+            "front_right": {
+              "iou": 0.8311217677992425,
+              "contour_pixels": 6.139909289269923
+            }
+          }
+        }
+      }
+    },
+    "cat": {
+      "selected": "42",
+      "scores": {
+        "12345": {
+          "triangles": 1536828,
+          "seconds": 110.41,
+          "model_sha256": "409d20e5d023c9657e428eb342ce4f59c2ae20d8a91f6f7707f16393727293a6",
+          "topology": {
+            "indexed_closed": false,
+            "exact_position_weld_closed": false,
+            "boundary_edges": 0,
+            "nonmanifold_edges": 384,
+            "inspection_only": true,
+            "source_surface_changed": false
+          },
+          "gate": false,
+          "cardinal_iou": 0.36235796205177295,
+          "reserved_contour": 45.731561018748934,
+          "views": {
+            "front": {
+              "iou": 0.3340825000764456,
+              "contour_pixels": 46.30147259701853
+            },
+            "front_left": {
+              "iou": 0.35220994475138123,
+              "contour_pixels": 45.26151893069
+            },
+            "left": {
+              "iou": 0.4318422601530312,
+              "contour_pixels": 40.604810613004815
+            },
+            "back_left": {
+              "iou": 0.39605325652300477,
+              "contour_pixels": 45.0905436504601
+            },
+            "back": {
+              "iou": 0.3210634269485642,
+              "contour_pixels": 46.38127854393336
+            },
+            "back_right": {
+              "iou": 0.35597328298058223,
+              "contour_pixels": 45.39687406640083
+            },
+            "right": {
+              "iou": 0.36244366102905085,
+              "contour_pixels": 44.58147397763001
+            },
+            "front_right": {
+              "iou": 0.35400760545942284,
+              "contour_pixels": 47.17730742744483
+            }
+          }
+        },
+        "42": {
+          "triangles": 1825580,
+          "seconds": 115.52,
+          "model_sha256": "c1a48bcfcbd7d44ea2adaf0cfad68ea118d541c2a29035aa4fa86c7bf9811d36",
+          "topology": {
+            "indexed_closed": false,
+            "exact_position_weld_closed": false,
+            "boundary_edges": 0,
+            "nonmanifold_edges": 1223,
+            "inspection_only": true,
+            "source_surface_changed": false
+          },
+          "gate": false,
+          "cardinal_iou": 0.3740258482153366,
+          "reserved_contour": 29.117152674570423,
+          "views": {
+            "front": {
+              "iou": 0.4798563397876327,
+              "contour_pixels": 43.58144012882471
+            },
+            "front_left": {
+              "iou": 0.6920624197797743,
+              "contour_pixels": 21.625685782770354
+            },
+            "left": {
+              "iou": 0.23887893107381455,
+              "contour_pixels": 38.606528904620525
+            },
+            "back_left": {
+              "iou": 0.44914786935279105,
+              "contour_pixels": 41.912494257204614
+            },
+            "back": {
+              "iou": 0.54166837466694,
+              "contour_pixels": 34.59727206471948
+            },
+            "back_right": {
+              "iou": 0.5848513496352528,
+              "contour_pixels": 28.723335018958384
+            },
+            "right": {
+              "iou": 0.235699747332959,
+              "contour_pixels": 38.78979319572409
+            },
+            "front_right": {
+              "iou": 0.6558645285852194,
+              "contour_pixels": 24.207095639348342
+            }
+          }
+        },
+        "control": {
+          "cardinal_iou": 0.9264382728344278,
+          "reserved_contour": 4.792145879065378,
+          "views": {
+            "front": {
+              "iou": 0.9194998649326592,
+              "contour_pixels": 3.313627916057854
+            },
+            "front_left": {
+              "iou": 0.9030555373418137,
+              "contour_pixels": 4.781938371205596
+            },
+            "left": {
+              "iou": 0.9350161020455895,
+              "contour_pixels": 2.978667723986656
+            },
+            "back_left": {
+              "iou": 0.8879350580077343,
+              "contour_pixels": 5.340476340628053
+            },
+            "back": {
+              "iou": 0.9153974047814704,
+              "contour_pixels": 3.6938311196288947
+            },
+            "back_right": {
+              "iou": 0.9113575703320568,
+              "contour_pixels": 4.31954081346179
+            },
+            "right": {
+              "iou": 0.9358397195779924,
+              "contour_pixels": 3.3668433023219153
+            },
+            "front_right": {
+              "iou": 0.904242364402317,
+              "contour_pixels": 4.7266279909660724
+            }
+          }
+        }
+      }
+    },
+    "capy": {
+      "selected": "42",
+      "scores": {
+        "12345": {
+          "triangles": 5581996,
+          "seconds": 224.28,
+          "model_sha256": "089d8bca37d10aaf3fbbd81784597ac9ece6827116d1643e12976004e676e472",
+          "topology": {
+            "indexed_closed": false,
+            "exact_position_weld_closed": false,
+            "boundary_edges": 0,
+            "nonmanifold_edges": 13128,
+            "inspection_only": true,
+            "source_surface_changed": false
+          },
+          "gate": false,
+          "cardinal_iou": 0.8302021028061629,
+          "reserved_contour": 10.702036227640782,
+          "views": {
+            "front": {
+              "iou": 0.9006582190390582,
+              "contour_pixels": 5.413687365069125
+            },
+            "front_left": {
+              "iou": 0.7903267151379567,
+              "contour_pixels": 13.509971544810936
+            },
+            "left": {
+              "iou": 0.7588963912587253,
+              "contour_pixels": 14.641661172824442
+            },
+            "back_left": {
+              "iou": 0.8525528486568384,
+              "contour_pixels": 8.696056898240458
+            },
+            "back": {
+              "iou": 0.8939743763864367,
+              "contour_pixels": 5.525799802068692
+            },
+            "back_right": {
+              "iou": 0.8681197074672825,
+              "contour_pixels": 7.806495379025016
+            },
+            "right": {
+              "iou": 0.7672794245404316,
+              "contour_pixels": 13.811726887973888
+            },
+            "front_right": {
+              "iou": 0.7972344751328665,
+              "contour_pixels": 12.795621088486723
+            }
+          }
+        },
+        "42": {
+          "triangles": 4849688,
+          "seconds": 205.98,
+          "model_sha256": "8ac331aea05143dc2914da669a0a6c537c26d3ae25dce733db271648050a99e6",
+          "topology": {
+            "indexed_closed": false,
+            "exact_position_weld_closed": false,
+            "boundary_edges": 0,
+            "nonmanifold_edges": 4692,
+            "inspection_only": true,
+            "source_surface_changed": false
+          },
+          "gate": false,
+          "cardinal_iou": 0.8445522828834071,
+          "reserved_contour": 10.741642905731887,
+          "views": {
+            "front": {
+              "iou": 0.9240599976790066,
+              "contour_pixels": 3.9385795558350596
+            },
+            "front_left": {
+              "iou": 0.7972319935413182,
+              "contour_pixels": 12.88645757724618
+            },
+            "left": {
+              "iou": 0.7766618359116084,
+              "contour_pixels": 13.888973283972593
+            },
+            "back_left": {
+              "iou": 0.8540159992324207,
+              "contour_pixels": 8.864141550085614
+            },
+            "back": {
+              "iou": 0.9020372385443115,
+              "contour_pixels": 5.152689219951837
+            },
+            "back_right": {
+              "iou": 0.8534023898663924,
+              "contour_pixels": 9.172341473762383
+            },
+            "right": {
+              "iou": 0.7754500593987024,
+              "contour_pixels": 13.788745772022327
+            },
+            "front_right": {
+              "iou": 0.809368616198472,
+              "contour_pixels": 12.04363102183337
+            }
+          }
+        },
+        "control": {
+          "cardinal_iou": 0.936011847407058,
+          "reserved_contour": 5.250286612987284,
+          "views": {
+            "front": {
+              "iou": 0.9495499483547293,
+              "contour_pixels": 2.5555414796579545
+            },
+            "front_left": {
+              "iou": 0.9103155164961821,
+              "contour_pixels": 5.309498425444811
+            },
+            "left": {
+              "iou": 0.9396793416916486,
+              "contour_pixels": 3.4532013050391788
+            },
+            "back_left": {
+              "iou": 0.9029029029029029,
+              "contour_pixels": 5.5854661150889875
+            },
+            "back": {
+              "iou": 0.9293902566945889,
+              "contour_pixels": 3.564709379051366
+            },
+            "back_right": {
+              "iou": 0.9101196638817326,
+              "contour_pixels": 5.216305606282342
+            },
+            "right": {
+              "iou": 0.9254278428872652,
+              "contour_pixels": 4.361340527709267
+            },
+            "front_right": {
+              "iou": 0.9179760809567618,
+              "contour_pixels": 4.889876305132996
+            }
+          }
+        }
+      }
+    },
+    "chest": {
+      "selected": "12345",
+      "scores": {
+        "12345": {
+          "triangles": 1626320,
+          "seconds": 113.34,
+          "model_sha256": "23e904e01e5f028e74445cbf0422bc56bc6e47dd88fafeff925c2e57599d9357",
+          "topology": {
+            "indexed_closed": false,
+            "exact_position_weld_closed": false,
+            "boundary_edges": 0,
+            "nonmanifold_edges": 11,
+            "inspection_only": true,
+            "source_surface_changed": false
+          },
+          "gate": false,
+          "cardinal_iou": 0.5843140017222055,
+          "reserved_contour": 15.722104422774256,
+          "views": {
+            "front": {
+              "iou": 0.480396407556519,
+              "contour_pixels": 22.430978181317478
+            },
+            "front_left": {
+              "iou": 0.6115844354018312,
+              "contour_pixels": 15.689322049290748
+            },
+            "left": {
+              "iou": 0.6790942010506452,
+              "contour_pixels": 12.031442354538452
+            },
+            "back_left": {
+              "iou": 0.6169676606467871,
+              "contour_pixels": 15.647135971082173
+            },
+            "back": {
+              "iou": 0.48487392345241426,
+              "contour_pixels": 22.123116298031455
+            },
+            "back_right": {
+              "iou": 0.6198608475648324,
+              "contour_pixels": 15.825739542923358
+            },
+            "right": {
+              "iou": 0.6928914748292436,
+              "contour_pixels": 11.346503971862571
+            },
+            "front_right": {
+              "iou": 0.6215324683484653,
+              "contour_pixels": 15.726220127800744
+            }
+          }
+        },
+        "42": {
+          "triangles": 1631116,
+          "seconds": 110.11,
+          "model_sha256": "8166d8d22e4e40e4d4f005d2275e93d548d97a32a1938cce3b6ffb646358253a",
+          "topology": {
+            "indexed_closed": false,
+            "exact_position_weld_closed": true,
+            "boundary_edges": 0,
+            "nonmanifold_edges": 0,
+            "inspection_only": true,
+            "source_surface_changed": false
+          },
+          "gate": false,
+          "cardinal_iou": 0.3329115097249459,
+          "reserved_contour": 29.000211302426788,
+          "views": {
+            "front": {
+              "iou": 0.31703915484118406,
+              "contour_pixels": 29.983201963255162
+            },
+            "front_left": {
+              "iou": 0.44552172814552804,
+              "contour_pixels": 29.459230154483585
+            },
+            "left": {
+              "iou": 0.34949716584384716,
+              "contour_pixels": 33.914334505169364
+            },
+            "back_left": {
+              "iou": 0.44307918169342225,
+              "contour_pixels": 29.030519763081465
+            },
+            "back": {
+              "iou": 0.31788800674488865,
+              "contour_pixels": 29.830166710279375
+            },
+            "back_right": {
+              "iou": 0.4518899246584089,
+              "contour_pixels": 29.229140275639566
+            },
+            "right": {
+              "iou": 0.3472217114698636,
+              "contour_pixels": 33.271986279873495
+            },
+            "front_right": {
+              "iou": 0.47014784523435044,
+              "contour_pixels": 28.281955016502536
+            }
+          }
+        },
+        "control": {
+          "cardinal_iou": 0.927352401656085,
+          "reserved_contour": 3.7391457295713204,
+          "views": {
+            "front": {
+              "iou": 0.9410600706713781,
+              "contour_pixels": 2.3057449230173184
+            },
+            "front_left": {
+              "iou": 0.9212846141242013,
+              "contour_pixels": 3.967512991442075
+            },
+            "left": {
+              "iou": 0.9095669195008563,
+              "contour_pixels": 3.21892464286696
+            },
+            "back_left": {
+              "iou": 0.9153802742090761,
+              "contour_pixels": 3.848496146579344
+            },
+            "back": {
+              "iou": 0.9432626636311895,
+              "contour_pixels": 2.2231002958356623
+            },
+            "back_right": {
+              "iou": 0.9187446259673259,
+              "contour_pixels": 3.731232110177593
+            },
+            "right": {
+              "iou": 0.915519952820916,
+              "contour_pixels": 2.9302700106435142
+            },
+            "front_right": {
+              "iou": 0.9283123392468509,
+              "contour_pixels": 3.4093416700862695
+            }
+          }
+        }
+      }
+    }
+  },
+  "adopted": false,
+  "selection": "Maximum cardinal mean IoU, original wins ties",
+  "code": "b32c868eeb843eba6a3c675fa13b9118b2af12cc0afdbe27227b9b3debdfe1d1",
+  "image_sha256": "a73ce2800e0360f28e939aa48bd3931cab23a0567cc4dc56fcce42e3e2593b9b"
+}

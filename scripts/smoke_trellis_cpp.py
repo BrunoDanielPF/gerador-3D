@@ -15,7 +15,7 @@ def digest(path):
 
 
 def main():
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--case',choices=list(CASES),default='fisher');parser.add_argument('--output',type=Path,required=True);parser.add_argument('--attention',choices=['flash','plain'],default='flash');parser.add_argument('--prefetch',type=Path,default=ROOT/'data/experiments/trellis-cpp-prefetch-v1/report.json');args=parser.parse_args();out=args.output.resolve();out.mkdir(parents=True,exist_ok=False)
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--case',choices=list(CASES),default='fisher');parser.add_argument('--output',type=Path,required=True);parser.add_argument('--attention',choices=['flash','plain'],default='flash');parser.add_argument('--prefetch',type=Path,default=ROOT/'data/experiments/trellis-cpp-prefetch-v1/report.json');parser.add_argument('--seed',type=int,choices=(12345,42),default=12345);args=parser.parse_args();out=args.output.resolve();out.mkdir(parents=True,exist_ok=False)
     (out/'source-snapshot.py').write_bytes(Path(__file__).read_bytes())
     prefetch_path=args.prefetch.resolve();prefetch=json.loads(prefetch_path.read_text())
     if prefetch['status']!='completed' or prefetch['runtime_tag']!='v0.8.1' or prefetch['quantization'] not in ('q8','f16'):raise ValueError('Completed pinned runtime and known storage profile required.')
@@ -26,7 +26,7 @@ def main():
     for path,expected in prefetch['model_sha256'].items():
         if digest(checkpoint/path)!=expected:raise ValueError('Model drift.')
     source=ROOT/'data/models'/CASES[args.case]/'references/front.png';image=prepare_single_reference(Image.open(source).convert('RGBA'));image.save(out/'conditioning.png');target=out/'model.glb'
-    argv=[str(runtime),str(out/'conditioning.png'),str(target),'--models',str(models),'--model','trellis','--res','512','--tex-res','512','--steps','12','--seed','12345','--decim','0','--atlas','1024','--webp','off','--box-uv','--dump-bg','--dump-slat','--gpu','0','--require-gpu','--threads','8','--verbose']
+    argv=[str(runtime),str(out/'conditioning.png'),str(target),'--models',str(models),'--model','trellis','--res','512','--tex-res','512','--steps','12','--seed',str(args.seed),'--decim','0','--atlas','1024','--webp','off','--box-uv','--dump-bg','--dump-slat','--gpu','0','--require-gpu','--threads','8','--verbose']
     if args.attention=='plain':argv.append('--no-fa')
     extra=dict(TRELLIS_DUMP_POST=str(out/'raw.post'),TRELLIS_DUMP_DECMESH=str(out/'decoded-mesh.bin'),TRELLIS_RETOPO_KEEP_COMPONENTS='1')
     report=dict(status='running',case=args.case,source=CASES[args.case],input_sha256={str(source):sha(source),str(out/'conditioning.png'):sha(out/'conditioning.png'),str(prefetch_path):sha(prefetch_path)},code_sha256={str(Path(__file__).relative_to(ROOT)):sha(Path(__file__))},code_snapshot_sha256=sha(out/'source-snapshot.py'),attention_backend=args.attention,storage_precision=prefetch['quantization'],argv=argv,child_environment=extra,applied_to_production=False,compatibility_pilot_only=True,
