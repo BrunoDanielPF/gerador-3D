@@ -70,6 +70,16 @@ Em 32 ajustes sobre malhas e câmeras conhecidas, a restauração reduziu o erro
 
 [Método, tabelas, limites e comparações dos quatro objetos](docs/RECORTES-E-CALIBRACAO-COMPARTILHADA.md). 337 testes Python passaram. O próximo eixo de qualidade é comparar outra arquitetura, mantendo os controles e a preparação rastreável.
 
+## TripoSG: nova arquitetura executada localmente
+
+O ensaio congelado gerou pescador, gato, capivara e baú com TripoSG, 50 passos e extração densa 256. As quatro saídas foram fechadas, com 219–488 mil triângulos e cerca de dois minutos por objeto. Offload e precisão controlada permitiram executar na GPU local de 6 GB, sem alterar as dependências principais ou aplicar redução de faces.
+
+![Pescador: referência, dois enquadramentos do mestre atual e TripoSG](docs/images/triposg-study/fisher-geometry.webp)
+
+**Nenhuma variante foi promovida.** O contorno piorou com as câmeras anteriores; uma segunda comparação, com orçamento equivalente de calibração, também recusou os quatro casos. O baú melhorou a média oblíqua nesse segundo protocolo, mas regrediu em outras vistas. Executabilidade não foi confundida com qualidade.
+
+[Configuração, custos, falha de precisão recuperada, recortes faciais e comparações dos quatro objetos](docs/TRIPOSG-E-CALIBRACAO-EQUIVALENTE.md). A próxima hipótese compara geração conjunta de forma e aparência em 3D, mantendo a avaliação da pintura separada da forma. A meta permanece ativa.
+
 ## Como uma referência vira um modelo
 
 A sequência utiliza o **pescador**, com oito vistas, como estudo principal. Os recortes documentam entradas, diagnósticos e renderizações reais, incluindo as limitações observadas no protótipo.

@@ -1,0 +1,57 @@
+{
+  "docs\\images\\triposg-study\\fisher-geometry.webp": {
+    "source": "data\\experiments\\triposg-benchmark-v1\\fisher\\comparison.jpg",
+    "source_sha256": "dfb7a5ee016ca8211cf5e7d32f4df2708e1c994ff977152e2aac16c0db9764b5",
+    "published_sha256": "e1bd427b0a2a2cee820ab0442ed6d56b453aca5e71d8db7c4f6323ab559fad56"
+  },
+  "docs\\images\\triposg-study\\fisher-head.webp": {
+    "source": "data\\experiments\\triposg-benchmark-v1\\fisher\\head-comparison.jpg",
+    "source_sha256": "d6fcf7f7991d759287bbb667000ab79e65d5fbe3844171991180356e41973327",
+    "published_sha256": "00348ee833533818017c87283f1f73f27fa26541e21b0d3479e269ea1592e0f1"
+  },
+  "docs\\images\\triposg-study\\cat-geometry.webp": {
+    "source": "data\\experiments\\triposg-benchmark-v1\\cat\\comparison.jpg",
+    "source_sha256": "6f88f7043e4ce096f013a3a3dbc4f5ec197564b506c5c8bbcf799d759a90153c",
+    "published_sha256": "b421eb7c2de8b2eab1d51a6b99a7c0a8a10360676a3006b0525a941fbcaf9a6f"
+  },
+  "docs\\images\\triposg-study\\cat-head.webp": {
+    "source": "data\\experiments\\triposg-benchmark-v1\\cat\\head-comparison.jpg",
+    "source_sha256": "6f8b59b7373f80aa13caf6662952491ff3589b26faf9278e947a70eab83daeb3",
+    "published_sha256": "4a043bff9e170904679da08dac9563c0a2f968f40c587759ba6f58320ca2c138"
+  },
+  "docs\\images\\triposg-study\\capy-geometry.webp": {
+    "source": "data\\experiments\\triposg-benchmark-v1\\capy\\comparison.jpg",
+    "source_sha256": "e573e5d5b427e67d33e74251e3b78b5c76bf1fbe652dae452b42df129b49e029",
+    "published_sha256": "bd012262c6b4e79cf072e1ae5b6e85f7f5440e409b1fbb2a9cbf0507f7aa89b8"
+  },
+  "docs\\images\\triposg-study\\capy-head.webp": {
+    "source": "data\\experiments\\triposg-benchmark-v1\\capy\\head-comparison.jpg",
+    "source_sha256": "6eae5fdadcc8daac619ca49a9fc9779e55f1a79e503cff211a2b780064c54b7f",
+    "published_sha256": "7466736fb62f4587163e70026cc9cca534e9a0733f9c9ecc9c962e4d8dc97dc3"
+  },
+  "docs\\images\\triposg-study\\chest-geometry.webp": {
+    "source": "data\\experiments\\triposg-benchmark-v1\\chest\\comparison.jpg",
+    "source_sha256": "4e1a96ededfa3a30a65a74c57fdac6861819e0671a241fa4ecdfbcb482ac8018",
+    "published_sha256": "240fe319ac09c9182f7115b54316b423c42f2e4ac3844e8de2d6e93c190c1a5e"
+  },
+  "docs\\images\\triposg-study\\fisher-shared.webp": {
+    "source": "data\\experiments\\triposg-shared-cameras-v1\\fisher\\comparison.jpg",
+    "source_sha256": "ebf4a39308271c7db0bb2d93e263dc97aa59b4d1a4ab580646191674a677cfe7",
+    "published_sha256": "74268359c5afe98fcd74cf3e2d926ed6367587113cfb528a30cf87257d7d4c91"
+  },
+  "docs\\images\\triposg-study\\cat-shared.webp": {
+    "source": "data\\experiments\\triposg-shared-cameras-v1\\cat\\comparison.jpg",
+    "source_sha256": "d4c508b65e0086c2240947736090bf4777872a83bddc9d5b0e9625b0efd3e839",
+    "published_sha256": "d4eee5c6cd53bf2c445906b666e6509f413d5c0786cac4b28a23f5da9b14b2fb"
+  },
+  "docs\\images\\triposg-study\\capy-shared.webp": {
+    "source": "data\\experiments\\triposg-shared-cameras-v1\\capy\\comparison.jpg",
+    "source_sha256": "81125841a2ff3e4eb7c0e5fce977f08fa34ebfe132add8c5cf54addca4a50294",
+    "published_sha256": "8d934e338b6b4953ac1ed104d705866a34ce2ac96f3c1f37dc89e331001b3fd1"
+  },
+  "docs\\images\\triposg-study\\chest-shared.webp": {
+    "source": "data\\experiments\\triposg-shared-cameras-v1\\chest\\comparison.jpg",
+    "source_sha256": "f80ba8b3998fdca5dfa06ffb44c23ada3eb39ad48687552907543c319725458b",
+    "published_sha256": "97087c117b485d1fb879a8b7456180f29a9604fe9bcf2b6863df65af7ca12a28"
+  }
+}

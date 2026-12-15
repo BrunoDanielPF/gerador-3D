@@ -1,0 +1,74 @@
+{
+  "triposg-fisher-v1": {
+    "status": "failed",
+    "case": "fisher",
+    "source": "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\front.png",
+    "input_sha256": {
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\front.png": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3",
+      "data\\experiments\\triposg-fisher-v1\\conditioning.png": "3c7ab3659cff254bd0ee83f287e8c79bd076c846311bb58e3d0f0f04a0e91192"
+    },
+    "code_sha256": {
+      "app/triposg_control.py": "4e61281c01d7227de46414146e1ac51a892de7e3a6cc0b5d56c0b87de42697ff",
+      "scripts/smoke_triposg_control.py": "6af3f765281d8199a1111cc5c9ae7b5249cf93514d84cf94fa38e44a3ec24b54",
+      "app/reconstruction_engines.py": "2b7b202ee48c74b3df3c8e2c05ee65e0143729f86b6c23570621f5a30b306166"
+    },
+    "applied_to_production": false,
+    "reason": "RuntimeError: mat1 and mat2 must have the same dtype, but got Float and Half",
+    "failed_source_sha256": {
+      "failed-smoke_triposg_control.py": "6af3f765281d8199a1111cc5c9ae7b5249cf93514d84cf94fa38e44a3ec24b54",
+      "failed-triposg_control.py": "4e61281c01d7227de46414146e1ac51a892de7e3a6cc0b5d56c0b87de42697ff"
+    },
+    "latent_sha256": "4ed3c8f12dfd61f11e54ea73ed82f20b73e649b29e01aebc2c8eea7a2cbdb696",
+    "latent_shape": [
+      1,
+      2048,
+      64
+    ],
+    "latent_dtype": "float16"
+  },
+  "triposg-fisher-v2": {
+    "status": "completed",
+    "case": "fisher",
+    "source": "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\front.png",
+    "input_sha256": {
+      "C:\\Users\\frand\\OneDrive\\Documentos\\ChatGPT\\gerador de sprites\\data\\models\\0cdd7e51-862f-46e7-80d8-4a2642fc30ee\\references\\front.png": "71aac9a6e4be33bdbf66e863938161e45d2723731c2e5a86bac3dbed31d8f5c3",
+      "data\\experiments\\triposg-fisher-v2\\conditioning.png": "3c7ab3659cff254bd0ee83f287e8c79bd076c846311bb58e3d0f0f04a0e91192",
+      "data\\experiments\\triposg-fisher-v1\\latents.npz": "4ed3c8f12dfd61f11e54ea73ed82f20b73e649b29e01aebc2c8eea7a2cbdb696",
+      "data\\experiments\\triposg-fisher-v1\\report.json": "0dc6357c4529dcdfe1767eace5e07ffd8994f7f707876316afb22d074ceed04c"
+    },
+    "code_sha256": {
+      "app/triposg_control.py": "851bb75adcb8d9893ce81cc14edd359b67481007c92d631d89b5c5901a7c7a0a",
+      "scripts/smoke_triposg_control.py": "3a589793d1d8fa22872a60bab15f0d9f464a13fdc0755610b3630aff0d93cd71",
+      "app/reconstruction_engines.py": "2b7b202ee48c74b3df3c8e2c05ee65e0143729f86b6c23570621f5a30b306166"
+    },
+    "applied_to_production": false,
+    "stats": {
+      "engine": "TripoSG",
+      "weights_revision": "2c1c516d22d58db486a058d98d31bb6177344e06",
+      "vendor_revision": "fc5c40990181e2a756c4e0b1c2f4d6b5202faf8c",
+      "steps": 50,
+      "resolution": 256,
+      "tokens": 2048,
+      "seed": 12345,
+      "guidance": 7.0,
+      "query_chunk": 4096,
+      "component_offload": true,
+      "flash_decoder": false,
+      "extraction": "Native hierarchical decoder at depth 8; CPU skimage marching cubes",
+      "native_triangles": 219868,
+      "native_axes": "Unconfirmed; adapter preserves vendor coordinates.",
+      "fragment_cleanup": false,
+      "polygon_reduction": false,
+      "painting": false,
+      "denoising_executed": false,
+      "autocast_fp16": true,
+      "seconds": 58.31,
+      "peak_torch_allocated_mb": 696.01,
+      "peak_torch_reserved_mb": 818.0,
+      "telemetry": [],
+      "limitation": "Front-only reconstruction with white background; encoder preprocessing differs from other models. Raw surface arrays preserved; the native pipeline also builds a processed mesh that this adapter does not use. No anatomy or orientation confirmation."
+    },
+    "output_sha256": "bea68fec1b660e2e4ffbbf348cf2fa745750edf581fe1d1b20776a5f275432e7",
+    "source_unchanged": true
+  }
+}

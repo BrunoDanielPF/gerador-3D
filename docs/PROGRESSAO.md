@@ -2,6 +2,10 @@
 
 O processo deste projeto compara versões reais, preserva os resultados anteriores e separa aparência de geometria. Melhorias não são aprovadas apenas por uma imagem renderizada na vista usada pela projeção.
 
+## TripoSG e comparação equivalente — publicação de 15/12/2026
+
+Nova arquitetura executada na GPU local de 6 GB com offload: quatro saídas fechadas, sem redução de faces, em cerca de dois minutos cada. Os quatro casos perderam no critério de contorno com câmeras anteriores. Oito ajustes de câmera sob protocolo comum também não aprovaram substituição; o ganho oblíquo do baú veio acompanhado de regressões nas cardinais. A falha de precisão inicial foi registrada e recuperada sem repetir a difusão do piloto; o benchmark final utilizou configuração uniforme nos quatro objetos. [Resultados, custos, recortes e recusas](TRIPOSG-E-CALIBRACAO-EQUIVALENTE.md).
+
 ## Rodada de 12/12/2026: enquadramento e reconstrução facial
 
 Atualização de recortes/câmeras: as 32 vistas legadas foram restauradas e reproduzidas com RGBA idêntico. Novos uploads registram a transformação de pixels explicitamente. A calibração em malhas conhecidas atingiu 0,64–1,72 px de erro reservado de posição após restauração; o mesmo modelo de órbita não superou as câmeras anteriores nos desenhos originais. Não houve promoção de câmeras ou alteração de forma/pintura. 337 testes Python aprovados. [Método e comparações](RECORTES-E-CALIBRACAO-COMPARTILHADA.md).
