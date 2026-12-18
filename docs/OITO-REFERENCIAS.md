@@ -127,3 +127,23 @@ Nenhum vértice fora da seleção de ajuste se moveu e o baú permaneceu intacto
 ![Comparação nas vistas reservadas](images/eight-input/head-guarded-drawings.jpg)
 
 [Resultados por vista](images/eight-input/head-guarded-drawings.json). Reprodução com scripts/evaluate_flow_drawings.py --regional. Cinco testes específicos passaram, incluindo diferenciação entre oclusão, projeção fora da tela e superfície visível.
+
+## Conflitos dentro e fora do objeto
+
+A reprojeção dos vértices selecionados reproduziu as seis populações do ensaio anterior antes da análise. Cada linha soma as duas divisões de vistas. Um vértice pode contar uma vez em cada divisão. Foram usados os pontos originais antes da deformação. As contagens medem desacordo entre projeções, sem estabelecer identidade anatômica.
+
+| Caso | Contestações | Só fora do objeto | Só dentro do objeto e fora da máscara | Ambos |
+| --- | ---: | ---: | ---: | ---: |
+| Pescador | 11.330 | 4.094 | 6.143 | 1.093 |
+| Gato | 5.334 | 4.575 | 738 | 21 |
+| Capivara | 8.887 | 7.125 | 1.726 | 36 |
+
+No gato, 86,2% das contestações incluem alguma projeção fora da silhueta. Na capivara são 80,6%. Esses casos exigem investigar o encaixe da forma e da câmera. No pescador, 54,2% só apresentam conflitos internos, com concentração visível no chapéu. A máscara pode omitir acessórios.
+
+A restrição a pontos projetados mais de quatro pixels para dentro da máscara em pelo menos duas vistas de ajuste reduziu a taxa de contestação de 26,74% para 23,93% no pescador, de 19,15% para 17,99% no gato e de 29,19% para 26,20% na capivara. Isso excluiu também 2.916, 4.265 e 1.197 observações apoiadas, respectivamente. A seleção mais estreita não foi adotada. O baú não tem máscara de cabeça neste protocolo.
+
+No mapa, verde indica apoio, azul indica projeção fora do objeto, laranja indica conflito interno até quatro pixels da máscara e vermelho indica conflito interno mais distante. A imagem mostra pontos visíveis por vista. As contagens agrupam as observações por vértice em cada divisão.
+
+![Projeções nas vistas reservadas](images/eight-input/membership.png)
+
+[Contagens e hashes](images/eight-input/membership.json). Reprodução com scripts/audit_region_membership.py.

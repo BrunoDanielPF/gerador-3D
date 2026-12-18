@@ -316,3 +316,5 @@ A compensação de escala e deslocamento antes da deformação piorou oito de oi
 A concordância entre vistas na grade 3D preservou a orientação das faces nas oito tentativas das pranchas. Sete médias de contorno melhoraram, mas 11 de 32 vistas individuais pioraram. A variante permanece experimental. [Cobertura e comparações](OITO-REFERENCIAS.md#concordância-entre-vistas).
 
 A restrição por máscaras de cabeça reduziu o erro local em menos de 2%. As vistas reservadas contestaram de 13,9% a 34,6% dos vértices movidos. A variante foi recusada. [Avaliação de visibilidade e identidade](OITO-REFERENCIAS.md#visibilidade-e-identidade-da-cabeça).
+
+A reprojeção revelou conflitos fora da silhueta em 86,2% das contestações do gato e 80,6% das da capivara. No pescador predominam os conflitos internos. Restringir a seleção ao centro das máscaras eliminou também pontos apoiados. [Mapa de conflitos](OITO-REFERENCIAS.md#conflitos-dentro-e-fora-do-objeto).

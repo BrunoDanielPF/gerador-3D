@@ -1,0 +1,170 @@
+{
+  "results": {
+    "fisher": {
+      "front": {
+        "all": {
+          "total": 24263,
+          "disputed": 8405,
+          "border": 2731,
+          "far": 5674,
+          "off_object": 2989,
+          "internal_only": 5416,
+          "external_only": 1957,
+          "both": 1032,
+          "supported": 14609,
+          "unseen": 1249
+        },
+        "core": {
+          "total": 21450,
+          "disputed": 6895,
+          "border": 2092,
+          "far": 4803,
+          "off_object": 2308,
+          "internal_only": 4587,
+          "external_only": 1385,
+          "both": 923,
+          "supported": 13502,
+          "unseen": 1053
+        }
+      },
+      "front_left": {
+        "all": {
+          "total": 18107,
+          "disputed": 2925,
+          "border": 1930,
+          "far": 995,
+          "off_object": 2198,
+          "internal_only": 727,
+          "external_only": 2137,
+          "both": 61,
+          "supported": 14452,
+          "unseen": 730
+        },
+        "core": {
+          "total": 15110,
+          "disputed": 1855,
+          "border": 1242,
+          "far": 613,
+          "off_object": 1385,
+          "internal_only": 470,
+          "external_only": 1354,
+          "both": 31,
+          "supported": 12643,
+          "unseen": 612
+        }
+      }
+    },
+    "cat": {
+      "front": {
+        "all": {
+          "total": 17732,
+          "disputed": 3924,
+          "border": 1796,
+          "far": 2128,
+          "off_object": 3420,
+          "internal_only": 504,
+          "external_only": 3413,
+          "both": 7,
+          "supported": 10018,
+          "unseen": 3790
+        },
+        "core": {
+          "total": 14203,
+          "disputed": 3052,
+          "border": 1272,
+          "far": 1780,
+          "off_object": 2762,
+          "internal_only": 290,
+          "external_only": 2762,
+          "both": 0,
+          "supported": 7997,
+          "unseen": 3154
+        }
+      },
+      "front_left": {
+        "all": {
+          "total": 10128,
+          "disputed": 1410,
+          "border": 875,
+          "far": 535,
+          "off_object": 1176,
+          "internal_only": 234,
+          "external_only": 1162,
+          "both": 14,
+          "supported": 8668,
+          "unseen": 50
+        },
+        "core": {
+          "total": 7238,
+          "disputed": 805,
+          "border": 472,
+          "far": 333,
+          "off_object": 652,
+          "internal_only": 153,
+          "external_only": 652,
+          "both": 0,
+          "supported": 6424,
+          "unseen": 9
+        }
+      }
+    },
+    "capy": {
+      "front": {
+        "all": {
+          "total": 14408,
+          "disputed": 4895,
+          "border": 1373,
+          "far": 3522,
+          "off_object": 3813,
+          "internal_only": 1082,
+          "external_only": 3777,
+          "both": 36,
+          "supported": 8412,
+          "unseen": 1101
+        },
+        "core": {
+          "total": 13072,
+          "disputed": 4438,
+          "border": 1321,
+          "far": 3117,
+          "off_object": 3691,
+          "internal_only": 747,
+          "external_only": 3673,
+          "both": 18,
+          "supported": 7732,
+          "unseen": 902
+        }
+      },
+      "front_left": {
+        "all": {
+          "total": 16033,
+          "disputed": 3992,
+          "border": 2002,
+          "far": 1990,
+          "off_object": 3348,
+          "internal_only": 644,
+          "external_only": 3348,
+          "both": 0,
+          "supported": 9270,
+          "unseen": 2771
+        },
+        "core": {
+          "total": 14086,
+          "disputed": 2677,
+          "border": 1587,
+          "far": 1090,
+          "off_object": 2286,
+          "internal_only": 391,
+          "external_only": 2286,
+          "both": 0,
+          "supported": 8753,
+          "unseen": 2656
+        }
+      }
+    }
+  },
+  "margin_pixels": 4,
+  "adopted": false,
+  "baseline": "24c98d45191761196a116df2f83a461e0943770ae6f11e791cbb4c1f47ac71c5",
+  "code": "dcd46e40b96f81214d2f8474c77780eef49c63544448b978158b27c0f60d67f6"
+}
