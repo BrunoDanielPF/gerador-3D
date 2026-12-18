@@ -6,6 +6,20 @@ from app.silhouette_flow import refine
 from app.texturing import SurfaceRenderer
 
 
+def test_region_projection_distinguishes_occlusion_and_exterior():
+    from app.silhouette_flow import region_support
+    positions = np.zeros((512,512,4))
+    positions[256,256] = [0,0,-.2,1]
+    positions[256,384] = [.5,0,0,1]
+    region = np.zeros((512,512), dtype=np.uint8)
+    region[256,256]=255
+    vertices=np.array([[0,0,-.2],[0,0,.4],[.5,0,0],[2,0,0]])
+    member,visible,outside=region_support(vertices,np.eye(4),positions,region,.01)
+    assert member.tolist()==[True,True,False,False]
+    assert visible.tolist()==[True,False,False,False]
+    assert outside.tolist()==[False,False,True,False]
+
+
 def test_independent_support_and_conflicting_direction():
     from app.silhouette_flow import agreement_weight
     a = np.array([[1.,0,0,1.]])

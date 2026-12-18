@@ -38,7 +38,20 @@ def agreement_weight(votes):
     return strength*(1-conflict)
 
 
-def refine(mesh, matrices, refs, *, compensate=False, consensus=False):
+def region_support(vertices, matrix, pos, region, tolerance):
+    """Count projected membership separately from a visible first surface hit."""
+    clip = vertices @ matrix[:,:3].T + matrix[:,3]
+    xy = clip[:,:2] / np.maximum(clip[:,3:],1e-9)
+    uv = np.floor((xy*[1,-1]+1)*256).astype(int)
+    inside = (clip[:,3]>0) & ((uv>=0)&(uv<512)).all(1)
+    x,y = np.clip(uv,0,511).T
+    hit = pos[y,x]
+    visible = inside & (hit[:,3]>.5) & (np.linalg.norm(hit[:,:3]-vertices,axis=1)<=tolerance)
+    member = inside & (region[y,x]>128)
+    return member, visible & member, visible & ~member
+
+
+def refine(mesh, matrices, refs, *, compensate=False, consensus=False, regions=None):
     origin = mesh.bounds[0]
     extent = mesh.extents.max()
     scale = 40 / extent
@@ -47,10 +60,15 @@ def refine(mesh, matrices, refs, *, compensate=False, consensus=False):
     coords = ((mesh.vertices-origin)*scale+4).T
     counts = {}
     framing = {}
+    evidence = np.zeros((3,len(mesh.vertices)),dtype=int)
     renderer = SurfaceRenderer(mesh, clay=True)
     try:
         for role, matrix in matrices.items():
+            if regions is not None and role not in regions:
+                continue
             pos = renderer.render(matrix,512,positions=True)
+            if regions is not None:
+                evidence += np.asarray(region_support(mesh.vertices,matrix,pos,regions[role],extent*.008))
             mask = pos[:,:,3] > .5
             expected = np.asarray(refs[role].getchannel("A")) > 128
             if not mask.any() or not expected.any():
@@ -66,6 +84,8 @@ def refine(mesh, matrices, refs, *, compensate=False, consensus=False):
             n = normal(mask)[y,x]
             agree = (n*normal(expected)[ty,tx]).sum(1) > .8
             keep = agree & (distance[y,x] <= 12)
+            if regions is not None:
+                keep &= regions[role][ty,tx]>128
             counts[role] = [int(keep.sum()),len(x)]
             p = pos[y,x,:3]
             w = p @ matrix[3,:3] + matrix[3,3]
@@ -96,6 +116,18 @@ def refine(mesh, matrices, refs, *, compensate=False, consensus=False):
     slope = max(np.linalg.norm(np.diff(flow,axis=i),axis=-1).max() for i in range(3))*scale
     gain = min(.85,.45/max(slope,1e-9))
     change = gain*np.column_stack([map_coordinates(v,coords,order=1) for v in np.moveaxis(flow,-1,0)])
+    regional = None
+    if regions is not None:
+        from scipy.spatial import cKDTree
+        eligible = (evidence[0]>=2)&(evidence[1]>=1)&(evidence[2]==0)
+        taper = eligible.astype(float)
+        if eligible.any() and not eligible.all():
+            distances = cKDTree(mesh.vertices[~eligible]).query(mesh.vertices[eligible])[0]
+            taper[eligible] = np.clip(distances/(extent*.025),0,1)
+        regional = dict(eligible=int(eligible.sum()),visible_two=int((evidence[1]>=2).sum()),
+                        conflicting=int(((evidence[1]>0)&(evidence[2]>0)).sum()),
+                        outside_moving_before=int((~eligible & (np.linalg.norm(change,axis=1)>0)).sum()))
+        change *= taper[:,None]
     output = mesh.copy()
     output.vertices = mesh.vertices + change
     if not np.array_equal(mesh.faces,output.faces) or not np.isfinite(output.vertices).all():
@@ -119,7 +151,8 @@ def refine(mesh, matrices, refs, *, compensate=False, consensus=False):
             break
         repairs.append(int(bad.sum()))
         for ids in mesh.faces[bad]:
-            change[ids] = 0 if consensus and (weights[ids]==0).any() else change[ids].mean(axis=0)
+            locked = (consensus and (weights[ids]==0).any()) or (regions is not None and not eligible[ids].all())
+            change[ids] = 0 if locked else change[ids].mean(axis=0)
         output.vertices = mesh.vertices + change
     flipped = check(output.vertices)
     serialized = check(output.vertices.astype('f4').astype(float))
@@ -128,8 +161,10 @@ def refine(mesh, matrices, refs, *, compensate=False, consensus=False):
         output = mesh.copy()
         change.fill(0)
     lengths = np.linalg.norm(change,axis=1)
+    if regional is not None:
+        regional["outside_moving_after"] = int((lengths[~eligible]>0).sum())
     return output, dict(matches_total=counts,framing=framing,gain=float(gain),flipped=flipped,repair_counts=repairs,
-                        supported_vertices=supported,
+                        supported_vertices=supported,region=regional,
                         returned_original=rejected, invalid_counts_before_fallback=True,
                         original_zero_area=int((~valid).sum()),float32_invalid=serialized,
                         baseline_float32_invalid=check(mesh.vertices.astype('f4').astype(float)),

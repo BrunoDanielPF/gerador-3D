@@ -314,3 +314,5 @@ A correção local das bordas visíveis reduziu o erro de contorno e de posiçã
 A compensação de escala e deslocamento antes da deformação piorou oito de oito médias nos controles conhecidos. A proteção experimental preservou a malha do baú ao detectar duas inversões persistentes. [Resultados por objeto](OITO-REFERENCIAS.md#compensação-de-enquadramento-antes-da-deformação).
 
 A concordância entre vistas na grade 3D preservou a orientação das faces nas oito tentativas das pranchas. Sete médias de contorno melhoraram, mas 11 de 32 vistas individuais pioraram. A variante permanece experimental. [Cobertura e comparações](OITO-REFERENCIAS.md#concordância-entre-vistas).
+
+A restrição por máscaras de cabeça reduziu o erro local em menos de 2%. As vistas reservadas contestaram de 13,9% a 34,6% dos vértices movidos. A variante foi recusada. [Avaliação de visibilidade e identidade](OITO-REFERENCIAS.md#visibilidade-e-identidade-da-cabeça).

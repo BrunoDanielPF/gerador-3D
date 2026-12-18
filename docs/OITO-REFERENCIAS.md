@@ -106,3 +106,24 @@ Sete médias melhoraram em relação à malha inicial, mas 11 das 32 vistas indi
 ![Comparação nas pranchas](images/eight-input/grid-guarded-drawings.jpg)
 
 [Primeira tentativa](images/eight-input/consensus-guarded-drawings.json) e [renders iniciais](images/eight-input/consensus-guarded-drawings.jpg). [Resultados na grade](images/eight-input/grid-guarded-drawings.json) e [controles conhecidos](images/eight-input/grid-guarded-split.json) com [renders](images/eight-input/grid-guarded-split.jpg). O parâmetro --consensus em scripts/evaluate_flow_drawings.py reproduz a segunda versão. Quatro testes específicos passaram.
+
+## Visibilidade e identidade da cabeça
+
+O ensaio restringe o movimento a vértices projetados em duas máscaras aceitas de cabeça, com pelo menos uma observação na primeira superfície visível e nenhuma observação visível contrária nas vistas de ajuste. A tolerância de distância é 0,8% da maior dimensão. O deslocamento diminui junto à fronteira da região. As máscaras incluem acessórios e são hipóteses. O baú foi configurado explicitamente sem máscara como controle negativo.
+
+A avaliação reprojeta os vértices selecionados na malha original usando as vistas restantes com máscara aceita. Uma observação visível fora da máscara basta para classificar o vértice como contestado. Sem observação significa ausência de evidência. As contagens dependem da densidade da malha. A janela mede o contorno externo do objeto no recorte da cabeça com margem de 12 px.
+
+| Objeto e vistas de ajuste | Contorno da janela em px | Movidos | Só apoio | Contestados | Sem observação |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Pescador, cardinais | 3,601 → 3,590 | 24.263 | 14.609 | 8.405 | 1.249 |
+| Pescador, diagonais | 1,876 → 1,875 | 18.107 | 14.452 | 2.925 | 730 |
+| Gato, cardinais | 3,664 → 3,662 | 17.732 | 10.018 | 3.924 | 3.790 |
+| Gato, diagonais | 2,111 → 2,081 | 10.128 | 8.668 | 1.410 | 50 |
+| Capivara, cardinais | 4,289 → 4,204 | 14.408 | 8.412 | 4.895 | 1.101 |
+| Capivara, diagonais | 3,171 → 3,155 | 16.033 | 9.270 | 3.992 | 2.771 |
+
+Nenhum vértice fora da seleção de ajuste se moveu e o baú permaneceu intacto nas duas divisões. As vistas reservadas contestaram de 13,9% a 34,6% dos vértices movidos. Isso pode refletir imprecisão da máscara, da câmera ou da correspondência. Não há confirmação de separação anatômica ou correção de olhos duplicados. Ganhos locais abaixo de 2% e ausência de validação semântica impediram a adoção.
+
+![Comparação nas vistas reservadas](images/eight-input/head-guarded-drawings.jpg)
+
+[Resultados por vista](images/eight-input/head-guarded-drawings.json). Reprodução com scripts/evaluate_flow_drawings.py --regional. Cinco testes específicos passaram, incluindo diferenciação entre oclusão, projeção fora da tela e superfície visível.
