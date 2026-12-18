@@ -306,3 +306,5 @@ Sequência seguinte: validar pré-processamento/eixos/decodificação do port co
 Em 32 projeções pareadas, o plano indevido do gato e o achatamento do baú já aparecem antes do remesh. A próxima investigação concentra-se nas etapas até a decodificação. [Sobreposição das silhuetas e medidas](FORMA-APARENCIA-NATIVA-E-UV.md#comparação-direta-do-decodificador-com-o-glb).
 
 A seleção entre duas sementes pela silhueta cardinal reduziu o erro oblíquo do gato experimental de 45,73 para 29,12 px, mas o mestre atual atingiu 4,79 px. A capivara regrediu ligeiramente. Nenhuma substituição aprovada. [Comparação das quatro classes](FORMA-APARENCIA-NATIVA-E-UV.md#regeneração-com-duas-sementes).
+
+Em quatro controles 3D, a interpolação de posições para oito entradas piorou a precisão da superfície em todos os casos. O ajuste pelas oito silhuetas melhorou o contorno médio em três casos, com regressão de profundidade no baú. Nenhuma alteração no padrão. [Medições em 32 vistas reservadas](OITO-REFERENCIAS.md).

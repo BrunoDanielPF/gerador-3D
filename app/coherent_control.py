@@ -40,7 +40,10 @@ class PreserveCanvasProcessor:
 
 
 def reconstruct_control(images,framing,notify=print):
-    if set(images)!=set(CARDINALS) or framing not in ('native','preserve_canvas','joint_canvas'):raise ValueError('Named cardinal controls and known framing required.')
+    if framing == 'eight_interpolated':
+        if set(images) != set(ANGLES):
+            raise ValueError('Eight named references required.')
+    elif set(images)!=set(CARDINALS) or framing not in ('native','preserve_canvas','joint_canvas'):raise ValueError('Named cardinal controls and known framing required.')
     import gc,sys,time,torch
     from pathlib import Path
     from huggingface_hub import hf_hub_download
@@ -56,6 +59,16 @@ def reconstruct_control(images,framing,notify=print):
     pipe=Hunyuan3DDiTFlowMatchingPipeline.from_single_file(weights,config,device='cpu',dtype=torch.float16,use_safetensors=True)
     pipe.vae.volume_decoder=ReportingVolumeDecoder(VanillaVolumeDecoder(),notify)
     pipe.components={'conditioner':pipe.conditioner,'model':pipe.model,'vae':pipe.vae}
+    if framing == 'eight_interpolated':
+        encoders = [m for m in pipe.conditioner.modules() if hasattr(m, 'view_embed')]
+        if len(encoders) != 1 or encoders[0].view_embed.shape[1] != 4:
+            raise ValueError('Expected one four-view encoder.')
+        encoder = encoders[0]
+        base = encoder.view_embed
+        midway = (base + base.roll(-1, dims=1)) / 2
+        encoder.view_embed = torch.stack((base, midway), dim=2).flatten(1, 2)
+        encoder.view_num = 8
+        pipe.image_processor.view2idx = {role: angle // 45 for role, angle in ANGLES.items()}
     if framing=='preserve_canvas':pipe.image_processor=PreserveCanvasProcessor(pipe.image_processor)
     elif framing=='joint_canvas':
         from app.joint_canvas import JointCanvasProcessor
@@ -77,13 +90,15 @@ def reconstruct_control(images,framing,notify=print):
         del pipe;gc.collect();torch.cuda.empty_cache()
 
 
-def fit_cardinal_frame(mesh,target,cameras,references):
-    """One bounded similarity frame, no per-view camera adjustment or oblique fitting."""
+def fit_cardinal_frame(mesh,target,cameras,references,*,training_roles=CARDINALS):
+    """One bounded similarity frame. Defaults to the original cardinal controls."""
+    if tuple(training_roles) not in (CARDINALS, tuple(ANGLES)):
+        raise ValueError("Use either cardinal or all eight training views.")
     from scipy.optimize import minimize
     from app.master_benchmark import frame_master
     from app.texturing import SurfaceRenderer
     center=target.bounds.mean(0);extent=float(target.extents.max());candidates=[]
-    masks={r:np.asarray(references[r].getchannel('A').resize((128,128),Image.Resampling.NEAREST))>128 for r in CARDINALS}
+    masks={r:np.asarray(references[r].getchannel('A').resize((128,128),Image.Resampling.NEAREST))>128 for r in training_roles}
     for yaw in (0,90,180,270):
         aligned,initial=frame_master(mesh,target.bounds,yaw)
         proxy=aligned.simplify_quadric_decimation(face_count=8000) if len(aligned.faces)>8000 else aligned.copy()
@@ -94,7 +109,7 @@ def fit_cardinal_frame(mesh,target,cameras,references):
             moved=trimesh.transform_points(vertices,transform(p))
             with renderer.ctx:renderer.buffer.write(np.c_[moved,normals].astype('f4').tobytes())
             losses=[]
-            for role in CARDINALS:
+            for role in training_roles:
                 alpha=renderer.render(cameras[role][1],128)[:,:,3]>.5;mask=masks[role]
                 losses.append(1-float((alpha&mask).sum()/max(1,(alpha|mask).sum())))
             return float(np.mean(losses)+.0001*np.sum(np.r_[p[:3]/extent,p[3]-1]**2))
@@ -108,5 +123,5 @@ def fit_cardinal_frame(mesh,target,cameras,references):
         matrix=transform(parameters)@initial
         candidates.append(dict(yaw=yaw,loss=score,matrix=matrix.tolist(),optimizer_success=bool(fit.success)))
     chosen=min(candidates,key=lambda c:c['loss']);output=mesh.copy();output.apply_transform(chosen['matrix'])
-    return output,dict(chosen=chosen,candidates=candidates,training_roles=list(CARDINALS),reserved_used=False,
+    return output,dict(chosen=chosen,candidates=candidates,training_roles=list(training_roles),reserved_used=False,
         limitation='Known source bounds provide scale/center; discrete yaw chosen by training silhouettes, not semantic confirmation.')

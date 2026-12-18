@@ -1,4 +1,5 @@
 # Preserve exact bytes of newly hashed research code and archived protocols.
+docs/experimentos/sources/eight-input-v1.py.txt -text
 app/sparse_appearance.py -text
 tests/test_sparse_appearance.py -text
 scripts/audit_native_appearance.py -text
