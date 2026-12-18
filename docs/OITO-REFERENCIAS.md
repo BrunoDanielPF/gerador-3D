@@ -147,3 +147,22 @@ No mapa, verde indica apoio, azul indica projeção fora do objeto, laranja indi
 ![Projeções nas vistas reservadas](images/eight-input/membership.png)
 
 [Contagens e hashes](images/eight-input/membership.json). Reprodução com scripts/audit_region_membership.py.
+
+## Transferência do ajuste de câmera entre regiões
+
+A malha densa permaneceu fixa. Cada câmera anterior recebeu uma correção limitada a 6° de giro horizontal, 5° de inclinação, 6% de escala e 12 px de translação por eixo. A otimização usa IoU a 256 px em uma cópia de 16 mil triângulos. A avaliação usa a malha densa a 512 px. Apenas a correção adicional exclui a parte superior. As câmeras de partida já haviam considerado o objeto inteiro.
+
+A janela superior inclui a máscara aceita da cabeça com margem de 12 px. A faixa inferior começa pelo menos 12 px abaixo da janela e inclui todas as peças visíveis nessa faixa. No baú a separação usa a metade da altura do objeto. Foram avaliadas as 20 vistas com máscara de cabeça aceita e as oito do baú. A tabela apresenta erro médio de contorno em pixels antes e depois.
+
+| Caso | Vistas | Inferior | Superior | Objeto inteiro | Pioras na parte superior |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Pescador | 8 | 2,911 → 2,390 | 2,738 → 3,489 | 3,836 → 3,741 | 8 |
+| Gato | 5 | 2,836 → 2,667 | 2,732 → 2,962 | 3,767 → 3,679 | 3 |
+| Capivara | 7 | 3,161 → 2,967 | 3,810 → 4,175 | 4,501 → 4,520 | 4 |
+| Baú | 8 | 2,565 → 2,010 | 1,459 → 2,051 | 3,312 → 3,234 | 7 |
+
+O ajuste reduziu o erro inferior em 27 vistas, mas aumentou o superior em 22. Em oito vistas o objeto inteiro melhorou enquanto a região superior piorou. O ensaio não separa erro da malha, inconsistência do desenho e erro de câmera. A correção global pela faixa inferior foi recusada. As próximas comparações devem verificar cada região protegida antes de selecionar uma câmera.
+
+![Referência, câmera inicial e correção pela faixa inferior](images/eight-input/lower-fit.jpg)
+
+[Parâmetros, recortes e métricas por vista](images/eight-input/lower-fit.json). Reprodução com scripts/audit_lower_camera.py.

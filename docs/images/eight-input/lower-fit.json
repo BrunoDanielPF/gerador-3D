@@ -1,0 +1,1946 @@
+{
+  "results": {
+    "fisher": {
+      "front": {
+        "params": [
+          1.184611485766042,
+          -1.7971334422516252,
+          1.006887007154945,
+          0.8901947930793136,
+          -0.8764537733889803
+        ],
+        "split": 196,
+        "training_start": 208,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.9189805632685443,
+            "contour_pixels": 1.1513807101084401,
+            "thin_recall": 0.9795918367346939,
+            "thin_samples": 49,
+            "reference_pixels": 9349,
+            "rendered_pixels": 10002
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9286851451198106,
+            "contour_pixels": 1.4674291695397166,
+            "thin_recall": null,
+            "thin_samples": 2,
+            "reference_pixels": 23554,
+            "rendered_pixels": 23693
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9151576032362284,
+            "contour_pixels": 1.5878409431589415,
+            "thin_recall": 0.92,
+            "thin_samples": 175,
+            "reference_pixels": 34713,
+            "rendered_pixels": 35828
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8732528287534468,
+            "contour_pixels": 1.7740998374422137,
+            "thin_recall": 0.7346938775510204,
+            "thin_samples": 49,
+            "reference_pixels": 9349,
+            "rendered_pixels": 10352
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9415664129634176,
+            "contour_pixels": 1.2216415406517283,
+            "thin_recall": null,
+            "thin_samples": 2,
+            "reference_pixels": 23554,
+            "rendered_pixels": 23894
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9132600850972155,
+            "contour_pixels": 1.6105584179399663,
+            "thin_recall": 0.8628571428571429,
+            "thin_samples": 175,
+            "reference_pixels": 34713,
+            "rendered_pixels": 36334
+          }
+        }
+      },
+      "front_left": {
+        "params": [
+          4.060268926380474,
+          -4.149835569341005,
+          0.9838305627151025,
+          -1.1932645160412259,
+          0.9996887576951408
+        ],
+        "split": 194,
+        "training_start": 206,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8850550154897981,
+            "contour_pixels": 2.060412128587969,
+            "thin_recall": null,
+            "thin_samples": 6,
+            "reference_pixels": 8539,
+            "rendered_pixels": 9107
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.850356196156395,
+            "contour_pixels": 3.7369901511937558,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 22215,
+            "rendered_pixels": 22460
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.8470526052243581,
+            "contour_pixels": 3.2659634978945205,
+            "thin_recall": 0.9647887323943662,
+            "thin_samples": 142,
+            "reference_pixels": 32527,
+            "rendered_pixels": 33869
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8783369803063458,
+            "contour_pixels": 2.137111296289734,
+            "thin_recall": null,
+            "thin_samples": 6,
+            "reference_pixels": 8539,
+            "rendered_pixels": 8629
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.8612309223623092,
+            "contour_pixels": 2.9674881172195438,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 22215,
+            "rendered_pixels": 22663
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.8463322621210004,
+            "contour_pixels": 2.948430768329062,
+            "thin_recall": 0.8450704225352113,
+            "thin_samples": 142,
+            "reference_pixels": 32527,
+            "rendered_pixels": 33544
+          }
+        }
+      },
+      "left": {
+        "params": [
+          -2.870623305598193,
+          -0.7982320010828219,
+          1.0063448702538575,
+          0.11788627297369346,
+          -3.20992663270609
+        ],
+        "split": 198,
+        "training_start": 210,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8168955472326259,
+            "contour_pixels": 2.3693959753689127,
+            "thin_recall": 0.1111111111111111,
+            "thin_samples": 36,
+            "reference_pixels": 8397,
+            "rendered_pixels": 9067
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.8851854248915928,
+            "contour_pixels": 2.26280035794721,
+            "thin_recall": null,
+            "thin_samples": 4,
+            "reference_pixels": 14305,
+            "rendered_pixels": 14823
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.8438613786304694,
+            "contour_pixels": 2.924006659384835,
+            "thin_recall": 0.024,
+            "thin_samples": 125,
+            "reference_pixels": 23843,
+            "rendered_pixels": 24787
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.7659341752013523,
+            "contour_pixels": 2.9808997278360216,
+            "thin_recall": 0.0,
+            "thin_samples": 36,
+            "reference_pixels": 8397,
+            "rendered_pixels": 9363
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9020829147411425,
+            "contour_pixels": 2.0944106136982836,
+            "thin_recall": null,
+            "thin_samples": 4,
+            "reference_pixels": 14305,
+            "rendered_pixels": 14095
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.828394733846796,
+            "contour_pixels": 3.308529534175719,
+            "thin_recall": 0.0,
+            "thin_samples": 125,
+            "reference_pixels": 23843,
+            "rendered_pixels": 24348
+          }
+        }
+      },
+      "back_left": {
+        "params": [
+          -3.112191317867027,
+          -2.7217092307864257,
+          0.9971103722654842,
+          0.31371283107354186,
+          0.5040257664590958
+        ],
+        "split": 193,
+        "training_start": 206,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8702928870292888,
+            "contour_pixels": 4.551685082220357,
+            "thin_recall": null,
+            "thin_samples": 5,
+            "reference_pixels": 8206,
+            "rendered_pixels": 7886
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.8938037087290819,
+            "contour_pixels": 3.3410601726758165,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 21153,
+            "rendered_pixels": 20719
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.8679619349722443,
+            "contour_pixels": 6.5999680924045725,
+            "thin_recall": 0.0,
+            "thin_samples": 129,
+            "reference_pixels": 31330,
+            "rendered_pixels": 29913
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8456001857441374,
+            "contour_pixels": 4.937880203892409,
+            "thin_recall": null,
+            "thin_samples": 5,
+            "reference_pixels": 8206,
+            "rendered_pixels": 7692
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9026711560044893,
+            "contour_pixels": 3.0235883742281295,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 21153,
+            "rendered_pixels": 21229
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.8642813826561553,
+            "contour_pixels": 6.6424687243661324,
+            "thin_recall": 0.0,
+            "thin_samples": 129,
+            "reference_pixels": 31330,
+            "rendered_pixels": 30154
+          }
+        }
+      },
+      "back": {
+        "params": [
+          -2.4906060675634616,
+          -4.223664012662142,
+          0.983218481293653,
+          -1.2087977239808203,
+          -0.18000631952530177
+        ],
+        "split": 192,
+        "training_start": 204,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8602948550797312,
+            "contour_pixels": 1.96115445325868,
+            "thin_recall": 0.9315068493150684,
+            "thin_samples": 73,
+            "reference_pixels": 8969,
+            "rendered_pixels": 9580
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9283402120255726,
+            "contour_pixels": 1.716181223766669,
+            "thin_recall": null,
+            "thin_samples": 1,
+            "reference_pixels": 23398,
+            "rendered_pixels": 24259
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9063851014299966,
+            "contour_pixels": 2.061889974002282,
+            "thin_recall": 0.8043478260869565,
+            "thin_samples": 92,
+            "reference_pixels": 33602,
+            "rendered_pixels": 35188
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.809819700519507,
+            "contour_pixels": 2.6294130035077017,
+            "thin_recall": 0.821917808219178,
+            "thin_samples": 73,
+            "reference_pixels": 8969,
+            "rendered_pixels": 8798
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9371978697255223,
+            "contour_pixels": 1.3919959608202175,
+            "thin_recall": null,
+            "thin_samples": 1,
+            "reference_pixels": 23398,
+            "rendered_pixels": 23889
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.8992779479111062,
+            "contour_pixels": 2.0788183504039153,
+            "thin_recall": 0.6847826086956522,
+            "thin_samples": 92,
+            "reference_pixels": 33602,
+            "rendered_pixels": 33999
+          }
+        }
+      },
+      "back_right": {
+        "params": [
+          4.974159590830017,
+          -2.4901053284740637,
+          0.9648522508269878,
+          -2.4395292477480095,
+          3.5366905734630247
+        ],
+        "split": 193,
+        "training_start": 206,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8299833425874514,
+            "contour_pixels": 3.868764052398868,
+            "thin_recall": null,
+            "thin_samples": 5,
+            "reference_pixels": 8386,
+            "rendered_pixels": 8093
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.8360577686081574,
+            "contour_pixels": 3.297375162701994,
+            "thin_recall": null,
+            "thin_samples": 3,
+            "reference_pixels": 22363,
+            "rendered_pixels": 23913
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.7958294345675712,
+            "contour_pixels": 5.2478623549900405,
+            "thin_recall": 0.01639344262295082,
+            "thin_samples": 61,
+            "reference_pixels": 32375,
+            "rendered_pixels": 34798
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.6823821339950372,
+            "contour_pixels": 5.635546981787684,
+            "thin_recall": null,
+            "thin_samples": 5,
+            "reference_pixels": 8386,
+            "rendered_pixels": 7208
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.8547729681258661,
+            "contour_pixels": 2.7841464659808954,
+            "thin_recall": null,
+            "thin_samples": 3,
+            "reference_pixels": 22363,
+            "rendered_pixels": 23142
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.776319394969036,
+            "contour_pixels": 4.832537849076502,
+            "thin_recall": 0.04918032786885246,
+            "thin_samples": 61,
+            "reference_pixels": 32375,
+            "rendered_pixels": 32450
+          }
+        }
+      },
+      "right": {
+        "params": [
+          -2.0904573380909,
+          -4.796656469220476,
+          1.0000506307276704,
+          -2.4795993567196253,
+          -2.323767706942594
+        ],
+        "split": 193,
+        "training_start": 206,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8406635381425297,
+            "contour_pixels": 2.020254426718639,
+            "thin_recall": 0.10256410256410256,
+            "thin_samples": 39,
+            "reference_pixels": 8307,
+            "rendered_pixels": 8559
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.8319737980472129,
+            "contour_pixels": 3.011367513501651,
+            "thin_recall": null,
+            "thin_samples": 4,
+            "reference_pixels": 14382,
+            "rendered_pixels": 15263
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.8222666370567769,
+            "contour_pixels": 2.735850244348317,
+            "thin_recall": 0.37579617834394907,
+            "thin_samples": 157,
+            "reference_pixels": 23937,
+            "rendered_pixels": 25297
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.7596251782440415,
+            "contour_pixels": 3.004615433151761,
+            "thin_recall": 0.10256410256410256,
+            "thin_samples": 39,
+            "reference_pixels": 8307,
+            "rendered_pixels": 8969
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.8770892260221137,
+            "contour_pixels": 2.296825317391213,
+            "thin_recall": null,
+            "thin_samples": 4,
+            "reference_pixels": 14382,
+            "rendered_pixels": 14818
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.8057596455602732,
+            "contour_pixels": 3.056250288664936,
+            "thin_recall": 0.025477707006369428,
+            "thin_samples": 157,
+            "reference_pixels": 23937,
+            "rendered_pixels": 24972
+          }
+        }
+      },
+      "front_right": {
+        "params": [
+          -5.795072401131178,
+          2.5696263082332735,
+          1.0098611989653419,
+          -1.5859403796136566,
+          -2.5693811841280114
+        ],
+        "split": 194,
+        "training_start": 206,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8315656319937725,
+            "contour_pixels": 3.9214975185922603,
+            "thin_recall": null,
+            "thin_samples": 12,
+            "reference_pixels": 9007,
+            "rendered_pixels": 9816
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.8401995494045703,
+            "contour_pixels": 4.457169253892358,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 22965,
+            "rendered_pixels": 22775
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.8295105161483416,
+            "contour_pixels": 6.26533169237533,
+            "thin_recall": 0.0,
+            "thin_samples": 127,
+            "reference_pixels": 33592,
+            "rendered_pixels": 33648
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.7768220914440923,
+            "contour_pixels": 4.814520271764541,
+            "thin_recall": null,
+            "thin_samples": 12,
+            "reference_pixels": 9007,
+            "rendered_pixels": 10618
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.8708623956779422,
+            "contour_pixels": 3.3418326762586803,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 22965,
+            "rendered_pixels": 23438
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.834314796557329,
+            "contour_pixels": 5.453255472819098,
+            "thin_recall": 0.0,
+            "thin_samples": 127,
+            "reference_pixels": 33592,
+            "rendered_pixels": 35248
+          }
+        }
+      }
+    },
+    "cat": {
+      "front": {
+        "params": [
+          -2.0517401667619697,
+          1.3345086573317215,
+          0.9869280026566272,
+          1.605297104481793,
+          2.129509839505139
+        ],
+        "split": 206,
+        "training_start": 218,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.9261847774054571,
+            "contour_pixels": 1.295397744869252,
+            "thin_recall": 0.6818181818181818,
+            "thin_samples": 22,
+            "reference_pixels": 9986,
+            "rendered_pixels": 10133
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9240179317681028,
+            "contour_pixels": 3.2389649055015095,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 37740,
+            "rendered_pixels": 38226
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9221168730650154,
+            "contour_pixels": 3.178428621798937,
+            "thin_recall": 0.6818181818181818,
+            "thin_samples": 22,
+            "reference_pixels": 49478,
+            "rendered_pixels": 49857
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.9009671179883946,
+            "contour_pixels": 1.6930449701962305,
+            "thin_recall": 1.0,
+            "thin_samples": 22,
+            "reference_pixels": 9986,
+            "rendered_pixels": 9670
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9308925421215453,
+            "contour_pixels": 2.943112480191826,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 37740,
+            "rendered_pixels": 37783
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9208280441363148,
+            "contour_pixels": 3.1785608036633985,
+            "thin_recall": 1.0,
+            "thin_samples": 22,
+            "reference_pixels": 49478,
+            "rendered_pixels": 48878
+          }
+        }
+      },
+      "front_left": {
+        "params": [
+          -1.0320280293710442,
+          -0.7728400883303387,
+          0.9889271534978762,
+          -0.7328319147413694,
+          0.9073723851612139
+        ],
+        "split": 205,
+        "training_start": 218,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8234562416703687,
+            "contour_pixels": 3.601087907464997,
+            "thin_recall": null,
+            "thin_samples": 15,
+            "reference_pixels": 10023,
+            "rendered_pixels": 10500
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9304142677806155,
+            "contour_pixels": 3.4017188668038623,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 44451,
+            "rendered_pixels": 44738
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9025354886354312,
+            "contour_pixels": 4.793572977863999,
+            "thin_recall": null,
+            "thin_samples": 14,
+            "reference_pixels": 57917,
+            "rendered_pixels": 58014
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8263114976895896,
+            "contour_pixels": 3.3810359491591533,
+            "thin_recall": null,
+            "thin_samples": 15,
+            "reference_pixels": 10023,
+            "rendered_pixels": 10134
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.932450736225805,
+            "contour_pixels": 3.27866889875093,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 44451,
+            "rendered_pixels": 44005
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.902890710563871,
+            "contour_pixels": 4.694444971521128,
+            "thin_recall": null,
+            "thin_samples": 14,
+            "reference_pixels": 57917,
+            "rendered_pixels": 56755
+          }
+        }
+      },
+      "left": {
+        "params": [
+          0.9639412070167426,
+          -2.1504722588548444,
+          1.0054865153821393,
+          -2.5142904662241357,
+          0.008892738379525129
+        ],
+        "split": 204,
+        "training_start": 216,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8714094856379425,
+            "contour_pixels": 2.533728509342861,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 8434,
+            "rendered_pixels": 8375
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9517418880411802,
+            "contour_pixels": 2.2057969171209875,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 42653,
+            "rendered_pixels": 42279
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9356546161601613,
+            "contour_pixels": 2.969165670898784,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 53946,
+            "rendered_pixels": 53568
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8449603992622329,
+            "contour_pixels": 3.0934732268619634,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 8434,
+            "rendered_pixels": 8571
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9552125680424447,
+            "contour_pixels": 2.0444909833480556,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 42653,
+            "rendered_pixels": 42475
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9344306384809854,
+            "contour_pixels": 3.0133336964054065,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 53946,
+            "rendered_pixels": 53943
+          }
+        }
+      },
+      "right": {
+        "params": [
+          0.45488720524296666,
+          1.1805995391237087,
+          0.9904156854254608,
+          0.11327772789214355,
+          1.0726097927584626
+        ],
+        "split": 204,
+        "training_start": 216,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8756358913302306,
+            "contour_pixels": 2.5047289451588277,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 8913,
+            "rendered_pixels": 8416
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9592587696104354,
+            "contour_pixels": 1.8971472881373925,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 44230,
+            "rendered_pixels": 44689
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9381422006505912,
+            "contour_pixels": 3.230998783561793,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 56069,
+            "rendered_pixels": 56539
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8597428073234524,
+            "contour_pixels": 2.9696417672169684,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 8913,
+            "rendered_pixels": 8152
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9634351855958135,
+            "contour_pixels": 1.687330706964341,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 44230,
+            "rendered_pixels": 44317
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9400503341143799,
+            "contour_pixels": 2.9293401671887214,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 56069,
+            "rendered_pixels": 55707
+          }
+        }
+      },
+      "front_right": {
+        "params": [
+          1.550300297732334,
+          0.6850870572587715,
+          0.995081716622115,
+          1.1014663174237402,
+          0.0347712912143151
+        ],
+        "split": 204,
+        "training_start": 216,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8266885126524668,
+            "contour_pixels": 3.727105979753394,
+            "thin_recall": null,
+            "thin_samples": 9,
+            "reference_pixels": 9657,
+            "rendered_pixels": 10411
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.930443353976043,
+            "contour_pixels": 3.435066234677754,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 45049,
+            "rendered_pixels": 45039
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9054709141274239,
+            "contour_pixels": 4.6645993806448605,
+            "thin_recall": null,
+            "thin_samples": 9,
+            "reference_pixels": 57536,
+            "rendered_pixels": 58027
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8274416909620991,
+            "contour_pixels": 3.6741108654601478,
+            "thin_recall": null,
+            "thin_samples": 9,
+            "reference_pixels": 9657,
+            "rendered_pixels": 10401
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.931445379594641,
+            "contour_pixels": 3.3789788583146203,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 45049,
+            "rendered_pixels": 44910
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9068495414360076,
+            "contour_pixels": 4.579332479774509,
+            "thin_recall": null,
+            "thin_samples": 9,
+            "reference_pixels": 57536,
+            "rendered_pixels": 57857
+          }
+        }
+      }
+    },
+    "capy": {
+      "front": {
+        "params": [
+          -0.2545943551632073,
+          -1.1903760719453969,
+          0.9952743504323276,
+          0.13605566161360072,
+          1.783681373419829
+        ],
+        "split": 194,
+        "training_start": 206,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.9080486303477994,
+            "contour_pixels": 2.1488306712572096,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 12399,
+            "rendered_pixels": 12398
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9629293044038018,
+            "contour_pixels": 1.941342124796284,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 51481,
+            "rendered_pixels": 52197
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9495836845763639,
+            "contour_pixels": 2.544800261177244,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 65675,
+            "rendered_pixels": 66150
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8909797822706065,
+            "contour_pixels": 2.6120093959211568,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 12399,
+            "rendered_pixels": 11919
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9634872614494739,
+            "contour_pixels": 1.9311313795313945,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 51481,
+            "rendered_pixels": 51714
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9464352120427805,
+            "contour_pixels": 2.720297170687225,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 65675,
+            "rendered_pixels": 65178
+          }
+        }
+      },
+      "front_left": {
+        "params": [
+          1.3498490305484188,
+          -0.2621726346431619,
+          0.988715883607724,
+          3.269975828958902,
+          -0.04603833906402574
+        ],
+        "split": 187,
+        "training_start": 200,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8145315487571702,
+            "contour_pixels": 4.816085708050915,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 11414,
+            "rendered_pixels": 11362
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9378436348256903,
+            "contour_pixels": 3.5099707776376032,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 63099,
+            "rendered_pixels": 65194
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9091324365585969,
+            "contour_pixels": 5.365401792833118,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 78681,
+            "rendered_pixels": 80134
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.7663446954578111,
+            "contour_pixels": 6.0301743169027215,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 11414,
+            "rendered_pixels": 10713
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9422619321758087,
+            "contour_pixels": 3.163023307323064,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 63099,
+            "rendered_pixels": 63418
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9032548409068795,
+            "contour_pixels": 5.598485930148708,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 78681,
+            "rendered_pixels": 77797
+          }
+        }
+      },
+      "left": {
+        "params": [
+          -0.5262154486790839,
+          -2.3460543319208744,
+          0.9947681362225773,
+          0.14285247962405961,
+          2.646655214507665
+        ],
+        "split": 194,
+        "training_start": 206,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.857291977333731,
+            "contour_pixels": 3.46742215785462,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 12186,
+            "rendered_pixels": 12724
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9641022467042148,
+            "contour_pixels": 2.050016152073626,
+            "thin_recall": 1.0,
+            "thin_samples": 32,
+            "reference_pixels": 63306,
+            "rendered_pixels": 63630
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9409028927632219,
+            "contour_pixels": 3.3438392118953657,
+            "thin_recall": 1.0,
+            "thin_samples": 32,
+            "reference_pixels": 79249,
+            "rendered_pixels": 80169
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8255325532553255,
+            "contour_pixels": 4.17474889544561,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 12186,
+            "rendered_pixels": 12152
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9655407816548492,
+            "contour_pixels": 1.9917487492436314,
+            "thin_recall": 1.0,
+            "thin_samples": 32,
+            "reference_pixels": 63306,
+            "rendered_pixels": 63379
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.936938920280815,
+            "contour_pixels": 3.6338179125756325,
+            "thin_recall": 1.0,
+            "thin_samples": 32,
+            "reference_pixels": 79249,
+            "rendered_pixels": 79119
+          }
+        }
+      },
+      "back_left": {
+        "params": [
+          -1.2428275750536746,
+          -1.0474992476296952,
+          0.9997330549042549,
+          -1.3072443914591705,
+          -1.1029836357451612
+        ],
+        "split": 181,
+        "training_start": 194,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8291853178155775,
+            "contour_pixels": 3.746040777335315,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 10516,
+            "rendered_pixels": 9916
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9248924818586228,
+            "contour_pixels": 4.303306170654416,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 63936,
+            "rendered_pixels": 66308
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9020897832817337,
+            "contour_pixels": 5.627127986028759,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 77787,
+            "rendered_pixels": 79493
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8377189043556353,
+            "contour_pixels": 3.521340229999213,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 10516,
+            "rendered_pixels": 9947
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9275640453449969,
+            "contour_pixels": 4.141218419263674,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 63936,
+            "rendered_pixels": 65631
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9058520149371738,
+            "contour_pixels": 5.369321279568245,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 77787,
+            "rendered_pixels": 78895
+          }
+        }
+      },
+      "back_right": {
+        "params": [
+          -0.253293318462853,
+          -0.2316913342210611,
+          0.9945234269064431,
+          2.3490560511131693,
+          1.8608196797526733
+        ],
+        "split": 231,
+        "training_start": 244,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8674859003163832,
+            "contour_pixels": 3.8719222869754413,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 20295,
+            "rendered_pixels": 20433
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9273583757756957,
+            "contour_pixels": 3.8410771388829517,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 54538,
+            "rendered_pixels": 56341
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9091535171447213,
+            "contour_pixels": 5.286296780199406,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 77986,
+            "rendered_pixels": 80027
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8488034306266427,
+            "contour_pixels": 4.487144901322673,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 20295,
+            "rendered_pixels": 19800
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.933201843189276,
+            "contour_pixels": 3.5097016466617625,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 54538,
+            "rendered_pixels": 56219
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9072862949705758,
+            "contour_pixels": 5.418538347739749,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 77986,
+            "rendered_pixels": 79203
+          }
+        }
+      },
+      "right": {
+        "params": [
+          0.3751890857401382,
+          1.037792074411804,
+          1.0011015266619008,
+          -0.3680352008059922,
+          0.18680537691256857
+        ],
+        "split": 195,
+        "training_start": 208,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8476816190907718,
+            "contour_pixels": 3.89664492751214,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 12163,
+            "rendered_pixels": 12304
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9464456837640405,
+            "contour_pixels": 3.092502391280588,
+            "thin_recall": 1.0,
+            "thin_samples": 33,
+            "reference_pixels": 62179,
+            "rendered_pixels": 61722
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9264897888798561,
+            "contour_pixels": 4.3028164471457435,
+            "thin_recall": 1.0,
+            "thin_samples": 33,
+            "reference_pixels": 78345,
+            "rendered_pixels": 78059
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8479686440039195,
+            "contour_pixels": 3.8621506628402678,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 12163,
+            "rendered_pixels": 12354
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9498907936707468,
+            "contour_pixels": 2.8736339535328908,
+            "thin_recall": 1.0,
+            "thin_samples": 33,
+            "reference_pixels": 62179,
+            "rendered_pixels": 61914
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9290764417510409,
+            "contour_pixels": 4.115902321763267,
+            "thin_recall": 1.0,
+            "thin_samples": 33,
+            "reference_pixels": 78345,
+            "rendered_pixels": 78269
+          }
+        }
+      },
+      "front_right": {
+        "params": [
+          -1.6636219207156868,
+          -0.9789549333917396,
+          1.0029152116007356,
+          -1.9225062026956563,
+          -0.06178891902087219
+        ],
+        "split": 188,
+        "training_start": 200,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8181442275884883,
+            "contour_pixels": 4.7221019081730145,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 10887,
+            "rendered_pixels": 11098
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9407575365604979,
+            "contour_pixels": 3.3868597421434554,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 63740,
+            "rendered_pixels": 63793
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9159621528631113,
+            "contour_pixels": 5.039895552098488,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 78110,
+            "rendered_pixels": 77811
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8254859249329759,
+            "contour_pixels": 4.538080142152294,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 10887,
+            "rendered_pixels": 10902
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9448678202171689,
+            "contour_pixels": 3.1600160178436214,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 63740,
+            "rendered_pixels": 63608
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9199575607288698,
+            "contour_pixels": 4.781071813629489,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 78110,
+            "rendered_pixels": 77516
+          }
+        }
+      }
+    },
+    "chest": {
+      "front": {
+        "params": [
+          2.9612040875361427,
+          1.7243758464747532,
+          0.9524534509053314,
+          -4.804356122662211,
+          0.7144401639617729
+        ],
+        "split": 255,
+        "training_start": 268,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.9347480472800166,
+            "contour_pixels": 1.6438875328784572,
+            "thin_recall": null,
+            "thin_samples": 1,
+            "reference_pixels": 13564,
+            "rendered_pixels": 14426
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9238784881667256,
+            "contour_pixels": 1.465703595972881,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 10496,
+            "rendered_pixels": 11290
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9331964788977419,
+            "contour_pixels": 2.611773606047901,
+            "thin_recall": null,
+            "thin_samples": 1,
+            "reference_pixels": 26901,
+            "rendered_pixels": 28661
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.9171246745733295,
+            "contour_pixels": 2.077000601689609,
+            "thin_recall": null,
+            "thin_samples": 1,
+            "reference_pixels": 13564,
+            "rendered_pixels": 12946
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9564166898987083,
+            "contour_pixels": 0.8606087649982751,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 10496,
+            "rendered_pixels": 10557
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9399183851927421,
+            "contour_pixels": 2.3461249824013093,
+            "thin_recall": null,
+            "thin_samples": 1,
+            "reference_pixels": 26901,
+            "rendered_pixels": 26342
+          }
+        }
+      },
+      "front_left": {
+        "params": [
+          -2.3048142173340116,
+          0.7952470198358244,
+          0.9902267479424142,
+          -1.4590597299664387,
+          -1.5326761281534846
+        ],
+        "split": 255,
+        "training_start": 268,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.963428252372976,
+            "contour_pixels": 0.8773972614304728,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 14042,
+            "rendered_pixels": 14090
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.8715426712024849,
+            "contour_pixels": 3.742546519079,
+            "thin_recall": 0.9230769230769231,
+            "thin_samples": 52,
+            "reference_pixels": 12015,
+            "rendered_pixels": 13292
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9253005800952783,
+            "contour_pixels": 3.914259151044587,
+            "thin_recall": 0.9230769230769231,
+            "thin_samples": 52,
+            "reference_pixels": 29040,
+            "rendered_pixels": 30369
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.9512483482856944,
+            "contour_pixels": 1.1932250433826606,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 14042,
+            "rendered_pixels": 14015
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.8714274768216995,
+            "contour_pixels": 3.395530796116498,
+            "thin_recall": 0.5384615384615384,
+            "thin_samples": 52,
+            "reference_pixels": 12015,
+            "rendered_pixels": 12409
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.91968043135192,
+            "contour_pixels": 3.8565801087633584,
+            "thin_recall": 0.5384615384615384,
+            "thin_samples": 52,
+            "reference_pixels": 29040,
+            "rendered_pixels": 29349
+          }
+        }
+      },
+      "left": {
+        "params": [
+          -5.586517009089175,
+          0.3616500562040163,
+          0.9498351475453892,
+          9.000696869126438,
+          2.9859810840448104
+        ],
+        "split": 255,
+        "training_start": 268,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.9056391362194248,
+            "contour_pixels": 2.2201306010528077,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 9410,
+            "rendered_pixels": 9210
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9150163220892275,
+            "contour_pixels": 1.8448553582893177,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 8514,
+            "rendered_pixels": 9085
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9122038142939703,
+            "contour_pixels": 3.1599062066380887,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 19607,
+            "rendered_pixels": 20098
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8502359727320399,
+            "contour_pixels": 3.438764876423652,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 9410,
+            "rendered_pixels": 8232
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.954654209866697,
+            "contour_pixels": 0.9551176545715876,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 8514,
+            "rendered_pixels": 8642
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9058852867830424,
+            "contour_pixels": 3.188350206549653,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 19607,
+            "rendered_pixels": 18606
+          }
+        }
+      },
+      "back_left": {
+        "params": [
+          4.120148244903571,
+          0.7687330662215703,
+          1.0007239165557897,
+          0.012077390088830568,
+          -0.0362011084427189
+        ],
+        "split": 255,
+        "training_start": 268,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.9620486628360644,
+            "contour_pixels": 0.9132003211696889,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 13967,
+            "rendered_pixels": 13692
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.8735296321270698,
+            "contour_pixels": 3.3300148434070618,
+            "thin_recall": 0.9090909090909091,
+            "thin_samples": 44,
+            "reference_pixels": 11950,
+            "rendered_pixels": 13056
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9259356619459139,
+            "contour_pixels": 3.5659924354498838,
+            "thin_recall": 0.9090909090909091,
+            "thin_samples": 44,
+            "reference_pixels": 28885,
+            "rendered_pixels": 29727
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.9437907570172952,
+            "contour_pixels": 1.3374296172423976,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 13967,
+            "rendered_pixels": 13456
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.8679918063879827,
+            "contour_pixels": 3.340673911470886,
+            "thin_recall": 0.8636363636363636,
+            "thin_samples": 44,
+            "reference_pixels": 11950,
+            "rendered_pixels": 12672
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.914375413086583,
+            "contour_pixels": 3.9129608948594785,
+            "thin_recall": 0.8636363636363636,
+            "thin_samples": 44,
+            "reference_pixels": 28885,
+            "rendered_pixels": 29044
+          }
+        }
+      },
+      "back": {
+        "params": [
+          -1.8295360006895682,
+          0.35389237151937303,
+          0.968327354296445,
+          1.1673799213619869,
+          1.045104423769323
+        ],
+        "split": 255,
+        "training_start": 268,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.9254964588251632,
+            "contour_pixels": 1.8826081196575155,
+            "thin_recall": null,
+            "thin_samples": 1,
+            "reference_pixels": 13332,
+            "rendered_pixels": 14399
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9186707477044163,
+            "contour_pixels": 1.572837915571816,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 10555,
+            "rendered_pixels": 11385
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9274016897882549,
+            "contour_pixels": 2.8427202581183852,
+            "thin_recall": null,
+            "thin_samples": 1,
+            "reference_pixels": 26729,
+            "rendered_pixels": 28705
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.9308564781154574,
+            "contour_pixels": 1.7149667341444679,
+            "thin_recall": null,
+            "thin_samples": 1,
+            "reference_pixels": 13332,
+            "rendered_pixels": 13225
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9478987020059907,
+            "contour_pixels": 1.027151267872983,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 10555,
+            "rendered_pixels": 10905
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9437807703446278,
+            "contour_pixels": 2.1868902574768114,
+            "thin_recall": null,
+            "thin_samples": 1,
+            "reference_pixels": 26729,
+            "rendered_pixels": 26966
+          }
+        }
+      },
+      "back_right": {
+        "params": [
+          -1.416128710720453,
+          -1.2830225920570864,
+          0.9990631639148183,
+          0.16107780579455078,
+          -1.9797256791625946
+        ],
+        "split": 255,
+        "training_start": 268,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.9631560157086755,
+            "contour_pixels": 0.8767768881495597,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 13838,
+            "rendered_pixels": 13656
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.8664983664983665,
+            "contour_pixels": 3.488592657082566,
+            "thin_recall": 0.8823529411764706,
+            "thin_samples": 85,
+            "reference_pixels": 11988,
+            "rendered_pixels": 13150
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9231400347871747,
+            "contour_pixels": 3.671436632083198,
+            "thin_recall": 0.8823529411764706,
+            "thin_samples": 85,
+            "reference_pixels": 28805,
+            "rendered_pixels": 29795
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.9418864238872611,
+            "contour_pixels": 1.412507638101183,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 13838,
+            "rendered_pixels": 13997
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.8771199273167777,
+            "contour_pixels": 2.992473891124387,
+            "thin_recall": 0.8470588235294118,
+            "thin_samples": 85,
+            "reference_pixels": 11988,
+            "rendered_pixels": 12805
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9180338605625962,
+            "contour_pixels": 3.629818610686706,
+            "thin_recall": 0.8470588235294118,
+            "thin_samples": 85,
+            "reference_pixels": 28805,
+            "rendered_pixels": 29766
+          }
+        }
+      },
+      "right": {
+        "params": [
+          -1.0218705891808741,
+          1.1195145710182166,
+          0.9588898757793058,
+          1.2459940303682655,
+          3.1076235282455693
+        ],
+        "split": 255,
+        "training_start": 268,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.9004902472097632,
+            "contour_pixels": 2.2591743216207436,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 9341,
+            "rendered_pixels": 8879
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9197120104723464,
+            "contour_pixels": 1.738168912707132,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 8620,
+            "rendered_pixels": 8978
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.912294363866446,
+            "contour_pixels": 3.092495588067653,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 19641,
+            "rendered_pixels": 19649
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.8288124733020077,
+            "contour_pixels": 3.955000332099419,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 9341,
+            "rendered_pixels": 7784
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.9713216957605985,
+            "contour_pixels": 0.5939102321296679,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 8620,
+            "rendered_pixels": 8771
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9035950994175537,
+            "contour_pixels": 3.2332574336265063,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 19641,
+            "rendered_pixels": 18271
+          }
+        }
+      },
+      "front_right": {
+        "params": [
+          0.23163094802573303,
+          -1.8962093997558682,
+          0.9800754010256263,
+          -2.589249553093303,
+          -1.2932117227652087
+        ],
+        "split": 255,
+        "training_start": 268,
+        "base": {
+          "upper": {
+            "valid": true,
+            "iou": 0.9583981887646809,
+            "contour_pixels": 0.9977694668548467,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 13873,
+            "rendered_pixels": 13807
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.8772190447894228,
+            "contour_pixels": 3.3384533260540667,
+            "thin_recall": 0.8,
+            "thin_samples": 55,
+            "reference_pixels": 12061,
+            "rendered_pixels": 13212
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9257516339869281,
+            "contour_pixels": 3.63910396873895,
+            "thin_recall": 0.8,
+            "thin_samples": 55,
+            "reference_pixels": 28908,
+            "rendered_pixels": 30020
+          }
+        },
+        "fit": {
+          "upper": {
+            "valid": true,
+            "iou": 0.9465795268878312,
+            "contour_pixels": 1.2761600430376487,
+            "thin_recall": null,
+            "thin_samples": 0,
+            "reference_pixels": 13873,
+            "rendered_pixels": 13529
+          },
+          "lower": {
+            "valid": true,
+            "iou": 0.8844217271895026,
+            "contour_pixels": 2.917546668703353,
+            "thin_recall": 0.7090909090909091,
+            "thin_samples": 55,
+            "reference_pixels": 12061,
+            "rendered_pixels": 12640
+          },
+          "whole": {
+            "valid": true,
+            "iou": 0.9225900520263777,
+            "contour_pixels": 3.521210550778836,
+            "thin_recall": 0.7090909090909091,
+            "thin_samples": 55,
+            "reference_pixels": 28908,
+            "rendered_pixels": 29110
+          }
+        }
+      }
+    }
+  },
+  "adopted": false,
+  "code": "cd78fe39805eff600d8a4bc949bc4436e1aa200991740677bce11b30002290c9"
+}

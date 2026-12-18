@@ -110,6 +110,8 @@ A restrição por máscaras de cabeça reduziu o erro local em menos de 2%. As v
 
 A reprojeção revelou conflitos fora da silhueta em 86,2% das contestações do gato e 80,6% das da capivara. No pescador predominam os conflitos internos. Restringir a seleção ao centro das máscaras eliminou também pontos apoiados. [Mapa de conflitos](docs/OITO-REFERENCIAS.md#conflitos-dentro-e-fora-do-objeto).
 
+Ajustar a câmera pela parte inferior piorou o contorno da cabeça ou da tampa em 22 de 28 vistas. Em oito delas a melhora do objeto inteiro ocultou essa regressão. [Avaliação por região](docs/OITO-REFERENCIAS.md#transferência-do-ajuste-de-câmera-entre-regiões).
+
 ## Como uma referência vira um modelo
 
 A sequência utiliza o **pescador**, com oito vistas, como estudo principal. Os recortes documentam entradas, diagnósticos e renderizações reais, incluindo as limitações observadas no protótipo.
