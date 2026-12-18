@@ -98,6 +98,10 @@ Em quatro controles 3D, a interpolação de posições para oito entradas piorou
 
 ![Comparação em ângulo reservado](docs/images/eight-input/comparison.jpg)
 
+A correção local das bordas visíveis reduziu o erro de contorno e de posição da superfície nos 32 ângulos intermediários de malhas conhecidas. Nas pranchas originais o ganho foi pequeno e o baú regrediu. A variante segue experimental. [Comparações e limites](docs/OITO-REFERENCIAS.md#correção-local-pela-silhueta-visível).
+
+![Ajuste local em malhas conhecidas](docs/images/eight-input/flow.jpg)
+
 ## Como uma referência vira um modelo
 
 A sequência utiliza o **pescador**, com oito vistas, como estudo principal. Os recortes documentam entradas, diagnósticos e renderizações reais, incluindo as limitações observadas no protótipo.

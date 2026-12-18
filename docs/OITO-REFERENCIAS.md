@@ -29,3 +29,40 @@ A interpolação piorou a posição nos quatro controles. O ajuste da malha pres
 As quatro inferências levaram de 114 a 117 segundos cada. A suíte Python passou em 340 testes. As medidas são de geometria em controles sintéticos derivados de ativos existentes. Não validam pintura, correspondências faciais ou fidelidade aos desenhos. A próxima hipótese usa diagonais para identificar regiões incompatíveis e limitar ajustes locais com evidência de visibilidade.
 
 Os scripts benchmark_eight_inputs.py, evaluate_eight_inputs.py e eight_view_placement.py executam a sequência em scripts/. Os nomes de vistas nos relatórios indicam o ângulo de partida antes do deslocamento. [Métricas de geração](images/eight-input/metrics.json) e [métricas de posicionamento](images/eight-input/placement.json).
+## Correção local pela silhueta visível
+
+A malha de quatro entradas recebe deslocamentos calculados a partir da primeira superfície visível nas bordas. O método aceita a borda mais próxima até 12 pixels quando as direções locais concordam (produto escalar acima de 0,8). Uma grade 3D suaviza os deslocamentos e limita o gradiente. A suavização pode alcançar superfícies próximas. Não há identificação semântica das peças.
+
+Nos controles conhecidos, oito vistas orientam a correção e oito ângulos intermediários medem o resultado. A distância é relativa à maior dimensão da origem, no interior comum das três projeções. O denominador foi recalculado para este par.
+
+| Caso | Contorno (px) | Posição da superfície |
+| --- | ---: | ---: |
+| Pescador | 2,437 → 1,738 | 1,501% → 1,149% |
+| Gato | 2,530 → 1,899 | 1,654% → 1,410% |
+| Capivara | 2,120 → 1,477 | 1,354% → 1,171% |
+| Baú | 4,975 → 2,764 | 5,581% → 5,238% |
+
+As duas métricas melhoraram nos 32 ângulos. O primeiro ensaio inverteu um triângulo do gato. Aplicar a mesma translação aos três vértices afetados e reavaliar os vizinhos eliminou essa inversão. Na repetição, nenhuma face originalmente válida inverteu ou colapsou, inclusive na simulação float32. Permanecem duas faces de área zero no controle de entrada do pescador e quatro no da capivara. A verificação não certifica ausência de autointerseções.
+
+![Controles conhecidos antes e depois](images/eight-input/flow.jpg)
+
+Nas pranchas originais não há vistas intermediárias independentes. O teste alternou as quatro vistas usadas para ajustar e as quatro usadas para medir. As câmeras anteriores já consideram o mestre original. O protocolo também muda a quantidade de silhuetas disponíveis e não permite isolar o efeito da inconsistência dos desenhos.
+
+| Caso | Ajuste cardinal, avaliação diagonal (px) | Ajuste diagonal, avaliação cardinal (px) |
+| --- | ---: | ---: |
+| Pescador | 5,345 → 5,284 | 2,327 → 2,320 |
+| Gato | 4,811 → 4,743 | 3,246 → 3,238 |
+| Capivara | 5,330 → 5,127 | 3,469 → 3,482 |
+| Baú | 3,698 → 3,912 | 2,927 → 3,382 |
+
+![Pranchas originais em vistas excluídas do ajuste local](images/eight-input/drawings.jpg)
+
+A variante cardinal do baú apresentou cinco inversões após quatro tentativas de correção e foi recusada. O ganho nas outras pranchas ficou abaixo do critério de 10%. Nenhum candidato foi aplicado à produção. A comparação não mede pintura ou detalhes internos do rosto. A etapa seguinte requer repetir a divisão 4+4 nos controles conhecidos e limitar ajustes nas regiões sem concordância entre vistas.
+
+[Dados dos controles](images/eight-input/flow.json) e [dados dos desenhos](images/eight-input/drawings.json). Reprodução com scripts/evaluate_silhouette_flow.py e scripts/evaluate_flow_drawings.py. Dois testes específicos verificam identidade sob silhueta exata e expansão projetada sem deslocamento da região traseira distante.
+
+### Controle adicional com quatro vistas de ajuste
+
+A repetição com --known reduziu o contorno médio nos dois sentidos. Com ajuste cardinal e avaliação diagonal, o erro caiu de 2,332 para 2,001 px no pescador, 2,436 para 2,127 no gato, 2,122 para 1,737 na capivara e 4,614 para 2,913 no baú. O inverso também melhorou as quatro médias, mas o posicionamento inicial já utilizava as cardinais. A separação vale para a correção local. A quantidade de vistas sozinha não explica a diferença para os desenhos. Investigar calibração e concordância local antes de adotar a técnica.
+
+[Dados do controle adicional](images/eight-input/split.json) e [renders](images/eight-input/split.jpg).

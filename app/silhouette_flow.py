@@ -1,0 +1,81 @@
+"""Research-only smooth 3D displacement from first-hit silhouette correspondences."""
+import numpy as np
+from scipy.ndimage import binary_erosion, distance_transform_edt, gaussian_filter, map_coordinates
+from .texturing import SurfaceRenderer
+
+
+def refine(mesh, matrices, refs):
+    origin = mesh.bounds[0]
+    extent = mesh.extents.max()
+    scale = 40 / extent
+    field = np.zeros((49,49,49,4))
+    counts = {}
+    renderer = SurfaceRenderer(mesh, clay=True)
+    try:
+        for role, matrix in matrices.items():
+            pos = renderer.render(matrix,512,positions=True)
+            mask = pos[:,:,3] > .5
+            expected = np.asarray(refs[role].getchannel("A")) > 128
+            if not mask.any() or not expected.any():
+                raise ValueError("Empty silhouette")
+            edge = expected & ~binary_erosion(expected)
+            distance, nearest = distance_transform_edt(~edge,return_indices=True)
+            y,x = np.nonzero(mask & ~binary_erosion(mask))
+            ty,tx = nearest[:,y,x]
+            def normal(m):
+                dy,dx = np.gradient(gaussian_filter(m.astype(float),1.5))
+                g = np.stack([dx,dy],axis=-1)
+                return g / np.maximum(np.linalg.norm(g,axis=-1,keepdims=True),1e-6)
+            n = normal(mask)[y,x]
+            agree = (n*normal(expected)[ty,tx]).sum(1) > .8
+            keep = agree & (distance[y,x] <= 12)
+            counts[role] = [int(keep.sum()),len(x)]
+            p = pos[y,x,:3]
+            w = p @ matrix[3,:3] + matrix[3,3]
+            step = np.column_stack((tx-x,y-ty)) * w[:,None] / 256
+            basis = matrix[:2,:3]
+            delta = step @ (basis / np.sum(basis*basis,axis=1)[:,None])
+            nodes = np.rint((p[keep]-origin)*scale+4).astype(int)
+            np.add.at(field,tuple(nodes.T),np.column_stack((delta[keep],np.ones(keep.sum()))))
+    finally:
+        renderer.close()
+    field = gaussian_filter(field,(1.25,1.25,1.25,0),truncate=3)
+    flow = field[:,:,:,:3] / (field[:,:,:,3:]+.15)
+    # Bound each spatial derivative, including between adjacent grid samples.
+    slope = max(np.linalg.norm(np.diff(flow,axis=i),axis=-1).max() for i in range(3))*scale
+    gain = min(.85,.45/max(slope,1e-9))
+    coords = ((mesh.vertices-origin)*scale+4).T
+    change = gain*np.column_stack([map_coordinates(v,coords,order=1) for v in np.moveaxis(flow,-1,0)])
+    output = mesh.copy()
+    output.vertices = mesh.vertices + change
+    if not np.array_equal(mesh.faces,output.faces) or not np.isfinite(output.vertices).all():
+        raise ValueError("Invalid surface")
+    def cross(points):
+        a,b,c = points[mesh.faces].transpose(1,0,2)
+        return np.cross(b-a,c-a)
+    original = cross(mesh.vertices)
+    valid = np.linalg.norm(original,axis=1)>0
+    def invalid(points):
+        normals = cross(points)
+        return valid & ((normals*original).sum(1)<=0)
+    def check(points):
+        return int(invalid(points).sum())
+    # Nearly collinear triangles can invert even under bounded grid gradients.
+    # Translate each affected triangle rigidly, then recheck its neighbours.
+    repairs = []
+    for _ in range(4):
+        bad = invalid(output.vertices) | invalid(output.vertices.astype('f4').astype(float))
+        if not bad.any():
+            break
+        repairs.append(int(bad.sum()))
+        for ids in mesh.faces[bad]:
+            change[ids] = change[ids].mean(axis=0)
+        output.vertices = mesh.vertices + change
+    flipped = check(output.vertices)
+    serialized = check(output.vertices.astype('f4').astype(float))
+    lengths = np.linalg.norm(change,axis=1)
+    return output, dict(matches_total=counts,gain=float(gain),flipped=flipped,repair_counts=repairs,
+                        original_zero_area=int((~valid).sum()),float32_invalid=serialized,
+                        baseline_float32_invalid=check(mesh.vertices.astype('f4').astype(float)),
+                        stationary=int((lengths==0).sum()),vertices=len(change),
+                        max_relative=float(lengths.max()/extent))

@@ -308,3 +308,5 @@ Em 32 projeções pareadas, o plano indevido do gato e o achatamento do baú já
 A seleção entre duas sementes pela silhueta cardinal reduziu o erro oblíquo do gato experimental de 45,73 para 29,12 px, mas o mestre atual atingiu 4,79 px. A capivara regrediu ligeiramente. Nenhuma substituição aprovada. [Comparação das quatro classes](FORMA-APARENCIA-NATIVA-E-UV.md#regeneração-com-duas-sementes).
 
 Em quatro controles 3D, a interpolação de posições para oito entradas piorou a precisão da superfície em todos os casos. O ajuste pelas oito silhuetas melhorou o contorno médio em três casos, com regressão de profundidade no baú. Nenhuma alteração no padrão. [Medições em 32 vistas reservadas](OITO-REFERENCIAS.md).
+
+A correção local das bordas visíveis reduziu o erro de contorno e de posição da superfície nos 32 ângulos intermediários de malhas conhecidas. Nas pranchas originais o ganho foi pequeno e o baú regrediu. A variante segue experimental. [Comparações e limites](OITO-REFERENCIAS.md#correção-local-pela-silhueta-visível).
