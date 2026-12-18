@@ -104,6 +104,8 @@ A correção local das bordas visíveis reduziu o erro de contorno e de posiçã
 
 A compensação de escala e deslocamento antes da deformação piorou oito de oito médias nos controles conhecidos. A proteção experimental preservou a malha do baú ao detectar duas inversões persistentes. [Resultados por objeto](docs/OITO-REFERENCIAS.md#compensação-de-enquadramento-antes-da-deformação).
 
+A concordância entre vistas na grade 3D preservou a orientação das faces nas oito tentativas das pranchas. Sete médias de contorno melhoraram, mas 11 de 32 vistas individuais pioraram. A variante permanece experimental. [Cobertura e comparações](docs/OITO-REFERENCIAS.md#concordância-entre-vistas).
+
 ## Como uma referência vira um modelo
 
 A sequência utiliza o **pescador**, com oito vistas, como estudo principal. Os recortes documentam entradas, diagnósticos e renderizações reais, incluindo as limitações observadas no protótipo.

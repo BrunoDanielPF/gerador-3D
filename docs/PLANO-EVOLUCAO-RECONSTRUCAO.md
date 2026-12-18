@@ -312,3 +312,5 @@ Em quatro controles 3D, a interpolação de posições para oito entradas piorou
 A correção local das bordas visíveis reduziu o erro de contorno e de posição da superfície nos 32 ângulos intermediários de malhas conhecidas. Nas pranchas originais o ganho foi pequeno e o baú regrediu. A variante segue experimental. [Comparações e limites](OITO-REFERENCIAS.md#correção-local-pela-silhueta-visível).
 
 A compensação de escala e deslocamento antes da deformação piorou oito de oito médias nos controles conhecidos. A proteção experimental preservou a malha do baú ao detectar duas inversões persistentes. [Resultados por objeto](OITO-REFERENCIAS.md#compensação-de-enquadramento-antes-da-deformação).
+
+A concordância entre vistas na grade 3D preservou a orientação das faces nas oito tentativas das pranchas. Sete médias de contorno melhoraram, mas 11 de 32 vistas individuais pioraram. A variante permanece experimental. [Cobertura e comparações](OITO-REFERENCIAS.md#concordância-entre-vistas).

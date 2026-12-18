@@ -87,3 +87,22 @@ A proteção do ensaio devolve a malha original quando persistem inversões ou c
 ![Pranchas com proteção contra inversões](images/eight-input/guarded-residual-drawings.jpg)
 
 [Ensaio inicial](images/eight-input/residual-drawings.json), [controle conhecido](images/eight-input/residual-split.json) e [repetição protegida](images/eight-input/guarded-residual-drawings.json). O comando scripts/evaluate_flow_drawings.py --compensate reproduz o ensaio protegido. Três testes específicos passaram, incluindo um deslocamento e zoom conhecidos com saliência local.
+
+## Concordância entre vistas
+
+Cada vista contribui com um campo separado de deslocamentos da primeira superfície visível. Dois campos precisam apontar em direções compatíveis na mesma região da grade. O peso cresce entre cossenos de 0,25 e 0,75 e depende do suporte local. Uma direção oposta com suporte forte pode vetar a correção. Proximidade na grade não comprova identidade da peça.
+
+O primeiro ensaio aplicou o peso diretamente nos vértices, após limitar o gradiente. A proteção devolveu a malha original em cinco de oito tentativas nas pranchas. A segunda versão aplica o peso na grade antes de limitar o gradiente e interpolar. As oito tentativas nas pranchas passaram na verificação de orientação das faces. O controle sintético do gato ainda exigiu retorno à origem no ajuste diagonal.
+
+| Prancha | Ajuste cardinal → erro diagonal em px | Ajuste diagonal → erro cardinal em px | Vértices sem suporte, nas duas tentativas |
+| --- | ---: | ---: | ---: |
+| Pescador | 5,345 → 5,268 | 2,327 → 2,280 | 27,4% e 33,8% |
+| Gato | 4,811 → 4,785 | 3,246 → 3,217 | 77,2% e 71,0% |
+| Capivara | 5,330 → 5,263 | 3,469 → 3,418 | 78,0% e 67,1% |
+| Baú | 3,698 → 3,689 | 2,927 → 3,129 | 85,9% e 65,4% |
+
+Sete médias melhoraram em relação à malha inicial, mas 11 das 32 vistas individuais pioraram. Nenhuma das oito médias atingiu 10% de redução. O critério de concordância também perdeu parte do ganho anterior nos controles conhecidos. A fração de vértices depende da densidade da malha e não mede área. A estratégia permanece experimental.
+
+![Comparação nas pranchas](images/eight-input/grid-guarded-drawings.jpg)
+
+[Primeira tentativa](images/eight-input/consensus-guarded-drawings.json) e [renders iniciais](images/eight-input/consensus-guarded-drawings.jpg). [Resultados na grade](images/eight-input/grid-guarded-drawings.json) e [controles conhecidos](images/eight-input/grid-guarded-split.json) com [renders](images/eight-input/grid-guarded-split.jpg). O parâmetro --consensus em scripts/evaluate_flow_drawings.py reproduz a segunda versão. Quatro testes específicos passaram.

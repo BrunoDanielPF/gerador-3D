@@ -23,11 +23,28 @@ def residual_motion(xy, normals, offsets, keep):
     return offsets - normals * motion[:, None], fit.x.tolist()
 
 
-def refine(mesh, matrices, refs, *, compensate=False):
+def agreement_weight(votes):
+    """Two distinct views must support motion. Opposing evidence vetoes it."""
+    strength = np.zeros(len(votes[0]))
+    conflict = np.zeros_like(strength)
+    for i, a in enumerate(votes):
+        for b in votes[:i]:
+            lengths = np.linalg.norm(a[:,:3], axis=1)*np.linalg.norm(b[:,:3], axis=1)
+            cosine = (a[:,:3]*b[:,:3]).sum(1)/np.maximum(lengths,1e-20)
+            support = np.minimum(a[:,3], b[:,3])
+            reliability = np.clip((support-.02)/.10,0,1)
+            strength = np.maximum(strength, reliability*np.clip((cosine-.25)/.5,0,1))
+            conflict = np.maximum(conflict, reliability*np.clip(-cosine*2,0,1))
+    return strength*(1-conflict)
+
+
+def refine(mesh, matrices, refs, *, compensate=False, consensus=False):
     origin = mesh.bounds[0]
     extent = mesh.extents.max()
     scale = 40 / extent
     field = np.zeros((49,49,49,4))
+    votes = []
+    coords = ((mesh.vertices-origin)*scale+4).T
     counts = {}
     framing = {}
     renderer = SurfaceRenderer(mesh, clay=True)
@@ -59,15 +76,25 @@ def refine(mesh, matrices, refs, *, compensate=False):
             basis = matrix[:2,:3]
             delta = step @ (basis / np.sum(basis*basis,axis=1)[:,None])
             nodes = np.rint((p[keep]-origin)*scale+4).astype(int)
-            np.add.at(field,tuple(nodes.T),np.column_stack((delta[keep],np.ones(keep.sum()))))
+            layer = np.zeros_like(field)
+            np.add.at(layer,tuple(nodes.T),np.column_stack((delta[keep],np.ones(keep.sum()))))
+            field += layer
+            if consensus:
+                layer = gaussian_filter(layer,(1.25,1.25,1.25,0),truncate=3)
+                votes.append(layer.reshape(-1,4))
     finally:
         renderer.close()
     field = gaussian_filter(field,(1.25,1.25,1.25,0),truncate=3)
     flow = field[:,:,:,:3] / (field[:,:,:,3:]+.15)
+    supported = None
+    if consensus:
+        grid = agreement_weight(votes).reshape(field.shape[:3])
+        flow *= grid[:,:,:,None]
+        weights = map_coordinates(grid,coords,order=1)
+        supported = int((weights>0).sum())
     # Bound each spatial derivative, including between adjacent grid samples.
     slope = max(np.linalg.norm(np.diff(flow,axis=i),axis=-1).max() for i in range(3))*scale
     gain = min(.85,.45/max(slope,1e-9))
-    coords = ((mesh.vertices-origin)*scale+4).T
     change = gain*np.column_stack([map_coordinates(v,coords,order=1) for v in np.moveaxis(flow,-1,0)])
     output = mesh.copy()
     output.vertices = mesh.vertices + change
@@ -92,7 +119,7 @@ def refine(mesh, matrices, refs, *, compensate=False):
             break
         repairs.append(int(bad.sum()))
         for ids in mesh.faces[bad]:
-            change[ids] = change[ids].mean(axis=0)
+            change[ids] = 0 if consensus and (weights[ids]==0).any() else change[ids].mean(axis=0)
         output.vertices = mesh.vertices + change
     flipped = check(output.vertices)
     serialized = check(output.vertices.astype('f4').astype(float))
@@ -102,6 +129,7 @@ def refine(mesh, matrices, refs, *, compensate=False):
         change.fill(0)
     lengths = np.linalg.norm(change,axis=1)
     return output, dict(matches_total=counts,framing=framing,gain=float(gain),flipped=flipped,repair_counts=repairs,
+                        supported_vertices=supported,
                         returned_original=rejected, invalid_counts_before_fallback=True,
                         original_zero_area=int((~valid).sum()),float32_invalid=serialized,
                         baseline_float32_invalid=check(mesh.vertices.astype('f4').astype(float)),

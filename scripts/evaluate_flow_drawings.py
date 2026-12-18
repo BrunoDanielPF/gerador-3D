@@ -7,7 +7,7 @@ from app.texturing import SurfaceRenderer
 from scripts.benchmark_stage_quality import CASES, RESERVED
 
 
-def main(known=False, compensate=False):
+def main(known=False, compensate=False, consensus=False):
     dest = ROOT/"docs/images/eight-input"
     results = {}
     refs = {}
@@ -35,7 +35,7 @@ def main(known=False, compensate=False):
             source = {r:Image.open(folder/"references"/(r+".png")).convert("RGBA") for r in cameras}
         results[case] = {}
         for training,reserved in ((CARDINALS,RESERVED),(RESERVED,CARDINALS)):
-            candidate,stats = refine(mesh,{r:cameras[r] for r in training},source,compensate=compensate)
+            candidate,stats = refine(mesh,{r:cameras[r] for r in training},source,compensate=compensate,consensus=consensus)
             item = dict(training=training,correction=stats)
             for key,m in zip(images,(mesh,candidate)):
                 renderer = SurfaceRenderer(m,clay=True)
@@ -54,10 +54,12 @@ def main(known=False, compensate=False):
             results[case][training[0]]=item
             print(case,training[0],item["base"]["mean"],item["candidate"]["mean"],stats["float32_invalid"],flush=True)
     name = ("guarded-residual-" if compensate else "guarded-") + ("split" if known else "drawings")
+    if consensus:
+        name = "grid-" + name
     board(dest/(name+".jpg"),[("reference","Referência"),("base","Mestre"),("candidate","Residual" if compensate else "Ajuste local")],tuple(refs),images,refs)
     save(dest/(name+".json"),dict(results=results,adopted=False,code=sha(ROOT/"app/silhouette_flow.py")))
 
 
 if __name__=="__main__":
     import sys
-    main("--known" in sys.argv, "--compensate" in sys.argv)
+    main("--known" in sys.argv, "--compensate" in sys.argv, "--consensus" in sys.argv)

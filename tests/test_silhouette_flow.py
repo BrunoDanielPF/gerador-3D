@@ -6,6 +6,19 @@ from app.silhouette_flow import refine
 from app.texturing import SurfaceRenderer
 
 
+def test_independent_support_and_conflicting_direction():
+    from app.silhouette_flow import agreement_weight
+    a = np.array([[1.,0,0,1.]])
+    b = np.array([[2.,0,0,.5]])
+    opposite = np.array([[-1.,0,0,1.]])
+    weak = np.array([[1.,0,0,.001]])
+    assert agreement_weight([a])[0] == 0
+    assert agreement_weight([a,weak])[0] == 0
+    assert agreement_weight([a,b])[0] == 1
+    assert agreement_weight([a,b,opposite])[0] == 0
+    assert agreement_weight([opposite,b,a])[0] == 0
+
+
 def test_global_framing_recovery_preserves_local_protrusion():
     from app.silhouette_flow import residual_motion
     angles = np.arange(360)*np.pi/180
