@@ -185,3 +185,22 @@ Na diagonal direita da capivara o erro do olho passou de 28,35 para 23,36 px e o
 ![Câmeras originais e seleção por região](images/eight-input/balanced.jpg)
 
 [Propostas e erros individuais](images/eight-input/balanced.json). Reprodução com scripts/audit_balanced_camera.py. A execução completa sucedeu após corrigir o tratamento de anotações vazias do baú e a importação de Path na gravação. As malhas permaneceram fixas.
+
+## Projeção frontal dos olhos
+
+![Referência, LOD0 e teste de reprojeção](images/eight-input/eye-owner.png)
+
+O ensaio usa a primeira superfície visível do LOD0 congelado e as câmeras originais. Cada ponto visível na frente recebe a cor frontal em um raio de até 52% da distância entre olhos, com transição a partir de 34%. As anotações assistidas das diagonais servem apenas para centralizar os recortes de avaliação. O baú usa o centro da imagem e não recebe pintura. Trata-se de uma simulação por pixel, sem alteração dos GLBs.
+
+Erro absoluto médio RGB em [0, 1] no recorte de 112 × 72 px comum à referência e à renderização. As colunas mostram o valor atual e o experimental.
+
+| Caso | Frente | 3/4 esquerda | 3/4 direita |
+|---|---|---|---|
+| Pescador | 0,03883 → 0,03673 | 0,16544 → 0,16480 | 0,20436 → 0,20475 |
+| Gato | 0,06742 → 0,05491 | 0,21264 → 0,21270 | 0,18015 → 0,17661 |
+| Capivara | 0,04235 → 0,02344 | 0,07777 → 0,08151 | 0,08452 → 0,08937 |
+| Baú | 0,00232 → 0,00232 | 0,10456 → 0,10456 | 0,10980 → 0,10980 |
+
+**Decisão experimental** — Projeção recusada. A frente reutiliza a própria imagem de avaliação. Nas diagonais, quatro dos seis erros dos personagens aumentaram. Por inspeção visual, o gato mantém um terceiro arco nas duas diagonais. A capivara apresenta fragmentação junto à marca lateral. O erro RGB isolado não detecta a duplicação de forma confiável. O teste não determina quanto do deslocamento vem da geometria.
+
+Reprodução com `python scripts/audit_eye_owner.py` no ambiente com os modelos e relatórios stage-quality-v4 locais. [Medições por vista](images/eight-input/eye-owner.json).

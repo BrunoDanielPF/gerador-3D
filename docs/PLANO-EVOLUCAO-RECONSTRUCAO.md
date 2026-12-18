@@ -322,3 +322,7 @@ A reprojeção revelou conflitos fora da silhueta em 86,2% das contestações do
 Ajustar a câmera pela parte inferior piorou o contorno da cabeça ou da tampa em 22 de 28 vistas. Em oito delas a melhora do objeto inteiro ocultou essa regressão. [Avaliação por região](OITO-REFERENCIAS.md#transferência-do-ajuste-de-câmera-entre-regiões).
 
 A proteção simultânea das regiões superior e inferior selecionou 12 de 28 ajustes de câmera. Na diagonal direita da capivara o erro do olho caiu de 28,35 para 23,36 px. O erro residual e a falta de ganho facial consistente impediram a adoção. [Comparações e pontos individuais](OITO-REFERENCIAS.md#proteção-simultânea-de-duas-regiões).
+
+### Pintura frontal localizada no LOD0
+
+[Ensaio recusado](OITO-REFERENCIAS.md#projeção-frontal-dos-olhos) por regressão em quatro das seis diagonais. Próximo teste previsto para rastrear a origem lateral dos traços antes da fusão e verificar a contagem de marcas com a geometria fixa.

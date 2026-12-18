@@ -1,0 +1,62 @@
+{
+  "fisher/front": {
+    "before": 0.03883112967014313,
+    "after": 0.036733247339725494,
+    "affected": 1236
+  },
+  "fisher/front_left": {
+    "before": 0.16543768346309662,
+    "after": 0.16480058431625366,
+    "affected": 837
+  },
+  "fisher/front_right": {
+    "before": 0.20436261594295502,
+    "after": 0.20474931597709656,
+    "affected": 1158
+  },
+  "cat/front": {
+    "before": 0.06741617619991302,
+    "after": 0.05491352081298828,
+    "affected": 4206
+  },
+  "cat/front_left": {
+    "before": 0.21264410018920898,
+    "after": 0.2127029001712799,
+    "affected": 3207
+  },
+  "cat/front_right": {
+    "before": 0.18014663457870483,
+    "after": 0.17661038041114807,
+    "affected": 3390
+  },
+  "capy/front": {
+    "before": 0.04235415533185005,
+    "after": 0.02343924157321453,
+    "affected": 5256
+  },
+  "capy/front_left": {
+    "before": 0.07777401804924011,
+    "after": 0.08151484280824661,
+    "affected": 3886
+  },
+  "capy/front_right": {
+    "before": 0.08451717346906662,
+    "after": 0.08937177807092667,
+    "affected": 3108
+  },
+  "chest/front": {
+    "before": 0.002315352438017726,
+    "after": 0.002315352438017726,
+    "affected": 0
+  },
+  "chest/front_left": {
+    "before": 0.10455939918756485,
+    "after": 0.10455939918756485,
+    "affected": 0
+  },
+  "chest/front_right": {
+    "before": 0.10980216413736343,
+    "after": 0.10980216413736343,
+    "affected": 0
+  }
+}

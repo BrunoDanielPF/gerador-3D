@@ -114,6 +114,8 @@ Ajustar a câmera pela parte inferior piorou o contorno da cabeça ou da tampa e
 
 A proteção simultânea das regiões superior e inferior selecionou 12 de 28 ajustes de câmera. Na diagonal direita da capivara o erro do olho caiu de 28,35 para 23,36 px. O erro residual e a falta de ganho facial consistente impediram a adoção. [Comparações e pontos individuais](docs/OITO-REFERENCIAS.md#proteção-simultânea-de-duas-regiões).
 
+A reprojeção frontal dos olhos reduziu o erro frontal nos três personagens, mas preservou a duplicação no gato e piorou quatro das seis diagonais. [Recortes e medições com a geometria fixa](docs/OITO-REFERENCIAS.md#projeção-frontal-dos-olhos).
+
 ## Como uma referência vira um modelo
 
 A sequência utiliza o **pescador**, com oito vistas, como estudo principal. Os recortes documentam entradas, diagnósticos e renderizações reais, incluindo as limitações observadas no protótipo.
