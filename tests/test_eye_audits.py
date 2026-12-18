@@ -1,0 +1,28 @@
+import sys
+from pathlib import Path
+import numpy as np
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+from audit_eye_shared import shared
+from audit_eye_ablation import stroke
+
+
+def test_joint_point_requires_first_surface():
+    front=np.zeros((512,512,4))
+    front[255,255]=[-1/512,1/512,0,1]
+    side=front.copy()
+    args=(np.eye(4),[255,255],[255,255],1)
+    assert shared(front,side,*args)['worst_px']==0
+    side[255,255,2]=.03
+    assert shared(front,side,*args) is None
+    side[255,255]=0
+    assert shared(front,side,*args) is None
+
+
+def test_stroke_rejects_distant_and_vertical():
+    img=np.ones((512,512,4))
+    img[80:82,45:55,:3]=0
+    img[75:85,100:102,:3]=0
+    assert stroke(img,[50,80]).sum()==20
+    assert stroke(img,[80,80]) is None
+    assert stroke(img,[100,80]) is None

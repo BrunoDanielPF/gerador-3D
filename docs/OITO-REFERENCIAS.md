@@ -204,3 +204,35 @@ Erro absoluto médio RGB em [0, 1] no recorte de 112 × 72 px comum à referênc
 **Decisão experimental** — Projeção recusada. A frente reutiliza a própria imagem de avaliação. Nas diagonais, quatro dos seis erros dos personagens aumentaram. Por inspeção visual, o gato mantém um terceiro arco nas duas diagonais. A capivara apresenta fragmentação junto à marca lateral. O erro RGB isolado não detecta a duplicação de forma confiável. O teste não determina quanto do deslocamento vem da geometria.
 
 Reprodução com `python scripts/audit_eye_owner.py` no ambiente com os modelos e relatórios stage-quality-v4 locais. [Medições por vista](images/eight-input/eye-owner.json).
+
+## Visibilidade compartilhada dos olhos
+
+![Gato antes e depois da remoção das marcas laterais](images/eight-input/eye-ablation.png)
+
+O ensaio localizou componentes escuros horizontais próximos aos pontos assistidos dos perfis. No gato, os 56 e 55 pixels selecionados ficam a pelo menos 10,87% e 9,37% da extensão máxima da malha do respectivo centro frontal projetado. A localização indica onde a marca aparece na superfície. A vista de origem na fusão original permanece desconhecida.
+
+A substituição de 2.038 texels pela mediana de vizinhos da superfície gerou um GLB experimental separado. A releitura confirmou igualdade de vértices, faces e UVs. O pescador, a capivara e o baú não acionaram a regra. O baú não possui pontos faciais anotados.
+
+| Gato | Erro RGB anterior | Após remoção |
+|---|---:|---:|
+| Frente | 0,06742 | 0,06849 |
+| Diagonal esquerda | 0,21264 | 0,21159 |
+| Diagonal direita | 0,18015 | 0,17928 |
+| Perfil esquerdo | 0,02134 | 0,03102 |
+| Perfil direito | 0,02660 | 0,03685 |
+
+A inspeção mostra dois arcos nas diagonais após a remoção e nenhum olho nos perfis. **Correção recusada** por perda de identidade nos perfis.
+
+### Posição comum na superfície
+
+Para cada olho, a busca percorre os pontos visíveis da frente em 512 × 512 e reprojeta no perfil. Aceita o primeiro impacto lateral com tolerância espacial de 0,8% da maior dimensão. A tabela apresenta o menor erro máximo entre as duas projeções em pixels.
+
+| Modelo | Frente e esquerda | Frente e direita |
+|---|---:|---:|
+| Pescador | 1,52 | 3,28 |
+| Gato | 19,10 | 16,04 |
+| Capivara | 18,68 | 21,10 |
+
+Somente o primeiro par do pescador atende ao limiar exploratório de 2 px. A amostragem é discreta e os pontos são assistidos. Os resultados dependem da forma, das câmeras, das correspondências e da coerência dos desenhos. O próximo experimento deve separar esses fatores antes de modificar a pintura.
+
+Reprodução com `python scripts/audit_eye_ablation.py` e `python scripts/audit_eye_shared.py` sobre os ativos locais da etapa anterior. [Erros por vista](images/eight-input/eye-ablation.json) e [coordenadas compartilhadas](images/eight-input/eye-shared.json).

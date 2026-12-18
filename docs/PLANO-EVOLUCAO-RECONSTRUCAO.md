@@ -326,3 +326,7 @@ A proteção simultânea das regiões superior e inferior selecionou 12 de 28 aj
 ### Pintura frontal localizada no LOD0
 
 [Ensaio recusado](OITO-REFERENCIAS.md#projeção-frontal-dos-olhos) por regressão em quatro das seis diagonais. Próximo teste previsto para rastrear a origem lateral dos traços antes da fusão e verificar a contagem de marcas com a geometria fixa.
+
+### Correspondência na superfície
+
+[Remoção lateral recusada](OITO-REFERENCIAS.md#visibilidade-compartilhada-dos-olhos). A busca de posição comum encontrou erros de 16 a 21,1 px no gato e na capivara. Próxima hipótese em avaliação futura — comparar o encaixe com geometria livre e fixa nas mesmas câmeras, reservando diagonais para validação.

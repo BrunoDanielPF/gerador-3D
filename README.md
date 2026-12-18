@@ -116,6 +116,8 @@ A proteção simultânea das regiões superior e inferior selecionou 12 de 28 aj
 
 A reprojeção frontal dos olhos reduziu o erro frontal nos três personagens, mas preservou a duplicação no gato e piorou quatro das seis diagonais. [Recortes e medições com a geometria fixa](docs/OITO-REFERENCIAS.md#projeção-frontal-dos-olhos).
 
+A remoção das marcas laterais no GLB do gato eliminou o terceiro olho nas diagonais e apagou o olho nos perfis. Na malha atual, a melhor posição compartilhada entre frente e perfil ainda apresenta 16 a 19 px de erro no gato. [Comparação em cinco vistas e teste de visibilidade](docs/OITO-REFERENCIAS.md#visibilidade-compartilhada-dos-olhos).
+
 ## Como uma referência vira um modelo
 
 A sequência utiliza o **pescador**, com oito vistas, como estudo principal. Os recortes documentam entradas, diagnósticos e renderizações reais, incluindo as limitações observadas no protótipo.
