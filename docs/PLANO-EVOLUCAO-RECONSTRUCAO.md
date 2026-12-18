@@ -310,3 +310,5 @@ A seleção entre duas sementes pela silhueta cardinal reduziu o erro oblíquo d
 Em quatro controles 3D, a interpolação de posições para oito entradas piorou a precisão da superfície em todos os casos. O ajuste pelas oito silhuetas melhorou o contorno médio em três casos, com regressão de profundidade no baú. Nenhuma alteração no padrão. [Medições em 32 vistas reservadas](OITO-REFERENCIAS.md).
 
 A correção local das bordas visíveis reduziu o erro de contorno e de posição da superfície nos 32 ângulos intermediários de malhas conhecidas. Nas pranchas originais o ganho foi pequeno e o baú regrediu. A variante segue experimental. [Comparações e limites](OITO-REFERENCIAS.md#correção-local-pela-silhueta-visível).
+
+A compensação de escala e deslocamento antes da deformação piorou oito de oito médias nos controles conhecidos. A proteção experimental preservou a malha do baú ao detectar duas inversões persistentes. [Resultados por objeto](OITO-REFERENCIAS.md#compensação-de-enquadramento-antes-da-deformação).

@@ -102,6 +102,8 @@ A correção local das bordas visíveis reduziu o erro de contorno e de posiçã
 
 ![Ajuste local em malhas conhecidas](docs/images/eight-input/flow.jpg)
 
+A compensação de escala e deslocamento antes da deformação piorou oito de oito médias nos controles conhecidos. A proteção experimental preservou a malha do baú ao detectar duas inversões persistentes. [Resultados por objeto](docs/OITO-REFERENCIAS.md#compensação-de-enquadramento-antes-da-deformação).
+
 ## Como uma referência vira um modelo
 
 A sequência utiliza o **pescador**, com oito vistas, como estudo principal. Os recortes documentam entradas, diagnósticos e renderizações reais, incluindo as limitações observadas no protótipo.

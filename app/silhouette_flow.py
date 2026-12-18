@@ -4,12 +4,32 @@ from scipy.ndimage import binary_erosion, distance_transform_edt, gaussian_filte
 from .texturing import SurfaceRenderer
 
 
-def refine(mesh, matrices, refs):
+def residual_motion(xy, normals, offsets, keep):
+    """Remove a bounded global image shift and zoom from normal displacements."""
+    from scipy.optimize import least_squares
+    if keep.sum() < 40:
+        return offsets, None
+    centered = xy - 255.5
+    design = np.column_stack((normals, (normals*centered).sum(1)))
+    observed = (normals*offsets).sum(1)
+    if np.linalg.matrix_rank(design[keep]) < 3:
+        return offsets, None
+    limits = np.array([6., 6., .035])
+    fit = least_squares(lambda p: design[keep] @ p - observed[keep],
+                        np.zeros(3), bounds=(-limits, limits), loss="soft_l1", f_scale=1.5)
+    if not fit.success:
+        return offsets, None
+    motion = design @ fit.x
+    return offsets - normals * motion[:, None], fit.x.tolist()
+
+
+def refine(mesh, matrices, refs, *, compensate=False):
     origin = mesh.bounds[0]
     extent = mesh.extents.max()
     scale = 40 / extent
     field = np.zeros((49,49,49,4))
     counts = {}
+    framing = {}
     renderer = SurfaceRenderer(mesh, clay=True)
     try:
         for role, matrix in matrices.items():
@@ -32,7 +52,10 @@ def refine(mesh, matrices, refs):
             counts[role] = [int(keep.sum()),len(x)]
             p = pos[y,x,:3]
             w = p @ matrix[3,:3] + matrix[3,3]
-            step = np.column_stack((tx-x,y-ty)) * w[:,None] / 256
+            offsets = np.column_stack((tx-x,ty-y))
+            if compensate:
+                offsets, framing[role] = residual_motion(np.column_stack((x,y)),n,offsets,keep)
+            step = offsets * [1,-1] * w[:,None] / 256
             basis = matrix[:2,:3]
             delta = step @ (basis / np.sum(basis*basis,axis=1)[:,None])
             nodes = np.rint((p[keep]-origin)*scale+4).astype(int)
@@ -73,8 +96,13 @@ def refine(mesh, matrices, refs):
         output.vertices = mesh.vertices + change
     flipped = check(output.vertices)
     serialized = check(output.vertices.astype('f4').astype(float))
+    rejected = bool(flipped or serialized)
+    if rejected:
+        output = mesh.copy()
+        change.fill(0)
     lengths = np.linalg.norm(change,axis=1)
-    return output, dict(matches_total=counts,gain=float(gain),flipped=flipped,repair_counts=repairs,
+    return output, dict(matches_total=counts,framing=framing,gain=float(gain),flipped=flipped,repair_counts=repairs,
+                        returned_original=rejected, invalid_counts_before_fallback=True,
                         original_zero_area=int((~valid).sum()),float32_invalid=serialized,
                         baseline_float32_invalid=check(mesh.vertices.astype('f4').astype(float)),
                         stationary=int((lengths==0).sum()),vertices=len(change),

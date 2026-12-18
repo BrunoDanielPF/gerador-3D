@@ -6,6 +6,21 @@ from app.silhouette_flow import refine
 from app.texturing import SurfaceRenderer
 
 
+def test_global_framing_recovery_preserves_local_protrusion():
+    from app.silhouette_flow import residual_motion
+    angles = np.arange(360)*np.pi/180
+    normals = np.column_stack((np.cos(angles), np.sin(angles)))
+    xy = 255.5 + 140*normals
+    offsets = np.array([3.,-2.]) + .02*(xy-255.5)
+    offsets[:8] += normals[:8]*6
+    residual, params = residual_motion(xy,normals,offsets,np.ones(360,bool))
+    np.testing.assert_allclose(params[:2],[3,-2],atol=.1)
+    assert abs(params[2]-.02)<.001
+    projected = (residual*normals).sum(1)
+    assert projected[:8].min()>5.8
+    assert np.max(np.abs(projected[8:]))<.2
+
+
 def test_matching_silhouette_does_not_move_vertices():
     mesh = trimesh.creation.icosphere(subdivisions=2)
     matrix = known_cameras(mesh)["front"][1]

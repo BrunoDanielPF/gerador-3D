@@ -66,3 +66,24 @@ A variante cardinal do baú apresentou cinco inversões após quatro tentativas 
 A repetição com --known reduziu o contorno médio nos dois sentidos. Com ajuste cardinal e avaliação diagonal, o erro caiu de 2,332 para 2,001 px no pescador, 2,436 para 2,127 no gato, 2,122 para 1,737 na capivara e 4,614 para 2,913 no baú. O inverso também melhorou as quatro médias, mas o posicionamento inicial já utilizava as cardinais. A separação vale para a correção local. A quantidade de vistas sozinha não explica a diferença para os desenhos. Investigar calibração e concordância local antes de adotar a técnica.
 
 [Dados do controle adicional](images/eight-input/split.json) e [renders](images/eight-input/split.jpg).
+
+## Compensação de enquadramento antes da deformação
+
+O ajuste robusto estima por vista duas translações limitadas a seis pixels e uma escala limitada a ±3,5%. Subtrai a componente normal desse movimento antes de calcular o deslocamento 3D. As câmeras de avaliação permanecem fixas. A hipótese cobre deslocamento e zoom, sem corrigir perspectiva ou orientação.
+
+Erro médio de contorno nas pranchas, em pixels. Cada coluna compara o método local anterior com a compensação experimental antes da proteção.
+
+| Objeto | Cardinais → diagonais | Diagonais → cardinais |
+| --- | ---: | ---: |
+| Pescador | 5,284 → 5,329 | 2,320 → 2,358 |
+| Gato | 4,743 → 4,726 | 3,238 → 3,186 |
+| Capivara | 5,127 → 5,141 | 3,482 → 3,479 |
+| Baú | 3,912 → 4,051 | 3,382 → 3,411 |
+
+A compensação piorou as oito médias dos controles conhecidos em relação ao ajuste local anterior. No baú conhecido, o erro diagonal subiu de 2,913 para 4,044 px. O resultado é compatível com a remoção de parte do sinal geométrico útil. Variante recusada.
+
+A proteção do ensaio devolve a malha original quando persistem inversões ou colapsos de faces antes válidas, inclusive na simulação float32. Na repetição das oito combinações das pranchas, somente o ajuste cardinal do baú acionou a proteção. Duas inversões persistiram na tentativa. Os 186.596 vértices retornaram à posição original e as quatro medições coincidiram com o controle, com média de 3,698 px. A proteção não verifica autointerseções nem impede piora visual sem inversão.
+
+![Pranchas com proteção contra inversões](images/eight-input/guarded-residual-drawings.jpg)
+
+[Ensaio inicial](images/eight-input/residual-drawings.json), [controle conhecido](images/eight-input/residual-split.json) e [repetição protegida](images/eight-input/guarded-residual-drawings.json). O comando scripts/evaluate_flow_drawings.py --compensate reproduz o ensaio protegido. Três testes específicos passaram, incluindo um deslocamento e zoom conhecidos com saliência local.
