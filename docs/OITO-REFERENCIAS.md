@@ -166,3 +166,22 @@ O ajuste reduziu o erro inferior em 27 vistas, mas aumentou o superior em 22. Em
 ![Referência, câmera inicial e correção pela faixa inferior](images/eight-input/lower-fit.jpg)
 
 [Parâmetros, recortes e métricas por vista](images/eight-input/lower-fit.json). Reprodução com scripts/audit_lower_camera.py.
+
+## Proteção simultânea de duas regiões
+
+O ensaio ajustou posição, orientação e escala de projeção pela sobreposição das janelas superior, inferior e total. O erro relativo da pior região recebe penalidade adicional. A câmera anterior prevalece quando o contorno ou a IoU piora em qualquer janela, ou quando a redução total não supera 0,05 px. A seleção usa a malha densa em 512 px. Os resultados de contorno são medidos nas próprias vistas de ajuste. Essas janelas são aproximações espaciais das peças.
+
+| Objeto | Ajustes selecionados | Erro médio de contorno em px, incluindo vistas preservadas |
+| --- | ---: | ---: |
+| Pescador | 2/8 | 3,836 → 3,761 |
+| Gato | 3/5 | 3,767 → 3,667 |
+| Capivara | 3/7 | 4,501 → 4,404 |
+| Baú | 4/8 | 3,312 → 3,035 |
+
+Os pontos faciais ficaram fora da seleção. A avaliação projetou a primeira superfície sob cada anotação frontal para as duas diagonais dianteiras, com tolerância de visibilidade de 0,8% da maior dimensão. Os 18 pares permaneceram visíveis. As identidades são hipóteses anotadas com incerteza de ±2 px. O baú não tem pontos faciais.
+
+Na diagonal direita da capivara o erro do olho passou de 28,35 para 23,36 px e o de uma narina de 26,26 para 21,40 px. A outra diagonal permaneceu igual. No gato cinco de seis erros aumentaram, com variações inferiores a 1,2 px. As câmeras faciais do pescador permaneceram iguais. Uma melhor silhueta não garante alinhamento interno. O ensaio foi recusado para produção.
+
+![Câmeras originais e seleção por região](images/eight-input/balanced.jpg)
+
+[Propostas e erros individuais](images/eight-input/balanced.json). Reprodução com scripts/audit_balanced_camera.py. A execução completa sucedeu após corrigir o tratamento de anotações vazias do baú e a importação de Path na gravação. As malhas permaneceram fixas.
