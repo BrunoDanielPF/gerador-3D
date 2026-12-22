@@ -26,3 +26,21 @@ def test_stroke_rejects_distant_and_vertical():
     assert stroke(img,[50,80]).sum()==20
     assert stroke(img,[80,80]) is None
     assert stroke(img,[100,80]) is None
+
+
+def test_triangulate_orthogonal_views():
+    from audit_eye_deform import triangulate, pixel
+    cameras=[np.eye(4),np.eye(4)[[2,1,0,3]]]
+    point=np.array([.32,-.25,.17])
+    recovered,error=triangulate(np.zeros(3),cameras,[pixel(m,point) for m in cameras])
+    np.testing.assert_allclose(recovered,point)
+    assert error<1e-6
+
+
+def test_displacement_keeps_duplicate_vertices_coincident():
+    from audit_eye_deform import deform
+    verts=np.array([[0.,0,0],[0.,0,0],[1.,0,0]])
+    np.testing.assert_array_equal(deform(verts,[],.1),verts)
+    result=deform(verts,[(verts[0],verts[2])],.1)
+    np.testing.assert_array_equal(result[0],result[1])
+    assert 0<result[0,0]<.2

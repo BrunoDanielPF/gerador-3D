@@ -236,3 +236,22 @@ Para cada olho, a busca percorre os pontos visíveis da frente em 512 × 512 e r
 Somente o primeiro par do pescador atende ao limiar exploratório de 2 px. A amostragem é discreta e os pontos são assistidos. Os resultados dependem da forma, das câmeras, das correspondências e da coerência dos desenhos. O próximo experimento deve separar esses fatores antes de modificar a pintura.
 
 Reprodução com `python scripts/audit_eye_ablation.py` e `python scripts/audit_eye_shared.py` sobre os ativos locais da etapa anterior. [Erros por vista](images/eight-input/eye-ablation.json) e [coordenadas compartilhadas](images/eight-input/eye-shared.json).
+
+## Deformação facial por triangulação
+
+![Referência, LOD0 e deslocamento local](images/eight-input/eye-deform.png)
+
+Com câmeras fixas, cada par frente e perfil define um ponto livre por mínimos quadrados. Os erros máximos desse ajuste foram 2,84 e 2,51 px no gato e 3,38 e 5,95 px na capivara. Os pontos podem ficar dentro da cabeça. Uma deformação gaussiana limitada aproxima a superfície dos pontos livres quando a diferença de erro supera 2 px. A segunda variante reduz o movimento próximo aos quatro contornos cardinais e diminui o passo se alguma normal mudar 90 graus ou mais.
+
+| Erro do centro visível em diagonal reservada | Inicial | Deformação | Com proteção |
+|---|---:|---:|---:|
+| Gato 3/4 esquerda | 19,46 | 9,09 | 15,60 |
+| Gato 3/4 direita | 16,98 | 10,08 | 17,00 |
+| Capivara 3/4 esquerda | 28,69 | 30,16 | 26,60 |
+| Capivara 3/4 direita | 17,67 | 25,69 | 18,44 |
+
+O ensaio mede a projeção do melhor ponto compartilhado após cada ajuste, sem pintura. No gato, o outro olho continuou oculto em cada diagonal e ficou fora da métrica. O pescador permaneceu abaixo do limiar de intervenção e o baú não possui pontos faciais. As duas malhas de controle permaneceram iguais.
+
+**Decisão** — Ambas as variantes foram recusadas. A primeira piorou o contorno em sete das oito vistas do gato e uma normal da capivara mudou mais de 90 graus. A proteção evitou essa mudança, mas o ganho ficou concentrado na diagonal esquerda.
+
+[Renderização protegida](images/eight-input/eye-protected.png) · [Dados iniciais e deformação](images/eight-input/eye-deform.json) · [Dados com proteção](images/eight-input/eye-protected.json). Reprodução com `python scripts/audit_eye_deform.py` e o mesmo comando com `--protect`.

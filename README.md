@@ -118,6 +118,8 @@ A reprojeção frontal dos olhos reduziu o erro frontal nos três personagens, m
 
 A remoção das marcas laterais no GLB do gato eliminou o terceiro olho nas diagonais e apagou o olho nos perfis. Na malha atual, a melhor posição compartilhada entre frente e perfil ainda apresenta 16 a 19 px de erro no gato. [Comparação em cinco vistas e teste de visibilidade](docs/OITO-REFERENCIAS.md#visibilidade-compartilhada-dos-olhos).
 
+A deformação local reduziu o erro dos centros visíveis nas diagonais do gato de 19,46 e 16,98 px para 9,09 e 10,08 px. A regressão na capivara e a perda de silhueta impediram a adoção. [Comparativo das duas estratégias de deformação](docs/OITO-REFERENCIAS.md#deformação-facial-por-triangulação).
+
 ## Como uma referência vira um modelo
 
 A sequência utiliza o **pescador**, com oito vistas, como estudo principal. Os recortes documentam entradas, diagnósticos e renderizações reais, incluindo as limitações observadas no protótipo.
