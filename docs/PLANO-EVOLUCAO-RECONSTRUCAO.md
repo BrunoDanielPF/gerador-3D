@@ -354,3 +354,7 @@ A [seleção por raios](OITO-REFERENCIAS.md#seleção-inicial-por-raios) confirm
 ### Continuidade de pintura
 
 [Três estratégias de preenchimento](OITO-REFERENCIAS.md#continuidade-da-superfície-e-vistas-adicionais) recusadas após regressão no baú. Próximo controle — avaliar a pintura em superfícies de cor conhecida, separando a perda por falta de observação do erro de alinhamento dos desenhos.
+
+### Cores conhecidas
+
+[Controle com padrão independente da reserva](OITO-REFERENCIAS.md#controle-de-pintura-com-câmeras-conhecidas) concluído. Centro do pixel mantido como opção experimental. A validação em objeto inédito deve separar o ensaio de câmeras conhecidas do fluxo de reconstrução e importação no Godot.

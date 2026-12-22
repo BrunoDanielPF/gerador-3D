@@ -24,3 +24,19 @@ def test_identity_and_invalid_inputs():
     assert not register(a,~np.ones_like(a)).any()
     with pytest.raises(ValueError):
         register(a,a[:-1])
+
+
+def test_projection_samples_rendered_pixel_center():
+    from app.reference_views import ReferenceSetSampler
+    sampler=ReferenceSetSampler.__new__(ReferenceSetSampler)
+    sampler.extent=1
+    image=np.zeros((512,512,4))
+    depth=np.zeros_like(image)
+    x,y=42,74
+    point=np.array([[(x+.5)/256-1,1-(y+.5)/256,0]])
+    image[y,x]=1
+    depth[y,x]=[*point[0],1.]
+    sampler.views=[('front',image,dict(position=[*point[0,:2],1]),np.eye(4),depth)]
+    _,rgb,w,_=next(sampler.observations(point,np.array([[0.,0.,1.]]),pixel_centers=True))
+    np.testing.assert_array_equal(rgb,np.ones((1,3)))
+    assert w[0]==1.

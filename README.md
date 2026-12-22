@@ -128,6 +128,8 @@ O registro dos contornos antes da pintura reduziu o erro RGB em 13 das 16 diagon
 
 A propagação pela superfície preencheu 88.499 texels sem alterar as amostras observadas. O erro RGB médio caiu nos três personagens e subiu 0,90% no baú. [Comparação com validação local e sete vistas](docs/OITO-REFERENCIAS.md#continuidade-da-superfície-e-vistas-adicionais).
 
+A amostragem pelo centro do pixel melhorou 32 de 32 diagonais em controles com câmeras conhecidas e 7 de 16 nas pranchas desenhadas. [Separação entre erro de leitura e preenchimento de lacunas](docs/OITO-REFERENCIAS.md#controle-de-pintura-com-câmeras-conhecidas).
+
 ## Como uma referência vira um modelo
 
 A sequência utiliza o **pescador**, com oito vistas, como estudo principal. Os recortes documentam entradas, diagnósticos e renderizações reais, incluindo as limitações observadas no protótipo.

@@ -352,3 +352,22 @@ Variação relativa do erro RGB médio contra os desenhos nas quatro diagonais, 
 O preenchimento por superfície atingiu 88.499 texels. A validação local reduziu a cobertura para 42.584 e deixou manchas nos recortes. No baú, as sete vistas elevaram o erro de gradiente em 15,16% e pioraram o erro RGB nas quatro diagonais. **As três variantes foram recusadas para produção**. A cobertura adicional não garante correspondência correta de materiais.
 
 Reprodução local com `python scripts/audit_master_seams.py --geodesic`, `python scripts/audit_master_seams.py --guarded` e `python scripts/audit_master_seven.py`. [Recortes com validação](images/master-guarded/details.png) e medições por [superfície](images/master-geodesic/results.json), [validação local](images/master-guarded/results.json) e [sete vistas](images/master-seven/results.json).
+
+## Controle de pintura com câmeras conhecidas
+
+Cada mestre E03 foi renderizado em oito posições com a mesma órbita de câmera. A pintura recebeu somente as quatro vistas cardinais. O ensaio compara a leitura anterior, a amostragem pelo centro do pixel e a combinação desta com preenchimento pela superfície. As diagonais servem de avaliação. As medidas abaixo são reduções relativas do erro RGB médio nas quatro diagonais em relação à leitura anterior. Valores negativos indicam regressão.
+
+| Modelo | Centro na textura E03 | Centro no padrão 3D | Centro e preenchimento no padrão 3D | Centro na prancha desenhada |
+|---|---:|---:|---:|---:|
+| [Pescador](images/known-pattern/fisher.jpg) | 11,30% | 7,25% | 24,29% | 0,08% |
+| [Gato](images/known-pattern/cat.jpg) | 11,19% | 6,08% | 22,49% | −0,16% |
+| [Capivara](images/known-pattern/capy.jpg) | 9,50% | 5,34% | 22,54% | −0,12% |
+| [Baú](images/known-pattern/chest.jpg) | 9,31% | 4,97% | 17,47% | 0,04% |
+
+A textura E03 preserva o marrom usado como reserva em áreas sem cobertura. Recuperar exatamente essa cor favorece a manutenção de lacunas. O segundo controle atribui uma cor a cada posição da superfície por função trigonométrica e inclui faixas escuras. A cor esperada independe das vistas e do preenchimento anterior, embora as malhas continuem sendo as mesmas.
+
+Nos texels observados pelas duas convenções, o centro do pixel reduziu o erro de 6,22% a 7,35% no padrão 3D. Entre os texels efetivamente preenchidos, a propagação reduziu o erro de 70,38% a 74,59% contra a reserva. Ao incluir as lacunas ainda sem estimativa, a redução ficou entre 11,29% e 54,47%. Esses ganhos dependem do padrão sintético.
+
+**Decisão** — O centro do pixel melhorou 32 de 32 diagonais nos dois controles e 7 de 16 nas pranchas desenhadas. O ajuste permanece opcional para pesquisa. Os desenhos possuem geometria e calibração aproximadas, além de possíveis variações de identidade. O ensaio não isola a contribuição de cada fator.
+
+Reprodução com `python scripts/audit_known_paint.py`, o mesmo comando com `--pattern` e `python scripts/audit_master_seams.py --centers`. [Dados E03](images/known-paint/results.json), [padrão 3D](images/known-pattern/results.json), [pranchas](images/master-centers/results.json) e [recortes das pranchas](images/master-centers/details.png).

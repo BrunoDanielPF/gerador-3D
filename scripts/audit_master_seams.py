@@ -51,6 +51,12 @@ def main():
     if guarded:
         dest=dest.parent/'master-guarded'
         title='Com validação'
+    centers='--centers' in sys.argv
+    if centers:
+        if geodesic or align:
+            raise ValueError('Run one experiment at a time')
+        dest=dest.parent/'master-centers'
+        title='Centro do pixel'
     dest.mkdir(exist_ok=True)
     from scipy.ndimage import uniform_filter
     from PIL import ImageDraw
@@ -79,8 +85,12 @@ def main():
         weights=np.stack([o[2] for o in observations],axis=1)
         if geodesic:
             labels,stats=weights.argmax(axis=1),{}
-        elif align:
-            alternate,stats=registered(sampler,pos[mask,:3],normals)
+        elif align or centers:
+            if centers:
+                alternate=list(sampler.observations(pos[mask,:3],normals,pixel_centers=True))
+                stats=dict(pixel_centers=True)
+            else:
+                alternate,stats=registered(sampler,pos[mask,:3],normals)
             labels=np.stack([o[2] for o in alternate],axis=1).argmax(axis=1)
         else:
             labels,stats=choose_sources(pos,normals,colors,weights,mesh.extents.max())
@@ -91,7 +101,7 @@ def main():
             if key=='base':
                 original_valid=weights.max(axis=1)>.0001
                 original_colors=colors[np.arange(len(ids)),ids]
-            if align and key=='candidate':
+            if (align or centers) and key=='candidate':
                 colors=np.stack([o[1] for o in alternate],axis=1)
                 weights=np.stack([o[2] for o in alternate],axis=1)
             tex=np.zeros(mask.shape+(3,))

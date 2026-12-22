@@ -52,11 +52,13 @@ class ReferenceSetSampler:
         self.coverage.append(float((best>0).mean()))
         return colors
 
-    def observations(self,points,normals,*,registration=None):
+    def observations(self,points,normals,*,registration=None,pixel_centers=False):
         for role,image,camera,matrix,depth in self.views:
             if camera.get('projection_enabled') is False:continue
             clip=np.column_stack([points,np.ones(len(points))])@matrix.T;ndc=clip[:,:3]/clip[:,3:4]
             u=ndc[:,0]*.5+.5;v=.5-ndc[:,1]*.5;coordinates=np.array([v*511,u*511])
+            if pixel_centers:
+                coordinates=np.array([v*512-.5,u*512-.5])
             valid=(u>=0)&(u<=1)&(v>=0)&(v<=1)&(clip[:,3]>0)
             visible=np.column_stack([map_coordinates(depth[:,:,c],coordinates,order=0,mode='nearest') for c in range(3)])
             valid&=map_coordinates(depth[:,:,3],coordinates,order=0,mode='nearest')>.5
