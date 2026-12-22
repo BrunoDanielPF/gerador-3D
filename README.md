@@ -6,6 +6,12 @@ Protótipo de reconstrução de imagens em modelos 3D estáticos, com inspeção
 
 O [plano de pesquisa](docs/PLANO-EVOLUCAO-RECONSTRUCAO.md) organiza hipóteses, experimentos, controles e critérios de adoção. Resultados locais, variantes recusadas e estratégias pendentes são registrados separadamente; ganhos de projeção não equivalem a ganhos de geometria ou textura.
 
+## Reconhecimento de peças móveis
+
+A [reconstrução por partes](docs/PECAS-RIGIDAS.md) separou oito rodas, a tampa do baú e a cabeça do pescador em quatro GLBs. O Godot verificou dez pivôs em 200 poses. Lanterna e chaleira ficaram para revisão. A ferramenta experimental de linha de comando preserva o original e acrescenta entre 2,1% e 19,4% de triângulos nas quatro amostras aceitas.
+
+![Peças móveis isoladas e poses de teste](docs/images/rigid-parts/comparison.jpg)
+
 ## Resultados da validação multivista
 
 A preservação de topologia reduziu o erro médio de profundidade em **44,59%** e o de contorno em **55,28%** frente à redução anterior. Ambos diminuíram em cada uma das 120 comparações com o mestre denso (cinco modelos, três níveis e oito vistas). Os 30 GLBs passaram na importação estrutural no Godot. A opção está disponível na exportação de jogos. O modo fiel mantém a densidade original.

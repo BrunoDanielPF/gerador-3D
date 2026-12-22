@@ -6,6 +6,10 @@ Criado em **11/12/2026**. Referência inicial do código: `2730b50`.
 
 Este arquivo organiza as próximas explorações. Os critérios novos abaixo são **propostas para os próximos experimentos**, não resultados alcançados nem funcionalidades já implementadas. O [plano anterior](PLANO-IMPLEMENTACAO.md) e os relatórios permanecem como histórico; este passa a orientar a ordem das explorações de arquitetura.
 
+## Meta de reconhecimento semântico e reconstrução por partes
+
+[Primeira rodada concluída](PECAS-RIGIDAS.md). Seis GLBs avaliados, quatro separados e dois encaminhados para revisão. As 32 vistas de repouso conservaram a silhueta. Dez pivôs passaram por 200 poses no Godot. A adoção permanece opcional por linha de comando. Os próximos controles devem avaliar modelos inéditos, correspondência de pivôs entre níveis de detalhe, interiores expostos e custo em dispositivos móveis antes da integração automática.
+
 ## Fechamento da rodada multivista
 
 1. [Controles conhecidos](CONTROLES-COERENTES-E-ATLAS.md). Quatro malhas com oito vistas cada, duas variantes de enquadramento por malha e quatro diagonais reservadas. A troca geral de enquadramento foi recusada.
