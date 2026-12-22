@@ -6,7 +6,7 @@ from scipy.optimize import least_squares
 import trimesh
 
 
-from app.eye_visibility import camera, gap, pixel
+from app.eye_visibility import camera, gap, pixel, shared_rays
 
 
 def triangulate(start,cameras,targets):
@@ -56,6 +56,9 @@ def main():
     import sys
     guarded='--protect' in sys.argv
     prefix='eye-protected' if guarded else 'eye-deform'
+    exact='--rays' in sys.argv
+    if exact:
+        prefix+='-rays'
     dest=ROOT/'docs/images/eight-input'
     annotations=json.loads((ROOT/'docs/annotations/head-landmarks-v1.json').read_text())['cases']
     results={}
@@ -74,6 +77,11 @@ def main():
         extent=mesh.extents.max()
         mats={k:np.array(v) for k,v in stage['fixed_matrices'].items()}
         base=render(mesh,mats)
+        def select(frames,geometry,role,frontal,xy):
+            if exact:
+                return shared_rays(frames['front'][0],(mats['front'],mats[role]),
+                                   (frontal,xy),geometry.triangles,extent)
+            return shared(frames['front'][0],frames[role][0],mats[role],frontal,xy,extent)
         pairs=[]
         tracks={}
         report=results[case]=dict(eyes={},contours={})
@@ -82,7 +90,7 @@ def main():
                 if not name.startswith('eye'):
                     continue
                 frontal=views['front']['points'][name]
-                initial=shared(base['front'][0],base[role][0],mats[role],frontal,xy,extent)
+                initial=select(base,mesh,role,frontal,xy)
                 x,y=initial['front']
                 start=base['front'][0][y,x,:3].astype(float)
                 end,err=triangulate(start,[mats['front'],mats[role]],[frontal,xy])
@@ -108,7 +116,9 @@ def main():
         for name,(role,frontal,xy) in tracks.items():
             eye=report['eyes'][name]
             for t,frames in enumerate((base,test)):
-                result=shared(frames['front'][0],frames[role][0],mats[role],frontal,xy,extent)
+                result=select(test,changed,role,frontal,xy) if t else select(base,mesh,role,frontal,xy)
+                if exact:
+                    eye.setdefault('selection',[]).append(result)
                 if t:
                     eye['after']=result['worst_px']
                 x,y=result['front']

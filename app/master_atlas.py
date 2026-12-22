@@ -5,10 +5,11 @@ from scipy.ndimage import map_coordinates
 
 
 class MasterAtlasSampler:
-    def __init__(self,master,fallback,max_distance,normal_cosine=.8):
+    def __init__(self,master,fallback,max_distance,normal_cosine=.8,*,texel_centers=True):
         if master.visual.kind!='texture' or max_distance<=0 or not 0<normal_cosine<=1:
             raise ValueError('Textured master and bounded transfer required.')
         from trimesh.ray.ray_pyembree import RayMeshIntersector
+        self.texel_centers=texel_centers
         self.master=master;self.fallback=fallback;self.distance=float(max_distance);self.normal_cosine=normal_cosine
         self.rays=RayMeshIntersector(master)
         self.texture=np.asarray(master.visual.material.baseColorTexture.convert('RGB'),float)/255
@@ -31,9 +32,11 @@ class MasterAtlasSampler:
             chosen=indices[valid]
             uv=np.sum(self.master.visual.uv[self.master.faces[faces[valid]]]*bary[valid,:,None],axis=1)
             height,width=self.texture.shape[:2];coordinates=[(1-uv[:,1])*(height-1),uv[:,0]*(width-1)]
+            if self.texel_centers:
+                coordinates=[(1-uv[:,1])*height-.5,uv[:,0]*width-.5]
             sample=np.column_stack([map_coordinates(self.texture[:,:,c],coordinates,order=1,mode='nearest') for c in range(3)])
             colors[chosen]=sample;nearest[chosen]=distance[valid];accepted[chosen]=True
-        self.last_report=dict(transferred_fraction=float(accepted.mean()),fallback_fraction=float((~accepted).mean()),
+        self.last_report=dict(texel_centers=self.texel_centers,transferred_fraction=float(accepted.mean()),fallback_fraction=float((~accepted).mean()),
             maximum_distance=self.distance,normal_cosine=self.normal_cosine,
             limitation='Distance and normal agreement only; nearby components are not semantically identified. Fallback uses baseline observations.')
         self.last_diagnostics={'master-transfer':np.where(accepted[:,None],[.12,.7,.35],[1,.2,.15])}

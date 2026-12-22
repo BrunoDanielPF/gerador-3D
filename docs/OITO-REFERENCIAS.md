@@ -268,3 +268,26 @@ O controle usa os 320 centros de faces de uma icosfera convexa em oito câmeras.
 Na malha do gato, o teste por pixel omitiu o centro −X na diagonal esquerda. O centro +X na direita permanece encoberto por uma superfície 1,71% da maior dimensão à frente. A anotação da referência inclui os dois olhos em ambas as diagonais. Os pontos representam centros geométricos candidatos. A visibilidade do traço inteiro ainda requer avaliação. Os resultados do pescador e da capivara coincidiram nos dois métodos. O baú foi excluído por ausência de olhos.
 
 Reprodução com `python scripts/audit_eye_rays.py` após o ensaio de posição compartilhada. [Classificação e profundidade de cada ponto](images/eight-input/eye-rays.json).
+
+## Seleção inicial por raios
+
+A variante `--rays` de `scripts/audit_eye_deform.py` ordena as amostras da frente pelo maior erro entre as duas projeções e verifica a linha de visão em ambas as câmeras. As diagonais continuam reservadas. Dois dos seis centros iniciais mudaram de pixel. No pescador, o erro do par frontal e direito passou de 3,28 para 2,75 px. No gato, o erro do par frontal e esquerdo permaneceu próximo de 19,11 px. A capivara manteve a regressão nas diagonais após a deformação. O baú continuou sem intervenção. A mudança de seleção não justifica adotar a deformação.
+
+[Resultados com raios](images/eight-input/eye-deform-rays.json) · [Renderização](images/eight-input/eye-deform-rays.png) · [Variante protegida](images/eight-input/eye-protected-rays.json) · [Renderização protegida](images/eight-input/eye-protected-rays.png)
+
+## Transferência pelo centro do texel
+
+O ensaio conserva as malhas, as coordenadas UV, as câmeras e a pintura do mestre do experimento E03. Para cada LOD, duas transferências usam as mesmas cores de reserva do GLB anterior nas regiões sem correspondência. A amostragem bilinear anterior interpolava entre o primeiro e o último centro da textura. A nova convenção situa o primeiro centro a meio texel da borda e limita a leitura aos extremos do atlas.
+
+Redução relativa do erro absoluto médio RGB contra a renderização do mestre, calculada sobre a média das oito vistas em cada nível. A área avaliada exclui dois pixels na borda da interseção das máscaras. Todos os 96 pares melhoraram nessa métrica.
+
+| Comparação visual | LOD0 · 1024 | LOD1 · 512 | LOD2 · 256 |
+|---|---:|---:|---:|
+| [Pescador](images/atlas-centers/fisher.jpg) | 35,31% | 12,40% | 1,43% |
+| [Gato](images/atlas-centers/cat.jpg) | 22,50% | 8,71% | 1,75% |
+| [Capivara](images/atlas-centers/capy.jpg) | 23,17% | 7,14% | 1,15% |
+| [Baú](images/atlas-centers/chest.jpg) | 41,03% | 19,02% | 3,07% |
+
+No baú, o erro nas quatro diagonais do LOD0 passou de 0,00389 para 0,00226. A diferença visual é sutil. A transferência também reproduz falhas presentes no mestre. Contra o desenho original, houve variação nos dois sentidos, com piora máxima relativa de 0,66% em uma vista. O critério de ganho de 10% frente ao desenho para substituir a projeção por LOD permanece em aberto.
+
+**Decisão** — Adotar o centro do texel no módulo experimental de transferência. Manter a pintura atual do gerador. Reprodução com `python scripts/audit_atlas_centers.py` sobre os GLBs locais de `master-atlas-v1`. [Medições, cobertura e hashes](images/atlas-centers/results.json).

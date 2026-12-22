@@ -120,6 +120,8 @@ A remoção das marcas laterais no GLB do gato eliminou o terceiro olho nas diag
 
 A deformação local reduziu o erro dos três centros visíveis nas diagonais do gato de 19,46, 18,27 e 16,98 px para 9,09, 4,37 e 10,08 px. A [validação por raios](docs/OITO-REFERENCIAS.md#visibilidade-por-raios) recuperou uma medição omitida pelo teste por pixel. A regressão na capivara e a perda de silhueta impediram a adoção. [Comparativo das duas estratégias de deformação](docs/OITO-REFERENCIAS.md#deformação-facial-por-triangulação).
 
+A leitura pelo centro do texel reduziu o erro de transferência da pintura do mestre em 96 de 96 comparações. A redução média no LOD0 variou de 22,50% a 41,03% conforme o modelo. A fidelidade ao desenho original ainda varia entre vistas. [Resultados por nível e imagens dos quatro modelos](docs/OITO-REFERENCIAS.md#transferência-pelo-centro-do-texel).
+
 ## Como uma referência vira um modelo
 
 A sequência utiliza o **pescador**, com oito vistas, como estudo principal. Os recortes documentam entradas, diagnósticos e renderizações reais, incluindo as limitações observadas no protótipo.

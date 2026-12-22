@@ -338,3 +338,7 @@ A proteção simultânea das regiões superior e inferior selecionou 12 de 28 aj
 ### Controle de oclusão
 
 [Validação por raios](OITO-REFERENCIAS.md#visibilidade-por-raios) concluída em 2.560 pontos projetados. As diagonais foram recalculadas. A seleção inicial frente e perfil ainda precisa de verificação independente nas bordas.
+
+### Seleção de pontos e transferência do mestre
+
+A [seleção por raios](OITO-REFERENCIAS.md#seleção-inicial-por-raios) confirmou a recusa da deformação. A [leitura por centro de texel](OITO-REFERENCIAS.md#transferência-pelo-centro-do-texel) foi adotada no módulo experimental após redução do erro contra o mestre em 96 pares. A próxima avaliação deve separar erros de pintura presentes no mestre das perdas ao transferir para cada LOD e comparar com a projeção por nível antes da validação externa.

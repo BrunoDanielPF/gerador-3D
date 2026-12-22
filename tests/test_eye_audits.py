@@ -56,3 +56,17 @@ def test_ray_depth_and_reversed_winding():
     assert gap(layers,origin,np.zeros(3))==.25
     with pytest.raises(ValueError):
         gap(tri,origin,np.array([5.,0.,0.]))
+
+
+def test_ray_selection_skips_occluded_candidate():
+    from app.eye_visibility import shared_rays
+    from app.texturing import pose_matrix
+    front=np.zeros((512,512,4))
+    front[255,255]=[0,0,0,1]
+    front[255,256]=[.4,0,0,1]
+    plane=np.array([[-2.,-2.,0],[2.,-2.,0],[0.,2.,0]])
+    blocker=plane*.04+[.5,0,1]
+    matrices=[pose_matrix([0,0,2],[0,0,0],(0,1,0)),
+              pose_matrix([1,0,2],[0,0,0],(0,1,0))]
+    result=shared_rays(front,matrices,[[255.5,255.5]]*2,np.array([plane,blocker]),4.)
+    assert result['skipped']==1 and result['front']==[256,255]

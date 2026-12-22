@@ -21,7 +21,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--output',type=Path,required=True);args=parser.parse_args()
     args.output.mkdir(parents=True,exist_ok=False)
     manifest=dict(status='running',input_sha256={},code_sha256={p:sha(ROOT/p) for p in ('app/master_atlas.py','scripts/experiment_master_atlas.py','app/reference_views.py','app/texturing.py')},
-        master_texture_resolution=1024,lod_texture_resolutions=[1024,512,256],reference_roles=list(CARDINALS),reserved_roles=list(RESERVED),
+        texel_centers=True,master_texture_resolution=1024,lod_texture_resolutions=[1024,512,256],reference_roles=list(CARDINALS),reserved_roles=list(RESERVED),
         maximum_distance_fraction=.02,normal_cosine=.8,geometry_frozen=True,known_development_cases=True,applied_to_production=False,
         protocol='Basic four-view projection on each LOD versus atlas from one dense master plus bounded surface transfer and same fallback.',
         criterion='At least 10% lower reserved RGB mean on LOD0; no reserved view or lower LOD over 2% worse; final visual/identity review still required.',
