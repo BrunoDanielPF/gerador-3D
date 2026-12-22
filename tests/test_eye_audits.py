@@ -70,3 +70,15 @@ def test_ray_selection_skips_occluded_candidate():
               pose_matrix([1,0,2],[0,0,0],(0,1,0))]
     result=shared_rays(front,matrices,[[255.5,255.5]]*2,np.array([plane,blocker]),4.)
     assert result['skipped']==1 and result['front']==[256,255]
+
+
+def test_bilateral_order_and_fit_abstention():
+    from audit_landmark_identity import check_order,review
+    ref={'nostril_minus_x':[12,6],'nostril_plus_x':[25,7]}
+    assert not check_order(ref,ref)
+    swapped={'nostril_minus_x':[25,6],'nostril_plus_x':[12,7]}
+    assert check_order(swapped,ref)[0][-1]=='inverted'
+    del swapped['nostril_plus_x']
+    assert not check_order(swapped,ref)
+    track=dict(hit=dict(worst_px=60),diagonals=dict(left=dict(status='measurable',error=.1)))
+    assert review({'cat':dict(tracks={'nose':track})},2)['counts']=={'inconsistent_fit':1}

@@ -5,9 +5,9 @@ Meta registrada em 11/12/2026. O objetivo operacional é executar uma sequência
 | Etapa | Entrega e decisão | Estado |
 | --- | --- | --- |
 | 1. Controle 3D conhecido | Oito vistas renderizadas da mesma malha; reconstrução com quatro cardinais; avaliação nas quatro oblíquas e posições de superfície | Rodada executada: oito inferências e quatro controles; nenhuma mudança geral aprovada |
-| 2. Consistência e enquadramento | Câmeras conhecidas e teste epipolar; ablação entre recorte nativo e canvas preservado | Câmeras conhecidas conferidas; auditoria canônica executada. Identidade/visibilidade dos pontos originais continuam pendentes |
+| 2. Consistência e enquadramento | Câmeras conhecidas e teste epipolar; ablação entre recorte nativo e canvas preservado | Câmeras conhecidas conferidas; auditoria canônica executada. [Identidade e visibilidade auditadas](OITO-REFERENCIAS.md). Apenas 1 de 20 projeções dentro da tolerância, deformação recusada |
 | 3. Aparência única | Mestre pintado uma vez e transferência limitada aos LODs, contra projeção independente na mesma geometria | Executada nos quatro controles e três LODs: ganho de 0,7%–1,1%, insuficiente |
-| 4. Transferência e Godot | Protocolo congelado, entrada nova reservada, conferência de materiais e importação no Godot | Robô novo e 49 arquivos no Godot conferidos; fidelidade generalizável e revisão final continuam pendentes |
+| 4. Transferência e Godot | Protocolo congelado, entrada nova reservada, conferência de materiais e importação no Godot | Robô, lanterna e [chaleira](CHALEIRA.md) avaliados. Preservação de topologia opcional em jogos. Pintura experimental sem promoção geral |
 
 ## Protocolos congelados da rodada
 

@@ -371,3 +371,22 @@ Nos texels observados pelas duas convenções, o centro do pixel reduziu o erro 
 **Decisão** — O centro do pixel melhorou 32 de 32 diagonais nos dois controles e 7 de 16 nas pranchas desenhadas. O ajuste permanece opcional para pesquisa. Os desenhos possuem geometria e calibração aproximadas, além de possíveis variações de identidade. O ensaio não isola a contribuição de cada fator.
 
 Reprodução com `python scripts/audit_known_paint.py`, o mesmo comando com `--pattern` e `python scripts/audit_master_seams.py --centers`. [Dados E03](images/known-paint/results.json), [padrão 3D](images/known-pattern/results.json), [pranchas](images/master-centers/results.json) e [recortes das pranchas](images/master-centers/details.png).
+
+## Identidade e visibilidade das marcações faciais
+
+A auditoria com câmera fixa combina o ajuste frontal e lateral com a primeira superfície interceptada pelo raio na malha LOD0. Cada uma das dez correspondências dos três personagens tem duas projeções diagonais possíveis. O baú permanece como controle sem marcações faciais.
+
+| Classificação exclusiva | Projeções |
+| --- | ---: |
+| Sem anotação | 2 |
+| Identidade bilateral ambígua | 2 |
+| Oculta pela superfície | 1 |
+| Erro acima de 2 px no ajuste inicial | 13 |
+| Erro acima de 2 px apenas na diagonal | 1 |
+| Dentro da tolerância | 1 |
+
+Na capivara, as coordenadas horizontais das narinas passam de 248 e 269 na frente para 311 e 296 na diagonal direita. A inversão exige revisão da identidade dos pontos. A única projeção aceita pertence ao pescador e ainda exige confirmação semântica. As anotações foram preservadas. A deformação automática da cabeça foi recusada por falta de suporte entre vistas. A auditoria não separa sozinha os efeitos de câmera, desenho e geometria.
+
+![Marcações originais conferidas nas vistas](images/identity-review/annotations.png)
+
+[Relatório por ponto](images/identity-review/report.json) · [Código da auditoria](../scripts/audit_landmark_identity.py)

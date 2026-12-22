@@ -1,0 +1,168 @@
+{
+  "status": "completed",
+  "engine_version": "4.7.1.stable.official.a13da4feb",
+  "import_exit_code": 0,
+  "verify_exit_code": 0,
+  "passed": true,
+  "asset_count": 13,
+  "runtime_errors": [],
+  "input_sha256": {
+    "master/model.glb": "b928390fddfae0fe0ca146f2c05a6314b559f98ed1ff9d5ae4505864c5b85cf7",
+    "current/model.glb": "d2c659037890f098a9afeb89c027ef635ad3a26bd824b92e327bac40d9ed12d3",
+    "preserve/model.glb": "4bb093d27dc064c52b444dc1b63e04c434363e5a23d22000157788d55e24d393",
+    "direct/model.glb": "f14725bbe1c2b690d060033836144dfafb28c7d0f80073cbde245b850f0d0f0f",
+    "transfer/model.glb": "dcec7eeb62157c7304d970a44c6d838d4933f9234e4bd8d2515fde3444341766",
+    "current/model-lod1.glb": "df7246f56e03e97f6653bfa9d2fa8fb7767ed4ec151c633ef2b447e72c66171e",
+    "preserve/model-lod1.glb": "4507ba3ec499c7935ee45f0ab8a65bc7106bf3371853ac658c5670fc659e98d5",
+    "direct/model-lod1.glb": "1cd9e8394147b347440b499bacb4d5b1689da091d63bc8445e5f2f67441115e7",
+    "transfer/model-lod1.glb": "21388498f85b0806153e3426492a381d65b328c5b5c26f3b13e0fcf7ab5a02c8",
+    "current/model-lod2.glb": "96655b83f3e9a8805919593aa0cf3fc88375743866c5e7cb237cf76710ec10db",
+    "preserve/model-lod2.glb": "abd3f354be8638fb473b6f13b7a5fb64380d6ad85c65236c6de961f4bd72e4fc",
+    "direct/model-lod2.glb": "427429f90ca1c06ad6b0ff956427162e12a1126d02eb6861c8f8d38f874ac22a",
+    "transfer/model-lod2.glb": "d27abafa99b4a8668f877307e5c4d69989ed7762838c1b374841154050d6f70c"
+  },
+  "code_sha256": {
+    "scripts/verify_study_godot.py": "99095142503e275f1d49cf295a353c984846143dd5a8df026c8582aad6a1460b",
+    "app/godot_delivery.py": "b155e2566f4e9afbdca4abf957448afc422fe29d42ea450f6bbd61aa25622d0b"
+  },
+  "verification": {
+    "assets": [
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-00.glb",
+        "textured_surfaces": 1,
+        "triangles": 234680,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-01.glb",
+        "textured_surfaces": 1,
+        "triangles": 23998,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-02.glb",
+        "textured_surfaces": 1,
+        "triangles": 24000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-03.glb",
+        "textured_surfaces": 1,
+        "triangles": 24000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-04.glb",
+        "textured_surfaces": 1,
+        "triangles": 24000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-05.glb",
+        "textured_surfaces": 1,
+        "triangles": 12000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-06.glb",
+        "textured_surfaces": 1,
+        "triangles": 12000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-07.glb",
+        "textured_surfaces": 1,
+        "triangles": 12000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-08.glb",
+        "textured_surfaces": 1,
+        "triangles": 12000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-09.glb",
+        "textured_surfaces": 1,
+        "triangles": 6000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-10.glb",
+        "textured_surfaces": 1,
+        "triangles": 6000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-11.glb",
+        "textured_surfaces": 1,
+        "triangles": 6000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-12.glb",
+        "textured_surfaces": 1,
+        "triangles": 6000,
+        "vertex_colored_surfaces": 0
+      }
+    ],
+    "passed": true
+  },
+  "delivery_material_adaptations": 0,
+  "delivery_sha256": {
+    "res://assets/asset-00.glb": "b928390fddfae0fe0ca146f2c05a6314b559f98ed1ff9d5ae4505864c5b85cf7",
+    "res://assets/asset-01.glb": "d2c659037890f098a9afeb89c027ef635ad3a26bd824b92e327bac40d9ed12d3",
+    "res://assets/asset-02.glb": "4bb093d27dc064c52b444dc1b63e04c434363e5a23d22000157788d55e24d393",
+    "res://assets/asset-03.glb": "f14725bbe1c2b690d060033836144dfafb28c7d0f80073cbde245b850f0d0f0f",
+    "res://assets/asset-04.glb": "dcec7eeb62157c7304d970a44c6d838d4933f9234e4bd8d2515fde3444341766",
+    "res://assets/asset-05.glb": "df7246f56e03e97f6653bfa9d2fa8fb7767ed4ec151c633ef2b447e72c66171e",
+    "res://assets/asset-06.glb": "4507ba3ec499c7935ee45f0ab8a65bc7106bf3371853ac658c5670fc659e98d5",
+    "res://assets/asset-07.glb": "1cd9e8394147b347440b499bacb4d5b1689da091d63bc8445e5f2f67441115e7",
+    "res://assets/asset-08.glb": "21388498f85b0806153e3426492a381d65b328c5b5c26f3b13e0fcf7ab5a02c8",
+    "res://assets/asset-09.glb": "96655b83f3e9a8805919593aa0cf3fc88375743866c5e7cb237cf76710ec10db",
+    "res://assets/asset-10.glb": "abd3f354be8638fb473b6f13b7a5fb64380d6ad85c65236c6de961f4bd72e4fc",
+    "res://assets/asset-11.glb": "427429f90ca1c06ad6b0ff956427162e12a1126d02eb6861c8f8d38f874ac22a",
+    "res://assets/asset-12.glb": "d27abafa99b4a8668f877307e5c4d69989ed7762838c1b374841154050d6f70c"
+  },
+  "source_unchanged": true,
+  "limitation": "Headless import and structural/material validation; no interactive gameplay, mobile/browser performance or visual-fidelity approval."
+}

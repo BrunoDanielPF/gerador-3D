@@ -1,0 +1,494 @@
+{
+  "annotations": "d39df3615994c9436054cf211bd6b601067ee09476f176553cda3de6d876913b",
+  "cases": {
+    "fisher": {
+      "flags": {
+        "left": [],
+        "front_left": [],
+        "front": [],
+        "front_right": [],
+        "right": []
+      },
+      "tracks": {
+        "eye_plus_x": {
+          "fit": [
+            "front",
+            "left"
+          ],
+          "hit": {
+            "front": [
+              272,
+              144
+            ],
+            "worst_px": 1.5220614948030722,
+            "skipped": 0
+          },
+          "diagonals": {
+            "front_left": {
+              "status": "measurable",
+              "visible": true,
+              "pixel": [
+                259.09567543171806,
+                139.70631504509566
+              ],
+              "annotation": [
+                260,
+                141
+              ],
+              "error": 1.5784244319396934,
+              "review": "within_tolerance"
+            },
+            "front_right": {
+              "status": "measurable",
+              "visible": true,
+              "pixel": [
+                292.378793490325,
+                147.751788901614
+              ],
+              "annotation": [
+                292,
+                139
+              ],
+              "error": 8.759982504932669,
+              "review": "inconsistent_diagonal"
+            }
+          }
+        },
+        "eye_minus_x": {
+          "fit": [
+            "front",
+            "right"
+          ],
+          "hit": {
+            "front": [
+              247,
+              141
+            ],
+            "worst_px": 2.7454055255334504,
+            "skipped": 0
+          },
+          "diagonals": {
+            "front_left": {
+              "status": "measurable",
+              "visible": true,
+              "pixel": [
+                242.36593129800033,
+                139.12975223768
+              ],
+              "annotation": [
+                240,
+                141
+              ],
+              "error": 3.0158676362401047,
+              "review": "inconsistent_fit"
+            },
+            "front_right": {
+              "status": "measurable",
+              "visible": true,
+              "pixel": [
+                270.97241789398066,
+                145.2614317322455
+              ],
+              "annotation": [
+                270,
+                139
+              ],
+              "error": 6.336491450172155,
+              "review": "inconsistent_fit"
+            }
+          }
+        },
+        "nose_tip": {
+          "fit": [
+            "front",
+            "left",
+            "right"
+          ],
+          "hit": {
+            "front": [
+              257,
+              150
+            ],
+            "worst_px": 3.9894832330544774,
+            "skipped": 0
+          },
+          "diagonals": {
+            "front_left": {
+              "status": "measurable",
+              "visible": true,
+              "pixel": [
+                240.57429264672498,
+                147.0964988097316
+              ],
+              "annotation": [
+                234,
+                151
+              ],
+              "error": 7.645825354218407,
+              "review": "inconsistent_fit"
+            },
+            "front_right": {
+              "status": "measurable",
+              "visible": true,
+              "pixel": [
+                287.6187019458962,
+                156.51082123821362
+              ],
+              "annotation": [
+                298,
+                151
+              ],
+              "error": 11.753318680597657,
+              "review": "inconsistent_fit"
+            }
+          }
+        }
+      }
+    },
+    "cat": {
+      "flags": {
+        "left": [],
+        "front_left": [],
+        "front": [],
+        "front_right": [],
+        "right": []
+      },
+      "tracks": {
+        "eye_plus_x": {
+          "fit": [
+            "front",
+            "left"
+          ],
+          "hit": {
+            "front": [
+              294,
+              146
+            ],
+            "worst_px": 19.106333138086985,
+            "skipped": 0
+          },
+          "diagonals": {
+            "front_left": {
+              "status": "measurable",
+              "visible": true,
+              "pixel": [
+                258.3461835473304,
+                140.4793564705859
+              ],
+              "annotation": [
+                259,
+                159
+              ],
+              "error": 18.532180462573997,
+              "review": "inconsistent_fit"
+            },
+            "front_right": {
+              "status": "occluded",
+              "visible": false,
+              "pixel": [
+                307.23815530754433,
+                146.11287973645037
+              ],
+              "annotation": [
+                296,
+                157
+              ],
+              "error": null,
+              "review": "occluded"
+            }
+          }
+        },
+        "eye_minus_x": {
+          "fit": [
+            "front",
+            "right"
+          ],
+          "hit": {
+            "front": [
+              217,
+              150
+            ],
+            "worst_px": 16.03948801263527,
+            "skipped": 0
+          },
+          "diagonals": {
+            "front_left": {
+              "status": "measurable",
+              "visible": true,
+              "pixel": [
+                198.37375961586574,
+                153.1853934074063
+              ],
+              "annotation": [
+                216,
+                158
+              ],
+              "error": 18.27196723729364,
+              "review": "inconsistent_fit"
+            },
+            "front_right": {
+              "status": "measurable",
+              "visible": true,
+              "pixel": [
+                250.45801346367526,
+                140.94996917628816
+              ],
+              "annotation": [
+                256,
+                157
+              ],
+              "error": 16.9799029505738,
+              "review": "inconsistent_fit"
+            }
+          }
+        },
+        "nose_tip": {
+          "fit": [
+            "front",
+            "left",
+            "right"
+          ],
+          "hit": {
+            "front": [
+              266,
+              100
+            ],
+            "worst_px": 68.7698284907182,
+            "skipped": 10572
+          },
+          "diagonals": {
+            "front_left": {
+              "status": "measurable",
+              "visible": true,
+              "pixel": [
+                258.0567101765065,
+                98.06938003887274
+              ],
+              "annotation": [
+                235,
+                162
+              ],
+              "error": 67.96128348388883,
+              "review": "inconsistent_fit"
+            },
+            "front_right": {
+              "status": "measurable",
+              "visible": true,
+              "pixel": [
+                267.94315076698217,
+                98.9366015211576
+              ],
+              "annotation": [
+                281,
+                162
+              ],
+              "error": 64.40088151256177,
+              "review": "inconsistent_fit"
+            }
+          }
+        }
+      }
+    },
+    "capy": {
+      "flags": {
+        "left": [],
+        "front_left": [],
+        "front": [],
+        "front_right": [
+          [
+            "nostril_minus_x",
+            "nostril_plus_x",
+            "inverted"
+          ]
+        ],
+        "right": []
+      },
+      "tracks": {
+        "eye_plus_x": {
+          "fit": [
+            "front",
+            "left"
+          ],
+          "hit": {
+            "front": [
+              307,
+              123
+            ],
+            "worst_px": 18.68269256390246,
+            "skipped": 0
+          },
+          "diagonals": {
+            "front_left": {
+              "status": "measurable",
+              "visible": true,
+              "pixel": [
+                275.6449578102072,
+                120.4585623951009
+              ],
+              "annotation": [
+                247,
+                122
+              ],
+              "error": 28.686401618856745,
+              "review": "inconsistent_fit"
+            },
+            "front_right": {
+              "status": "unannotated",
+              "visible": false,
+              "pixel": [
+                307.65491177219866,
+                138.51997917527538
+              ],
+              "annotation": null,
+              "error": null,
+              "review": "unannotated"
+            }
+          }
+        },
+        "eye_minus_x": {
+          "fit": [
+            "front",
+            "right"
+          ],
+          "hit": {
+            "front": [
+              210,
+              117
+            ],
+            "worst_px": 21.095245301989845,
+            "skipped": 0
+          },
+          "diagonals": {
+            "front_left": {
+              "status": "unannotated",
+              "visible": false,
+              "pixel": [
+                202.20259881933055,
+                128.5431836636115
+              ],
+              "annotation": null,
+              "error": null,
+              "review": "unannotated"
+            },
+            "front_right": {
+              "status": "measurable",
+              "visible": true,
+              "pixel": [
+                244.9657632583601,
+                118.56548197401904
+              ],
+              "annotation": [
+                261,
+                126
+              ],
+              "error": 17.6739584181244,
+              "review": "inconsistent_fit"
+            }
+          }
+        },
+        "nostril_plus_x": {
+          "fit": [
+            "front",
+            "left"
+          ],
+          "hit": {
+            "front": [
+              284,
+              128
+            ],
+            "worst_px": 18.33797335037544,
+            "skipped": 0
+          },
+          "diagonals": {
+            "front_left": {
+              "status": "measurable",
+              "visible": true,
+              "pixel": [
+                226.73642822316828,
+                127.79994790358984
+              ],
+              "annotation": [
+                211,
+                133
+              ],
+              "error": 16.57334350782324,
+              "review": "inconsistent_fit"
+            },
+            "front_right": {
+              "status": "identity_conflict",
+              "visible": true,
+              "pixel": [
+                323.28993007970223,
+                139.29488784204884
+              ],
+              "annotation": [
+                296,
+                135
+              ],
+              "error": null,
+              "review": "identity_conflict"
+            }
+          }
+        },
+        "nostril_minus_x": {
+          "fit": [
+            "front",
+            "right"
+          ],
+          "hit": {
+            "front": [
+              230,
+              127
+            ],
+            "worst_px": 21.15892195133229,
+            "skipped": 0
+          },
+          "diagonals": {
+            "front_left": {
+              "status": "measurable",
+              "visible": true,
+              "pixel": [
+                187.26437878266995,
+                134.07702476794987
+              ],
+              "annotation": [
+                195,
+                132
+              ],
+              "error": 8.009610945900182,
+              "review": "inconsistent_fit"
+            },
+            "front_right": {
+              "status": "identity_conflict",
+              "visible": true,
+              "pixel": [
+                291.2336409551189,
+                130.78599122898189
+              ],
+              "annotation": [
+                311,
+                135
+              ],
+              "error": null,
+              "review": "identity_conflict"
+            }
+          }
+        }
+      }
+    },
+    "chest": {
+      "status": "no facial annotations"
+    }
+  },
+  "review": {
+    "tolerance": 2,
+    "counts": {
+      "within_tolerance": 1,
+      "inconsistent_diagonal": 1,
+      "inconsistent_fit": 13,
+      "occluded": 1,
+      "unannotated": 2,
+      "identity_conflict": 2
+    }
+  }
+}
