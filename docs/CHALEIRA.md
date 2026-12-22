@@ -31,3 +31,26 @@ O ensaio integrado utilizou o mestre da chaleira, as quatro referências cardina
 ![Arquivos extraídos do pacote de jogos](images/kettle/export.png)
 
 Reprodução sobre a pasta do estudo com `scripts/smoke_topology_export.py` e `scripts/render_kettle_export.py`. A verificação da interface cobre a lógica de habilitação e envio em ambiente JavaScript simulado. A imagem mostra renderizações dos GLBs pelo renderizador do projeto.
+
+## Repetição com sementes fixadas
+
+Os protocolos de repetição foram registrados em 597993b com as mesmas oito imagens. Cada linha compara o erro RGB nas diagonais reservadas, em geometria fixa por nível, entre pintura direta e transferência do mestre. As reduções de erro de profundidade pertencem ao ensaio separado de simplificação contra o próprio mestre. A ordem dos níveis é 24 mil, 12 mil e 6 mil triângulos.
+
+| Semente | Faces | Redução RGB (%) | Redução de erro de profundidade (%) | Godot |
+| --- | ---: | --- | --- | --- |
+| [12345](images/kettle/paint.jpg) | 236.852 | 41,28 / 40,41 / 39,24 | 61,20 / 53,76 / 48,44 | [13 arquivos](images/kettle/godot.json) |
+| [23456](images/kettle/23456/paint.jpg) | 234.680 | 36,96 / 36,20 / 34,66 | Recusa original | Sem aprovação inicial |
+| [23456 em cópia](images/kettle/23456/recovery/comparison.jpg) | 234.676 | Pintura anterior reutilizada | 61,75 / 56,25 / 46,38 | [13 arquivos](images/kettle/23456/recovery/godot.json) |
+| [34567](images/kettle/34567/paint.jpg) | 243.456 | 40,22 / 39,99 / 39,68 | 65,28 / 60,54 / 48,91 | [13 arquivos](images/kettle/34567/godot.json) |
+
+A segunda geração já continha quatro arestas com mais de duas faces antes da redução. O [ensaio posterior](images/kettle/23456/recovery/protocol.json) excluiu apenas quatro triângulos de área zero com índices repetidos. A cópia manteve os vértices e a ordem das demais faces. A recuperação não conta como uma quarta geração. As sementes medem estabilidade em um único objeto.
+
+![Comparação real da terceira geração](images/kettle/34567/comparison.jpg)
+
+Reprodução dos ensaios com o código de 0dae27d e finais de linha originais. Executar scripts/repeat_kettle.py com a semente e, em sequência, infer, evaluate e compare sobre o diretório preparado no congelamento. A recuperação usa scripts/recover_kettle.py 23456. [Métricas da cópia](images/kettle/23456/recovery/levels.json) · [Métricas da terceira geração](images/kettle/34567/levels.json).
+
+### Verificação da recuperação no produto
+
+Com a opção de preservação de topologia ativa, o exportador descarta na cópia de redução somente faces de área zero com índices repetidos. A operação exige que a cópia fique fechada e com orientação consistente. Aberturas persistentes interrompem a exportação. Cada nível registra a contagem removida.
+
+Na repetição com `scripts/smoke_topology_export.py 23456`, o mestre conservou as 234.680 faces e o arquivo de entrada manteve o mesmo SHA-256. Os três [GLBs extraídos do ZIP](images/kettle/23456/integrated.json) passaram no Godot 4.7.1 com 20.000, 10.000 e 5.000 triângulos, uma componente e característica de Euler zero. O teste sem interface verifica estrutura e materiais. Desempenho móvel e aparência em jogo permanecem sem validação.

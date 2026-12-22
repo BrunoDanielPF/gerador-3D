@@ -6,6 +6,16 @@ Protótipo de reconstrução de imagens em modelos 3D estáticos, com inspeção
 
 O [plano de pesquisa](docs/PLANO-EVOLUCAO-RECONSTRUCAO.md) organiza hipóteses, experimentos, controles e critérios de adoção. Resultados locais, variantes recusadas e estratégias pendentes são registrados separadamente; ganhos de projeção não equivalem a ganhos de geometria ou textura.
 
+## Resultados da validação multivista
+
+A preservação de topologia reduziu o erro médio de profundidade em **44,59%** e o de contorno em **55,28%** frente à redução anterior. Ambos diminuíram em cada uma das 120 comparações com o mestre denso (cinco modelos, três níveis e oito vistas). Os 30 GLBs passaram na importação estrutural no Godot. A opção está disponível na exportação de jogos. O modo fiel mantém a densidade original.
+
+![Comparação de detalhes nos níveis de jogo](docs/images/paired-levels/details.png)
+
+A [chaleira reservada](docs/CHALEIRA.md) expôs quatro faces colapsadas em uma de três gerações. A recusa original e o ensaio posterior em cópia estão registrados separadamente. A transferência de pintura reduziu o erro RGB nas diagonais da chaleira entre 34,66% e 41,28%. Nos quatro controles, o ganho de 0,7% a 1,1% ficou abaixo do critério de adoção. A [revisão facial](docs/OITO-REFERENCIAS.md) encontrou apenas uma projeção compatível em vinte possibilidades. Pintura transferida e deformação facial permanecem experimentais.
+
+[Protocolo e decisões](docs/META-CONTROLES-COERENTES.md) · [Métricas por modelo](docs/DETALHES-LOD.md)
+
 ## Reconstrução densa por padrão
 
 A geração preserva a malha densa reconstruída. **Otimizar para jogos** é uma escolha explícita de exportação; somente esse modo aplica orçamento de triângulos, LODs e faces marcadas opcionais. O orçamento não condiciona a inferência neural. A interface e a API utilizam a resolução de reconstrução 256 por padrão.

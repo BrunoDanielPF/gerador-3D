@@ -6,6 +6,13 @@ Criado em **11/12/2026**. Referência inicial do código: `2730b50`.
 
 Este arquivo organiza as próximas explorações. Os critérios novos abaixo são **propostas para os próximos experimentos**, não resultados alcançados nem funcionalidades já implementadas. O [plano anterior](PLANO-IMPLEMENTACAO.md) e os relatórios permanecem como histórico; este passa a orientar a ordem das explorações de arquitetura.
 
+## Fechamento da rodada multivista
+
+1. [Controles conhecidos](CONTROLES-COERENTES-E-ATLAS.md). Quatro malhas com oito vistas cada, duas variantes de enquadramento por malha e quatro diagonais reservadas. A troca geral de enquadramento foi recusada.
+2. [Câmeras e identidade](OITO-REFERENCIAS.md). Nos 240 pares sintéticos o desvio epipolar máximo ficou abaixo de 0,000001 px. Nas pranchas desenhadas, apenas uma das vinte projeções faciais passou pela revisão. Deformação suspensa até confirmação independente das marcações.
+3. [Aparência e redução](DETALHES-LOD.md). Transferência de pintura insuficiente nos quatro controles. A preservação opcional de topologia melhorou profundidade e contorno nos 120 pares medidos contra o mestre.
+4. [Validação independente](CHALEIRA.md). Duas gerações da chaleira passaram diretamente e uma exigiu ensaio separado após recusa. As três séries foram verificadas no Godot. A próxima hipótese é revisar as marcações com anotação independente antes de alterar a geometria facial.
+
 ## 1. Diagnóstico que orienta a mudança
 
 | Eixo | Evidência atual | Implicação para o plano |

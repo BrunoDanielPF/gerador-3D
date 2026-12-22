@@ -1,0 +1,87 @@
+{
+  "status": "completed",
+  "engine_version": "4.7.1.stable.official.a13da4feb",
+  "import_exit_code": 0,
+  "verify_exit_code": 0,
+  "passed": true,
+  "asset_count": 3,
+  "runtime_errors": [],
+  "input_sha256": {
+    "model.glb": "2d44f54b858f5d442dd46434ec3731e59b660fc528518ec51c431d652fa8e6b5",
+    "model-lod1.glb": "42953be0b810c7b0f977691e421c72c235dd5f3dd1bad105bd5b91eb47884796",
+    "model-lod2.glb": "b34c1d7f8f9159ac0127a0436ed41175f6ac5c08d7d9d84095b9cf7e1a3d49a2"
+  },
+  "code_sha256": {
+    "scripts/verify_study_godot.py": "99095142503e275f1d49cf295a353c984846143dd5a8df026c8582aad6a1460b",
+    "app/godot_delivery.py": "b155e2566f4e9afbdca4abf957448afc422fe29d42ea450f6bbd61aa25622d0b"
+  },
+  "verification": {
+    "assets": [
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-00.glb",
+        "textured_surfaces": 1,
+        "triangles": 20000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-01.glb",
+        "textured_surfaces": 1,
+        "triangles": 10000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-02.glb",
+        "textured_surfaces": 1,
+        "triangles": 5000,
+        "vertex_colored_surfaces": 0
+      }
+    ],
+    "passed": true
+  },
+  "delivery_material_adaptations": 0,
+  "delivery_sha256": {
+    "res://assets/asset-00.glb": "2d44f54b858f5d442dd46434ec3731e59b660fc528518ec51c431d652fa8e6b5",
+    "res://assets/asset-01.glb": "42953be0b810c7b0f977691e421c72c235dd5f3dd1bad105bd5b91eb47884796",
+    "res://assets/asset-02.glb": "b34c1d7f8f9159ac0127a0436ed41175f6ac5c08d7d9d84095b9cf7e1a3d49a2"
+  },
+  "source_unchanged": true,
+  "limitation": "Headless import and structural/material validation; no interactive gameplay, mobile/browser performance or visual-fidelity approval.",
+  "dense_faces": 234680,
+  "master_sha256": "906989c19e0f37ae517303ee0159305e3ecb6054ece7369e428882cf8a3a81ed",
+  "package_sha256": "fd233ee153bb8702875c95cbf60c88f472a16cf55e0732c66861f1c8651a8ccd",
+  "validation": [
+    {
+      "method": "topology-preserving quadrics",
+      "after_closed": true,
+      "removed_collapsed_faces": 4,
+      "components": 1,
+      "euler": 0,
+      "after_triangles": 20000
+    },
+    {
+      "method": "topology-preserving quadrics",
+      "after_closed": true,
+      "removed_collapsed_faces": 4,
+      "components": 1,
+      "euler": 0,
+      "after_triangles": 10000
+    },
+    {
+      "method": "topology-preserving quadrics",
+      "after_closed": true,
+      "removed_collapsed_faces": 4,
+      "components": 1,
+      "euler": 0,
+      "after_triangles": 5000
+    }
+  ]
+}

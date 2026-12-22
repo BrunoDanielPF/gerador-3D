@@ -96,6 +96,11 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
     transform=godot_transform(source,size_m)
     normalized=source.copy();normalized.apply_transform(transform)
     normalized.export(folder/'model-high.glb',file_type='glb',include_normals=True)
+    if topology_mode:
+        from .collapsed_faces import closed_reduction_source
+        reduction_source, collapsed_count = closed_reduction_source(source)
+        if collapsed_count:
+            notify(80, f'{collapsed_count} faces sem área excluídas apenas da cópia para redução.')
     thin_reducer=None
     if not faithful and (settings or {}).get('preserve_thin_parts') and not lod_builder:
         from .thin_parts import ThicknessReducer
@@ -107,10 +112,11 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
         notify(81+index*4,f'Preparando geometria e textura do nível {index}…')
         if topology_mode:
             from .topology_lod import reduce_closed
-            mesh=reduce_closed(source,target)
+            mesh=reduce_closed(reduction_source,target)
             if source.visual.kind=='vertex':
                 mesh.visual.vertex_colors=source.visual.vertex_colors[cKDTree(source.vertices).query(mesh.vertices)[1]]
             mesh.metadata['reduction_validation']=dict(method='topology-preserving quadrics',after_closed=True,
+                removed_collapsed_faces=collapsed_count,
                 components=int(mesh.body_count),euler=int(mesh.euler_number),after_triangles=len(mesh.faces))
         else:
             mesh = source.copy() if faithful else (lod_builder(source,target,index) if lod_builder else simplify_colored(source, target,reducer=thin_reducer))
@@ -140,7 +146,7 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
             mesh.export(folder/name, file_type="glb", include_normals=True)
         if topology_mode:
             from .topology_lod import verify_export
-            verify_export(source,folder/name,target)
+            verify_export(reduction_source,folder/name,target)
         record={"file":name,"triangles":len(mesh.faces),"vertices":len(mesh.vertices),"bytes":(folder/name).stat().st_size}
         if reduction_validation:record['reduction_validation']=reduction_validation
         if appearance is not None:record.update(appearance.last_stats)

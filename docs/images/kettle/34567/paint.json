@@ -1,0 +1,478 @@
+{
+  "master": {
+    "faces": 243456,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "watertight": true,
+    "consistent": true
+  },
+  "filled": 33172,
+  "levels": {
+    "0": {
+      "topology": {
+        "faces": 24000,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "watertight": true,
+        "consistent": true
+      },
+      "gain": 0.4021559428504978,
+      "scores": {
+        "front": [
+          {
+            "rgb": 0.0018831234633061307,
+            "gradient": 0.001180048338888544,
+            "detail": 0.0032382989302277565
+          },
+          {
+            "rgb": 0.003212448153641496,
+            "gradient": 0.0019535484465906857,
+            "detail": 0.003768102265894413
+          }
+        ],
+        "front_left": [
+          {
+            "rgb": 0.03226612365352091,
+            "gradient": 0.003930702715082098,
+            "detail": 0.003920255694538355
+          },
+          {
+            "rgb": 0.015261891704712302,
+            "gradient": 0.004608962700841793,
+            "detail": 0.0043933154083788395
+          }
+        ],
+        "left": [
+          {
+            "rgb": 0.008860590961224126,
+            "gradient": 0.004663298019362789,
+            "detail": 0.0043217516504228115
+          },
+          {
+            "rgb": 0.009771028964843324,
+            "gradient": 0.005360266324568121,
+            "detail": 0.0049096462316811085
+          }
+        ],
+        "back_left": [
+          {
+            "rgb": 0.026931978100989035,
+            "gradient": 0.0028209898057638193,
+            "detail": 0.003375421743839979
+          },
+          {
+            "rgb": 0.009504388648564802,
+            "gradient": 0.003515888389978527,
+            "detail": 0.0038975549396127462
+          }
+        ],
+        "back": [
+          {
+            "rgb": 0.0015792900561360276,
+            "gradient": 0.0010731443966826017,
+            "detail": 0.002314591081812978
+          },
+          {
+            "rgb": 0.002688181183978665,
+            "gradient": 0.001801705239069189,
+            "detail": 0.002901269355788827
+          }
+        ],
+        "back_right": [
+          {
+            "rgb": 0.01918947130233867,
+            "gradient": 0.003033163119405346,
+            "detail": 0.00336993089877069
+          },
+          {
+            "rgb": 0.015241817143807753,
+            "gradient": 0.00391060746406873,
+            "detail": 0.00421452010050416
+          }
+        ],
+        "right": [
+          {
+            "rgb": 0.0035163331222801695,
+            "gradient": 0.0012006821268586451,
+            "detail": 0.002628511982038617
+          },
+          {
+            "rgb": 0.004782959248393437,
+            "gradient": 0.002041514320480515,
+            "detail": 0.003266035346314311
+          }
+        ],
+        "front_right": [
+          {
+            "rgb": 0.02654879722232384,
+            "gradient": 0.00445699889556576,
+            "detail": 0.004161350894719362
+          },
+          {
+            "rgb": 0.022727487853158035,
+            "gradient": 0.005242037628400419,
+            "detail": 0.0049379486590623856
+          }
+        ]
+      },
+      "transfer": {
+        "texel_centers": true,
+        "transferred_fraction": 0.9998683062538067,
+        "fallback_fraction": 0.00013169374619322765,
+        "maximum_distance": 0.03860413432121277,
+        "normal_cosine": 0.8,
+        "limitation": "Distance and normal agreement only; nearby components are not semantically identified. Fallback uses baseline observations."
+      }
+    },
+    "1": {
+      "topology": {
+        "faces": 12000,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "watertight": true,
+        "consistent": true
+      },
+      "gain": 0.39989116539680014,
+      "scores": {
+        "front": [
+          {
+            "rgb": 0.0030176230921445976,
+            "gradient": 0.0016485996245701683,
+            "detail": 0.003279391210526228
+          },
+          {
+            "rgb": 0.0037925176646575183,
+            "gradient": 0.002161757186832149,
+            "detail": 0.003673417493700981
+          }
+        ],
+        "front_left": [
+          {
+            "rgb": 0.03255842285351682,
+            "gradient": 0.004079500759696378,
+            "detail": 0.003952662460505962
+          },
+          {
+            "rgb": 0.015456510735330085,
+            "gradient": 0.00471060060476536,
+            "detail": 0.004389123059809208
+          }
+        ],
+        "left": [
+          {
+            "rgb": 0.010315820214450582,
+            "gradient": 0.005118296185269655,
+            "detail": 0.004528770688921213
+          },
+          {
+            "rgb": 0.010293152985106458,
+            "gradient": 0.005617231606987056,
+            "detail": 0.004889382980763912
+          }
+        ],
+        "back_left": [
+          {
+            "rgb": 0.027302739606431585,
+            "gradient": 0.0030221923069832135,
+            "detail": 0.0034535140730440617
+          },
+          {
+            "rgb": 0.009847033889314644,
+            "gradient": 0.003605041610255817,
+            "detail": 0.0038742509204894304
+          }
+        ],
+        "back": [
+          {
+            "rgb": 0.0024339060006434293,
+            "gradient": 0.0014358673361716968,
+            "detail": 0.0023155435919761658
+          },
+          {
+            "rgb": 0.0031476983224274315,
+            "gradient": 0.001973193545825726,
+            "detail": 0.002819961169734597
+          }
+        ],
+        "back_right": [
+          {
+            "rgb": 0.019088518331316896,
+            "gradient": 0.0031359833573998807,
+            "detail": 0.0033265575766563416
+          },
+          {
+            "rgb": 0.015369799532179384,
+            "gradient": 0.003918985065290642,
+            "detail": 0.004099622368812561
+          }
+        ],
+        "right": [
+          {
+            "rgb": 0.004674020150334677,
+            "gradient": 0.0017131714534761903,
+            "detail": 0.002837256295606494
+          },
+          {
+            "rgb": 0.0051538143731022085,
+            "gradient": 0.00225233355188234,
+            "detail": 0.0032528138253837824
+          }
+        ],
+        "front_right": [
+          {
+            "rgb": 0.026776328183944254,
+            "gradient": 0.004551929210273918,
+            "detail": 0.004175238311290741
+          },
+          {
+            "rgb": 0.022773767876536347,
+            "gradient": 0.005225932653167998,
+            "detail": 0.004834032151848078
+          }
+        ]
+      },
+      "transfer": {
+        "texel_centers": true,
+        "transferred_fraction": 0.998339409584626,
+        "fallback_fraction": 0.001660590415374048,
+        "maximum_distance": 0.03860413432121277,
+        "normal_cosine": 0.8,
+        "limitation": "Distance and normal agreement only; nearby components are not semantically identified. Fallback uses baseline observations."
+      }
+    },
+    "2": {
+      "topology": {
+        "faces": 6000,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "watertight": true,
+        "consistent": true
+      },
+      "gain": 0.3968148942677233,
+      "scores": {
+        "front": [
+          {
+            "rgb": 0.005544402923471464,
+            "gradient": 0.0029721403291052178,
+            "detail": 0.003382694674655795
+          },
+          {
+            "rgb": 0.005882521993907858,
+            "gradient": 0.003152549429354259,
+            "detail": 0.003564392914995551
+          }
+        ],
+        "front_left": [
+          {
+            "rgb": 0.03395914252963663,
+            "gradient": 0.004548820614081616,
+            "detail": 0.003935030661523342
+          },
+          {
+            "rgb": 0.01605488454862347,
+            "gradient": 0.004891848214897186,
+            "detail": 0.0041803051717579365
+          }
+        ],
+        "left": [
+          {
+            "rgb": 0.013393190068285517,
+            "gradient": 0.005907668876367156,
+            "detail": 0.004600975196808577
+          },
+          {
+            "rgb": 0.011379037611444083,
+            "gradient": 0.0060897375017538455,
+            "detail": 0.00472457567229867
+          }
+        ],
+        "back_left": [
+          {
+            "rgb": 0.028913711294382843,
+            "gradient": 0.0033262010750249506,
+            "detail": 0.0033872441854327917
+          },
+          {
+            "rgb": 0.010619580803317387,
+            "gradient": 0.003731278694090715,
+            "detail": 0.003693800652399659
+          }
+        ],
+        "back": [
+          {
+            "rgb": 0.003939196467180181,
+            "gradient": 0.002285532341182477,
+            "detail": 0.0025263407733291388
+          },
+          {
+            "rgb": 0.004126119321222377,
+            "gradient": 0.0023973156141000036,
+            "detail": 0.002611069940030575
+          }
+        ],
+        "back_right": [
+          {
+            "rgb": 0.020427696333003866,
+            "gradient": 0.0038002187162131705,
+            "detail": 0.003346632467582822
+          },
+          {
+            "rgb": 0.01649164404529583,
+            "gradient": 0.0043330349544471935,
+            "detail": 0.0039005628786981106
+          }
+        ],
+        "right": [
+          {
+            "rgb": 0.006679168584271285,
+            "gradient": 0.002855689142406769,
+            "detail": 0.003033056389540434
+          },
+          {
+            "rgb": 0.006752195772761708,
+            "gradient": 0.0030428289086317133,
+            "detail": 0.0032141455449163914
+          }
+        ],
+        "front_right": [
+          {
+            "rgb": 0.02768673201079581,
+            "gradient": 0.005144443292955591,
+            "detail": 0.004130715504288673
+          },
+          {
+            "rgb": 0.023779766132097334,
+            "gradient": 0.005652692426005809,
+            "detail": 0.00472842575982213
+          }
+        ]
+      },
+      "transfer": {
+        "texel_centers": true,
+        "transferred_fraction": 0.9788228421206367,
+        "fallback_fraction": 0.021177157879363223,
+        "maximum_distance": 0.03860413432121277,
+        "normal_cosine": 0.8,
+        "limitation": "Distance and normal agreement only; nearby components are not semantically identified. Fallback uses baseline observations."
+      }
+    }
+  },
+  "protocol": "19f797c393aca9759e7898a248d4f74947832e9db0127ae698091e78c6297000",
+  "shape": {
+    "front": {
+      "valid": true,
+      "iou": 0.9089315864840026,
+      "contour_pixels": 3.087445760533397,
+      "thin_recall": null,
+      "thin_samples": 0,
+      "reference_pixels": 44580,
+      "rendered_pixels": 44737
+    },
+    "front_left": {
+      "valid": true,
+      "iou": 0.8910349056190602,
+      "contour_pixels": 4.100595801059842,
+      "thin_recall": null,
+      "thin_samples": 0,
+      "reference_pixels": 42497,
+      "rendered_pixels": 43859
+    },
+    "left": {
+      "valid": true,
+      "iou": 0.9188926663428849,
+      "contour_pixels": 4.135211625270301,
+      "thin_recall": null,
+      "thin_samples": 1,
+      "reference_pixels": 36286,
+      "rendered_pixels": 38783
+    },
+    "back_left": {
+      "valid": true,
+      "iou": 0.8908785185508702,
+      "contour_pixels": 4.097813229083723,
+      "thin_recall": null,
+      "thin_samples": 0,
+      "reference_pixels": 42645,
+      "rendered_pixels": 43944
+    },
+    "back": {
+      "valid": true,
+      "iou": 0.9107556841142566,
+      "contour_pixels": 3.0243529516411245,
+      "thin_recall": null,
+      "thin_samples": 0,
+      "reference_pixels": 44804,
+      "rendered_pixels": 45034
+    },
+    "back_right": {
+      "valid": true,
+      "iou": 0.9421509272059875,
+      "contour_pixels": 2.956044986609757,
+      "thin_recall": null,
+      "thin_samples": 0,
+      "reference_pixels": 40625,
+      "rendered_pixels": 40856
+    },
+    "right": {
+      "valid": true,
+      "iou": 0.9130343835795529,
+      "contour_pixels": 4.396885627787817,
+      "thin_recall": null,
+      "thin_samples": 1,
+      "reference_pixels": 35341,
+      "rendered_pixels": 37823
+    },
+    "front_right": {
+      "valid": true,
+      "iou": 0.9437001174412195,
+      "contour_pixels": 2.8987090622907914,
+      "thin_recall": null,
+      "thin_samples": 0,
+      "reference_pixels": 40518,
+      "rendered_pixels": 40579
+    }
+  },
+  "master_rgb": {
+    "front": {
+      "rgb": 0.0024672323184798664,
+      "gradient": 0.0015932647383781278,
+      "detail": 0.003530125366523862
+    },
+    "front_left": {
+      "rgb": 0.014569891849953725,
+      "gradient": 0.004315151914274037,
+      "detail": 0.0041504199616611
+    },
+    "left": {
+      "rgb": 0.00903375586619695,
+      "gradient": 0.005025691415021653,
+      "detail": 0.004661449231207371
+    },
+    "back_left": {
+      "rgb": 0.008865119815425229,
+      "gradient": 0.0032529681040353556,
+      "detail": 0.0036683385260403156
+    },
+    "back": {
+      "rgb": 0.0017993919999364021,
+      "gradient": 0.0013612899343353245,
+      "detail": 0.0025614702608436346
+    },
+    "back_right": {
+      "rgb": 0.014537507813402194,
+      "gradient": 0.003536539897165047,
+      "detail": 0.003922825213521719
+    },
+    "right": {
+      "rgb": 0.00398911479957241,
+      "gradient": 0.0016273906223748527,
+      "detail": 0.0029649713542312384
+    },
+    "front_right": {
+      "rgb": 0.022100090477650325,
+      "gradient": 0.004948476352464727,
+      "detail": 0.004707210697233677
+    }
+  },
+  "rgb_gate": true
+}
