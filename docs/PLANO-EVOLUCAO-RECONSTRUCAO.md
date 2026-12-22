@@ -350,3 +350,7 @@ A [seleção por raios](OITO-REFERENCIAS.md#seleção-inicial-por-raios) confirm
 ### Registro dos contornos
 
 [Registro integral e restrito](OITO-REFERENCIAS.md#registro-da-referência-antes-da-pintura) avaliados sem promoção. O preenchimento recuperou 22.186 texels, com regressão no baú. Próxima hipótese — estimar a cor das regiões sem cobertura pela continuidade da superfície e bloquear a propagação entre componentes.
+
+### Continuidade de pintura
+
+[Três estratégias de preenchimento](OITO-REFERENCIAS.md#continuidade-da-superfície-e-vistas-adicionais) recusadas após regressão no baú. Próximo controle — avaliar a pintura em superfícies de cor conhecida, separando a perda por falta de observação do erro de alinhamento dos desenhos.

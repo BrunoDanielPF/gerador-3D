@@ -331,3 +331,24 @@ A coluna de máscaras mede a redução dos pixels divergentes nas quatro entrada
 Em cada linha, o recorte ampliado corresponde à maior mudança média em uma janela de 48 × 48 px entre as diagonais. As áreas marrons uniformes incluem a cor de reserva do experimento. O registro completo reduziu o erro RGB em 13 de 16 diagonais. A variante restrita melhorou 12 de 16, mas elevou o erro médio de gradiente em três modelos. Na traseira do baú, uma faixa vertical ocupa uma região de madeira contínua na referência. **Ambas as variantes permanecem experimentais**. A concordância de silhuetas não garante correspondência dos detalhes internos.
 
 Reprodução com `python scripts/audit_master_seams.py --register` e `python scripts/audit_master_seams.py --fill`. [Medições do registro](images/master-registration/results.json) e [medições das lacunas](images/master-fill/results.json).
+
+## Continuidade da superfície e vistas adicionais
+
+![Referência, pintura por quatro vistas e propagação pela superfície](images/master-geodesic/details.png)
+
+A primeira estratégia propaga cor entre triângulos que compartilham uma aresta após a união de vértices com posição idêntica. A distância máxima ponderada é 3,5% da maior dimensão. Mudanças bruscas de normal e identificadores de peça diferentes interrompem a propagação. Os identificadores só atuam quando disponíveis. Peças fundidas sem essa informação ainda podem trocar cor. A execução verificou que as amostras originalmente observadas permaneceram idênticas.
+
+A segunda estratégia oculta amostras junto às lacunas e exige que a estimativa na face de origem supere a cor de reserva por mais de 0,04 em erro RGB médio. A terceira usa as quatro vistas cardinais e três diagonais para completar lacunas. A diagonal avaliada fica fora da pintura a cada rodada. Os quatro resultados dessa terceira estratégia vêm de quatro pinturas distintas por objeto. As câmeras continuam sendo as do estudo E03.
+
+Variação relativa do erro RGB médio contra os desenhos nas quatro diagonais, em comparação com a pintura básica de quatro vistas de cada execução. Valores negativos indicam melhora. A diferença absoluta máxima entre as métricas de base das execuções foi inferior a 0,0000024 após uniformizar a rasterização.
+
+| Modelo | Lacunas preenchidas pela superfície | Superfície | Com validação local | Sete vistas |
+|---|---:|---:|---:|---:|
+| [Pescador](images/master-seven/fisher.jpg) | 32.503 / 44.280 | −2,044% | −2,044% | −0,659% |
+| [Gato](images/master-seven/cat.jpg) | 16.775 / 40.113 | −0,602% | −0,155% | −0,069% |
+| [Capivara](images/master-seven/capy.jpg) | 17.563 / 44.628 | −0,425% | −0,143% | −0,062% |
+| [Baú](images/master-seven/chest.jpg) | 21.658 / 64.545 | +0,903% | +0,259% | +1,376% |
+
+O preenchimento por superfície atingiu 88.499 texels. A validação local reduziu a cobertura para 42.584 e deixou manchas nos recortes. No baú, as sete vistas elevaram o erro de gradiente em 15,16% e pioraram o erro RGB nas quatro diagonais. **As três variantes foram recusadas para produção**. A cobertura adicional não garante correspondência correta de materiais.
+
+Reprodução local com `python scripts/audit_master_seams.py --geodesic`, `python scripts/audit_master_seams.py --guarded` e `python scripts/audit_master_seven.py`. [Recortes com validação](images/master-guarded/details.png) e medições por [superfície](images/master-geodesic/results.json), [validação local](images/master-guarded/results.json) e [sete vistas](images/master-seven/results.json).

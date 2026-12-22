@@ -41,6 +41,16 @@ def main():
     if fill:
         dest=dest.parent/'master-fill'
         title='Só lacunas'
+    guarded='--guarded' in sys.argv
+    geodesic='--geodesic' in sys.argv or guarded
+    if geodesic:
+        if align:
+            raise ValueError('Run one experiment at a time')
+        dest=dest.parent/'master-geodesic'
+        title='Superfície'
+    if guarded:
+        dest=dest.parent/'master-guarded'
+        title='Com validação'
     dest.mkdir(exist_ok=True)
     from scipy.ndimage import uniform_filter
     from PIL import ImageDraw
@@ -59,7 +69,7 @@ def main():
                for r in ROLES if r not in RESERVED}
         path=ROOT/'data/experiments/master-atlas-v1'/case/'master/model.glb'
         mesh=trimesh.load(path,force='mesh',process=False)
-        pos,norm=rasterize_uv(mesh,mesh.faces,mesh.visual.uv,np.arange(len(mesh.vertices)),1024)
+        pos,norm=rasterize_uv(mesh,mesh.faces,mesh.visual.uv,np.arange(len(mesh.vertices)),1024,record_faces=geodesic)
         mask=pos[:,:,3]>.5
         normals=norm[mask,:3]
         normals/=np.maximum(np.linalg.norm(normals,axis=1,keepdims=True),1e-8)
@@ -67,7 +77,9 @@ def main():
         observations=list(sampler.observations(pos[mask,:3],normals))
         colors=np.stack([o[1] for o in observations],axis=1)
         weights=np.stack([o[2] for o in observations],axis=1)
-        if align:
+        if geodesic:
+            labels,stats=weights.argmax(axis=1),{}
+        elif align:
             alternate,stats=registered(sampler,pos[mask,:3],normals)
             labels=np.stack([o[2] for o in alternate],axis=1).argmax(axis=1)
         else:
@@ -88,6 +100,12 @@ def main():
             if fill and key=='candidate':
                 selected[original_valid]=original_colors[original_valid]
                 stats['coverage']=dict(missing=int((~original_valid).sum()),filled=int(((~original_valid)&(weights.max(axis=1)>.0001)).sum()))
+            if geodesic and key=='candidate':
+                from app.geodesic_paint import complete
+                faces=np.rint(norm[mask,3]-1).astype(int)
+                selected,filled=complete(mesh,faces,original_valid,selected,validate=guarded)
+                np.testing.assert_array_equal(selected[original_valid],original_colors[original_valid])
+                stats=dict(missing=int((~original_valid).sum()),filled=int(filled.sum()))
             tex[mask]=selected
             tex[edge]=tex[nearest[0][edge],nearest[1][edge]]
             mesh.visual.material.baseColorTexture=Image.fromarray(np.uint8(np.clip(tex[::-1],0,1)*255))

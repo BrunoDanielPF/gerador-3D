@@ -126,6 +126,8 @@ A seleção de cores por vizinhança UV reduziu as transições fortes entre vis
 
 O registro dos contornos antes da pintura reduziu o erro RGB em 13 das 16 diagonais reservadas. O baú apresentou a maior melhora no alinhamento das máscaras e uma regressão na pintura. [Comparação entre registro integral e preenchimento de lacunas](docs/OITO-REFERENCIAS.md#registro-da-referência-antes-da-pintura).
 
+A propagação pela superfície preencheu 88.499 texels sem alterar as amostras observadas. O erro RGB médio caiu nos três personagens e subiu 0,90% no baú. [Comparação com validação local e sete vistas](docs/OITO-REFERENCIAS.md#continuidade-da-superfície-e-vistas-adicionais).
+
 ## Como uma referência vira um modelo
 
 A sequência utiliza o **pescador**, com oito vistas, como estudo principal. Os recortes documentam entradas, diagnósticos e renderizações reais, incluindo as limitações observadas no protótipo.
