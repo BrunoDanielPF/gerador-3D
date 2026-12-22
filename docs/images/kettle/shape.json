@@ -1,0 +1,201 @@
+{
+  "stats": {
+    "engine": "Hunyuan3D-2mv Turbo",
+    "weights_revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+    "framing": "native",
+    "steps": 8,
+    "resolution": 256,
+    "seed": 12345,
+    "seconds": 92.44,
+    "peak_torch_allocated_mib": 2514.22,
+    "native_triangles": 236852,
+    "reduction": false,
+    "fragment_cleanup": false,
+    "coordinate_system": "Y-up",
+    "conditioning_transform": null
+  },
+  "placement": {
+    "chosen": {
+      "yaw": 0,
+      "loss": 0.07246499095830619,
+      "matrix": [
+        [
+          0.9947311597222155,
+          0.0,
+          0.0,
+          0.005828657921833324
+        ],
+        [
+          0.0,
+          0.9947311597222155,
+          0.0,
+          0.0017876257958789666
+        ],
+        [
+          0.0,
+          0.0,
+          0.9947311597222155,
+          -0.00019916229853631992
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "optimizer_success": true
+    },
+    "candidates": [
+      {
+        "yaw": 0,
+        "loss": 0.07246499095830619,
+        "matrix": [
+          [
+            0.9947311597222155,
+            0.0,
+            0.0,
+            0.005828657921833324
+          ],
+          [
+            0.0,
+            0.9947311597222155,
+            0.0,
+            0.0017876257958789666
+          ],
+          [
+            0.0,
+            0.0,
+            0.9947311597222155,
+            -0.00019916229853631992
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "optimizer_success": true
+      },
+      {
+        "yaw": 90,
+        "loss": 0.22863564238661446,
+        "matrix": [
+          [
+            6.018845334241441e-17,
+            0.0,
+            0.9829520378336015,
+            0.02269335230323799
+          ],
+          [
+            0.0,
+            0.9829520378336015,
+            0.0,
+            -0.008984514548471035
+          ],
+          [
+            -0.9829520378336015,
+            0.0,
+            6.018845334241441e-17,
+            0.023999986570044235
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "optimizer_success": true
+      },
+      {
+        "yaw": 180,
+        "loss": 0.1936066555471214,
+        "matrix": [
+          [
+            -0.9640969488419306,
+            0.0,
+            1.180678242467e-16,
+            0.03536174875037417
+          ],
+          [
+            0.0,
+            0.9640969488419306,
+            0.0,
+            -0.018869737080190074
+          ],
+          [
+            -1.180678242467e-16,
+            0.0,
+            -0.9640969488419306,
+            -0.005054999027109119
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "optimizer_success": true
+      },
+      {
+        "yaw": 270,
+        "loss": 0.23250891971734794,
+        "matrix": [
+          [
+            -1.8180922745266438e-16,
+            0.0,
+            -0.9897233367163335,
+            0.01187809321926785
+          ],
+          [
+            0.0,
+            0.9897233367163335,
+            0.0,
+            -0.006451378415066021
+          ],
+          [
+            0.9897233367163335,
+            0.0,
+            -1.8180922745266438e-16,
+            -0.01916981760800785
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "optimizer_success": true
+      }
+    ],
+    "training_roles": [
+      "front",
+      "left",
+      "back",
+      "right"
+    ],
+    "reserved_used": false,
+    "limitation": "Known source bounds provide scale/center; discrete yaw chosen by training silhouettes, not semantic confirmation."
+  },
+  "winding": {
+    "changed_face_winding": 8,
+    "vertices_exact": true,
+    "triangle_surfaces_exact": true,
+    "interpretation": "Evaluation/display orientation only; no repair, decimation, vertex displacement or component deletion."
+  },
+  "aligned": "25875c7a0611d6790cb03ac75648ec1d51820dcd5927a751778e0158602b49d2",
+  "references": {
+    "front": "8c9fad1df88a7160e894dfdba0a5c9c53fa42906c988373e89794e43a7547fcf",
+    "front_left": "aca9672b79fed37955ffcf04f8172746aff350f3944d5648014561f40b07f12f",
+    "left": "954346eb88675b1960e9a680089a80725427719d39b89d9d29b02f8d4e24881a",
+    "back_left": "6631888d0073e3010d5c2491fd20c7465080acf20825d7457afdec65d5bffd4c",
+    "back": "a50c15d1dcd309c78929e67181577635bfb502232e131f769fb560a3fa0c793d",
+    "back_right": "6160713a1f0aa8e778226d9b2907701547b4ae270f6842884d1dfe8037608700",
+    "right": "81fb8dbd0aecb34d32297ff4d0d998abe59dad356c69db26560fa09f74283360",
+    "front_right": "8dad79e3265fb492b808dcef107ee0589dcc1cda6ce31dce7013e0f533136cda"
+  }
+}
