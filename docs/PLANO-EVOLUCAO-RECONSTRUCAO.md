@@ -358,3 +358,7 @@ A [seleção por raios](OITO-REFERENCIAS.md#seleção-inicial-por-raios) confirm
 ### Cores conhecidas
 
 [Controle com padrão independente da reserva](OITO-REFERENCIAS.md#controle-de-pintura-com-câmeras-conhecidas) concluído. Centro do pixel mantido como opção experimental. A validação em objeto inédito deve separar o ensaio de câmeras conhecidas do fluxo de reconstrução e importação no Godot.
+
+## Protocolo reservado da lanterna
+
+[Reconstrução, pintura, topologia e Godot](LANTERNA.md) executados com protocolo congelado antes da inferência. Sete GLBs passaram no Godot. A variante foi recusada pelo ganho de 3,77% no LOD0 e pela topologia bruta do LOD2. O exportador atual fechou 15 de 15 malhas no controle separado. A alternativa preservou também a contagem de componentes em todos os níveis. Próxima comparação prevista sobre os cinco objetos de desenvolvimento com a mesma pintura e revisão dos detalhes finos. Uma nova prova independente será necessária para outra candidata.

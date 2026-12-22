@@ -1,0 +1,312 @@
+{
+  "fisher": {
+    "source": "07c98ecbe7316c36f99c33380b287529d1ad5dc2ceea91bc32632395ca751bc0",
+    "original": {
+      "faces": 224166,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "watertight": true,
+      "consistent": true
+    },
+    "levels": {
+      "24000": {
+        "7": {
+          "faces": 24000,
+          "boundary": 0,
+          "nonmanifold": 5,
+          "watertight": false,
+          "consistent": true
+        },
+        "5": {
+          "faces": 24000,
+          "boundary": 0,
+          "nonmanifold": 0,
+          "watertight": true,
+          "consistent": true
+        }
+      },
+      "12000": {
+        "7": {
+          "faces": 12000,
+          "boundary": 0,
+          "nonmanifold": 10,
+          "watertight": false,
+          "consistent": true
+        },
+        "5": {
+          "faces": 12000,
+          "boundary": 0,
+          "nonmanifold": 2,
+          "watertight": false,
+          "consistent": true
+        }
+      },
+      "6000": {
+        "7": {
+          "faces": 6000,
+          "boundary": 0,
+          "nonmanifold": 14,
+          "watertight": false,
+          "consistent": true
+        },
+        "5": {
+          "faces": 6000,
+          "boundary": 0,
+          "nonmanifold": 4,
+          "watertight": false,
+          "consistent": true
+        }
+      }
+    }
+  },
+  "cat": {
+    "source": "4c97342b27a6a1c23f2be5449441dfac4aa282f67a19b891463735f2cc714f28",
+    "original": {
+      "faces": 490578,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "watertight": true,
+      "consistent": true
+    },
+    "levels": {
+      "24000": {
+        "7": {
+          "faces": 24000,
+          "boundary": 0,
+          "nonmanifold": 1,
+          "watertight": false,
+          "consistent": true
+        },
+        "5": {
+          "faces": 24000,
+          "boundary": 0,
+          "nonmanifold": 2,
+          "watertight": false,
+          "consistent": true
+        }
+      },
+      "12000": {
+        "7": {
+          "faces": 12000,
+          "boundary": 0,
+          "nonmanifold": 2,
+          "watertight": false,
+          "consistent": true
+        },
+        "5": {
+          "faces": 12000,
+          "boundary": 0,
+          "nonmanifold": 1,
+          "watertight": false,
+          "consistent": true
+        }
+      },
+      "6000": {
+        "7": {
+          "faces": 6000,
+          "boundary": 0,
+          "nonmanifold": 3,
+          "watertight": false,
+          "consistent": true
+        },
+        "5": {
+          "faces": 6000,
+          "boundary": 0,
+          "nonmanifold": 1,
+          "watertight": false,
+          "consistent": true
+        }
+      }
+    }
+  },
+  "capy": {
+    "source": "2a050d84d54f341dd85f84e7d4c627feedb040e99044e7836ed260e7c6431535",
+    "original": {
+      "faces": 497708,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "watertight": true,
+      "consistent": true
+    },
+    "levels": {
+      "24000": {
+        "7": {
+          "faces": 24000,
+          "boundary": 0,
+          "nonmanifold": 7,
+          "watertight": false,
+          "consistent": true
+        },
+        "5": {
+          "faces": 24000,
+          "boundary": 0,
+          "nonmanifold": 1,
+          "watertight": false,
+          "consistent": true
+        }
+      },
+      "12000": {
+        "7": {
+          "faces": 12000,
+          "boundary": 0,
+          "nonmanifold": 2,
+          "watertight": false,
+          "consistent": true
+        },
+        "5": {
+          "faces": 12000,
+          "boundary": 0,
+          "nonmanifold": 2,
+          "watertight": false,
+          "consistent": true
+        }
+      },
+      "6000": {
+        "7": {
+          "faces": 6000,
+          "boundary": 0,
+          "nonmanifold": 3,
+          "watertight": false,
+          "consistent": true
+        },
+        "5": {
+          "faces": 6000,
+          "boundary": 0,
+          "nonmanifold": 4,
+          "watertight": false,
+          "consistent": true
+        }
+      }
+    }
+  },
+  "chest": {
+    "source": "3261264c761b96334c638bfb19d5e5e779f498177160ee3f621af48983493b46",
+    "original": {
+      "faces": 373196,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "watertight": true,
+      "consistent": true
+    },
+    "levels": {
+      "24000": {
+        "7": {
+          "faces": 24000,
+          "boundary": 0,
+          "nonmanifold": 0,
+          "watertight": true,
+          "consistent": true
+        },
+        "5": {
+          "faces": 24000,
+          "boundary": 0,
+          "nonmanifold": 0,
+          "watertight": true,
+          "consistent": true
+        }
+      },
+      "12000": {
+        "7": {
+          "faces": 12000,
+          "boundary": 0,
+          "nonmanifold": 1,
+          "watertight": false,
+          "consistent": true
+        },
+        "5": {
+          "faces": 12000,
+          "boundary": 0,
+          "nonmanifold": 0,
+          "watertight": true,
+          "consistent": true
+        }
+      },
+      "6000": {
+        "7": {
+          "faces": 6000,
+          "boundary": 0,
+          "nonmanifold": 3,
+          "watertight": false,
+          "consistent": true
+        },
+        "5": {
+          "faces": 6000,
+          "boundary": 0,
+          "nonmanifold": 0,
+          "watertight": true,
+          "consistent": true
+        }
+      }
+    }
+  },
+  "lantern": {
+    "source": "eda3eba90400d74c9ad7472799c9701a3b6406a6852ba1f83ce0f303676b5884",
+    "original": {
+      "faces": 328828,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "watertight": true,
+      "consistent": true
+    },
+    "levels": {
+      "24000": {
+        "7": {
+          "faces": 24000,
+          "boundary": 0,
+          "nonmanifold": 0,
+          "watertight": true,
+          "consistent": true
+        },
+        "5": {
+          "faces": 24000,
+          "boundary": 0,
+          "nonmanifold": 0,
+          "watertight": true,
+          "consistent": true
+        }
+      },
+      "12000": {
+        "7": {
+          "faces": 12000,
+          "boundary": 0,
+          "nonmanifold": 0,
+          "watertight": true,
+          "consistent": true
+        },
+        "5": {
+          "faces": 12000,
+          "boundary": 0,
+          "nonmanifold": 0,
+          "watertight": true,
+          "consistent": true
+        }
+      },
+      "6000": {
+        "7": {
+          "faces": 6000,
+          "boundary": 0,
+          "nonmanifold": 3,
+          "watertight": false,
+          "consistent": true
+        },
+        "5": {
+          "faces": 6000,
+          "boundary": 0,
+          "nonmanifold": 0,
+          "watertight": true,
+          "consistent": true
+        }
+      }
+    }
+  },
+  "export": {
+    "digest": "4361655f58b3a4221cd2239307c4822e720312c3621b38eced385cd5fb82b0d5",
+    "topology": {
+      "faces": 6000,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "watertight": true,
+      "consistent": true
+    }
+  }
+}

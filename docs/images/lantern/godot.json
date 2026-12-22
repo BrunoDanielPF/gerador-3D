@@ -1,0 +1,102 @@
+{
+  "status": "completed",
+  "engine_version": "4.7.1.stable.official.a13da4feb",
+  "import_exit_code": 0,
+  "verify_exit_code": 0,
+  "passed": true,
+  "asset_count": 7,
+  "runtime_errors": [],
+  "input_sha256": {
+    "master/model.glb": "f3a202df021117dabf757efdc3f980401fa4f8d61f0f5f8dc750825f56e6c39e",
+    "direct/model.glb": "6a9352815a7f4e282348b48492a458344b697276b6fdf01e1e636e72bd6bae14",
+    "direct/model-lod1.glb": "3790faa66e068cbf7f882fe85e33c507865502d3607b712e9055531f6185cb77",
+    "direct/model-lod2.glb": "ed22b5f67feecfddef9799b1ddd871fd18aefa5ae8b7ad1291f960fb6465e778",
+    "transfer/model.glb": "026fe2e63620ed8b66e9b5e7e64cda59dce4512b4db85d2e3a41b27d51e7b5fd",
+    "transfer/model-lod1.glb": "c746f78fbf91b37566825664340f87cb5de13de5579023d9c56c18ebf344bac6",
+    "transfer/model-lod2.glb": "41475ad0b3ce034179081d140ec8943fb2a08e085f2515192efe68842ccbdbba"
+  },
+  "code_sha256": {
+    "scripts/verify_study_godot.py": "99095142503e275f1d49cf295a353c984846143dd5a8df026c8582aad6a1460b",
+    "app/godot_delivery.py": "b155e2566f4e9afbdca4abf957448afc422fe29d42ea450f6bbd61aa25622d0b"
+  },
+  "verification": {
+    "assets": [
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-00.glb",
+        "textured_surfaces": 1,
+        "triangles": 328828,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-01.glb",
+        "textured_surfaces": 1,
+        "triangles": 24000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-02.glb",
+        "textured_surfaces": 1,
+        "triangles": 12000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-03.glb",
+        "textured_surfaces": 1,
+        "triangles": 6000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-04.glb",
+        "textured_surfaces": 1,
+        "triangles": 24000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-05.glb",
+        "textured_surfaces": 1,
+        "triangles": 12000,
+        "vertex_colored_surfaces": 0
+      },
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-06.glb",
+        "textured_surfaces": 1,
+        "triangles": 6000,
+        "vertex_colored_surfaces": 0
+      }
+    ],
+    "passed": true
+  },
+  "delivery_material_adaptations": 0,
+  "delivery_sha256": {
+    "res://assets/asset-00.glb": "f3a202df021117dabf757efdc3f980401fa4f8d61f0f5f8dc750825f56e6c39e",
+    "res://assets/asset-01.glb": "6a9352815a7f4e282348b48492a458344b697276b6fdf01e1e636e72bd6bae14",
+    "res://assets/asset-02.glb": "3790faa66e068cbf7f882fe85e33c507865502d3607b712e9055531f6185cb77",
+    "res://assets/asset-03.glb": "ed22b5f67feecfddef9799b1ddd871fd18aefa5ae8b7ad1291f960fb6465e778",
+    "res://assets/asset-04.glb": "026fe2e63620ed8b66e9b5e7e64cda59dce4512b4db85d2e3a41b27d51e7b5fd",
+    "res://assets/asset-05.glb": "c746f78fbf91b37566825664340f87cb5de13de5579023d9c56c18ebf344bac6",
+    "res://assets/asset-06.glb": "41475ad0b3ce034179081d140ec8943fb2a08e085f2515192efe68842ccbdbba"
+  },
+  "source_unchanged": true,
+  "limitation": "Headless import and structural/material validation; no interactive gameplay, mobile/browser performance or visual-fidelity approval."
+}

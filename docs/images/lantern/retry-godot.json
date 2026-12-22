@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "engine_version": "4.7.1.stable.official.a13da4feb",
+  "import_exit_code": 0,
+  "verify_exit_code": 0,
+  "passed": true,
+  "asset_count": 1,
+  "runtime_errors": [],
+  "input_sha256": {
+    "retry/model-lod2.glb": "4361655f58b3a4221cd2239307c4822e720312c3621b38eced385cd5fb82b0d5"
+  },
+  "code_sha256": {
+    "scripts/verify_study_godot.py": "99095142503e275f1d49cf295a353c984846143dd5a8df026c8582aad6a1460b",
+    "app/godot_delivery.py": "b155e2566f4e9afbdca4abf957448afc422fe29d42ea450f6bbd61aa25622d0b"
+  },
+  "verification": {
+    "assets": [
+      {
+        "loaded": true,
+        "meshes": 1,
+        "passed": true,
+        "path": "res://assets/asset-00.glb",
+        "textured_surfaces": 1,
+        "triangles": 6000,
+        "vertex_colored_surfaces": 0
+      }
+    ],
+    "passed": true
+  },
+  "delivery_material_adaptations": 0,
+  "delivery_sha256": {
+    "res://assets/asset-00.glb": "4361655f58b3a4221cd2239307c4822e720312c3621b38eced385cd5fb82b0d5"
+  },
+  "source_unchanged": true,
+  "limitation": "Headless import and structural/material validation; no interactive gameplay, mobile/browser performance or visual-fidelity approval."
+}

@@ -1,0 +1,192 @@
+{
+  "fisher": {
+    "source": "07c98ecbe7316c36f99c33380b287529d1ad5dc2ceea91bc32632395ca751bc0",
+    "levels": {
+      "24000": {
+        "faces": 24000,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "watertight": true,
+        "consistent": true,
+        "seconds": 2.94,
+        "volume_delta": 0.000436053415793225,
+        "components": 1,
+        "original_components": 1
+      },
+      "12000": {
+        "faces": 12000,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "watertight": true,
+        "consistent": true,
+        "seconds": 2.97,
+        "volume_delta": 0.0011984172830586948,
+        "components": 1,
+        "original_components": 1
+      },
+      "6000": {
+        "faces": 6000,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "watertight": true,
+        "consistent": true,
+        "seconds": 2.97,
+        "volume_delta": 0.0024542009515640117,
+        "components": 1,
+        "original_components": 1
+      }
+    }
+  },
+  "cat": {
+    "source": "4c97342b27a6a1c23f2be5449441dfac4aa282f67a19b891463735f2cc714f28",
+    "levels": {
+      "24000": {
+        "faces": 24000,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "watertight": true,
+        "consistent": true,
+        "seconds": 6.94,
+        "volume_delta": 0.0007063599676442323,
+        "components": 1,
+        "original_components": 1
+      },
+      "12000": {
+        "faces": 12000,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "watertight": true,
+        "consistent": true,
+        "seconds": 7.23,
+        "volume_delta": 0.0014331305725968635,
+        "components": 1,
+        "original_components": 1
+      },
+      "6000": {
+        "faces": 6000,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "watertight": true,
+        "consistent": true,
+        "seconds": 7.33,
+        "volume_delta": 0.0027858926111152815,
+        "components": 1,
+        "original_components": 1
+      }
+    }
+  },
+  "capy": {
+    "source": "2a050d84d54f341dd85f84e7d4c627feedb040e99044e7836ed260e7c6431535",
+    "levels": {
+      "24000": {
+        "faces": 24000,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "watertight": true,
+        "consistent": true,
+        "seconds": 8.05,
+        "volume_delta": 0.0006555228909933541,
+        "components": 2,
+        "original_components": 2
+      },
+      "12000": {
+        "faces": 12000,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "watertight": true,
+        "consistent": true,
+        "seconds": 12.94,
+        "volume_delta": 0.0014050892312316154,
+        "components": 2,
+        "original_components": 2
+      },
+      "6000": {
+        "faces": 6000,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "watertight": true,
+        "consistent": true,
+        "seconds": 15.48,
+        "volume_delta": 0.0025613580602181774,
+        "components": 2,
+        "original_components": 2
+      }
+    }
+  },
+  "chest": {
+    "source": "3261264c761b96334c638bfb19d5e5e779f498177160ee3f621af48983493b46",
+    "levels": {
+      "24000": {
+        "faces": 24000,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "watertight": true,
+        "consistent": true,
+        "seconds": 11.91,
+        "volume_delta": 5.566799778478071e-06,
+        "components": 1,
+        "original_components": 1
+      },
+      "12000": {
+        "faces": 12000,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "watertight": true,
+        "consistent": true,
+        "seconds": 13.08,
+        "volume_delta": 1.4289093578145895e-05,
+        "components": 1,
+        "original_components": 1
+      },
+      "6000": {
+        "faces": 6000,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "watertight": true,
+        "consistent": true,
+        "seconds": 8.69,
+        "volume_delta": 7.102576706041752e-05,
+        "components": 1,
+        "original_components": 1
+      }
+    }
+  },
+  "lantern": {
+    "source": "eda3eba90400d74c9ad7472799c9701a3b6406a6852ba1f83ce0f303676b5884",
+    "levels": {
+      "24000": {
+        "faces": 24000,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "watertight": true,
+        "consistent": true,
+        "seconds": 4.64,
+        "volume_delta": 0.00012365215688159292,
+        "components": 1,
+        "original_components": 1
+      },
+      "12000": {
+        "faces": 12000,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "watertight": true,
+        "consistent": true,
+        "seconds": 4.77,
+        "volume_delta": 0.00030275371142463037,
+        "components": 1,
+        "original_components": 1
+      },
+      "6000": {
+        "faces": 6000,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "watertight": true,
+        "consistent": true,
+        "seconds": 4.67,
+        "volume_delta": 0.0006380261823111244,
+        "components": 1,
+        "original_components": 1
+      }
+    }
+  }
+}
