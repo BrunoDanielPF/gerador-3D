@@ -1,0 +1,4592 @@
+{
+  "fisher": {
+    "source": "07c98ecbe7316c36f99c33380b287529d1ad5dc2ceea91bc32632395ca751bc0",
+    "atlas": "6ae8727657afbe7ff7f618b67f55913e58041372e03c41710fd23018f55cd714",
+    "components": 1,
+    "levels": {
+      "0": {
+        "assets": {
+          "current": {
+            "sha256": "a8e6ee8d5df77f5de689f6c55ef73f31c5b68bed5af1781bf9e8b8b0edd36d8d",
+            "topology": {
+              "faces": 23994,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 2,
+            "transferred": 0.9950413162450592
+          },
+          "preserve": {
+            "sha256": "a2c9f2fecba8ca7d47c4b4038bc3523f9c63bec8b17993f376299f93352f9dc4",
+            "topology": {
+              "faces": 24000,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 1,
+            "transferred": 0.9974087689410921
+          }
+        },
+        "views": {
+          "front": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9948607121208128,
+                "contour_pixels": 0.10923263290219123,
+                "thin_recall": 1.0,
+                "thin_samples": 64,
+                "reference_pixels": 37808,
+                "rendered_pixels": 37883
+              },
+              "thin_count": 64,
+              "missed": 2,
+              "depth": 0.00027809263895915216,
+              "p95": 0.0007876727700931952,
+              "rgb": 0.005826439708471298
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9982561826252377,
+                "contour_pixels": 0.036789305336618665,
+                "thin_recall": 1.0,
+                "thin_samples": 64,
+                "reference_pixels": 37808,
+                "rendered_pixels": 37822
+              },
+              "thin_count": 64,
+              "missed": 1,
+              "depth": 0.00012836721849586593,
+              "p95": 0.00031070789846125984,
+              "rgb": 0.005954332649707794
+            }
+          ],
+          "front_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9954226426609704,
+                "contour_pixels": 0.09984501628858941,
+                "thin_recall": 1.0,
+                "thin_samples": 51,
+                "reference_pixels": 35946,
+                "rendered_pixels": 35983
+              },
+              "thin_count": 51,
+              "missed": 4,
+              "depth": 0.0002733561875460098,
+              "p95": 0.0008050917647778987,
+              "rgb": 0.00505597610026598
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9989990546627371,
+                "contour_pixels": 0.0252861549439145,
+                "thin_recall": 1.0,
+                "thin_samples": 51,
+                "reference_pixels": 35946,
+                "rendered_pixels": 35950
+              },
+              "thin_count": 51,
+              "missed": 0,
+              "depth": 0.0001330922731714442,
+              "p95": 0.0003258573444327334,
+              "rgb": 0.004216460511088371
+            }
+          ],
+          "left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9958451520115057,
+                "contour_pixels": 0.08876642900215109,
+                "thin_recall": 1.0,
+                "thin_samples": 28,
+                "reference_pixels": 24980,
+                "rendered_pixels": 24978
+              },
+              "thin_count": 28,
+              "missed": 5,
+              "depth": 0.000409263593946495,
+              "p95": 0.0007587378669995806,
+              "rgb": 0.005036255344748497
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9990396927016645,
+                "contour_pixels": 0.02341448780255874,
+                "thin_recall": 1.0,
+                "thin_samples": 28,
+                "reference_pixels": 24980,
+                "rendered_pixels": 24980
+              },
+              "thin_count": 28,
+              "missed": 0,
+              "depth": 0.0002351036653124072,
+              "p95": 0.00038231895887292885,
+              "rgb": 0.004300080705434084
+            }
+          ],
+          "back_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9983194846419569,
+                "contour_pixels": 0.05687693898655636,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 32091,
+                "rendered_pixels": 32121
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00022705601613997207,
+              "p95": 0.0005356382869649673,
+              "rgb": 0.0035059493966400623
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.999345957393796,
+                "contour_pixels": 0.024358401038856056,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 32091,
+                "rendered_pixels": 32104
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00011739556696149594,
+              "p95": 0.00027618680032901415,
+              "rgb": 0.0032089445739984512
+            }
+          ],
+          "back": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9956059952555532,
+                "contour_pixels": 0.10233650934291119,
+                "thin_recall": 1.0,
+                "thin_samples": 70,
+                "reference_pixels": 36975,
+                "rendered_pixels": 37054
+              },
+              "thin_count": 70,
+              "missed": 3,
+              "depth": 0.0002180313069956276,
+              "p95": 0.0005504573928192249,
+              "rgb": 0.003781065344810486
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9987029130411285,
+                "contour_pixels": 0.02986635382740574,
+                "thin_recall": 1.0,
+                "thin_samples": 70,
+                "reference_pixels": 36975,
+                "rendered_pixels": 36989
+              },
+              "thin_count": 70,
+              "missed": 0,
+              "depth": 0.00010634729147726615,
+              "p95": 0.000266654323786497,
+              "rgb": 0.004124222788959742
+            }
+          ],
+          "back_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9950789071780078,
+                "contour_pixels": 0.10439985579502192,
+                "thin_recall": 1.0,
+                "thin_samples": 88,
+                "reference_pixels": 35260,
+                "rendered_pixels": 35282
+              },
+              "thin_count": 88,
+              "missed": 0,
+              "depth": 0.0002403931805900508,
+              "p95": 0.0006680866994429376,
+              "rgb": 0.003567611100152135
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9985830074250411,
+                "contour_pixels": 0.02801569140241909,
+                "thin_recall": 1.0,
+                "thin_samples": 88,
+                "reference_pixels": 35260,
+                "rendered_pixels": 35262
+              },
+              "thin_count": 88,
+              "missed": 0,
+              "depth": 0.00011553514522796823,
+              "p95": 0.0002852241974323984,
+              "rgb": 0.0031523781362921
+            }
+          ],
+          "right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9938959255302915,
+                "contour_pixels": 0.12028066895006218,
+                "thin_recall": 1.0,
+                "thin_samples": 52,
+                "reference_pixels": 26103,
+                "rendered_pixels": 26161
+              },
+              "thin_count": 54,
+              "missed": 0,
+              "depth": 0.0003749061643432435,
+              "p95": 0.0008766869548708204,
+              "rgb": 0.005545328371226788
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9985456215554195,
+                "contour_pixels": 0.03925619834710744,
+                "thin_recall": 1.0,
+                "thin_samples": 52,
+                "reference_pixels": 26103,
+                "rendered_pixels": 26115
+              },
+              "thin_count": 54,
+              "missed": 0,
+              "depth": 0.00014442659410277047,
+              "p95": 0.0003435451071709395,
+              "rgb": 0.004645455162972212
+            }
+          ],
+          "front_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9981409064683634,
+                "contour_pixels": 0.05789990186457311,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 31156,
+                "rendered_pixels": 31182
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0006690443336782567,
+              "p95": 0.0010684084496460843,
+              "rgb": 0.006654619239270687
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9991977923244769,
+                "contour_pixels": 0.025012026400354055,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 31156,
+                "rendered_pixels": 31147
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00025152221261259345,
+              "p95": 0.0003576313945814035,
+              "rgb": 0.004898419603705406
+            }
+          ]
+        }
+      },
+      "1": {
+        "assets": {
+          "current": {
+            "sha256": "f48e370c81087eeedade1a7733b255fd6f6cb6b79850bd18d73eff512daa78cc",
+            "topology": {
+              "faces": 11978,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 4,
+            "transferred": 0.9878458326083174
+          },
+          "preserve": {
+            "sha256": "77dcc99e0d2b6085ffdb7cc6b35591e3592c6c808d0e9939d43d077bcd036f07",
+            "topology": {
+              "faces": 12000,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 1,
+            "transferred": 0.9967822444068098
+          }
+        },
+        "views": {
+          "front": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9903426135466554,
+                "contour_pixels": 0.19790916285715698,
+                "thin_recall": 0.796875,
+                "thin_samples": 64,
+                "reference_pixels": 37808,
+                "rendered_pixels": 37829
+              },
+              "thin_count": 64,
+              "missed": 19,
+              "depth": 0.0004793111832672467,
+              "p95": 0.0013082130695693187,
+              "rgb": 0.010480678640305996
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9974121312947266,
+                "contour_pixels": 0.056153104482637245,
+                "thin_recall": 1.0,
+                "thin_samples": 64,
+                "reference_pixels": 37808,
+                "rendered_pixels": 37832
+              },
+              "thin_count": 64,
+              "missed": 1,
+              "depth": 0.00024744858773777327,
+              "p95": 0.0005963679926935582,
+              "rgb": 0.010276278480887413
+            }
+          ],
+          "front_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.991158291526927,
+                "contour_pixels": 0.1830006244067121,
+                "thin_recall": 0.8823529411764706,
+                "thin_samples": 51,
+                "reference_pixels": 35946,
+                "rendered_pixels": 35893
+              },
+              "thin_count": 51,
+              "missed": 20,
+              "depth": 0.00048158899310622434,
+              "p95": 0.0013503907364793117,
+              "rgb": 0.00981188751757145
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9974997221913546,
+                "contour_pixels": 0.05733796523256893,
+                "thin_recall": 1.0,
+                "thin_samples": 51,
+                "reference_pixels": 35946,
+                "rendered_pixels": 35956
+              },
+              "thin_count": 51,
+              "missed": 0,
+              "depth": 0.0002645748949475136,
+              "p95": 0.000625073758419603,
+              "rgb": 0.009242141619324684
+            }
+          ],
+          "left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9920657071089669,
+                "contour_pixels": 0.17248998530286974,
+                "thin_recall": 1.0,
+                "thin_samples": 28,
+                "reference_pixels": 24980,
+                "rendered_pixels": 24983
+              },
+              "thin_count": 28,
+              "missed": 5,
+              "depth": 0.0006651198814276584,
+              "p95": 0.0013939357362687597,
+              "rgb": 0.009646497666835785
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9977211849838085,
+                "contour_pixels": 0.05494237210647321,
+                "thin_recall": 1.0,
+                "thin_samples": 28,
+                "reference_pixels": 24980,
+                "rendered_pixels": 24989
+              },
+              "thin_count": 28,
+              "missed": 0,
+              "depth": 0.0003715673263905303,
+              "p95": 0.0007163646863773467,
+              "rgb": 0.008908158168196678
+            }
+          ],
+          "back_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9970152966048998,
+                "contour_pixels": 0.098707769620621,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 32091,
+                "rendered_pixels": 32141
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0004202298345379131,
+              "p95": 0.001003715890692547,
+              "rgb": 0.006704362574964762
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9983504512916278,
+                "contour_pixels": 0.05753643628514363,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 32091,
+                "rendered_pixels": 32116
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00022058198604738472,
+              "p95": 0.0005176979990210383,
+              "rgb": 0.006276759319007397
+            }
+          ],
+          "back": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9925947867298578,
+                "contour_pixels": 0.16192835135890665,
+                "thin_recall": 0.8857142857142857,
+                "thin_samples": 70,
+                "reference_pixels": 36975,
+                "rendered_pixels": 37022
+              },
+              "thin_count": 70,
+              "missed": 25,
+              "depth": 0.0003670136432960002,
+              "p95": 0.0009975772467441838,
+              "rgb": 0.006623463239520788
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9973539973539973,
+                "contour_pixels": 0.06256223301938028,
+                "thin_recall": 1.0,
+                "thin_samples": 70,
+                "reference_pixels": 36975,
+                "rendered_pixels": 37001
+              },
+              "thin_count": 70,
+              "missed": 1,
+              "depth": 0.00020780249159834988,
+              "p95": 0.0005131491197971625,
+              "rgb": 0.0068341935984790325
+            }
+          ],
+          "back_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9901160656293242,
+                "contour_pixels": 0.1879247527242395,
+                "thin_recall": 0.875,
+                "thin_samples": 88,
+                "reference_pixels": 35260,
+                "rendered_pixels": 35212
+              },
+              "thin_count": 88,
+              "missed": 22,
+              "depth": 0.00042393021590242846,
+              "p95": 0.0012586027907673255,
+              "rgb": 0.0065696993842720985
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9969992922859164,
+                "contour_pixels": 0.0612326159486072,
+                "thin_recall": 1.0,
+                "thin_samples": 88,
+                "reference_pixels": 35260,
+                "rendered_pixels": 35284
+              },
+              "thin_count": 88,
+              "missed": 0,
+              "depth": 0.0002286461386790401,
+              "p95": 0.0005434546386823052,
+              "rgb": 0.006099294871091843
+            }
+          ],
+          "right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9894937190711839,
+                "contour_pixels": 0.18606671188632,
+                "thin_recall": 1.0,
+                "thin_samples": 52,
+                "reference_pixels": 26103,
+                "rendered_pixels": 26161
+              },
+              "thin_count": 54,
+              "missed": 8,
+              "depth": 0.0005774401193537587,
+              "p95": 0.0016217132681049396,
+              "rgb": 0.009909459389746189
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.996941194463562,
+                "contour_pixels": 0.05756329710370669,
+                "thin_recall": 1.0,
+                "thin_samples": 52,
+                "reference_pixels": 26103,
+                "rendered_pixels": 26125
+              },
+              "thin_count": 54,
+              "missed": 0,
+              "depth": 0.00026809976499719384,
+              "p95": 0.0006728505308274169,
+              "rgb": 0.009180557914078236
+            }
+          ],
+          "front_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9962555207066505,
+                "contour_pixels": 0.11344186331379366,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 31156,
+                "rendered_pixels": 31219
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.001266774043029817,
+              "p95": 0.0019060280872508861,
+              "rgb": 0.0124689731746912
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9981403103757855,
+                "contour_pixels": 0.057842231682268055,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 31156,
+                "rendered_pixels": 31162
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00045929119098707426,
+              "p95": 0.0006997476739343254,
+              "rgb": 0.010360827669501305
+            }
+          ]
+        }
+      },
+      "2": {
+        "assets": {
+          "current": {
+            "sha256": "d6e5c9569eb52205d8ff3a8df3b37041970a76f4e8008ee010af3f23346172f5",
+            "topology": {
+              "faces": 5978,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 4,
+            "transferred": 0.9725629279345845
+          },
+          "preserve": {
+            "sha256": "59b6884b658b8959b1e20f06ab27408b09be67bb1ec0999b3e346ffb72d31b36",
+            "topology": {
+              "faces": 6000,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 1,
+            "transferred": 0.9934452679876973
+          }
+        },
+        "views": {
+          "front": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9857356765702577,
+                "contour_pixels": 0.28722877214405906,
+                "thin_recall": 0.78125,
+                "thin_samples": 64,
+                "reference_pixels": 37808,
+                "rendered_pixels": 37783
+              },
+              "thin_count": 64,
+              "missed": 21,
+              "depth": 0.0008044161465899295,
+              "p95": 0.00233005458721891,
+              "rgb": 0.024116715416312218
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9943601096352519,
+                "contour_pixels": 0.12196708434554551,
+                "thin_recall": 1.0,
+                "thin_samples": 64,
+                "reference_pixels": 37808,
+                "rendered_pixels": 37866
+              },
+              "thin_count": 64,
+              "missed": 2,
+              "depth": 0.0004515362070176228,
+              "p95": 0.001104000525083393,
+              "rgb": 0.025607949122786522
+            }
+          ],
+          "front_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9857324558978046,
+                "contour_pixels": 0.2925983885075176,
+                "thin_recall": 0.7254901960784313,
+                "thin_samples": 51,
+                "reference_pixels": 35946,
+                "rendered_pixels": 35870
+              },
+              "thin_count": 51,
+              "missed": 26,
+              "depth": 0.0007826598758748197,
+              "p95": 0.0022739555570296943,
+              "rgb": 0.024024445563554764
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9946489963402462,
+                "contour_pixels": 0.12304137157647849,
+                "thin_recall": 1.0,
+                "thin_samples": 51,
+                "reference_pixels": 35946,
+                "rendered_pixels": 35997
+              },
+              "thin_count": 51,
+              "missed": 1,
+              "depth": 0.0004993854580744797,
+              "p95": 0.0011349553824402392,
+              "rgb": 0.024604640901088715
+            }
+          ],
+          "left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9887322822105431,
+                "contour_pixels": 0.24604514061415428,
+                "thin_recall": 1.0,
+                "thin_samples": 28,
+                "reference_pixels": 24980,
+                "rendered_pixels": 24969
+              },
+              "thin_count": 28,
+              "missed": 6,
+              "depth": 0.0010411541962255248,
+              "p95": 0.0020994180580601075,
+              "rgb": 0.02266749180853367
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9953289683807091,
+                "contour_pixels": 0.10178932538349852,
+                "thin_recall": 1.0,
+                "thin_samples": 28,
+                "reference_pixels": 24980,
+                "rendered_pixels": 24999
+              },
+              "thin_count": 28,
+              "missed": 2,
+              "depth": 0.0007020615921275053,
+              "p95": 0.0013405299570877095,
+              "rgb": 0.0230253916233778
+            }
+          ],
+          "back_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9946945487263814,
+                "contour_pixels": 0.18081976857516452,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 32091,
+                "rendered_pixels": 32200
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0006683019442422577,
+              "p95": 0.0017280951782595352,
+              "rgb": 0.015812279656529427
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9964874106310226,
+                "contour_pixels": 0.11813092703021087,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 32091,
+                "rendered_pixels": 32136
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00041361986894279245,
+              "p95": 0.0009646336053265252,
+              "rgb": 0.016393138095736504
+            }
+          ],
+          "back": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9890024200053777,
+                "contour_pixels": 0.24605413271169094,
+                "thin_recall": 0.8857142857142857,
+                "thin_samples": 70,
+                "reference_pixels": 36975,
+                "rendered_pixels": 36996
+              },
+              "thin_count": 70,
+              "missed": 24,
+              "depth": 0.0006332763835134729,
+              "p95": 0.0017318783735390752,
+              "rgb": 0.014799561351537704
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9950136114929516,
+                "contour_pixels": 0.11743000847334942,
+                "thin_recall": 1.0,
+                "thin_samples": 70,
+                "reference_pixels": 36975,
+                "rendered_pixels": 37042
+              },
+              "thin_count": 70,
+              "missed": 4,
+              "depth": 0.0003757489928081645,
+              "p95": 0.0009642897784942758,
+              "rgb": 0.015845147892832756
+            }
+          ],
+          "back_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9851734926854018,
+                "contour_pixels": 0.28987642864390173,
+                "thin_recall": 0.8068181818181818,
+                "thin_samples": 88,
+                "reference_pixels": 35260,
+                "rendered_pixels": 35168
+              },
+              "thin_count": 88,
+              "missed": 29,
+              "depth": 0.0007644980020933144,
+              "p95": 0.002140178857371209,
+              "rgb": 0.015032262541353703
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9939534358047016,
+                "contour_pixels": 0.12787503095961966,
+                "thin_recall": 1.0,
+                "thin_samples": 88,
+                "reference_pixels": 35260,
+                "rendered_pixels": 35310
+              },
+              "thin_count": 88,
+              "missed": 0,
+              "depth": 0.0004339136207770929,
+              "p95": 0.00101913723628968,
+              "rgb": 0.015195063315331936
+            }
+          ],
+          "right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9840003040322274,
+                "contour_pixels": 0.2932182160552587,
+                "thin_recall": 1.0,
+                "thin_samples": 52,
+                "reference_pixels": 26103,
+                "rendered_pixels": 26102
+              },
+              "thin_count": 54,
+              "missed": 3,
+              "depth": 0.0011632220235061079,
+              "p95": 0.0028346889652311785,
+              "rgb": 0.022013984620571136
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9935520793590232,
+                "contour_pixels": 0.1235849670752314,
+                "thin_recall": 1.0,
+                "thin_samples": 52,
+                "reference_pixels": 26103,
+                "rendered_pixels": 26148
+              },
+              "thin_count": 54,
+              "missed": 0,
+              "depth": 0.0005349202556721827,
+              "p95": 0.0012415068631526083,
+              "rgb": 0.021309705451130867
+            }
+          ],
+          "front_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9934815950920245,
+                "contour_pixels": 0.19515585457674725,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 31156,
+                "rendered_pixels": 31232
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.002027800600023603,
+              "p95": 0.0034031288232654294,
+              "rgb": 0.02596891298890114
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9965421189126885,
+                "contour_pixels": 0.10371047655520715,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 31156,
+                "rendered_pixels": 31202
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0007805977064254089,
+              "p95": 0.001301526650786399,
+              "rgb": 0.025262977927923203
+            }
+          ]
+        }
+      }
+    },
+    "crop": [
+      "right",
+      249,
+      145
+    ]
+  },
+  "cat": {
+    "source": "4c97342b27a6a1c23f2be5449441dfac4aa282f67a19b891463735f2cc714f28",
+    "atlas": "27ca4346a518e1baf3001ccdbdcf911bb840d50e4d30f444760e68a34967c38c",
+    "components": 1,
+    "levels": {
+      "0": {
+        "assets": {
+          "current": {
+            "sha256": "e4231923b1e12c0bdad3e050695d804ba4df623878c5a72449c9e3a5b39d91fb",
+            "topology": {
+              "faces": 23998,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 1,
+            "transferred": 0.9893531693274588
+          },
+          "preserve": {
+            "sha256": "5e758d588ed02d36bd0b0c57b84048ca8a9a054528f9627de1e2614ec6075aa8",
+            "topology": {
+              "faces": 24000,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 1,
+            "transferred": 0.9984198098064535
+          }
+        },
+        "views": {
+          "front": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9972909552244501,
+                "contour_pixels": 0.12253831668589588,
+                "thin_recall": null,
+                "thin_samples": 19,
+                "reference_pixels": 52349,
+                "rendered_pixels": 52343
+              },
+              "thin_count": 21,
+              "missed": 0,
+              "depth": 0.00038806651980714005,
+              "p95": 0.0012257643276825526,
+              "rgb": 0.01349580567330122
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.998949900717886,
+                "contour_pixels": 0.048160390994070525,
+                "thin_recall": null,
+                "thin_samples": 19,
+                "reference_pixels": 52349,
+                "rendered_pixels": 52348
+              },
+              "thin_count": 21,
+              "missed": 0,
+              "depth": 0.0002472301039602558,
+              "p95": 0.0006148431391920893,
+              "rgb": 0.012414580211043358
+            }
+          ],
+          "front_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9979359821562328,
+                "contour_pixels": 0.11348920471451865,
+                "thin_recall": null,
+                "thin_samples": 7,
+                "reference_pixels": 60010,
+                "rendered_pixels": 60020
+              },
+              "thin_count": 7,
+              "missed": 0,
+              "depth": 0.00044269457260314344,
+              "p95": 0.0012525640428066235,
+              "rgb": 0.012719457037746906
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9989672346875885,
+                "contour_pixels": 0.05925713965002091,
+                "thin_recall": null,
+                "thin_samples": 7,
+                "reference_pixels": 60010,
+                "rendered_pixels": 59994
+              },
+              "thin_count": 7,
+              "missed": 0,
+              "depth": 0.00026722541185135543,
+              "p95": 0.000658221961930394,
+              "rgb": 0.01135267037898302
+            }
+          ],
+          "left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.998033249844509,
+                "contour_pixels": 0.10848824117985464,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 59410,
+                "rendered_pixels": 59451
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0003944506279211124,
+              "p95": 0.001125763123854994,
+              "rgb": 0.01196321565657854
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9990075193029084,
+                "contour_pixels": 0.05162732234339668,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 59410,
+                "rendered_pixels": 59425
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0002419011968982617,
+              "p95": 0.0006274831830523907,
+              "rgb": 0.010901120491325855
+            }
+          ],
+          "back_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9981709261154834,
+                "contour_pixels": 0.10156281972580315,
+                "thin_recall": 1.0,
+                "thin_samples": 21,
+                "reference_pixels": 59530,
+                "rendered_pixels": 59547
+              },
+              "thin_count": 24,
+              "missed": 0,
+              "depth": 0.00046085280724906554,
+              "p95": 0.001261122705182059,
+              "rgb": 0.012162447907030582
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9992275398824517,
+                "contour_pixels": 0.04375843368892736,
+                "thin_recall": 1.0,
+                "thin_samples": 21,
+                "reference_pixels": 59530,
+                "rendered_pixels": 59524
+              },
+              "thin_count": 24,
+              "missed": 0,
+              "depth": 0.0002756710092484717,
+              "p95": 0.0006671853858279057,
+              "rgb": 0.010740367695689201
+            }
+          ],
+          "back": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9977006118710784,
+                "contour_pixels": 0.10571913796945928,
+                "thin_recall": null,
+                "thin_samples": 11,
+                "reference_pixels": 51236,
+                "rendered_pixels": 51282
+              },
+              "thin_count": 12,
+              "missed": 0,
+              "depth": 0.0005302976514085011,
+              "p95": 0.0012743138941004885,
+              "rgb": 0.012527123093605042
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9988295651834657,
+                "contour_pixels": 0.055528269396667926,
+                "thin_recall": null,
+                "thin_samples": 11,
+                "reference_pixels": 51236,
+                "rendered_pixels": 51230
+              },
+              "thin_count": 12,
+              "missed": 0,
+              "depth": 0.0002905735730452499,
+              "p95": 0.0006515132496133448,
+              "rgb": 0.011570212431252003
+            }
+          ],
+          "back_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9982312810578624,
+                "contour_pixels": 0.0964664361427755,
+                "thin_recall": null,
+                "thin_samples": 12,
+                "reference_pixels": 59305,
+                "rendered_pixels": 59320
+              },
+              "thin_count": 13,
+              "missed": 1,
+              "depth": 0.0006337161959796264,
+              "p95": 0.0016550785861909386,
+              "rgb": 0.013276037760078907
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9990730128766938,
+                "contour_pixels": 0.051934943110889184,
+                "thin_recall": null,
+                "thin_samples": 12,
+                "reference_pixels": 59305,
+                "rendered_pixels": 59304
+              },
+              "thin_count": 13,
+              "missed": 0,
+              "depth": 0.00029805018978043053,
+              "p95": 0.0006694994750432665,
+              "rgb": 0.010333755053579807
+            }
+          ],
+          "right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9978641533741291,
+                "contour_pixels": 0.11593611104372445,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 58908,
+                "rendered_pixels": 58952
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0005686526080697912,
+              "p95": 0.0015685829974245277,
+              "rgb": 0.014352123253047466
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9989309712889431,
+                "contour_pixels": 0.05737704918032787,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 58908,
+                "rendered_pixels": 58893
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00025215015672312187,
+              "p95": 0.000649690729915164,
+              "rgb": 0.010842387564480305
+            }
+          ],
+          "front_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9979986991544504,
+                "contour_pixels": 0.11162483201672521,
+                "thin_recall": null,
+                "thin_samples": 15,
+                "reference_pixels": 59889,
+                "rendered_pixels": 59913
+              },
+              "thin_count": 15,
+              "missed": 0,
+              "depth": 0.0005742081541433952,
+              "p95": 0.0016350141144357536,
+              "rgb": 0.014874015934765339
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9991487088751273,
+                "contour_pixels": 0.04854943650466376,
+                "thin_recall": null,
+                "thin_samples": 15,
+                "reference_pixels": 59889,
+                "rendered_pixels": 59878
+              },
+              "thin_count": 15,
+              "missed": 0,
+              "depth": 0.0002705283141209855,
+              "p95": 0.0006569845718331634,
+              "rgb": 0.01139407604932785
+            }
+          ]
+        }
+      },
+      "1": {
+        "assets": {
+          "current": {
+            "sha256": "3a699f9dd890081fda72637990c24507d96d1e5dff7197eebbc0e9b979e4a9fb",
+            "topology": {
+              "faces": 11998,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 2,
+            "transferred": 0.9685184843054299
+          },
+          "preserve": {
+            "sha256": "e7b8c3ec6f8f3de8fa16cc9ce754171e3169df0f77e5910f932b9ea6e53a3962",
+            "topology": {
+              "faces": 12000,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 1,
+            "transferred": 0.9953733126572947
+          }
+        },
+        "views": {
+          "front": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9954649390243903,
+                "contour_pixels": 0.2073546566835497,
+                "thin_recall": null,
+                "thin_samples": 19,
+                "reference_pixels": 52349,
+                "rendered_pixels": 52373
+              },
+              "thin_count": 21,
+              "missed": 0,
+              "depth": 0.0007279586716085117,
+              "p95": 0.002183510805480182,
+              "rgb": 0.02716827020049095
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9977481345775844,
+                "contour_pixels": 0.10417161936202463,
+                "thin_recall": null,
+                "thin_samples": 19,
+                "reference_pixels": 52349,
+                "rendered_pixels": 52335
+              },
+              "thin_count": 21,
+              "missed": 0,
+              "depth": 0.0004539648181026294,
+              "p95": 0.001174091681605205,
+              "rgb": 0.02518583834171295
+            }
+          ],
+          "front_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9967393112626851,
+                "contour_pixels": 0.18262280755187832,
+                "thin_recall": null,
+                "thin_samples": 7,
+                "reference_pixels": 60010,
+                "rendered_pixels": 60014
+              },
+              "thin_count": 7,
+              "missed": 0,
+              "depth": 0.0007410653237961515,
+              "p95": 0.0021347876638174047,
+              "rgb": 0.026053713634610176
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9981018348929368,
+                "contour_pixels": 0.10712826750911747,
+                "thin_recall": null,
+                "thin_samples": 7,
+                "reference_pixels": 60010,
+                "rendered_pixels": 59992
+              },
+              "thin_count": 7,
+              "missed": 0,
+              "depth": 0.000487999231783436,
+              "p95": 0.001256789173930883,
+              "rgb": 0.02329782024025917
+            }
+          ],
+          "left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9968923231983874,
+                "contour_pixels": 0.16840654676247135,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 59410,
+                "rendered_pixels": 59465
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0006619986684830259,
+              "p95": 0.0018966916366480284,
+              "rgb": 0.02423478290438652
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9980155727090796,
+                "contour_pixels": 0.10385469096820583,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 59410,
+                "rendered_pixels": 59398
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0004913374502260927,
+              "p95": 0.001221041555982083,
+              "rgb": 0.022369645535945892
+            }
+          ],
+          "back_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9966467708403193,
+                "contour_pixels": 0.18554915235818656,
+                "thin_recall": 1.0,
+                "thin_samples": 21,
+                "reference_pixels": 59530,
+                "rendered_pixels": 59558
+              },
+              "thin_count": 24,
+              "missed": 0,
+              "depth": 0.000834178803022851,
+              "p95": 0.0022789137437939644,
+              "rgb": 0.024369055405259132
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9981200167855644,
+                "contour_pixels": 0.10360645680143493,
+                "thin_recall": 1.0,
+                "thin_samples": 21,
+                "reference_pixels": 59530,
+                "rendered_pixels": 59508
+              },
+              "thin_count": 24,
+              "missed": 0,
+              "depth": 0.0005507574893547474,
+              "p95": 0.001285900711081922,
+              "rgb": 0.022209733724594116
+            }
+          ],
+          "back": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9959890184777741,
+                "contour_pixels": 0.1884454965144342,
+                "thin_recall": null,
+                "thin_samples": 11,
+                "reference_pixels": 51236,
+                "rendered_pixels": 51276
+              },
+              "thin_count": 12,
+              "missed": 0,
+              "depth": 0.0009302001141670633,
+              "p95": 0.0022872035275213424,
+              "rgb": 0.024826519191265106
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9979518589318457,
+                "contour_pixels": 0.0958274119358555,
+                "thin_recall": null,
+                "thin_samples": 11,
+                "reference_pixels": 51236,
+                "rendered_pixels": 51191
+              },
+              "thin_count": 12,
+              "missed": 0,
+              "depth": 0.0005622451570974385,
+              "p95": 0.0012788424501195552,
+              "rgb": 0.022971730679273605
+            }
+          ],
+          "back_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9968019390348589,
+                "contour_pixels": 0.17611190440972518,
+                "thin_recall": null,
+                "thin_samples": 12,
+                "reference_pixels": 59305,
+                "rendered_pixels": 59327
+              },
+              "thin_count": 13,
+              "missed": 1,
+              "depth": 0.0010227374197780863,
+              "p95": 0.002732944698072969,
+              "rgb": 0.024054232984781265
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9982645909152177,
+                "contour_pixels": 0.09649871827920031,
+                "thin_recall": null,
+                "thin_samples": 12,
+                "reference_pixels": 59305,
+                "rendered_pixels": 59296
+              },
+              "thin_count": 13,
+              "missed": 1,
+              "depth": 0.0005792444188967641,
+              "p95": 0.001335344568360596,
+              "rgb": 0.021199893206357956
+            }
+          ],
+          "right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9969833064994492,
+                "contour_pixels": 0.1566346013794413,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 58908,
+                "rendered_pixels": 58924
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0009026237276697981,
+              "p95": 0.002477586967870593,
+              "rgb": 0.02452109195291996
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.998150881300151,
+                "contour_pixels": 0.10109289617486339,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 58908,
+                "rendered_pixels": 58877
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0005191858222594013,
+              "p95": 0.001270210836082697,
+              "rgb": 0.022349972277879715
+            }
+          ],
+          "front_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9967009347351584,
+                "contour_pixels": 0.18602478597301514,
+                "thin_recall": null,
+                "thin_samples": 15,
+                "reference_pixels": 59889,
+                "rendered_pixels": 59947
+              },
+              "thin_count": 15,
+              "missed": 0,
+              "depth": 0.000889079470744465,
+              "p95": 0.00258689762558788,
+              "rgb": 0.02638525888323784
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9979646652541666,
+                "contour_pixels": 0.11369990680335508,
+                "thin_recall": null,
+                "thin_samples": 15,
+                "reference_pixels": 59889,
+                "rendered_pixels": 59871
+              },
+              "thin_count": 15,
+              "missed": 0,
+              "depth": 0.0005279839850028346,
+              "p95": 0.0012890060315839946,
+              "rgb": 0.02380397915840149
+            }
+          ]
+        }
+      },
+      "2": {
+        "assets": {
+          "current": {
+            "sha256": "8be558edcbd5dd79240f853a06f0b8ff7d5891b93348960597064d9fb8919345",
+            "topology": {
+              "faces": 5996,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 2,
+            "transferred": 0.9342927475856845
+          },
+          "preserve": {
+            "sha256": "d7f2256b3455e0e740b19fa568ebc103c9a3a525d4136646daef80aa299e9a73",
+            "topology": {
+              "faces": 6000,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 1,
+            "transferred": 0.9703654485049834
+          }
+        },
+        "views": {
+          "front": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9923081316756469,
+                "contour_pixels": 0.33866221574926947,
+                "thin_recall": null,
+                "thin_samples": 19,
+                "reference_pixels": 52349,
+                "rendered_pixels": 52293
+              },
+              "thin_count": 21,
+              "missed": 1,
+              "depth": 0.0010796071688682896,
+              "p95": 0.003113011596724387,
+              "rgb": 0.05719304457306862
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9951366505826483,
+                "contour_pixels": 0.21835970023325535,
+                "thin_recall": null,
+                "thin_samples": 19,
+                "reference_pixels": 52349,
+                "rendered_pixels": 52262
+              },
+              "thin_count": 21,
+              "missed": 0,
+              "depth": 0.0008584544099809246,
+              "p95": 0.002311630919575691,
+              "rgb": 0.05566195026040077
+            }
+          ],
+          "front_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9954118527138226,
+                "contour_pixels": 0.25533609502536847,
+                "thin_recall": null,
+                "thin_samples": 7,
+                "reference_pixels": 60010,
+                "rendered_pixels": 60024
+              },
+              "thin_count": 7,
+              "missed": 0,
+              "depth": 0.001205606695768796,
+              "p95": 0.0034636628348380305,
+              "rgb": 0.05474788323044777
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9960720348856563,
+                "contour_pixels": 0.22066686938167068,
+                "thin_recall": null,
+                "thin_samples": 7,
+                "reference_pixels": 60010,
+                "rendered_pixels": 59918
+              },
+              "thin_count": 7,
+              "missed": 0,
+              "depth": 0.000950154232210008,
+              "p95": 0.0024236956960521634,
+              "rgb": 0.05192846804857254
+            }
+          ],
+          "left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9955342152978309,
+                "contour_pixels": 0.23914295272770664,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 59410,
+                "rendered_pixels": 59452
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0011222457658999982,
+              "p95": 0.003069035382941362,
+              "rgb": 0.05126785486936569
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9965208914585364,
+                "contour_pixels": 0.18458033115426825,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 59410,
+                "rendered_pixels": 59379
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0009120839669918117,
+              "p95": 0.002253697905689472,
+              "rgb": 0.04871434345841408
+            }
+          ],
+          "back_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9950072043695339,
+                "contour_pixels": 0.2735557959364886,
+                "thin_recall": 1.0,
+                "thin_samples": 21,
+                "reference_pixels": 59530,
+                "rendered_pixels": 59544
+              },
+              "thin_count": 24,
+              "missed": 1,
+              "depth": 0.0013703907896679952,
+              "p95": 0.0037369703757576633,
+              "rgb": 0.051418155431747437
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.996526321088755,
+                "contour_pixels": 0.1869244935543278,
+                "thin_recall": 1.0,
+                "thin_samples": 21,
+                "reference_pixels": 59530,
+                "rendered_pixels": 59445
+              },
+              "thin_count": 24,
+              "missed": 0,
+              "depth": 0.0010154370495310868,
+              "p95": 0.002431219501886514,
+              "rgb": 0.049021005630493164
+            }
+          ],
+          "back": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9934640522875817,
+                "contour_pixels": 0.2989565049968237,
+                "thin_recall": null,
+                "thin_samples": 11,
+                "reference_pixels": 51236,
+                "rendered_pixels": 51244
+              },
+              "thin_count": 12,
+              "missed": 0,
+              "depth": 0.0016145147483253887,
+              "p95": 0.003964839084073899,
+              "rgb": 0.052828092128038406
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9959271961961181,
+                "contour_pixels": 0.189362507252836,
+                "thin_recall": null,
+                "thin_samples": 11,
+                "reference_pixels": 51236,
+                "rendered_pixels": 51187
+              },
+              "thin_count": 12,
+              "missed": 0,
+              "depth": 0.0010373761943454872,
+              "p95": 0.002347748796455562,
+              "rgb": 0.05038314685225487
+            }
+          ],
+          "back_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9947201156866372,
+                "contour_pixels": 0.2881337082945169,
+                "thin_recall": null,
+                "thin_samples": 12,
+                "reference_pixels": 59305,
+                "rendered_pixels": 59323
+              },
+              "thin_count": 13,
+              "missed": 1,
+              "depth": 0.001784401348226534,
+              "p95": 0.004728592373430727,
+              "rgb": 0.050733838230371475
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9963462477479753,
+                "contour_pixels": 0.20188928101662512,
+                "thin_recall": null,
+                "thin_samples": 12,
+                "reference_pixels": 59305,
+                "rendered_pixels": 59260
+              },
+              "thin_count": 13,
+              "missed": 1,
+              "depth": 0.001052914052393064,
+              "p95": 0.002483790274709461,
+              "rgb": 0.04809284955263138
+            }
+          ],
+          "right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9946680659467145,
+                "contour_pixels": 0.27554779424864606,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 58908,
+                "rendered_pixels": 58933
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0015111362763004833,
+              "p95": 0.004223758634179821,
+              "rgb": 0.052590303122997284
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9965924117587224,
+                "contour_pixels": 0.1810314496002672,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 58908,
+                "rendered_pixels": 58863
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0009397734951428398,
+              "p95": 0.002347952546551823,
+              "rgb": 0.051749393343925476
+            }
+          ],
+          "front_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9947400835594321,
+                "contour_pixels": 0.29299448057720456,
+                "thin_recall": null,
+                "thin_samples": 15,
+                "reference_pixels": 59889,
+                "rendered_pixels": 59949
+              },
+              "thin_count": 15,
+              "missed": 0,
+              "depth": 0.0015213754407197024,
+              "p95": 0.00423874901607632,
+              "rgb": 0.05678044259548187
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9963495132684358,
+                "contour_pixels": 0.2031686859273066,
+                "thin_recall": null,
+                "thin_samples": 15,
+                "reference_pixels": 59889,
+                "rendered_pixels": 59876
+              },
+              "thin_count": 15,
+              "missed": 0,
+              "depth": 0.0009787227894307074,
+              "p95": 0.0023523037787526835,
+              "rgb": 0.05458822846412659
+            }
+          ]
+        }
+      }
+    },
+    "crop": [
+      "front_right",
+      222,
+      201
+    ]
+  },
+  "capy": {
+    "source": "2a050d84d54f341dd85f84e7d4c627feedb040e99044e7836ed260e7c6431535",
+    "atlas": "a95c4b86179890e5992fbf6c80cef5933e4f2d42fdb272bb49c3bb176a1fbbec",
+    "components": 2,
+    "levels": {
+      "0": {
+        "assets": {
+          "current": {
+            "sha256": "ddeba1031a920a6986b64681deb82000fd51eb0212d6a7bd7897cd9549f9fc14",
+            "topology": {
+              "faces": 23984,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 2,
+            "transferred": 0.9821628363561362
+          },
+          "preserve": {
+            "sha256": "e6062a94a4f6e4f11f99ee2746859d629b46928b3af63fc779c89a0cc691b176",
+            "topology": {
+              "faces": 24000,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 2,
+            "transferred": 0.9971010126247409
+          }
+        },
+        "views": {
+          "front": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9968051776733449,
+                "contour_pixels": 0.14000747304366393,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 48436,
+                "rendered_pixels": 48441
+              },
+              "thin_count": 1,
+              "missed": 0,
+              "depth": 0.00047674006265554874,
+              "p95": 0.001518041454255581,
+              "rgb": 0.012941490858793259
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9984320845023932,
+                "contour_pixels": 0.06854270412477685,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 48436,
+                "rendered_pixels": 48432
+              },
+              "thin_count": 1,
+              "missed": 0,
+              "depth": 0.0002890366986603446,
+              "p95": 0.000774248165544122,
+              "rgb": 0.011417139321565628
+            }
+          ],
+          "front_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9982833436650613,
+                "contour_pixels": 0.09962087886850185,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 62843,
+                "rendered_pixels": 62875
+              },
+              "thin_count": 6,
+              "missed": 0,
+              "depth": 0.00047712272551473766,
+              "p95": 0.0014162613311782476,
+              "rgb": 0.01222665049135685
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.999172817510817,
+                "contour_pixels": 0.04896421845574388,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 62843,
+                "rendered_pixels": 62833
+              },
+              "thin_count": 6,
+              "missed": 0,
+              "depth": 0.0002764746876269591,
+              "p95": 0.0006919675390236078,
+              "rgb": 0.010515585541725159
+            }
+          ],
+          "left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9980612763793542,
+                "contour_pixels": 0.10831443815807507,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 62852,
+                "rendered_pixels": 62882
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00040885444082365275,
+              "p95": 0.0011998276342637835,
+              "rgb": 0.011087444610893726
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.999013963548459,
+                "contour_pixels": 0.05390835579514825,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 62852,
+                "rendered_pixels": 62842
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0002280569111150645,
+              "p95": 0.0006417967088054863,
+              "rgb": 0.009927534498274326
+            }
+          ],
+          "back_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9979742113894338,
+                "contour_pixels": 0.11020017570757487,
+                "thin_recall": null,
+                "thin_samples": 2,
+                "reference_pixels": 62121,
+                "rendered_pixels": 62149
+              },
+              "thin_count": 13,
+              "missed": 0,
+              "depth": 0.0005704098680018415,
+              "p95": 0.00157912871800363,
+              "rgb": 0.012231129221618176
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9990828935512936,
+                "contour_pixels": 0.049801490183281664,
+                "thin_recall": null,
+                "thin_samples": 2,
+                "reference_pixels": 62121,
+                "rendered_pixels": 62126
+              },
+              "thin_count": 13,
+              "missed": 0,
+              "depth": 0.00029647381094136035,
+              "p95": 0.0007317666662856936,
+              "rgb": 0.01020730473101139
+            }
+          ],
+          "back": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9966782236801129,
+                "contour_pixels": 0.15904489469237723,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 48074,
+                "rendered_pixels": 48100
+              },
+              "thin_count": 2,
+              "missed": 0,
+              "depth": 0.0006670263269309829,
+              "p95": 0.0016551655367948088,
+              "rgb": 0.012817928567528725
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9987731847292689,
+                "contour_pixels": 0.060109057669869556,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 48074,
+                "rendered_pixels": 48051
+              },
+              "thin_count": 2,
+              "missed": 0,
+              "depth": 0.00030461092821794356,
+              "p95": 0.0007402081857435395,
+              "rgb": 0.011443369090557098
+            }
+          ],
+          "back_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9979234409709926,
+                "contour_pixels": 0.1194065445185604,
+                "thin_recall": null,
+                "thin_samples": 6,
+                "reference_pixels": 62036,
+                "rendered_pixels": 62079
+              },
+              "thin_count": 9,
+              "missed": 0,
+              "depth": 0.0007366775707001122,
+              "p95": 0.002042557124514133,
+              "rgb": 0.013453399762511253
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9989365815931941,
+                "contour_pixels": 0.06255839945949054,
+                "thin_recall": null,
+                "thin_samples": 6,
+                "reference_pixels": 62036,
+                "rendered_pixels": 62026
+              },
+              "thin_count": 9,
+              "missed": 0,
+              "depth": 0.0003010314799823853,
+              "p95": 0.0007324794307351112,
+              "rgb": 0.010472647845745087
+            }
+          ],
+          "right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9976947902259106,
+                "contour_pixels": 0.126785018164077,
+                "thin_recall": null,
+                "thin_samples": 1,
+                "reference_pixels": 62802,
+                "rendered_pixels": 62855
+              },
+              "thin_count": 2,
+              "missed": 0,
+              "depth": 0.0005717714383246597,
+              "p95": 0.001748659356962886,
+              "rgb": 0.012457515113055706
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9989813621098538,
+                "contour_pixels": 0.05483708364539555,
+                "thin_recall": null,
+                "thin_samples": 1,
+                "reference_pixels": 62802,
+                "rendered_pixels": 62792
+              },
+              "thin_count": 2,
+              "missed": 0,
+              "depth": 0.00023675893616158713,
+              "p95": 0.0006492789427284147,
+              "rgb": 0.01012236624956131
+            }
+          ],
+          "front_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9979927995666996,
+                "contour_pixels": 0.11648693907125995,
+                "thin_recall": null,
+                "thin_samples": 6,
+                "reference_pixels": 62705,
+                "rendered_pixels": 62717
+              },
+              "thin_count": 14,
+              "missed": 0,
+              "depth": 0.0005926725020603703,
+              "p95": 0.0017951493035070565,
+              "rgb": 0.01316041685640812
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.99912315663611,
+                "contour_pixels": 0.05013673655423884,
+                "thin_recall": null,
+                "thin_samples": 6,
+                "reference_pixels": 62705,
+                "rendered_pixels": 62690
+              },
+              "thin_count": 14,
+              "missed": 0,
+              "depth": 0.0002739692649419913,
+              "p95": 0.00068802639725618,
+              "rgb": 0.01030499767512083
+            }
+          ]
+        }
+      },
+      "1": {
+        "assets": {
+          "current": {
+            "sha256": "59785082dfef4aa99e063597d5ce0893c274694e1a9b22cf98535deceaa95569",
+            "topology": {
+              "faces": 11996,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 2,
+            "transferred": 0.9529966213622053
+          },
+          "preserve": {
+            "sha256": "4cc00461d5413b019de1e766dd70fd550a93af8264148379ccf5f59a1ff78144",
+            "topology": {
+              "faces": 12000,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 2,
+            "transferred": 0.9889372234305858
+          }
+        },
+        "views": {
+          "front": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9951172277390911,
+                "contour_pixels": 0.21385297794503594,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 48436,
+                "rendered_pixels": 48403
+              },
+              "thin_count": 1,
+              "missed": 0,
+              "depth": 0.0009132366160619821,
+              "p95": 0.002689986780751497,
+              "rgb": 0.02555250935256481
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9970509383378016,
+                "contour_pixels": 0.1324226432556032,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 48436,
+                "rendered_pixels": 48401
+              },
+              "thin_count": 1,
+              "missed": 0,
+              "depth": 0.0005830260094588621,
+              "p95": 0.0015724551107268784,
+              "rgb": 0.023735100403428078
+            }
+          ],
+          "front_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9968241869918699,
+                "contour_pixels": 0.18441165952304195,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 62843,
+                "rendered_pixels": 62909
+              },
+              "thin_count": 6,
+              "missed": 0,
+              "depth": 0.0007981229441345817,
+              "p95": 0.0024464094662107515,
+              "rgb": 0.024687837809324265
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9981555682757743,
+                "contour_pixels": 0.10734463276836158,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 62843,
+                "rendered_pixels": 62825
+              },
+              "thin_count": 6,
+              "missed": 0,
+              "depth": 0.0005411039770739872,
+              "p95": 0.0013906019798014314,
+              "rgb": 0.022640038281679153
+            }
+          ],
+          "left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9966501555851909,
+                "contour_pixels": 0.18674857809701634,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 62852,
+                "rendered_pixels": 62913
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0006789393033713998,
+              "p95": 0.0019839266315102577,
+              "rgb": 0.022509638220071793
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9981080780298573,
+                "contour_pixels": 0.10831442662581525,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 62852,
+                "rendered_pixels": 62827
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00047787352638824904,
+              "p95": 0.0012504796031862497,
+              "rgb": 0.02163701318204403
+            }
+          ],
+          "back_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9968827829999196,
+                "contour_pixels": 0.1687113754237121,
+                "thin_recall": null,
+                "thin_samples": 2,
+                "reference_pixels": 62121,
+                "rendered_pixels": 62155
+              },
+              "thin_count": 13,
+              "missed": 0,
+              "depth": 0.001034075358035916,
+              "p95": 0.0028676277957856633,
+              "rgb": 0.023992463946342468
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9979736901354089,
+                "contour_pixels": 0.11157135554208701,
+                "thin_recall": null,
+                "thin_samples": 2,
+                "reference_pixels": 62121,
+                "rendered_pixels": 62117
+              },
+              "thin_count": 13,
+              "missed": 0,
+              "depth": 0.000611111001168472,
+              "p95": 0.0014599474729038774,
+              "rgb": 0.02223207615315914
+            }
+          ],
+          "back": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9948965832002158,
+                "contour_pixels": 0.24548749481973817,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 48074,
+                "rendered_pixels": 48086
+              },
+              "thin_count": 2,
+              "missed": 0,
+              "depth": 0.0012029393457108906,
+              "p95": 0.0029811011045239866,
+              "rgb": 0.025403598323464394
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.99773468836378,
+                "contour_pixels": 0.10931039537641152,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 48074,
+                "rendered_pixels": 48051
+              },
+              "thin_count": 2,
+              "missed": 0,
+              "depth": 0.0006694732137380303,
+              "p95": 0.0014748963876627386,
+              "rgb": 0.023889921605587006
+            }
+          ],
+          "back_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9963974975474035,
+                "contour_pixels": 0.21309901591369018,
+                "thin_recall": null,
+                "thin_samples": 6,
+                "reference_pixels": 62036,
+                "rendered_pixels": 62098
+              },
+              "thin_count": 9,
+              "missed": 0,
+              "depth": 0.0012035659551424753,
+              "p95": 0.003221529349684715,
+              "rgb": 0.024621808901429176
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9980509962469597,
+                "contour_pixels": 0.11332365081791775,
+                "thin_recall": null,
+                "thin_samples": 6,
+                "reference_pixels": 62036,
+                "rendered_pixels": 62009
+              },
+              "thin_count": 9,
+              "missed": 0,
+              "depth": 0.000587764976561131,
+              "p95": 0.001456672907806933,
+              "rgb": 0.023055337369441986
+            }
+          ],
+          "right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9966794826983573,
+                "contour_pixels": 0.17905671840905746,
+                "thin_recall": null,
+                "thin_samples": 1,
+                "reference_pixels": 62802,
+                "rendered_pixels": 62873
+              },
+              "thin_count": 2,
+              "missed": 0,
+              "depth": 0.000855476144296221,
+              "p95": 0.002657006587833166,
+              "rgb": 0.02315724641084671
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9980591173756721,
+                "contour_pixels": 0.10526315789473684,
+                "thin_recall": null,
+                "thin_samples": 1,
+                "reference_pixels": 62802,
+                "rendered_pixels": 62792
+              },
+              "thin_count": 2,
+              "missed": 0,
+              "depth": 0.0004658748719450745,
+              "p95": 0.0012535550631582737,
+              "rgb": 0.022438203915953636
+            }
+          ],
+          "front_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9961647410802381,
+                "contour_pixels": 0.2168272103694146,
+                "thin_recall": null,
+                "thin_samples": 6,
+                "reference_pixels": 62705,
+                "rendered_pixels": 62730
+              },
+              "thin_count": 14,
+              "missed": 0,
+              "depth": 0.000971409965012506,
+              "p95": 0.002894262934569268,
+              "rgb": 0.02486318349838257
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9978172200624562,
+                "contour_pixels": 0.12368617085986544,
+                "thin_recall": null,
+                "thin_samples": 6,
+                "reference_pixels": 62705,
+                "rendered_pixels": 62686
+              },
+              "thin_count": 14,
+              "missed": 0,
+              "depth": 0.0005627591906049222,
+              "p95": 0.0013922714628279208,
+              "rgb": 0.022654686123132706
+            }
+          ]
+        }
+      },
+      "2": {
+        "assets": {
+          "current": {
+            "sha256": "04580c661511230ed3b04ad89ec8c5b5bcaff4243efb2e27254972a994b40000",
+            "topology": {
+              "faces": 5994,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 2,
+            "transferred": 0.9068200786932157
+          },
+          "preserve": {
+            "sha256": "c0c623ef10b3230e19868027eef5bbb0c354e4a1fa092c5bf8c2e5347bf8dad6",
+            "topology": {
+              "faces": 6000,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 2,
+            "transferred": 0.9460558119094704
+          }
+        },
+        "views": {
+          "front": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9927337848129927,
+                "contour_pixels": 0.3200284586194816,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 48436,
+                "rendered_pixels": 48373
+              },
+              "thin_count": 1,
+              "missed": 0,
+              "depth": 0.001441476692239106,
+              "p95": 0.004263728670775879,
+              "rgb": 0.05822994187474251
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.993899297182547,
+                "contour_pixels": 0.2702819811640094,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 48436,
+                "rendered_pixels": 48306
+              },
+              "thin_count": 1,
+              "missed": 0,
+              "depth": 0.0010333155612203262,
+              "p95": 0.002881425071973353,
+              "rgb": 0.05457952246069908
+            }
+          ],
+          "front_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9948437252102174,
+                "contour_pixels": 0.30083314185440735,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 62843,
+                "rendered_pixels": 62892
+              },
+              "thin_count": 6,
+              "missed": 0,
+              "depth": 0.0013188010487370323,
+              "p95": 0.0038684249739162624,
+              "rgb": 0.05593056604266167
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9962658107163287,
+                "contour_pixels": 0.2206784518569639,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 62843,
+                "rendered_pixels": 62786
+              },
+              "thin_count": 6,
+              "missed": 0,
+              "depth": 0.0010410256112889599,
+              "p95": 0.002613478689454496,
+              "rgb": 0.05239774286746979
+            }
+          ],
+          "left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9948611397484496,
+                "contour_pixels": 0.28848158652288036,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 62852,
+                "rendered_pixels": 62922
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0010240063933362612,
+              "p95": 0.0030105254147201736,
+              "rgb": 0.05238533765077591
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9959510312961464,
+                "contour_pixels": 0.2254426410157886,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 62852,
+                "rendered_pixels": 62851
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0008938132058994048,
+              "p95": 0.0023816438857465964,
+              "rgb": 0.05055207386612892
+            }
+          ],
+          "back_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9941105672791463,
+                "contour_pixels": 0.3211608184364419,
+                "thin_recall": null,
+                "thin_samples": 2,
+                "reference_pixels": 62121,
+                "rendered_pixels": 62142
+              },
+              "thin_count": 13,
+              "missed": 0,
+              "depth": 0.0016181739234916682,
+              "p95": 0.00427014147862791,
+              "rgb": 0.05355868488550186
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9957099474589071,
+                "contour_pixels": 0.2372436625923801,
+                "thin_recall": null,
+                "thin_samples": 2,
+                "reference_pixels": 62121,
+                "rendered_pixels": 62086
+              },
+              "thin_count": 13,
+              "missed": 0,
+              "depth": 0.0011298488745236227,
+              "p95": 0.0028937189141288394,
+              "rgb": 0.05125069618225098
+            }
+          ],
+          "back": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9918158461793469,
+                "contour_pixels": 0.39172926011280007,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 48074,
+                "rendered_pixels": 48059
+              },
+              "thin_count": 2,
+              "missed": 0,
+              "depth": 0.0019277345577790946,
+              "p95": 0.004594369814731179,
+              "rgb": 0.05548536777496338
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9952242524916943,
+                "contour_pixels": 0.22868194746482493,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 48074,
+                "rendered_pixels": 48016
+              },
+              "thin_count": 2,
+              "missed": 0,
+              "depth": 0.0012326072856029544,
+              "p95": 0.0028943665907718227,
+              "rgb": 0.052891358733177185
+            }
+          ],
+          "back_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9949201858311766,
+                "contour_pixels": 0.2959639557861384,
+                "thin_recall": null,
+                "thin_samples": 6,
+                "reference_pixels": 62036,
+                "rendered_pixels": 62062
+              },
+              "thin_count": 9,
+              "missed": 0,
+              "depth": 0.0020009835006660286,
+              "p95": 0.005183520098216828,
+              "rgb": 0.054892126470804214
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9963623486994592,
+                "contour_pixels": 0.21484409117107045,
+                "thin_recall": null,
+                "thin_samples": 6,
+                "reference_pixels": 62036,
+                "rendered_pixels": 61994
+              },
+              "thin_count": 9,
+              "missed": 0,
+              "depth": 0.0011619251815985722,
+              "p95": 0.002855967066716402,
+              "rgb": 0.05075996741652489
+            }
+          ],
+          "right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9945421082693406,
+                "contour_pixels": 0.3025720011709555,
+                "thin_recall": null,
+                "thin_samples": 1,
+                "reference_pixels": 62802,
+                "rendered_pixels": 62910
+              },
+              "thin_count": 2,
+              "missed": 0,
+              "depth": 0.001559327624286871,
+              "p95": 0.004480891954153774,
+              "rgb": 0.05412871018052101
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9962964140386572,
+                "contour_pixels": 0.20607560453895812,
+                "thin_recall": null,
+                "thin_samples": 1,
+                "reference_pixels": 62802,
+                "rendered_pixels": 62789
+              },
+              "thin_count": 2,
+              "missed": 0,
+              "depth": 0.0009369565321775002,
+              "p95": 0.0025839456124231216,
+              "rgb": 0.051205553114414215
+            }
+          ],
+          "front_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9940539595224089,
+                "contour_pixels": 0.3351542641234734,
+                "thin_recall": null,
+                "thin_samples": 6,
+                "reference_pixels": 62705,
+                "rendered_pixels": 62719
+              },
+              "thin_count": 14,
+              "missed": 0,
+              "depth": 0.0016746340725671074,
+              "p95": 0.004776734253391621,
+              "rgb": 0.05615682899951935
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9959086205524158,
+                "contour_pixels": 0.23197222810198037,
+                "thin_recall": null,
+                "thin_samples": 6,
+                "reference_pixels": 62705,
+                "rendered_pixels": 62668
+              },
+              "thin_count": 14,
+              "missed": 0,
+              "depth": 0.0010616422345152785,
+              "p95": 0.0027028271229937663,
+              "rgb": 0.05264563485980034
+            }
+          ]
+        }
+      }
+    },
+    "crop": [
+      "front",
+      221,
+      358
+    ]
+  },
+  "chest": {
+    "source": "3261264c761b96334c638bfb19d5e5e779f498177160ee3f621af48983493b46",
+    "atlas": "e13ab3c0809a3d8b7a5161972264679c1ec40abbe47611a4a26ac661da8fb484",
+    "components": 1,
+    "levels": {
+      "0": {
+        "assets": {
+          "current": {
+            "sha256": "b4c0fef0ec5c2f6da8648d82ea44f2f0fa04ffc49321115528091b654efa44ea",
+            "topology": {
+              "faces": 24000,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 1,
+            "transferred": 0.9961518571721732
+          },
+          "preserve": {
+            "sha256": "115f388ada8e195c35866f9061b711eb293e4bade83c8ef129d079501759f623",
+            "topology": {
+              "faces": 24000,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 1,
+            "transferred": 0.9998286645586372
+          }
+        },
+        "views": {
+          "front": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9992364627970394,
+                "contour_pixels": 0.04761882727474643,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 64145,
+                "rendered_pixels": 64156
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 8.925024795759422e-05,
+              "p95": 0.00031898426823317956,
+              "rgb": 0.0025284700095653534
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9998908807482463,
+                "contour_pixels": 0.007214777522765973,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 64145,
+                "rendered_pixels": 64148
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 2.680582859599533e-05,
+              "p95": 7.539558610005767e-05,
+              "rgb": 0.0024440810084342957
+            }
+          ],
+          "front_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9989345292050316,
+                "contour_pixels": 0.07273653311134964,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 62824,
+                "rendered_pixels": 62875
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00012469074509779813,
+              "p95": 0.0004421566496603186,
+              "rgb": 0.002737431088462472
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9998090023556376,
+                "contour_pixels": 0.013068209143811509,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 62824,
+                "rendered_pixels": 62820
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 3.8428416700984575e-05,
+              "p95": 0.0001087607000954448,
+              "rgb": 0.0022913331631571054
+            }
+          ],
+          "left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9993506649671725,
+                "contour_pixels": 0.035526315789473684,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 41559,
+                "rendered_pixels": 41576
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 7.403438163984187e-05,
+              "p95": 0.0003196356410626322,
+              "rgb": 0.0022308113984763622
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9997112886151477,
+                "contour_pixels": 0.015121204785946469,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 41559,
+                "rendered_pixels": 41557
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 2.4635215931081745e-05,
+              "p95": 6.912268872838467e-05,
+              "rgb": 0.001968804746866226
+            }
+          ],
+          "back_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9987878024590293,
+                "contour_pixels": 0.08071177818187811,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 63450,
+                "rendered_pixels": 63515
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00010935927775851181,
+              "p95": 0.0004030108044389635,
+              "rgb": 0.0023773068096488714
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9998109015269702,
+                "contour_pixels": 0.012565445026178011,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 63450,
+                "rendered_pixels": 63456
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 3.611229087669426e-05,
+              "p95": 0.00010114638062077568,
+              "rgb": 0.0021513844840228558
+            }
+          ],
+          "back": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9989680877279448,
+                "contour_pixels": 0.06372762404352314,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 64870,
+                "rendered_pixels": 64919
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 8.817773969470752e-05,
+              "p95": 0.0002805141411954537,
+              "rgb": 0.0024006736930459738
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.999768803945746,
+                "contour_pixels": 0.014381591562799617,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 64870,
+                "rendered_pixels": 64875
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 2.4867819282570555e-05,
+              "p95": 7.183396155596711e-05,
+              "rgb": 0.0022625084966421127
+            }
+          ],
+          "back_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9986742176247217,
+                "contour_pixels": 0.08656373600835719,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 61023,
+                "rendered_pixels": 61088
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0001889066341083339,
+              "p95": 0.0005531523638637736,
+              "rgb": 0.002670871326699853
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9998689126302681,
+                "contour_pixels": 0.008492569002123142,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 61023,
+                "rendered_pixels": 61025
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 4.6066231459086234e-05,
+              "p95": 0.00010513047527638264,
+              "rgb": 0.0022704838775098324
+            }
+          ],
+          "right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9964022397324482,
+                "contour_pixels": 0.19166069697101262,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 39435,
+                "rendered_pixels": 39361
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00017199686921616232,
+              "p95": 0.000537659600377082,
+              "rgb": 0.0023909215815365314
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9997971551002814,
+                "contour_pixels": 0.011431967177527895,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 39435,
+                "rendered_pixels": 39435
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 3.383796521226344e-05,
+              "p95": 7.093134336173522e-05,
+              "rgb": 0.0020939090754836798
+            }
+          ],
+          "front_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9987654727416382,
+                "contour_pixels": 0.07938173123428953,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 60685,
+                "rendered_pixels": 60744
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00023711266108835966,
+              "p95": 0.0005979832261800765,
+              "rgb": 0.0026239485014230013
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9998681847390881,
+                "contour_pixels": 0.008528784648187633,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 60685,
+                "rendered_pixels": 60689
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 4.6589516443860384e-05,
+              "p95": 0.00010745091421995305,
+              "rgb": 0.002242547692731023
+            }
+          ]
+        }
+      },
+      "1": {
+        "assets": {
+          "current": {
+            "sha256": "6b5137b2e11c49a1a07a971142a38e2d0c2df43f7ef1d958d4cd59714c635e86",
+            "topology": {
+              "faces": 11998,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 1,
+            "transferred": 0.9883156056516907
+          },
+          "preserve": {
+            "sha256": "edd3737b18035e815a54a1b4a001481fc0a6db65f3f927cc5435b655de07af21",
+            "topology": {
+              "faces": 12000,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 1,
+            "transferred": 0.9998215899215571
+          }
+        },
+        "views": {
+          "front": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9989097422319134,
+                "contour_pixels": 0.0673076923076923,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 64145,
+                "rendered_pixels": 64195
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00013264697955513486,
+              "p95": 0.0005297869793139396,
+              "rgb": 0.004548599477857351
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9995947946699915,
+                "contour_pixels": 0.025492800029614272,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 64145,
+                "rendered_pixels": 64159
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 4.981125582500504e-05,
+              "p95": 0.0001486324239522218,
+              "rgb": 0.003921139054000378
+            }
+          ],
+          "front_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9979188510787024,
+                "contour_pixels": 0.13762404433832065,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 62824,
+                "rendered_pixels": 62937
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00022077725059984585,
+              "p95": 0.0007985392294358456,
+              "rgb": 0.005093282088637352
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9996339677891655,
+                "contour_pixels": 0.024568473655906926,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 62824,
+                "rendered_pixels": 62825
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 7.545165295763911e-05,
+              "p95": 0.00021038707782281525,
+              "rgb": 0.003756342688575387
+            }
+          ],
+          "left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9991583503667187,
+                "contour_pixels": 0.04398841139546113,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 41559,
+                "rendered_pixels": 41576
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00014847945102640275,
+              "p95": 0.0006326190516119823,
+              "rgb": 0.0040646689012646675
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9994466897613549,
+                "contour_pixels": 0.031618872378836274,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 41559,
+                "rendered_pixels": 41554
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 4.570131355702974e-05,
+              "p95": 0.00014376211111084556,
+              "rgb": 0.0032759844325482845
+            }
+          ],
+          "back_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9981433988388376,
+                "contour_pixels": 0.12109574589017759,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 63450,
+                "rendered_pixels": 63546
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00019921288948285384,
+              "p95": 0.0007147144526243194,
+              "rgb": 0.004350331611931324
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9996691089576932,
+                "contour_pixels": 0.020407895025082695,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 63450,
+                "rendered_pixels": 63459
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 6.873973124948171e-05,
+              "p95": 0.00020665415504481628,
+              "rgb": 0.0033796110656112432
+            }
+          ],
+          "back": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9977533276910057,
+                "contour_pixels": 0.13902205177372962,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 64870,
+                "rendered_pixels": 64954
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0001529176655059932,
+              "p95": 0.0004327041096985335,
+              "rgb": 0.004349160008132458
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9994144747993036,
+                "contour_pixels": 0.0364333652924257,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 64870,
+                "rendered_pixels": 64890
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 4.875188893876868e-05,
+              "p95": 0.0001448321068892255,
+              "rgb": 0.0034282864071428776
+            }
+          ],
+          "back_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9979553112834102,
+                "contour_pixels": 0.13255469790204757,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 61023,
+                "rendered_pixels": 61120
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00033296965142377106,
+              "p95": 0.0009295107156503934,
+              "rgb": 0.004865428898483515
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.999655940756275,
+                "contour_pixels": 0.022292993630573247,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 61023,
+                "rendered_pixels": 61028
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 8.098486585811188e-05,
+              "p95": 0.00020684321352746333,
+              "rgb": 0.0036998786963522434
+            }
+          ],
+          "right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9964790516236891,
+                "contour_pixels": 0.18922228026642288,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 39435,
+                "rendered_pixels": 39382
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00030355648664812015,
+              "p95": 0.000803050346439704,
+              "rgb": 0.00468596862629056
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.999645039425978,
+                "contour_pixels": 0.01747311827956989,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 39435,
+                "rendered_pixels": 39433
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 6.13321626536048e-05,
+              "p95": 0.0001459937935578632,
+              "rgb": 0.0037223706021904945
+            }
+          ],
+          "front_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9981903430122563,
+                "contour_pixels": 0.11833688699360341,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 60685,
+                "rendered_pixels": 60775
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0003438334683897974,
+              "p95": 0.0009391782688908244,
+              "rgb": 0.004886234179139137
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9998187629749233,
+                "contour_pixels": 0.01119971874125333,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 60685,
+                "rendered_pixels": 60692
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 8.235944038135522e-05,
+              "p95": 0.0002145384147297591,
+              "rgb": 0.003796578384935856
+            }
+          ]
+        }
+      },
+      "2": {
+        "assets": {
+          "current": {
+            "sha256": "36d6d2dc5e56b48ef6b2fec370006b092177ead5787b99e0418c5f626dc15bf0",
+            "topology": {
+              "faces": 5994,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 1,
+            "transferred": 0.9758106021616058
+          },
+          "preserve": {
+            "sha256": "371d6f03d03547cc9865672e6a52284b1d7009b9f4d3e82fc6e3d6ca5169f3f9",
+            "topology": {
+              "faces": 6000,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 1,
+            "transferred": 0.9994517385658636
+          }
+        },
+        "views": {
+          "front": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9972932611536308,
+                "contour_pixels": 0.16658348988486493,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 64145,
+                "rendered_pixels": 64249
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.000265957446139619,
+              "p95": 0.0010290048143360758,
+              "rgb": 0.010596226900815964
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9993300197877877,
+                "contour_pixels": 0.04084552575186581,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 64145,
+                "rendered_pixels": 64174
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 9.130714447267328e-05,
+              "p95": 0.0002699909484363161,
+              "rgb": 0.008421497419476509
+            }
+          ],
+          "front_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9970001904640975,
+                "contour_pixels": 0.197278691756665,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 62824,
+                "rendered_pixels": 62995
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0003571647813073837,
+              "p95": 0.001304839039221406,
+              "rgb": 0.01132158376276493
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9995226274584685,
+                "contour_pixels": 0.03185140989786257,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 62824,
+                "rendered_pixels": 62834
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0001434536042696527,
+              "p95": 0.00039294446469284594,
+              "rgb": 0.008484916761517525
+            }
+          ],
+          "left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9987499699512008,
+                "contour_pixels": 0.06561036098098649,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 41559,
+                "rendered_pixels": 41587
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00019174240009275773,
+              "p95": 0.0008131560636684296,
+              "rgb": 0.010055841878056526
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9992303807210371,
+                "contour_pixels": 0.041419703990594095,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 41559,
+                "rendered_pixels": 41567
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 8.410373835849383e-05,
+              "p95": 0.0002555696468334645,
+              "rgb": 0.007465270813554525
+            }
+          ],
+          "back_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9975463982384397,
+                "contour_pixels": 0.16147341024208017,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 63450,
+                "rendered_pixels": 63554
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0003446689353509083,
+              "p95": 0.0012669354327954352,
+              "rgb": 0.010130134411156178
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9994800775157159,
+                "contour_pixels": 0.03455497382198953,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 63450,
+                "rendered_pixels": 63459
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00012135237704734257,
+              "p95": 0.00036760141665581614,
+              "rgb": 0.007756426464766264
+            }
+          ],
+          "back": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9973079822172997,
+                "contour_pixels": 0.16794221744308946,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 64870,
+                "rendered_pixels": 64969
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0002899829804676202,
+              "p95": 0.0010218592360615724,
+              "rgb": 0.00974301341921091
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9991219557280836,
+                "contour_pixels": 0.05515565795551368,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 64870,
+                "rendered_pixels": 64907
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 8.70832215505255e-05,
+              "p95": 0.00026851708535104987,
+              "rgb": 0.007922965101897717
+            }
+          ],
+          "back_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9968948667244113,
+                "contour_pixels": 0.2023364717933445,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 61023,
+                "rendered_pixels": 61165
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0005312722412816543,
+              "p95": 0.0016792688984423863,
+              "rgb": 0.010992276482284069
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9995249406175772,
+                "contour_pixels": 0.03078556263269639,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 61023,
+                "rendered_pixels": 61038
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.000149833216974304,
+              "p95": 0.00038721548044122754,
+              "rgb": 0.008593861013650894
+            }
+          ],
+          "right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9957200020260345,
+                "contour_pixels": 0.22696771734830146,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 39435,
+                "rendered_pixels": 39368
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00040461286614321075,
+              "p95": 0.001182370848255232,
+              "rgb": 0.011196371167898178
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9991383679675621,
+                "contour_pixels": 0.047807561708240826,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 39435,
+                "rendered_pixels": 39451
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00012905788138675397,
+              "p95": 0.0002727335740928538,
+              "rgb": 0.0087367482483387
+            }
+          ],
+          "front_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9971890719005819,
+                "contour_pixels": 0.17936650888593217,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 60685,
+                "rendered_pixels": 60812
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00052477967765274,
+              "p95": 0.001604161574505269,
+              "rgb": 0.01142599992454052
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9995387529857508,
+                "contour_pixels": 0.03036733266574476,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 60685,
+                "rendered_pixels": 60697
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00016087913800519563,
+              "p95": 0.00039961325819604093,
+              "rgb": 0.008668793365359306
+            }
+          ]
+        }
+      }
+    },
+    "crop": [
+      "back_right",
+      354,
+      275
+    ]
+  },
+  "lantern": {
+    "source": "eda3eba90400d74c9ad7472799c9701a3b6406a6852ba1f83ce0f303676b5884",
+    "atlas": "f3a202df021117dabf757efdc3f980401fa4f8d61f0f5f8dc750825f56e6c39e",
+    "components": 1,
+    "levels": {
+      "0": {
+        "assets": {
+          "current": {
+            "sha256": "0ea7a32bcb0f52604eb5df6b3a13097bad886ca6eee55218ca9c7d7835edea48",
+            "topology": {
+              "faces": 24000,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 1,
+            "transferred": 0.9969480849070109
+          },
+          "preserve": {
+            "sha256": "32517af53cb8020d5a30e55effbe6ab44477e7146620fc47eb22b4f6443ad027",
+            "topology": {
+              "faces": 24000,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 1,
+            "transferred": 0.999393273206142
+          }
+        },
+        "views": {
+          "front": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9959622889378308,
+                "contour_pixels": 0.13730645898548122,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 51574,
+                "rendered_pixels": 51741
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0001391296820834215,
+              "p95": 0.0004669076040717507,
+              "rgb": 0.002637706696987152
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9993990734099676,
+                "contour_pixels": 0.020421607378129116,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 51574,
+                "rendered_pixels": 51569
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 5.822597798279118e-05,
+              "p95": 0.00014344076474716728,
+              "rgb": 0.0024207045789808035
+            }
+          ],
+          "front_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9977776145171362,
+                "contour_pixels": 0.09207495454607592,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54345,
+                "rendered_pixels": 54426
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00015535086577315576,
+              "p95": 0.00049385549606334,
+              "rgb": 0.0029556273948401213
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9998160073597057,
+                "contour_pixels": 0.007166965479951052,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54345,
+                "rendered_pixels": 54345
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 5.7856922937142696e-05,
+              "p95": 0.00016538909487178382,
+              "rgb": 0.002534535015001893
+            }
+          ],
+          "left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9981233822260569,
+                "contour_pixels": 0.07623552983081033,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 46286,
+                "rendered_pixels": 46347
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00012965925250248448,
+              "p95": 0.0004245048170071943,
+              "rgb": 0.002801499329507351
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9997623779486736,
+                "contour_pixels": 0.009821428571428571,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 46286,
+                "rendered_pixels": 46287
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 4.8050525378970515e-05,
+              "p95": 0.00014925316567261784,
+              "rgb": 0.00239837565459311
+            }
+          ],
+          "back_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9983915777160404,
+                "contour_pixels": 0.06586362379540736,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54633,
+                "rendered_pixels": 54703
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00018812980321807057,
+              "p95": 0.0005219868942049645,
+              "rgb": 0.002771959640085697
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9995790937705878,
+                "contour_pixels": 0.01770230885864483,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54633,
+                "rendered_pixels": 54632
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 5.510842885856731e-05,
+              "p95": 0.00016043544925383057,
+              "rgb": 0.0023254621773958206
+            }
+          ],
+          "back": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9980358552694922,
+                "contour_pixels": 0.06754520354732443,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 51847,
+                "rendered_pixels": 51913
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00015807671177258875,
+              "p95": 0.0005287287276846402,
+              "rgb": 0.0025077946484088898
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.999575780948708,
+                "contour_pixels": 0.014826911168374583,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 51847,
+                "rendered_pixels": 51851
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 5.156580554760788e-05,
+              "p95": 0.00014275247225487258,
+              "rgb": 0.002537050051614642
+            }
+          ],
+          "back_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9981104384516603,
+                "contour_pixels": 0.0775581487655791,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54420,
+                "rendered_pixels": 54497
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00022084308195965667,
+              "p95": 0.0005813070444135217,
+              "rgb": 0.002662262413650751
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9995406775924157,
+                "contour_pixels": 0.01885369532428356,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54420,
+                "rendered_pixels": 54411
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 7.490433666548759e-05,
+              "p95": 0.0001611037121537096,
+              "rgb": 0.0021991650573909283
+            }
+          ],
+          "right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9976384947028619,
+                "contour_pixels": 0.09720679533701634,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 46065,
+                "rendered_pixels": 46140
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00017776303566535817,
+              "p95": 0.0005788365834312543,
+              "rgb": 0.0025728708133101463
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9996093410886362,
+                "contour_pixels": 0.01667397785522222,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 46065,
+                "rendered_pixels": 46069
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 5.3802142260232536e-05,
+              "p95": 0.000146786373400884,
+              "rgb": 0.0023197904229164124
+            }
+          ],
+          "front_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9977055867142545,
+                "contour_pixels": 0.09607362944014883,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54801,
+                "rendered_pixels": 54905
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00018797659433353355,
+              "p95": 0.0005492983985060677,
+              "rgb": 0.0028429855592548847
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9998175482128847,
+                "contour_pixels": 0.0074682598954443615,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54801,
+                "rendered_pixels": 54807
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 6.223112637336865e-05,
+              "p95": 0.00015803076271061708,
+              "rgb": 0.002459591021761298
+            }
+          ]
+        }
+      },
+      "1": {
+        "assets": {
+          "current": {
+            "sha256": "fb2eb719255a64f09e8efac688413b780e96516187a5a97ae7e251b9e9ecddef",
+            "topology": {
+              "faces": 12000,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 1,
+            "transferred": 0.9878354390727785
+          },
+          "preserve": {
+            "sha256": "5d2a40ee2ff04ab39b998e800e30fc09795c0c6f305f0532f0e76d11625fd64f",
+            "topology": {
+              "faces": 12000,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 1,
+            "transferred": 0.9993689341515428
+          }
+        },
+        "views": {
+          "front": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9943096331160063,
+                "contour_pixels": 0.19354803758407876,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 51574,
+                "rendered_pixels": 51815
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0002324665059022238,
+              "p95": 0.0007488619405823911,
+              "rgb": 0.004270561505109072
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9992634374212557,
+                "contour_pixels": 0.025032938076416336,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 51574,
+                "rendered_pixels": 51570
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00010266371712210318,
+              "p95": 0.0002844806214990998,
+              "rgb": 0.004029288422316313
+            }
+          ],
+          "front_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9969715879891344,
+                "contour_pixels": 0.1244343891402715,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54345,
+                "rendered_pixels": 54458
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0003268977770774655,
+              "p95": 0.0008926183060834051,
+              "rgb": 0.005094730295240879
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.999521680740291,
+                "contour_pixels": 0.019237883832778392,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54345,
+                "rendered_pixels": 54343
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00012130907449347195,
+              "p95": 0.0003310476174946262,
+              "rgb": 0.004480619914829731
+            }
+          ],
+          "left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9973272405914558,
+                "contour_pixels": 0.10932601631196637,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 46286,
+                "rendered_pixels": 46378
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.000292767386151306,
+              "p95": 0.0008318225087097864,
+              "rgb": 0.00498640863224864
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9993736771629735,
+                "contour_pixels": 0.025892857142857145,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 46286,
+                "rendered_pixels": 46289
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00010556260270196486,
+              "p95": 0.0003053106434410581,
+              "rgb": 0.004499821458011866
+            }
+          ],
+          "back_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9972428652290612,
+                "contour_pixels": 0.11286631488359453,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54633,
+                "rendered_pixels": 54750
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0003774847805896298,
+              "p95": 0.0009465687905126834,
+              "rgb": 0.0046233199536800385
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9992316417255132,
+                "contour_pixels": 0.03162650602409638,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54633,
+                "rendered_pixels": 54649
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00012652405929909223,
+              "p95": 0.0003139316444662043,
+              "rgb": 0.0038857213221490383
+            }
+          ],
+          "back": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9969987302320212,
+                "contour_pixels": 0.10306135724941887,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 51847,
+                "rendered_pixels": 51953
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00029169186531851303,
+              "p95": 0.0009122693161156949,
+              "rgb": 0.004365048371255398
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9991324130485078,
+                "contour_pixels": 0.02966381015161503,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 51847,
+                "rendered_pixels": 51844
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 9.702840655737535e-05,
+              "p95": 0.0002792589830128702,
+              "rgb": 0.004281198140233755
+            }
+          ],
+          "back_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9973780230660628,
+                "contour_pixels": 0.10843171276607809,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54420,
+                "rendered_pixels": 54515
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00032911747462736944,
+              "p95": 0.0009408844159715324,
+              "rgb": 0.004379797261208296
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.999063223246758,
+                "contour_pixels": 0.03770739064856712,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54420,
+                "rendered_pixels": 54413
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00014010953214561847,
+              "p95": 0.00031742324387285697,
+              "rgb": 0.003848252585157752
+            }
+          ],
+          "right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9970983109571243,
+                "contour_pixels": 0.11790893263237888,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 46065,
+                "rendered_pixels": 46161
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00025965834158840336,
+              "p95": 0.0008352852985245534,
+              "rgb": 0.004779595881700516
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9994574770512793,
+                "contour_pixels": 0.022101740599557933,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 46065,
+                "rendered_pixels": 46072
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00010617546008599577,
+              "p95": 0.0002950953344325198,
+              "rgb": 0.004321665037423372
+            }
+          ],
+          "front_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9967793587830707,
+                "contour_pixels": 0.13261101082730237,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54801,
+                "rendered_pixels": 54938
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0002686153733659857,
+              "p95": 0.0008221168916130942,
+              "rgb": 0.0051305582746863365
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9995074790222547,
+                "contour_pixels": 0.019798144879776644,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54801,
+                "rendered_pixels": 54812
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00011648215116888762,
+              "p95": 0.0003127069429784178,
+              "rgb": 0.00425522169098258
+            }
+          ]
+        }
+      },
+      "2": {
+        "assets": {
+          "current": {
+            "sha256": "67a7ad1a28648e11ceeb2b7ba4770321e9ce1c52c28127a7c48a05dd4fba7350",
+            "topology": {
+              "faces": 5994,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 1,
+            "transferred": 0.9438295190451806
+          },
+          "preserve": {
+            "sha256": "fbd5cd868889993ab35aab8f77de5c287b601554f1b1f0db237b68a21925f34d",
+            "topology": {
+              "faces": 6000,
+              "boundary": 0,
+              "nonmanifold": 0,
+              "watertight": true,
+              "consistent": true
+            },
+            "components": 1,
+            "transferred": 0.9993941918140169
+          }
+        },
+        "views": {
+          "front": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9931018536359782,
+                "contour_pixels": 0.2341894588186907,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 51574,
+                "rendered_pixels": 51864
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00039716313986172834,
+              "p95": 0.0012195693787099067,
+              "rgb": 0.008664235472679138
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9985662804665401,
+                "contour_pixels": 0.047712135504777646,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 51574,
+                "rendered_pixels": 51580
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00018742230640204517,
+              "p95": 0.0005050811346522928,
+              "rgb": 0.008695492520928383
+            }
+          ],
+          "front_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9955084605936165,
+                "contour_pixels": 0.18610692140103904,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54345,
+                "rendered_pixels": 54504
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00048304232970349995,
+              "p95": 0.0013586836136737551,
+              "rgb": 0.011295958422124386
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9988230967267377,
+                "contour_pixels": 0.04747496774428029,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54345,
+                "rendered_pixels": 54351
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00023157493231188168,
+              "p95": 0.0006043209803367303,
+              "rgb": 0.010178031399846077
+            }
+          ],
+          "left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9958441894016064,
+                "contour_pixels": 0.17179813941633745,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 46286,
+                "rendered_pixels": 46403
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0004104465226591067,
+              "p95": 0.0011892062796034642,
+              "rgb": 0.011061044409871101
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9990067798074016,
+                "contour_pixels": 0.04060668089715815,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 46286,
+                "rendered_pixels": 46296
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00020147146549619543,
+              "p95": 0.0005455704233240496,
+              "rgb": 0.010126854293048382
+            }
+          ],
+          "back_left": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9960232040570616,
+                "contour_pixels": 0.16459498506459902,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54633,
+                "rendered_pixels": 54785
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0005954602704506832,
+              "p95": 0.001553749534909366,
+              "rgb": 0.009422729723155499
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.998847715550353,
+                "contour_pixels": 0.04704540509668471,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54633,
+                "rendered_pixels": 54652
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00022338148529760346,
+              "p95": 0.0005905418128757046,
+              "rgb": 0.007862756960093975
+            }
+          ],
+          "back": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9949849163191976,
+                "contour_pixels": 0.17143613319227152,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 51847,
+                "rendered_pixels": 51978
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0005271278263508365,
+              "p95": 0.001556153186741885,
+              "rgb": 0.009145752526819706
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9982269845246584,
+                "contour_pixels": 0.06064601186552406,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 51847,
+                "rendered_pixels": 51839
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0001963784599342918,
+              "p95": 0.0005161547498241318,
+              "rgb": 0.0073318216018378735
+            }
+          ],
+          "back_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9957164823899831,
+                "contour_pixels": 0.17576137582854573,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54420,
+                "rendered_pixels": 54602
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0006484194851095748,
+              "p95": 0.0017237918951766068,
+              "rgb": 0.008993721567094326
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9989163574918267,
+                "contour_pixels": 0.043740573152337855,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54420,
+                "rendered_pixels": 54413
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00025625483348131937,
+              "p95": 0.0006145038348293002,
+              "rgb": 0.0073715983889997005
+            }
+          ],
+          "right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9952434489319381,
+                "contour_pixels": 0.19531692425851704,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 46065,
+                "rendered_pixels": 46219
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0005087123583733146,
+              "p95": 0.0015921084361145692,
+              "rgb": 0.010765462182462215
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9988718460503764,
+                "contour_pixels": 0.046458985068019126,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 46065,
+                "rendered_pixels": 46069
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00025024931163841795,
+              "p95": 0.0005523213320350495,
+              "rgb": 0.008204661309719086
+            }
+          ],
+          "front_right": [
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9955810147299509,
+                "contour_pixels": 0.18029103920279113,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54801,
+                "rendered_pixels": 54936
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.0005263506885678983,
+              "p95": 0.0015282126902747865,
+              "rgb": 0.011127937585115433
+            },
+            {
+              "silhouette": {
+                "valid": true,
+                "iou": 0.9994345026359474,
+                "contour_pixels": 0.02202300669914059,
+                "thin_recall": null,
+                "thin_samples": 0,
+                "reference_pixels": 54801,
+                "rendered_pixels": 54806
+              },
+              "thin_count": 0,
+              "missed": 0,
+              "depth": 0.00023159070606852602,
+              "p95": 0.0005741444789560714,
+              "rgb": 0.008840770460665226
+            }
+          ]
+        }
+      }
+    },
+    "crop": [
+      "front_left",
+      200,
+      397
+    ]
+  }
+}

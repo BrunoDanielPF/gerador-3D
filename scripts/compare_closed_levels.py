@@ -1,17 +1,8 @@
 """Check topology-preserving decimation at fixed budgets on five dense surfaces."""
 from benchmark_lantern import ROOT, OUT, np, trimesh, sha, save, topology
 from benchmark_stage_quality import CASES
-import pymeshlab as ml
+from app.topology_lod import reduce_closed
 import time
-
-
-def reduce_closed(mesh,count):
-    ms=ml.MeshSet()
-    ms.add_mesh(ml.Mesh(vertex_matrix=np.array(mesh.vertices),face_matrix=np.array(mesh.faces,dtype=np.int32)))
-    ms.meshing_decimation_quadric_edge_collapse(targetfacenum=count,preservetopology=True,
-        preservenormal=True,autoclean=True,optimalplacement=True)
-    m=ms.current_mesh()
-    return trimesh.Trimesh(m.vertex_matrix().astype('f4'),m.face_matrix(),process=False)
 
 
 def main():

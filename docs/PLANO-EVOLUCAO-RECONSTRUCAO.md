@@ -362,3 +362,7 @@ A [seleção por raios](OITO-REFERENCIAS.md#seleção-inicial-por-raios) confirm
 ## Protocolo reservado da lanterna
 
 [Reconstrução, pintura, topologia e Godot](LANTERNA.md) executados com protocolo congelado antes da inferência. Sete GLBs passaram no Godot. A variante foi recusada pelo ganho de 3,77% no LOD0 e pela topologia bruta do LOD2. O exportador atual fechou 15 de 15 malhas no controle separado. A alternativa preservou também a contagem de componentes em todos os níveis. Próxima comparação prevista sobre os cinco objetos de desenvolvimento com a mesma pintura e revisão dos detalhes finos. Uma nova prova independente será necessária para outra candidata.
+
+### Preservação de detalhes em cinco objetos
+
+[Comparação dos 30 GLBs pintados](DETALHES-LOD.md) concluída. O candidato geométrico melhorou profundidade e contorno nos 120 pares com o mestre, com aprovação estrutural no Godot. O erro de pintura frente às referências caiu em apenas 28 de 60 diagonais. Permanecem a prova independente do redutor e a melhoria da pintura de origem.

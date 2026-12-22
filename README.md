@@ -130,6 +130,10 @@ A propagação pela superfície preencheu 88.499 texels sem alterar as amostras 
 
 A amostragem pelo centro do pixel melhorou 32 de 32 diagonais em controles com câmeras conhecidas e 7 de 16 nas pranchas desenhadas. [Separação entre erro de leitura e preenchimento de lacunas](docs/OITO-REFERENCIAS.md#controle-de-pintura-com-câmeras-conhecidas).
 
+## Preservação de detalhes nos níveis de jogo
+
+A redução com preservação de topologia diminuiu o erro de profundidade em 44,59% e o de contorno em 55,28% em relação ao mestre. Os 30 GLBs passaram no Godot. A cor melhorou em 109 de 120 comparações com o mestre e em 28 de 60 diagonais das referências. [Recortes, métricas e limites da avaliação](docs/DETALHES-LOD.md).
+
 ## Validação em objeto inédito
 
 A lanterna procedural foi reconstruída a partir de quatro vistas e avaliada nas quatro diagonais reservadas. O mestre preservou 328.828 triângulos. A transferência de pintura reduziu o erro nas 12 comparações, com ganho de 3,77% no LOD0, abaixo da meta de 10%. O Godot 4.7.1 importou e instanciou os sete GLBs. A variante permanece experimental. [Protocolo, medições e limitações](docs/LANTERNA.md).
