@@ -310,3 +310,24 @@ A contagem considera cada par horizontal e vertical uma vez, com diferença méd
 A variação compara as médias das quatro diagonais de cada modelo contra o desenho. O erro de gradiente mede a diferença absoluta das magnitudes Sobel da intensidade média. Uma transição forte também pode ser parte legítima de uma estampa. A redução desse indicador não garante ganho visual. No farol do gato persistem marcas escuras e no pescador a aba do chapéu invade a região da face. Somente cinco das 16 diagonais reduziram o erro RGB. **Variante recusada** para uso no gerador.
 
 Reprodução com `python scripts/audit_master_seams.py` sobre os mestres E03 locais. [Dados por vista e localização dos recortes](images/master-seams/results.json).
+
+## Registro da referência antes da pintura
+
+![Referência, pintura básica e registro dos contornos](images/master-registration/details.png)
+
+O ensaio mantém as câmeras, a geometria e as UVs do mestre E03. As distâncias assinadas aos contornos das quatro vistas cardinais orientam o deslocamento das coordenadas de leitura da imagem. O ajuste limita o movimento a 10 px, exige redução da divergência das máscaras e verifica o determinante local da transformação. A visibilidade continua sendo medida nas coordenadas originais. Uma segunda variante usa o registro somente em texels sem cor observada.
+
+A coluna de máscaras mede a redução dos pixels divergentes nas quatro entradas. As duas colunas RGB medem a variação relativa do erro médio contra as quatro diagonais reservadas. Valores negativos indicam melhoria do erro RGB.
+
+| Modelo | Redução da divergência de máscaras | RGB com registro | RGB só em lacunas | Texels recuperados |
+|---|---:|---:|---:|---:|
+| [Pescador](images/master-registration/fisher.jpg) | 53,98% | −2,000% | −1,750% | 9.863 |
+| [Gato](images/master-registration/cat.jpg) | 42,58% | −0,390% | −0,065% | 1.169 |
+| [Capivara](images/master-registration/capy.jpg) | 47,68% | −0,359% | −0,249% | 1.685 |
+| [Baú](images/master-registration/chest.jpg) | 81,15% | +0,190% | +0,329% | 9.469 |
+
+![Referência, pintura básica e preenchimento de lacunas](images/master-fill/details.png)
+
+Em cada linha, o recorte ampliado corresponde à maior mudança média em uma janela de 48 × 48 px entre as diagonais. As áreas marrons uniformes incluem a cor de reserva do experimento. O registro completo reduziu o erro RGB em 13 de 16 diagonais. A variante restrita melhorou 12 de 16, mas elevou o erro médio de gradiente em três modelos. Na traseira do baú, uma faixa vertical ocupa uma região de madeira contínua na referência. **Ambas as variantes permanecem experimentais**. A concordância de silhuetas não garante correspondência dos detalhes internos.
+
+Reprodução com `python scripts/audit_master_seams.py --register` e `python scripts/audit_master_seams.py --fill`. [Medições do registro](images/master-registration/results.json) e [medições das lacunas](images/master-fill/results.json).

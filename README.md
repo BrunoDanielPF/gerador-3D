@@ -124,6 +124,8 @@ A leitura pelo centro do texel reduziu o erro de transferência da pintura do me
 
 A seleção de cores por vizinhança UV reduziu as transições fortes entre vistas nos quatro mestres. Só 5 de 16 diagonais melhoraram em relação aos desenhos, resultado insuficiente para adoção. [Recortes ampliados e análise das emendas](docs/OITO-REFERENCIAS.md#emendas-no-mestre-por-vizinhança-uv).
 
+O registro dos contornos antes da pintura reduziu o erro RGB em 13 das 16 diagonais reservadas. O baú apresentou a maior melhora no alinhamento das máscaras e uma regressão na pintura. [Comparação entre registro integral e preenchimento de lacunas](docs/OITO-REFERENCIAS.md#registro-da-referência-antes-da-pintura).
+
 ## Como uma referência vira um modelo
 
 A sequência utiliza o **pescador**, com oito vistas, como estudo principal. Os recortes documentam entradas, diagnósticos e renderizações reais, incluindo as limitações observadas no protótipo.

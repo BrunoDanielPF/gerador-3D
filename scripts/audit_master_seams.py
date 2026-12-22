@@ -18,14 +18,35 @@ def measure(ref,frames):
                  detail=float(gradient(img)[mask].mean())) for img in frames]
 
 
+def registered(sampler,points,normals):
+    from app.reference_registration import register
+    from scipy.ndimage import map_coordinates
+    fields={}
+    stats={}
+    for role,image,_,_,depth in sampler.views:
+        a,b=depth[:,:,3]>.5,image[:,:,3]>.5
+        fields[role]=register(a,b)
+        aligned=map_coordinates(b,np.indices(b.shape)+fields[role],order=0)
+        stats[role]=dict(before=int((a!=b).sum()),after=int((a!=aligned).sum()),
+                         maximum=float(np.linalg.norm(fields[role],axis=0).max()))
+    return list(sampler.observations(points,normals,registration=fields)),stats
+
+
 def main():
-    dest=ROOT/'docs/images/master-seams'
+    import sys
+    fill='--fill' in sys.argv
+    align='--register' in sys.argv or fill
+    title='Registro' if align else 'Vizinhança UV'
+    dest=ROOT/'docs/images'/('master-registration' if align else 'master-seams')
+    if fill:
+        dest=dest.parent/'master-fill'
+        title='Só lacunas'
     dest.mkdir(exist_ok=True)
     from scipy.ndimage import uniform_filter
     from PIL import ImageDraw
     sheet=Image.new('RGB',(720,820),'#202331')
     draw=ImageDraw.Draw(sheet)
-    for col,title in enumerate(('Referência','Peso por vista','Vizinhança UV')):
+    for col,title in enumerate(('Referência','Peso por vista',title)):
         draw.text((138+col*192,12),title)
     results={}
     for case,ident in CASES.items():
@@ -46,14 +67,27 @@ def main():
         observations=list(sampler.observations(pos[mask,:3],normals))
         colors=np.stack([o[1] for o in observations],axis=1)
         weights=np.stack([o[2] for o in observations],axis=1)
-        labels,stats=choose_sources(pos,normals,colors,weights,mesh.extents.max())
+        if align:
+            alternate,stats=registered(sampler,pos[mask,:3],normals)
+            labels=np.stack([o[2] for o in alternate],axis=1).argmax(axis=1)
+        else:
+            labels,stats=choose_sources(pos,normals,colors,weights,mesh.extents.max())
         distance,nearest=distance_transform_edt(~mask,return_indices=True)
         edge=(~mask)&(distance<=8)
         frames={}
         for key,ids in [('base',weights.argmax(axis=1)),('candidate',labels)]:
+            if key=='base':
+                original_valid=weights.max(axis=1)>.0001
+                original_colors=colors[np.arange(len(ids)),ids]
+            if align and key=='candidate':
+                colors=np.stack([o[1] for o in alternate],axis=1)
+                weights=np.stack([o[2] for o in alternate],axis=1)
             tex=np.zeros(mask.shape+(3,))
             selected=colors[np.arange(len(ids)),ids]
             selected[weights.max(axis=1)<=.0001]=sampler.fallback
+            if fill and key=='candidate':
+                selected[original_valid]=original_colors[original_valid]
+                stats['coverage']=dict(missing=int((~original_valid).sum()),filled=int(((~original_valid)&(weights.max(axis=1)>.0001)).sum()))
             tex[mask]=selected
             tex[edge]=tex[nearest[0][edge],nearest[1][edge]]
             mesh.visual.material.baseColorTexture=Image.fromarray(np.uint8(np.clip(tex[::-1],0,1)*255))
@@ -62,7 +96,7 @@ def main():
         results[case]=dict(master=sha(path),stats=stats,scores=scores)
         print(case,stats,flush=True)
         images={k:{r:rgba_image(a) for r,a in v.items()} for k,v in frames.items()}
-        board(dest/(case+'.jpg'),[('reference','Referência'),('base','Peso por vista'),('candidate','Vizinhança UV')],
+        board(dest/(case+'.jpg'),[('reference','Referência'),('base','Peso por vista'),('candidate',title)],
               ('front_left','back_right'),images,refs)
         choices=[]
         for r in RESERVED:

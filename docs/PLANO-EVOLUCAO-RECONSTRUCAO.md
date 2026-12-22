@@ -346,3 +346,7 @@ A [seleção por raios](OITO-REFERENCIAS.md#seleção-inicial-por-raios) confirm
 ### Emendas do mestre
 
 [Seleção por vizinhança UV recusada](OITO-REFERENCIAS.md#emendas-no-mestre-por-vizinhança-uv). Os recortes mostram deslocamento da projeção além das transições de origem. Próxima hipótese — corrigir o registro entre a renderização e a imagem de entrada antes de selecionar a cor.
+
+### Registro dos contornos
+
+[Registro integral e restrito](OITO-REFERENCIAS.md#registro-da-referência-antes-da-pintura) avaliados sem promoção. O preenchimento recuperou 22.186 texels, com regressão no baú. Próxima hipótese — estimar a cor das regiões sem cobertura pela continuidade da superfície e bloquear a propagação entre componentes.

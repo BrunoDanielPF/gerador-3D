@@ -52,7 +52,7 @@ class ReferenceSetSampler:
         self.coverage.append(float((best>0).mean()))
         return colors
 
-    def observations(self,points,normals):
+    def observations(self,points,normals,*,registration=None):
         for role,image,camera,matrix,depth in self.views:
             if camera.get('projection_enabled') is False:continue
             clip=np.column_stack([points,np.ones(len(points))])@matrix.T;ndc=clip[:,:3]/clip[:,3:4]
@@ -62,6 +62,9 @@ class ReferenceSetSampler:
             valid&=map_coordinates(depth[:,:,3],coordinates,order=0,mode='nearest')>.5
             direction=np.asarray(camera['position'])-points;direction/=np.maximum(np.linalg.norm(direction,axis=1,keepdims=True),1e-8)
             facing=np.maximum(np.sum(normals*direction,axis=1),0)
+            if registration is not None:
+                coordinates=coordinates+np.stack([map_coordinates(axis,coordinates,order=1,mode='nearest')
+                                                  for axis in registration[role]])
             alpha=map_coordinates(image[:,:,3],coordinates,order=1,mode='constant',cval=0)
             weight=valid*(np.linalg.norm(visible-points,axis=1)<self.extent*.02)*facing**4*(alpha>.9)
             if getattr(self,'visibility',None) is not None:
