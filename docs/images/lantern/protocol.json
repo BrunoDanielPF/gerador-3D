@@ -1,0 +1,42 @@
+{
+  "code": {
+    "scripts/benchmark_lantern.py": "d0f186fec409c8ae13df91f193411fa3285e3507782e4f28c1748874c7a9df45",
+    "scripts/audit_master_seams.py": "a743f1e74efb2079993c786fbcc7e301765d4e9b7eb2d32d8fca872b44fc3c5d",
+    "scripts/audit_known_paint.py": "15c579b88ac3ec051cf3b63abd7f84f7cf2aa57e10f787ea391880215aed53cb",
+    "scripts/audit_atlas_centers.py": "51040bfdb0194072b47c0773f8142d14c164e810226631aa23cfff7d5361bf99",
+    "scripts/verify_study_godot.py": "99095142503e275f1d49cf295a353c984846143dd5a8df026c8582aad6a1460b",
+    "app/coherent_control.py": "a83547763453cfc6c1c8885da7ba8a7404b9563a49984e469342f59a87fa08c9",
+    "app/master_benchmark.py": "5c398294628b0743472e4d12adcebddf7574e29d70d03f282a7443ae2ed91825",
+    "app/reference_views.py": "01aa46a4725c1c97b9daa84823b15f5af006c609c5281d3a0bb83e471102247d",
+    "app/texturing.py": "e434739dbb5146be831d2ab4146ac4fc8af5ea136ab810f60b2bf2e75e8a4506",
+    "app/master_atlas.py": "a5b8b7ce4595305e98c6fe7ccfbae640e8bcef336641f443903bd1e9cad81b93",
+    "app/geodesic_paint.py": "d8d9c076d309d385ce507f955613fe5339a506326e0de306e76b0434399b1216",
+    "app/godot_delivery.py": "b155e2566f4e9afbdca4abf957448afc422fe29d42ea450f6bbd61aa25622d0b"
+  },
+  "source": "bc282464fadeefdf07470ee482936f30e88db12d31e6e1af2d3e9e0eb6cd20f3",
+  "fixture": "Procedural lantern with overlapping primitives. No independent artist.",
+  "conditioning": [
+    "front",
+    "left",
+    "back",
+    "right"
+  ],
+  "reserved": [
+    "front_left",
+    "back_left",
+    "back_right",
+    "front_right"
+  ],
+  "seed": 12345,
+  "steps": 8,
+  "resolution": 256,
+  "master": "native dense, 1024 atlas, pixel centers and geodesic completion",
+  "baseline": "direct four-view projection per LOD",
+  "levels": [
+    24000,
+    12000,
+    6000
+  ],
+  "gate": "LOD0 reserved mean RGB gain >=10%, no diagonal across LODs >2% worse, topology, Godot and visual review required.",
+  "tuning": false
+}

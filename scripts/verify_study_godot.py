@@ -62,6 +62,11 @@ def main():
     paths+=[args.reserved/'source.glb',args.reserved/'native-aligned.glb',args.reserved/'preserve_canvas-aligned.glb']
     paths+=sorted(args.canonical.glob('*/*-canonical.glb'))
     paths+=sorted(args.identity.glob('*/*/model.glb'))
+    verify_paths(paths,args.output)
+
+
+def verify_paths(paths,output):
+    args=argparse.Namespace(output=output)
     args.output.mkdir(parents=True,exist_ok=False);assets=args.output/'assets';assets.mkdir();expected=[];inputs={}
     for i,path in enumerate(paths):
         destination=assets/f'asset-{i:02}.glb';shutil.copyfile(path,destination)
