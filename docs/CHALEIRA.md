@@ -20,4 +20,14 @@ A última coluna compara a transferência do mestre com a projeção direta sobr
 
 [Comparação dos redutores](images/kettle/comparison.jpg) · [Pinturas](images/kettle/paint.jpg) · [Inferência](images/kettle/shape.json) · [Geometria](images/kettle/levels.json) · [Cor](images/kettle/paint.json) · [Godot](images/kettle/godot.json)
 
-Reprodução no commit desta publicação com diretório de ensaio novo e dependências locais. Executar `scripts/benchmark_kettle.py` com os argumentos `freeze`, `infer`, `evaluate` e `compare`, nessa sequência, e depois `scripts/publish_kettle.py`. Os hashes do código são verificados antes de cada etapa.
+Reprodução no commit `92559d3` com diretório de ensaio novo e dependências locais. Executar `scripts/benchmark_kettle.py` com os argumentos `freeze`, `infer`, `evaluate` e `compare`, nessa sequência, e depois `scripts/publish_kettle.py`. Os hashes do código são verificados antes de cada etapa.
+
+## Integração no exportador de jogos
+
+Após o ensaio, a opção **Preservar topologia nos níveis de jogo** foi integrada à exportação multivista com redução explícita. O exportador verifica a malha novamente ao reabrir os GLBs após pintura, transformação de coordenadas e gravação em precisão de 32 bits. O modo fiel permanece padrão. A opção requer PyMeshLab e malha fechada orientada, sem substituição de rodas ou proteção simultânea de acessórios finos.
+
+O ensaio integrado utilizou o mestre da chaleira, as quatro referências cardinais, ajuste de câmera do produto, refinamento de peças desligado e pintura direta existente. Os níveis de 20.000, 10.000 e 5.000 triângulos foram extraídos do ZIP e passaram na [verificação de materiais e geometria no Godot](images/kettle/integrated.json). Persistem faixas marrons na base e na alça e perda de cor da tampa. A diferença em relação ao ensaio reservado inclui mudanças na pintura e nas câmeras.
+
+![Arquivos extraídos do pacote de jogos](images/kettle/export.png)
+
+Reprodução sobre a pasta do estudo com `scripts/smoke_topology_export.py` e `scripts/render_kettle_export.py`. A verificação da interface cobre a lógica de habilitação e envio em ambiente JavaScript simulado. A imagem mostra renderizações dos GLBs pelo renderizador do projeto.

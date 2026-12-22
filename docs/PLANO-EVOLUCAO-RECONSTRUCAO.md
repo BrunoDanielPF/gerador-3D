@@ -366,3 +366,7 @@ A [seleção por raios](OITO-REFERENCIAS.md#seleção-inicial-por-raios) confirm
 ### Preservação de detalhes em cinco objetos
 
 [Comparação dos 30 GLBs pintados](DETALHES-LOD.md) concluída. O candidato geométrico melhorou profundidade e contorno nos 120 pares com o mestre, com aprovação estrutural no Godot. O erro de pintura frente às referências caiu em apenas 28 de 60 diagonais. Permanecem a prova independente do redutor e a melhoria da pintura de origem.
+
+### Avaliação reservada da chaleira e integração
+
+[Protocolo congelado e validação](CHALEIRA.md). O redutor passou nos três níveis e está disponível como opção de jogos. O Godot validou os 13 arquivos de estudo e mais três do pacote integrado. A pintura melhorou nesta entrada, mas continua fora do padrão pelo histórico das demais classes. A repetição com três sementes e a revisão das correspondências originais permanecem como verificações de generalização.

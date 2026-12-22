@@ -130,6 +130,14 @@ A propagação pela superfície preencheu 88.499 texels sem alterar as amostras 
 
 A amostragem pelo centro do pixel melhorou 32 de 32 diagonais em controles com câmeras conhecidas e 7 de 16 nas pranchas desenhadas. [Separação entre erro de leitura e preenchimento de lacunas](docs/OITO-REFERENCIAS.md#controle-de-pintura-com-câmeras-conhecidas).
 
+## Redução opcional com preservação de topologia
+
+No modo multivista, selecionar a exportação para jogos e marcar **Preservar topologia nos níveis de jogo**. O recurso exige PyMeshLab, uma malha fechada e orientada e não pode ser combinado com a substituição de rodas ou a proteção de acessórios finos. O modo fiel continua preservando a malha densa por padrão.
+
+Na avaliação reservada da chaleira, o candidato reduziu os erros de profundidade em 48% a 61% e de contorno em 58% a 74% frente ao redutor anterior. A validação adicional usou os três GLBs extraídos do pacote do produto no Godot. A transferência de pintura permanece experimental. [Protocolo, imagens e limitações](docs/CHALEIRA.md).
+
+![Níveis de jogo da chaleira extraídos do ZIP](docs/images/kettle/export.png)
+
 ## Preservação de detalhes nos níveis de jogo
 
 A redução com preservação de topologia diminuiu o erro de profundidade em 44,59% e o de contorno em 55,28% em relação ao mestre. Os 30 GLBs passaram no Godot. A cor melhorou em 109 de 120 comparações com o mestre e em 28 de 60 diagonais das referências. [Recortes, métricas e limites da avaliação](docs/DETALHES-LOD.md).

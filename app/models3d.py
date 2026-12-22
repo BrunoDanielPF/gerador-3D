@@ -47,6 +47,7 @@ class Reconstruction(BaseModel):
     normal_maps: bool=False
     wheel_paint: bool=False
     preserve_thin_parts: bool=False
+    preserve_topology: bool=False
     precise_visibility: bool=False
     local_paint_completion: bool=False
     reference_roles: list[str] | None = None
@@ -59,6 +60,8 @@ class Reconstruction(BaseModel):
             raise ValueError('Completar lacunas exige prancha multivista e verificação por raios.')
         if self.precise_visibility and self.engine!='hunyuan-mv':
             raise ValueError('A verificação por raios exige prancha multivista.')
+        if self.preserve_topology and (self.export_mode!='game' or self.engine!='hunyuan-mv' or self.preserve_thin_parts or self.regular_wheels):
+            raise ValueError('Preservar topologia exige modo de jogos multivista sem substituição de rodas ou proteção de acessórios.')
         if self.preserve_thin_parts and self.engine!='hunyuan-mv':
             raise ValueError('A proteção de partes finas é experimental para prancha multivista.')
         if self.normal_maps and (self.engine!='hunyuan-mv' or self.appearance!='texture' or self.flat):
@@ -161,6 +164,7 @@ def engine():
             'precise_visibility_available':importlib.util.find_spec('embreex') is not None,
             'local_paint_completion_available':importlib.util.find_spec('embreex') is not None,
             'head_quality_cycle_available':importlib.util.find_spec('embreex') is not None and importlib.util.find_spec('transformers') is not None,
+            'topology_available':importlib.util.find_spec('pymeshlab') is not None,
             'thin_parts_available':all(importlib.util.find_spec(m) is not None for m in ('embreex','pymeshlab')),
             'hunyuan_available':(ROOT/'vendor'/'Hunyuan3D-2'/'hy3dgen').exists() and all(importlib.util.find_spec(m) is not None for m in ('torchvision','pymeshlab'))}
 
@@ -179,6 +183,8 @@ def create(request: Reconstruction):
         raise HTTPException(409,'Instale as dependências atualizadas de requirements-3d.txt e reinicie o servidor para preservar relevo.')
     if request.precise_visibility and not engine().get('precise_visibility_available',False):
         raise HTTPException(409,'Atualize requirements-3d.txt para verificar oclusão por raios.')
+    if request.preserve_topology and not engine().get('topology_available',False):
+        raise HTTPException(409,'Instale o PyMeshLab para preservar a topologia.')
     if request.preserve_thin_parts and not engine().get('thin_parts_available',False):
         raise HTTPException(409,'Atualize as dependências base e experimentais para proteger partes finas.')
     if request.engine=='hunyuan-mv' and (request.appearance!='texture' or not request.remove_bg):

@@ -22,3 +22,14 @@ def reduce_closed(mesh,count):
             or check.body_count!=mesh.body_count or check.euler_number!=mesh.euler_number):
         raise ValueError('Topology or budget changed during constrained reduction')
     return result
+
+
+def verify_export(source,path,budget):
+    """Verify after UV splitting, transforms and float32 glTF serialization."""
+    loaded=trimesh.load(path,force='mesh',process=False)
+    vertices,indices=np.unique(loaded.vertices,axis=0,return_inverse=True)
+    final=trimesh.Trimesh(vertices,indices.reshape(-1)[loaded.faces],process=False)
+    if (not len(final.faces) or len(final.faces)>budget or not np.isfinite(vertices).all()
+            or not final.is_watertight or not final.is_winding_consistent
+            or final.body_count!=source.body_count or final.euler_number!=source.euler_number):
+        raise ValueError('O GLB não preservou a topologia. Aumente o orçamento de triângulos ou use a exportação fiel.')

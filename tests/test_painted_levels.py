@@ -47,3 +47,25 @@ def test_reducer_preserves_separate_bodies_and_budget():
     mesh.update_faces(np.arange(639))
     with pytest.raises(ValueError):
         reduce_closed(mesh,200)
+
+
+def test_opt_in_export_and_reopened_geometry(tmp_path):
+    import trimesh
+    from app.models3d import Reconstruction
+    from app.mesh import export_asset
+    from app.topology_lod import verify_export
+    opts=dict(asset_id='fixture',engine='hunyuan-mv',export_mode='game',preserve_topology=True)
+    for bad in (dict(export_mode='faithful'),dict(engine='triposr'),dict(regular_wheels=True),dict(preserve_thin_parts=True)):
+        with pytest.raises(ValueError):
+            Reconstruction(**{**opts,**bad})
+    source=trimesh.creation.icosphere(subdivisions=4)
+    source.visual.vertex_colors=[33,104,176,255]
+    request=Reconstruction(**opts)
+    meta=export_asset(source,tmp_path,1200,2,False,settings=request.model_dump())
+    assert len(meta['lods'])==3
+    for lod in meta['lods']:
+        assert lod['reduction_validation']['components']==1
+        verify_export(source,tmp_path/lod['file'],1200)
+    other=trimesh.util.concatenate([source,source.copy().apply_translation([4,0,0])])
+    with pytest.raises(ValueError,match='topologia'):
+        verify_export(other,tmp_path/'model.glb',1200)

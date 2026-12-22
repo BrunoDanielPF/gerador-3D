@@ -83,6 +83,9 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
     mode=(settings or {}).get('export_mode','faithful')
     if mode not in ('faithful','game'):raise ValueError('Modo de exportação inválido.')
     faithful=mode=='faithful'
+    topology_mode=(settings or {}).get('preserve_topology',False)
+    if topology_mode and (faithful or lod_builder or settings.get('regular_wheels') or settings.get('preserve_thin_parts')):
+        raise ValueError('Preservar topologia exige redução de jogos sem outros redutores.')
     if faithful and (flat or lod_builder or (settings or {}).get('preserve_thin_parts')):
         raise ValueError('Faces marcadas, redução e substituição de rodas exigem otimização explícita para jogos.')
     if flat and getattr(appearance,'normal_maps',False):
@@ -102,7 +105,15 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
     targets=(len(source.faces),) if faithful else (budget,max(100,budget//2),max(100,budget//4))
     for index, target in enumerate(targets):
         notify(81+index*4,f'Preparando geometria e textura do nível {index}…')
-        mesh = source.copy() if faithful else (lod_builder(source,target,index) if lod_builder else simplify_colored(source, target,reducer=thin_reducer))
+        if topology_mode:
+            from .topology_lod import reduce_closed
+            mesh=reduce_closed(source,target)
+            if source.visual.kind=='vertex':
+                mesh.visual.vertex_colors=source.visual.vertex_colors[cKDTree(source.vertices).query(mesh.vertices)[1]]
+            mesh.metadata['reduction_validation']=dict(method='topology-preserving quadrics',after_closed=True,
+                components=int(mesh.body_count),euler=int(mesh.euler_number),after_triangles=len(mesh.faces))
+        else:
+            mesh = source.copy() if faithful else (lod_builder(source,target,index) if lod_builder else simplify_colored(source, target,reducer=thin_reducer))
         reduction_validation=mesh.metadata.get('reduction_validation')
         name = "model.glb" if index == 0 else f"model-lod{index}.glb"
         if appearance is not None:
@@ -127,6 +138,9 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
             export_normal_glb(mesh,folder/name)
         else:
             mesh.export(folder/name, file_type="glb", include_normals=True)
+        if topology_mode:
+            from .topology_lod import verify_export
+            verify_export(source,folder/name,target)
         record={"file":name,"triangles":len(mesh.faces),"vertices":len(mesh.vertices),"bytes":(folder/name).stat().st_size}
         if reduction_validation:record['reduction_validation']=reduction_validation
         if appearance is not None:record.update(appearance.last_stats)

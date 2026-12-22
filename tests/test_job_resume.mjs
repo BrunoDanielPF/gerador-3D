@@ -146,3 +146,29 @@ test('game optimization requires explicit selection and engine changes keep the 
   await vm.runInContext("asset={id:'game'};$('generate').onclick()",p.context);
   const payload=JSON.parse(p.requests.find(([path,method])=>path==='/api/models'&&method==='POST')[2]);assert.equal(payload.export_mode,'game');assert.equal(payload.triangles,2300);
 });
+
+test('topology option requires game multiview and excludes competing reducers',async()=>{
+  state.clear();
+  const p=await page('http://localhost:8765/',{capabilities:{topology_available:true,thin_parts_available:true,part_refinement_available:true}});
+  p.el('engine').value='hunyuan-mv';
+  p.el('export-mode').value='game';
+  const refresh=()=>vm.runInContext('updateEngineMode()',p.context);
+  refresh();
+  assert.equal(p.el('preserve-topology').disabled,false);
+  for (const id of ['regular-wheels','preserve-thin-parts']){
+    p.el('preserve-topology').checked=true;
+    p.el(id).checked=true;
+    refresh();
+    assert.equal(p.el('preserve-topology').disabled,true);
+    assert.equal(p.el('preserve-topology').checked,false);
+    p.el(id).checked=false;
+    refresh();
+  }
+  p.el('preserve-topology').checked=true;
+  await vm.runInContext("asset={id:'test'}; $('generate').onclick()",p.context);
+  const payload=JSON.parse(p.requests.find(([path,method])=>path==='/api/models'&&method==='POST')[2]);
+  assert.equal(payload.preserve_topology,true);
+  p.el('export-mode').value='faithful';
+  refresh();
+  assert.equal(p.el('preserve-topology').disabled,true);
+});
