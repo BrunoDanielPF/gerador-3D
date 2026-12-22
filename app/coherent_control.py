@@ -39,7 +39,7 @@ class PreserveCanvasProcessor:
         return dict(image=torch.cat(images,0).unsqueeze(0),mask=torch.cat(masks,0).unsqueeze(0),view_idxs=tuple(indices))
 
 
-def reconstruct_control(images,framing,notify=print):
+def reconstruct_control(images,framing,notify=print,*,seed=12345):
     if framing == 'eight_interpolated':
         if set(images) != set(ANGLES):
             raise ValueError('Eight named references required.')
@@ -77,10 +77,10 @@ def reconstruct_control(images,framing,notify=print):
     try:
         with torch.inference_mode():
             mesh=pipe(image=images,num_inference_steps=8,octree_resolution=256,num_chunks=6000,
-                generator=torch.Generator(device='cuda').manual_seed(12345),guidance_scale=5.,output_type='trimesh',enable_pbar=False)[0]
+                generator=torch.Generator(device='cuda').manual_seed(seed),guidance_scale=5.,output_type='trimesh',enable_pbar=False)[0]
         if mesh is None or not np.isfinite(mesh.vertices).all() or len(mesh.faces)<4:raise ValueError('Invalid reconstructed control.')
         return mesh,dict(engine='Hunyuan3D-2mv Turbo',weights_revision=HUNYUAN_MV_REVISION,framing=framing,
-            steps=8,resolution=256,seed=12345,seconds=round(time.monotonic()-started,2),
+            steps=8,resolution=256,seed=seed,seconds=round(time.monotonic()-started,2),
             peak_torch_allocated_mib=round(torch.cuda.max_memory_allocated()/1024**2,2),native_triangles=len(mesh.faces),
             reduction=False,fragment_cleanup=False,coordinate_system='Y-up',conditioning_transform=getattr(pipe.image_processor,'last_transform',None))
     finally:

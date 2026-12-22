@@ -72,7 +72,7 @@ def infer():
         refs[r].save(OUT/(r+'.png'))
         sheet.paste(refs[r],(512*(i%4),512*(i//4)))
     sheet.save(OUT/'sheet.png')
-    raw,stats=reconstruct_control({r:refs[r] for r in CARDINALS},'native',notify=lambda m:print(m,flush=True))
+    raw,stats=reconstruct_control({r:refs[r] for r in CARDINALS},'native',seed=check()['seed'],notify=lambda m:print(m,flush=True))
     raw.export(OUT/'native.glb')
     oriented,winding=outward_copy(raw)
     master,placement=fit_cardinal_frame(oriented,target,cams,refs)

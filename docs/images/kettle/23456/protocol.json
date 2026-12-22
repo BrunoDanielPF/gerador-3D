@@ -1,0 +1,55 @@
+{
+  "source": "6ecc6f399932a3edb4fbf450e3d9750c636ee51df9a15927650ba4426bd7480b",
+  "code": {
+    "scripts/benchmark_lantern.py": "87309839e98f27ea51054fe788266572581d8b2bf4d3acd17e8d7743ece33d7b",
+    "scripts/audit_master_seams.py": "a743f1e74efb2079993c786fbcc7e301765d4e9b7eb2d32d8fca872b44fc3c5d",
+    "scripts/audit_known_paint.py": "15c579b88ac3ec051cf3b63abd7f84f7cf2aa57e10f787ea391880215aed53cb",
+    "scripts/audit_atlas_centers.py": "51040bfdb0194072b47c0773f8142d14c164e810226631aa23cfff7d5361bf99",
+    "scripts/verify_study_godot.py": "99095142503e275f1d49cf295a353c984846143dd5a8df026c8582aad6a1460b",
+    "app/coherent_control.py": "76586564da20e964e3a738ec2cb92a91ff75647d0eb4b76cb9ad2476fd06f8fe",
+    "app/master_benchmark.py": "5c398294628b0743472e4d12adcebddf7574e29d70d03f282a7443ae2ed91825",
+    "app/reference_views.py": "01aa46a4725c1c97b9daa84823b15f5af006c609c5281d3a0bb83e471102247d",
+    "app/texturing.py": "e434739dbb5146be831d2ab4146ac4fc8af5ea136ab810f60b2bf2e75e8a4506",
+    "app/master_atlas.py": "a5b8b7ce4595305e98c6fe7ccfbae640e8bcef336641f443903bd1e9cad81b93",
+    "app/geodesic_paint.py": "d8d9c076d309d385ce507f955613fe5339a506326e0de306e76b0434399b1216",
+    "app/godot_delivery.py": "b155e2566f4e9afbdca4abf957448afc422fe29d42ea450f6bbd61aa25622d0b",
+    "scripts/benchmark_kettle.py": "bc33f1af20dca2666508ae23c35f063168dcc7b70052f44a27b90bb9db63fd8b",
+    "scripts/compare_painted_levels.py": "aec56f07a258b644a018798f364aec08fac4248d544e85ff62675355ac13f104",
+    "scripts/summarize_painted_levels.py": "6840c12736fa044bec51b29918c13bc025c672a2f416325e12ee491cb444f02d",
+    "app/topology_lod.py": "13a683fd899b26b44c7027accb29cc307b77dbe7a5fdceb193a53fe19ae9fa27",
+    "app/mesh.py": "6163dad66238de8eb2358e9a840a1bff8e521e9839f03ed7f6d56e78e2143856",
+    "app/solid_lod.py": "002a04384a088514a803bd8f0ba2f12ad769e15421014b181742903a879203b4",
+    "app/stage_quality.py": "9f9f729b5a29bf7d71b939b520c96b97f7e3292cdd2385bb798664f52d3613e3",
+    "scripts/repeat_kettle.py": "8ec6d6980185c524789e6dfffa23a14bb1d01082ee9aa99c77204b152ebdfc48"
+  },
+  "fixture": "Procedural kettle with overlapping pieces, curved spout and ring handle",
+  "seed": 23456,
+  "steps": 8,
+  "resolution": 256,
+  "conditioning": [
+    "front",
+    "left",
+    "back",
+    "right"
+  ],
+  "reserved": [
+    "front_left",
+    "back_left",
+    "back_right",
+    "front_right"
+  ],
+  "levels": [
+    24000,
+    12000,
+    6000
+  ],
+  "tuning": false,
+  "geometry_gate": "Each level: >=10% lower mean surface and contour errors vs current on eight views, closed, same component count and Euler characteristic, within budget, Godot passes. Reserved reference RGB per view may not worsen >2%.",
+  "paint_gate": "Transfer vs per-level direct: >=10% lower mean LOD0 reserved RGB error, no reserved pair >2% worse, visual review required.",
+  "planned_seeds": [
+    12345,
+    23456,
+    34567
+  ],
+  "control": "434e9d786547db62178ed28ae9499f805fc1a52617550c1390686488f66d8d65"
+}
