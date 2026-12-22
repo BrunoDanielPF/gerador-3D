@@ -334,3 +334,7 @@ A proteção simultânea das regiões superior e inferior selecionou 12 de 28 aj
 ### Triangulação e visibilidade
 
 [Duas deformações recusadas](OITO-REFERENCIAS.md#deformação-facial-por-triangulação). O ganho do gato não se repetiu na capivara. Próximo controle previsto para verificar a visibilidade do segundo olho em uma malha conhecida antes de repetir o ajuste facial.
+
+### Controle de oclusão
+
+[Validação por raios](OITO-REFERENCIAS.md#visibilidade-por-raios) concluída em 2.560 pontos projetados. As diagonais foram recalculadas. A seleção inicial frente e perfil ainda precisa de verificação independente nas bordas.

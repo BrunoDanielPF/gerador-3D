@@ -245,13 +245,26 @@ Com câmeras fixas, cada par frente e perfil define um ponto livre por mínimos 
 
 | Erro do centro visível em diagonal reservada | Inicial | Deformação | Com proteção |
 |---|---:|---:|---:|
-| Gato 3/4 esquerda | 19,46 | 9,09 | 15,60 |
+| Gato 3/4 esquerda (+X) | 19,46 | 9,09 | 15,60 |
+| Gato 3/4 esquerda (−X) | 18,27 | 4,37 | 18,21 |
 | Gato 3/4 direita | 16,98 | 10,08 | 17,00 |
 | Capivara 3/4 esquerda | 28,69 | 30,16 | 26,60 |
 | Capivara 3/4 direita | 17,67 | 25,69 | 18,44 |
 
-O ensaio mede a projeção do melhor ponto compartilhado após cada ajuste, sem pintura. No gato, o outro olho continuou oculto em cada diagonal e ficou fora da métrica. O pescador permaneceu abaixo do limiar de intervenção e o baú não possui pontos faciais. As duas malhas de controle permaneceram iguais.
+O ensaio mede a projeção do melhor ponto compartilhado após cada ajuste, sem pintura. No gato, o centro +X ficou oculto apenas na diagonal direita. A tabela inclui a correção por raios descrita abaixo. O pescador permaneceu abaixo do limiar de intervenção e o baú não possui pontos faciais. As duas malhas de controle permaneceram iguais.
 
 **Decisão** — Ambas as variantes foram recusadas. A primeira piorou o contorno em sete das oito vistas do gato e uma normal da capivara mudou mais de 90 graus. A proteção evitou essa mudança, mas o ganho ficou concentrado na diagonal esquerda.
 
 [Renderização protegida](images/eight-input/eye-protected.png) · [Dados iniciais e deformação](images/eight-input/eye-deform.json) · [Dados com proteção](images/eight-input/eye-protected.json). Reprodução com `python scripts/audit_eye_deform.py` e o mesmo comando com `--protect`.
+
+## Visibilidade por raios
+
+![Centros candidatos nas diagonais. Verde indica visibilidade e vermelho indica oclusão](images/eight-input/eye-rays.png)
+
+A validação das diagonais passou a lançar um raio da câmera ao centro candidato e buscar o primeiro triângulo em ambas as orientações. A tolerância de profundidade corresponde a 0,01% da maior dimensão. A busca inicial frente e perfil ainda usa pixels.
+
+O controle usa os 320 centros de faces de uma icosfera convexa em oito câmeras. A orientação de cada face em relação à câmera fornece a classificação independente. Entre 2.560 observações, 894 eram visíveis. A leitura do pixel mais próximo perdeu 80 delas (8,95%) e não registrou falsos visíveis. Os raios acertaram todas as classificações nesse controle.
+
+Na malha do gato, o teste por pixel omitiu o centro −X na diagonal esquerda. O centro +X na direita permanece encoberto por uma superfície 1,71% da maior dimensão à frente. A anotação da referência inclui os dois olhos em ambas as diagonais. Os pontos representam centros geométricos candidatos. A visibilidade do traço inteiro ainda requer avaliação. Os resultados do pescador e da capivara coincidiram nos dois métodos. O baú foi excluído por ausência de olhos.
+
+Reprodução com `python scripts/audit_eye_rays.py` após o ensaio de posição compartilhada. [Classificação e profundidade de cada ponto](images/eight-input/eye-rays.json).

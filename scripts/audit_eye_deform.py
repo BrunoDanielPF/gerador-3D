@@ -6,9 +6,7 @@ from scipy.optimize import least_squares
 import trimesh
 
 
-def pixel(m,p):
-    clip=m@np.r_[p,1.]
-    return clip[:2]/clip[3]*[1,-1]*256+255.5
+from app.eye_visibility import camera, gap, pixel
 
 
 def triangulate(start,cameras,targets):
@@ -120,9 +118,7 @@ def main():
                     if target is None:
                         continue
                     uv=pixel(mats[r],point)
-                    u,v=np.rint(uv).astype(int)
-                    visible=bool(0<=u<512 and 0<=v<512 and frames[r][0][v,u,3]>.5 and
-                        np.linalg.norm(frames[r][0][v,u,:3]-point)<extent*.008)
+                    visible=gap((mesh,changed)[t].triangles,camera(mats[r]),point)<extent*1e-4
                     eye['validation'].setdefault(r,[]).append(float(np.linalg.norm(uv-target)) if visible else None)
         for r in mats:
             ref=Image.open(folder/'references'/f'{r}.png').convert('RGBA')

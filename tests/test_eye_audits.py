@@ -44,3 +44,15 @@ def test_displacement_keeps_duplicate_vertices_coincident():
     result=deform(verts,[(verts[0],verts[2])],.1)
     np.testing.assert_array_equal(result[0],result[1])
     assert 0<result[0,0]<.2
+
+
+def test_ray_depth_and_reversed_winding():
+    from app.eye_visibility import gap
+    import pytest
+    tri=np.array([[[-1.,-1.,0.],[1.,-1.,0.],[0.,1.,0.]]])
+    origin=np.array([0.,0.,2.])
+    assert gap(tri,origin,np.zeros(3))==0
+    layers=np.concatenate((tri,tri[:,::-1]+[0,0,.25]))
+    assert gap(layers,origin,np.zeros(3))==.25
+    with pytest.raises(ValueError):
+        gap(tri,origin,np.array([5.,0.,0.]))
