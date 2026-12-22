@@ -342,3 +342,7 @@ A proteção simultânea das regiões superior e inferior selecionou 12 de 28 aj
 ### Seleção de pontos e transferência do mestre
 
 A [seleção por raios](OITO-REFERENCIAS.md#seleção-inicial-por-raios) confirmou a recusa da deformação. A [leitura por centro de texel](OITO-REFERENCIAS.md#transferência-pelo-centro-do-texel) foi adotada no módulo experimental após redução do erro contra o mestre em 96 pares. A próxima avaliação deve separar erros de pintura presentes no mestre das perdas ao transferir para cada LOD e comparar com a projeção por nível antes da validação externa.
+
+### Emendas do mestre
+
+[Seleção por vizinhança UV recusada](OITO-REFERENCIAS.md#emendas-no-mestre-por-vizinhança-uv). Os recortes mostram deslocamento da projeção além das transições de origem. Próxima hipótese — corrigir o registro entre a renderização e a imagem de entrada antes de selecionar a cor.

@@ -291,3 +291,22 @@ Redução relativa do erro absoluto médio RGB contra a renderização do mestre
 No baú, o erro nas quatro diagonais do LOD0 passou de 0,00389 para 0,00226. A diferença visual é sutil. A transferência também reproduz falhas presentes no mestre. Contra o desenho original, houve variação nos dois sentidos, com piora máxima relativa de 0,66% em uma vista. O critério de ganho de 10% frente ao desenho para substituir a projeção por LOD permanece em aberto.
 
 **Decisão** — Adotar o centro do texel no módulo experimental de transferência. Manter a pintura atual do gerador. Reprodução com `python scripts/audit_atlas_centers.py` sobre os GLBs locais de `master-atlas-v1`. [Medições, cobertura e hashes](images/atlas-centers/results.json).
+
+## Emendas no mestre por vizinhança UV
+
+![Recortes ampliados do mestre](images/master-seams/details.png)
+
+O teste reconstrói duas pinturas nas mesmas coordenadas UV dos mestres E03. Quatro vistas cardinais fornecem as cores. A primeira variante escolhe a projeção de maior peso por texel. A segunda penaliza mudanças de origem com salto de cor entre vizinhos próximos em 3D e com normais compatíveis. Cada texel conserva uma única amostra. A regra não cruza as ilhas separadas no atlas e não identifica partes semanticamente.
+
+A contagem considera cada par horizontal e vertical uma vez, com diferença média absoluta RGB superior a 0,18 na troca de vista. O contador preliminar repetia o eixo horizontal. Os valores abaixo vêm da reexecução corrigida. Os recortes de 48 × 48 px mostram a região com maior mudança média entre variantes nas diagonais reservadas. A ampliação é de 4×. As comparações completas estão nos links da tabela.
+
+| Modelo | Texels alterados | Transições fortes | Variação do erro RGB nas diagonais | Variação do erro de gradiente |
+|---|---:|---:|---:|---:|
+| [Pescador](images/master-seams/fisher.jpg) | 197 | 1.539 → 1.397 | +0,0182% | +0,0111% |
+| [Gato](images/master-seams/cat.jpg) | 219 | 1.454 → 1.212 | −0,0011% | −0,0731% |
+| [Capivara](images/master-seams/capy.jpg) | 91 | 1.088 → 981 | −0,0016% | −0,0349% |
+| [Baú](images/master-seams/chest.jpg) | 8 | 151 → 145 | +0,0003% | −0,0003% |
+
+A variação compara as médias das quatro diagonais de cada modelo contra o desenho. O erro de gradiente mede a diferença absoluta das magnitudes Sobel da intensidade média. Uma transição forte também pode ser parte legítima de uma estampa. A redução desse indicador não garante ganho visual. No farol do gato persistem marcas escuras e no pescador a aba do chapéu invade a região da face. Somente cinco das 16 diagonais reduziram o erro RGB. **Variante recusada** para uso no gerador.
+
+Reprodução com `python scripts/audit_master_seams.py` sobre os mestres E03 locais. [Dados por vista e localização dos recortes](images/master-seams/results.json).

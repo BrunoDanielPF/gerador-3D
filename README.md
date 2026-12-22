@@ -122,6 +122,8 @@ A deformação local reduziu o erro dos três centros visíveis nas diagonais do
 
 A leitura pelo centro do texel reduziu o erro de transferência da pintura do mestre em 96 de 96 comparações. A redução média no LOD0 variou de 22,50% a 41,03% conforme o modelo. A fidelidade ao desenho original ainda varia entre vistas. [Resultados por nível e imagens dos quatro modelos](docs/OITO-REFERENCIAS.md#transferência-pelo-centro-do-texel).
 
+A seleção de cores por vizinhança UV reduziu as transições fortes entre vistas nos quatro mestres. Só 5 de 16 diagonais melhoraram em relação aos desenhos, resultado insuficiente para adoção. [Recortes ampliados e análise das emendas](docs/OITO-REFERENCIAS.md#emendas-no-mestre-por-vizinhança-uv).
+
 ## Como uma referência vira um modelo
 
 A sequência utiliza o **pescador**, com oito vistas, como estudo principal. Os recortes documentam entradas, diagnósticos e renderizações reais, incluindo as limitações observadas no protótipo.
