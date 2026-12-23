@@ -102,6 +102,7 @@ def export_turnaround(mesh_y_up,references,folder,settings,geometry_stats,notify
                     input_contract='4x2-turnaround-v1',geometry_reference_count=4,texture_reference_count=len(roles),hidden_appearance_generated=False,
                     limitations=['Unobserved surfaces remain approximate','View inconsistencies can produce seams','No rig or animation'])
     metadata['wheel_atlas_applied']=baker.wheel_atlas is not None
+    metadata['eye_anchor_applied']=getattr(baker.frontal_owner,'eye_anchor',False)
     metadata['frontal_owner_applied']=baker.frontal_owner is not None
     metadata.update(head_alignment=head_report,wheel_structure=wheel_report,wheel_paint=paint_report)
     if alignment:metadata['texture_reference_count']=len(set(views)|set(alignment[1]))

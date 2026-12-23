@@ -137,7 +137,24 @@ def refine(mesh,references,views):
     accept=bool(gain>=.10 and all(b<=a+.005 for a,b in [stats[r]['bounds'] for r in ANGLES]))
     report=dict(applied=accept,views=stats,gain=float(gain),cutoff=float(end),min_cos=minimum,strength=strength,
                 protected_vertices=int((t>=end).sum()),max_shift=float(np.linalg.norm(v-mesh.vertices,axis=1).max()))
-    return (trial if accept else mesh),report
+    if not accept:
+        return mesh,report
+    local,detail=fit_muzzle(mesh,trial,views,target,levels,final,references)
+    if detail['applied']:
+        adjusted=profiles(local,levels)
+        updated={r:dict(bounds=[stats[r]['bounds'][0],float(abs(adjusted[r]-target[r]).mean())],
+                        width=[stats[r]['width'][0],float(abs(width(adjusted[r])-width(target[r])).mean())])
+                 for r in ANGLES}
+        score=float(np.mean([updated[r]['bounds'][1] for r in CHECK]))
+        if score<=after and all(b<=a+.005 for a,b in (x['bounds'] for x in updated.values())):
+            trial=local
+            report.update(views=updated,gain=float(1-score/max(before,1e-9)),
+                          min_cos=detail['min_cos'],
+                          max_shift=float(np.linalg.norm(local.vertices-mesh.vertices,axis=1).max()))
+        else:
+            detail.update(applied=False,reason='Global silhouette regression')
+    report['muzzle']=detail
+    return trial,report
 
 
 def wheel_field(mesh,references,views,plan,size):
@@ -187,3 +204,56 @@ def wheel_field(mesh,references,views,plan,size):
             result[mask]+=mix[:,None]*(rgb-result[mask])
         return result
     return paint
+
+
+def fit_muzzle(original,head,views,target,levels,base,references):
+    # Only the forward envelope of both profiles contributes to depth.
+    def skip(reason):
+        return head,dict(applied=False,reason=reason)
+    nose=[d for d in views['front'] if d['label']=='nose' and d['score']>=.18]
+    if not nose:
+        return skip('Missing nose')
+    with Image.open(references/'front.png') as im:
+        _,top,_,bottom=im.getchannel('A').getbbox()
+    a,b,c,d=min(nose,key=lambda item:item['box'][1])['box']
+    center=((b+d)/2-top)/(bottom-top)
+    span=np.ptp(levels)
+    if not levels[0]+.38*span<center<levels[-1] or abs((a+c)/2-256)>30:
+        return skip('Off-center landmark')
+    region=np.abs(levels-center)<.31*span
+    left=target['left'][:,0]-base['left'][:,0]
+    right=base['right'][:,1]-target['right'][:,1]
+    if np.mean((left*right)[region]>0)<.8:
+        return skip('Profiles disagree')
+    from scipy.ndimage import gaussian_filter1d
+    depth=gaussian_filter1d(np.clip((left+right)/2,-.045,.045),2)
+    v=head.vertices
+    t=(head.bounds[1,1]-v[:,1])/head.extents[1]
+    z=(v[:,2]-head.bounds[0,2])/head.extents[2]
+    def smooth(x):
+        x=np.clip(x,0,1)
+        return x*x*(3-2*x)
+    weight=smooth(1-np.abs(t-center)/(.48*span))
+    weight*=smooth((levels[-1]-t)/(.12*span))
+    weight*=smooth((z-np.interp(t,levels,base['right'][:,1])+.18)/.15)
+    shift=weight*np.interp(t,levels,depth)*head.extents[2]
+    old=cross_products(original.vertices,original.faces)
+    trial=head.copy()
+    for step in (1.,.65,.4):
+        xyz=v.copy()
+        xyz[:,2]-=step*shift
+        cosine=normal_agreement(old,xyz,original.faces)
+        if cosine>=.3:
+            break
+    else:
+        return skip('Fold risk')
+    trial.vertices=xyz
+    after=profiles(trial,levels)
+    def errors(p,roles):
+        return [float(np.abs(p[r][region,i]-target[r][region,i]).mean()) for r,i in roles]
+    side=[errors(p,[('left',0),('right',1)]) for p in (base,after)]
+    diag=[errors(p,[('front_left',0),('front_right',1)]) for p in (base,after)]
+    accept=bool(np.mean(side[1])<.9*np.mean(side[0]) and np.mean(diag[1])<np.mean(diag[0])
+                and np.max(np.subtract(diag[1],diag[0]))<.003)
+    return (trial if accept else head),dict(applied=accept,side=side,diagonal=diag,
+        max_shift=float(np.max(abs(step*shift))),min_cos=cosine)

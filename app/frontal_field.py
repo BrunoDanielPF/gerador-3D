@@ -33,6 +33,51 @@ def frontal_field(mesh,front,views):
     ref=np.asarray(front.convert('RGB'),float)/255
     patch = ref[int(y0+.43*h):int(y0+.74*h),int(x0+.13*w):int(x0+.87*w)]
     cheek = np.percentile(patch,72,axis=(0,1))
+    eyes=sorted([d['box'] for d in views['front'] if d['label']=='eye'
+                 and d['score']>=.20 and x0<d['box'][0]<d['box'][2]<x1
+                 and y0<d['box'][1]<d['box'][3]<y1])
+    anchor=None
+    if len(eyes)==2:
+        l,r=np.array(eyes).reshape(2,2,2).mean(axis=1)
+        if abs(l[1]-r[1])<.06*h and .32*w<r[0]-l[0]<.72*w:
+            for role in ('left','right'):
+                for det in views[role]:
+                    if det['label']!='eye' or det['score']<.22:
+                        continue
+                    a,b,c,d=heads[role]
+                    u,v=np.reshape(det['box'],(2,2)).mean(axis=0)
+                    ratio=(u-a)/(c-a) if role=='left' else (c-u)/(c-a)
+                    if .25<ratio<.48 and abs((v-b)/(d-b)-(l[1]-y0)/h)<.12:
+                        # Use a compromise between the frontal and profile
+                        # bearings. Transfer the stroke only, keeping the muzzle fixed.
+                        anchor=(l,r,np.arccos(1-2*ratio))
+                        break
+    if anchor:
+        from scipy.ndimage import gaussian_filter, maximum_filter
+        source=ref.copy()
+        strokes=[]
+        for box,eye in zip(eyes,anchor[:2]):
+            a,b,c,d=box
+            x,y=eye
+            yy,xx=np.ogrid[:512,:512]
+            area=(abs(xx-x)<.64*(c-a))&(abs(yy-y)<.85*(d-b))
+            if area.sum()<12 or c-a>.24*w or d-b>.18*h:
+                continue
+            background=ref[area].mean(1)
+            level=np.percentile(background,80)
+            if level<.25:
+                continue
+            mask=gaussian_filter(area*np.clip((level-ref.mean(2)-.04)/.15,0,1),.55)
+            if mask.max()<.55:
+                continue
+            skin=np.median(ref[area&(ref.mean(2)>=level-.03)],axis=0)
+            ref+=maximum_filter(mask,3)[:,:,None]*(skin-ref)
+            old=(x-(x0+x1)/2)/(.42*w)
+            angle=np.sign(old)*np.clip(.55*abs(old)+.45*anchor[2],abs(old),abs(old)+.08)
+            strokes.append((mask,angle,eye))
+        if len(strokes)!=2:
+            ref=source
+            anchor=None
     def paint(points,colors):
         py=top+(mesh.bounds[1,1]-points[:,1])*(bottom-top)/mesh.extents[1]
         theta=np.arctan2((points[:,0]-center[0])/radii[0],(points[:,2]-center[2])/radii[2])
@@ -49,6 +94,13 @@ def frontal_field(mesh,front,views):
         alpha=map_coordinates(np.asarray(front.getchannel('A'),float)/255,[py[use],px],order=1)
         mix=np.maximum(mix,1-alpha)
         sample += mix[:,None]*(cheek-sample)
+        if anchor:
+            for mask,angle,eye in strokes:
+                uv=[py[use],eye[0]+(theta[use]-angle)*w*.35]
+                stroke=map_coordinates(mask,uv,order=1)
+                ink=np.column_stack([map_coordinates(c,uv,order=1) for c in source.transpose(2,0,1)])
+                sample+=stroke[:,None]*(ink-sample)
         out[use]+=fade[use,None]*(sample-out[use])
         return out
+    paint.eye_anchor=anchor is not None
     return paint

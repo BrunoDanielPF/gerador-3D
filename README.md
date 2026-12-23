@@ -4,7 +4,7 @@ O Forma Local transforma uma imagem ou uma prancha de oito vistas em um modelo 3
 
 ## Resultados no Godot
 
-![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/regional/godot.jpg)
+![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/muzzle/godot.jpg)
 
 Capturas do Godot 4.7.1 no desktop, com o nível de maior detalhe do pacote otimizado. Os quatro modelos têm três níveis de detalhe cada. As 12 cenas foram carregadas com animação e colisores.
 
@@ -14,7 +14,7 @@ Capturas do Godot 4.7.1 no desktop, com o nível de maior detalhe do pacote otim
 | Baú | Tampa articulada e interior aberto | 2 |
 | Gato e capivara | Quatro rodas com pivôs individuais | 5 |
 
-A cabeça da capivara apresenta erro médio de largura de **1,59%** na vista frontal e **1,98%** no perfil esquerdo, em relação à largura total da silhueta em cada vista. A medida descreve o contorno em 27 alturas. Olhos, focinho e pintura exigem inspeção visual.
+A cabeça da capivara apresenta erro médio de largura de **1,59%** na vista frontal e **2,18%** no perfil esquerdo, em relação à largura total da silhueta em cada vista. A medida descreve o contorno em 27 alturas. Olhos, focinho e pintura exigem inspeção visual.
 
 ## Funcionalidades disponíveis
 
@@ -30,9 +30,9 @@ A cabeça da capivara apresenta erro médio de largura de **1,59%** na vista fro
 
 ### Recursos experimentais para pranchas
 
-- **Ajustar proporções da cabeça** modifica largura e profundidade na região superior de personagens sobre veículos. A aplicação depende de confirmação nas diagonais.
+- **Ajustar proporções da cabeça** modifica largura e profundidade na região superior de personagens sobre veículos. O ajuste local de profundidade do focinho exige concordância dos perfis e validação nas diagonais.
 - **Pintar rodas pelas vistas laterais** usa uma referência por roda, com transição na borda do pneu. Requer duas rodas reconhecidas de cada lado.
-- **Projeção facial única** utiliza uma fonte frontal para os traços do rosto em personagens sobre veículos.
+- **Projeção facial única** utiliza uma fonte frontal para os traços do rosto em personagens sobre veículos. Quando há correspondência lateral, o sistema reposiciona os olhos separadamente do nariz e da boca.
 - **Preparar peças animadas** gera cenas adicionais em modelos compatíveis. A vara pode acompanhar o antebraço e a bolsa pode receber influência do tronco. Ambos permanecem integrados à malha.
 - **Preservar topologia** e **Manter resolução da textura nos níveis leves** permitem controlar a redução para jogos.
 
@@ -180,7 +180,7 @@ npm run check
 
 ## Documentação técnica
 
-[Reconstrução regional e medições](docs/RECONSTRUCAO-REGIONAL.md) · [Plano de pesquisa](docs/PLANO-EVOLUCAO-RECONSTRUCAO.md) · [Histórico de estudos](RESEARCH.md)
+[Forma e pintura do rosto](docs/FOCINHO.md) · [Reconstrução regional e medições](docs/RECONSTRUCAO-REGIONAL.md) · [Plano de pesquisa](docs/PLANO-EVOLUCAO-RECONSTRUCAO.md) · [Histórico de estudos](RESEARCH.md)
 
 ## Componentes e licenças
 

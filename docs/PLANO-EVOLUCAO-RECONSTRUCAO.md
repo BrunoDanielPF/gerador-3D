@@ -4,7 +4,7 @@
 
 A [avaliação regional](RECONSTRUCAO-REGIONAL.md) registra o ajuste de proporções da cabeça, a continuidade nas rodas e a influência dos acessórios no movimento. O README apresenta funcionalidades e resultados vigentes. Comparações, critérios de aceitação e recusas ficam nos relatórios de pesquisa.
 
-1. Isolar focinho, testa e orelhas com máscaras por vista. Medir duplicações e deslocamento de pontos do rosto separadamente do contorno externo.
+1. A [avaliação do focinho e dos olhos](FOCINHO.md) identifica os limites atuais. A próxima medição deve combinar profundidade e largura do perfil, verificar a posição do olho em relação à orelha e testar outra prancha com correspondências faciais confirmadas.
 2. Reduzir a descontinuidade nas rodas do nível 2 sem perder as estampas. Verificar o percentil 95 em cada nível.
 3. Validar os pesos em novos personagens com acessórios e medir a transição junto às mãos e ao cinto. Conferir a deformação global no nível 1.
 

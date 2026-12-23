@@ -2,21 +2,29 @@
 from study_region_shape import ROOT,RUN,CASES,trimesh,json
 from app.semantic_generation import dense_plan,deliver
 from app.mesh import package_asset
-import zipfile,shutil
+import zipfile,shutil,sys
+muzzle='--muzzle' in sys.argv
+if muzzle:
+    RUN=RUN.parent/'muzzle-v1'
 project=RUN/'game'
 project.mkdir(exist_ok=True)
 expected={}
 for name,ident in CASES.items():
     src=ROOT/'data/models'/ident
     prior=RUN/name/'product' if name in ('cat','capy') else RUN.parent/'paint-detail-v1'/'production'/name/'single-v2'
+    if muzzle and name=='capy':
+        prior=RUN/name/'balanced'
     folder=RUN/'packaged'/name
     folder.mkdir(parents=True,exist_ok=True)
     metadata=json.loads((prior/'metadata.json').read_text())
     for row in metadata['lods']:
         shutil.copyfile(prior/row['file'],folder/row['file'])
     shutil.copyfile(prior/'observations.json',folder/'observations.json')
-    adjusted=json.loads((RUN/name/'shape.json').read_text())['applied']
-    source=RUN/name/'regional.glb' if adjusted else src/'model-high.glb'
+    if muzzle:
+        source=prior/'model-high.glb' if name in ('cat','capy') else src/'model-high.glb'
+    else:
+        adjusted=json.loads((RUN/name/'shape.json').read_text())['applied']
+        source=RUN/name/'regional.glb' if adjusted else src/'model-high.glb'
     master=trimesh.load(source,force='mesh',process=False)
     plan=dense_plan(master,src/'references',folder,2.)
     (folder/'plan.json').write_text(json.dumps(plan))

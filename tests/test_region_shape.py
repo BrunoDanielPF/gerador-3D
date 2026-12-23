@@ -74,3 +74,44 @@ def test_regional_options_are_explicit():
                     dict(engine='hunyuan-mv',export_mode='game',wheel_atlas=True,regular_wheels=True)]:
         with pytest.raises(ValueError):
             Reconstruction(asset_id='test',**options)
+
+
+def test_eye_transfer_needs_matching_pair_and_profile():
+    from app.frontal_field import frontal_field
+    mesh=trimesh.creation.icosphere(subdivisions=4)
+    front=Image.new('RGBA',(512,512),'orange')
+    draw=ImageDraw.Draw(front)
+    evidence=views()
+    for role in ('front','left','right'):
+        evidence[role][0]['box']=[200,80,312,180]
+    for x in (225,287):
+        box=[x-6,123,x+6,130]
+        draw.ellipse(box,'black')
+        evidence['front'].append(dict(label='eye',score=.5,box=box))
+    prior=frontal_field(mesh,front,evidence)
+    assert not prior.eye_anchor
+    evidence['left'].append(dict(label='eye',score=.5,box=[240,123,250,130]))
+    updated=frontal_field(mesh,front,evidence)
+    assert updated.eye_anchor
+    points=np.array([[0,.50,.9],[0,.45,.9],[0,0,.9],[0,.5,-.9]])
+    colors=np.zeros_like(points)
+    np.testing.assert_allclose(updated(points,colors),prior(points,colors))
+    evidence['front'].pop()
+    assert not frontal_field(mesh,front,evidence).eye_anchor
+
+
+def test_muzzle_requires_consistent_profiles(tmp_path):
+    from app.region_shape import fit_muzzle, profiles, ANGLES
+    mesh=trimesh.creation.icosphere(subdivisions=4)
+    levels=np.linspace(.08,.30,27)
+    base=profiles(mesh,levels)
+    target={r:base[r].copy() for r in ANGLES}
+    evidence={'front':[dict(label='nose',score=.8,box=[250,100,262,110])]}
+    Image.new('RGBA',(512,512),'white').save(tmp_path/'front.png')
+    def apply():
+        return fit_muzzle(mesh,mesh,evidence,target,levels,base,tmp_path)
+    target['left'][:,0]+=.03
+    target['right'][:,1]+=.03
+    assert apply()[0] is mesh
+    target['right'][:,1]-=.06
+    assert apply()[0] is mesh  # No gain in the diagonal views.

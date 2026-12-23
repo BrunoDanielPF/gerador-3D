@@ -1,8 +1,11 @@
 from study_region_shape import ROOT, RUN, CASES, trimesh, json
 from compare_painted_levels import known_cameras, SurfaceRenderer, rgba_image
 from PIL import Image, ImageDraw, ImageFont
-import zipfile
+import zipfile,sys
 out=ROOT/'docs/images/regional'
+if '--muzzle' in sys.argv:
+    RUN=RUN.parent/'muzzle-v1'
+    out=ROOT/'docs/images/muzzle'
 out.mkdir(exist_ok=True,parents=True)
 game=RUN/'game'
 expected=json.loads((game/'expected.json').read_text())
@@ -35,6 +38,8 @@ def board(rows,path,size):
 board([[(n,Image.open(game/(k+'.png'))) for n,k in pair] for pair in
        [[('Pescador','fisher1'),('Baú','chest1')],[('Gato','cat0'),('Capivara','capy0')]]],
       'godot.jpg',(460,460))
+if '--muzzle' in sys.argv:
+    sys.exit(0)
 prior=RUN.parent/'paint-detail-v1/production/cat/single-v2'
 board([[('Rodas • '+label,Image.open(d/(r+'.png')).crop((90,335,422,451)))
         for label,d in [('antes',prior),('atual',RUN/'cat/product')]] for r in ('left','right')],
