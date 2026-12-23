@@ -255,5 +255,74 @@ def fit_muzzle(original,head,views,target,levels,base,references):
     diag=[errors(p,[('front_left',0),('front_right',1)]) for p in (base,after)]
     accept=bool(np.mean(side[1])<.9*np.mean(side[0]) and np.mean(diag[1])<np.mean(diag[0])
                 and np.max(np.subtract(diag[1],diag[0]))<.003)
-    return (trial if accept else head),dict(applied=accept,side=side,diagonal=diag,
-        max_shift=float(np.max(abs(step*shift))),min_cos=cosine)
+    if accept:
+        local,regions=refine_bands(original,trial,levels,target,after,views,references)
+        if local is not trial:
+            trial=local
+            after=profiles(trial,levels)
+            side[1]=errors(after,[('left',0),('right',1)])
+            diag[1]=errors(after,[('front_left',0),('front_right',1)])
+            cosine=normal_agreement(old,trial.vertices,original.faces)
+    else:
+        regions={}
+    return (trial if accept else head),dict(applied=accept,side=side,diagonal=diag,regions=regions,
+        max_shift=float(np.max(abs(trial.vertices[:,2]-head.vertices[:,2]))),min_cos=cosine)
+
+
+
+def refine_bands(original,mesh,levels,target,current,views,references):
+    """Fit independent depth residuals around confirmed eye and mouth strokes."""
+    from .face_regions import detect_regions,strokes
+    roles=('front','left','right')
+    heads={r:max((d for d in views[r] if d['label']=='a head'),key=lambda d:d['score'])['box']
+           for r in roles}
+    images={}
+    for r in roles:
+        with Image.open(references/(r+'.png')) as im:
+            images[r]=im.convert('RGBA')
+    regions=detect_regions(images,heads)
+    if not regions:
+        return mesh,{}
+    x,y,u,v=heads['front']
+    eyes=regions['eyes']
+    middle=(x+u)/2
+    bands={'eyes':np.mean([(b+d)/2 for a,b,c,d in eyes])}
+    mouth=[s for s in strokes(images['front'],heads['front'],.32)
+           if s[0]<middle<s[2] and s[1]>bands['eyes'] and s[2]-s[0]>.095*(u-x)]
+    if mouth:
+        bands['mouth']=max(s[3] for s in mouth)-2
+    _,top,_,bottom=images['front'].getchannel('A').getbbox()
+    old=cross_products(original.vertices,original.faces)
+    results={}
+    for name,row in bands.items():
+        center=(row-top)/(bottom-top)
+        radius=.23*(v-y)/(bottom-top)
+        band=abs(levels-center)<radius
+        if band.sum()<3:
+            continue
+        left=target['left'][:,0]-current['left'][:,0]
+        right=current['right'][:,1]-target['right'][:,1]
+        residual=np.median(((left+right)/2)[band])
+        if np.mean((left*right)[band]>0)<.8:
+            continue
+        xyz=mesh.vertices.copy()
+        t=(mesh.bounds[1,1]-xyz[:,1])/mesh.extents[1]
+        z=(xyz[:,2]-mesh.bounds[0,2])/mesh.extents[2]
+        longitudinal=np.clip((z-np.interp(t,levels,current['right'][:,1])+.16)/.14,0,1)
+        vertical=np.clip(1-((t-center)/radius)**2,0,1)**2
+        vertical*=np.clip((levels[-1]-t)/radius,0,1)**2
+        xyz[:,2]-=np.clip(residual,-.012,.012)*mesh.extents[2]*vertical*longitudinal**2
+        if normal_agreement(old,xyz,original.faces)<.3:
+            continue
+        candidate=mesh.copy()
+        candidate.vertices=xyz
+        updated=profiles(candidate,levels)
+        def error(p,roles):
+            return float(np.mean([np.abs(p[r][band,i]-target[r][band,i]) for r,i in roles]))
+        side=[error(p,[('left',0),('right',1)]) for p in (current,updated)]
+        diag=[error(p,[('front_left',0),('front_right',1)]) for p in (current,updated)]
+        apply=side[1]<side[0]*.98 and diag[1]<=diag[0]
+        results[name]=dict(applied=apply,profiles=side,diagonal=diag)
+        if apply:
+            mesh,current=candidate,updated
+    return mesh,results

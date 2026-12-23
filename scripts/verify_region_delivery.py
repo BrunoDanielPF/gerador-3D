@@ -5,7 +5,7 @@ from app.mesh import package_asset
 import zipfile,shutil,sys
 muzzle='--muzzle' in sys.argv
 if muzzle:
-    RUN=RUN.parent/'muzzle-v1'
+    RUN=RUN.parent/('face-parts-v1' if '--parts' in sys.argv else 'muzzle-v1')
 project=RUN/'game'
 project.mkdir(exist_ok=True)
 expected={}

@@ -80,7 +80,7 @@ def export_turnaround(mesh_y_up,references,folder,settings,geometry_stats,notify
         from app.rigid_parts import digest
         observed=json.loads((folder/'observations.json').read_text())
         if all(observed['sha256'][r]==digest(references/f'{r}.png') for r in ('front','left','right')):
-            baker.frontal_owner=frontal_field(mesh_y_up,views['front'][0],observed['views'])
+            baker.frontal_owner=frontal_field(mesh_y_up,views['front'][0],observed['views'],{r:views[r][0] for r in ('front','left','right')})
     baker.wheel_atlas=None
     if settings.get('wheel_atlas') and (folder/'observations.json').exists():
         from app.region_shape import wheel_field
@@ -102,6 +102,7 @@ def export_turnaround(mesh_y_up,references,folder,settings,geometry_stats,notify
                     input_contract='4x2-turnaround-v1',geometry_reference_count=4,texture_reference_count=len(roles),hidden_appearance_generated=False,
                     limitations=['Unobserved surfaces remain approximate','View inconsistencies can produce seams','No rig or animation'])
     metadata['wheel_atlas_applied']=baker.wheel_atlas is not None
+    metadata['face_regions']=getattr(baker.frontal_owner,'regions',{})
     metadata['eye_anchor_applied']=getattr(baker.frontal_owner,'eye_anchor',False)
     metadata['frontal_owner_applied']=baker.frontal_owner is not None
     metadata.update(head_alignment=head_report,wheel_structure=wheel_report,wheel_paint=paint_report)

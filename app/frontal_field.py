@@ -4,7 +4,7 @@ from scipy.ndimage import map_coordinates
 from .vehicle_structure import select_road_wheels
 
 
-def frontal_field(mesh,front,views):
+def frontal_field(mesh,front,views,images=None):
     if not all(len(select_road_wheels(views.get(side,[])))==2 for side in ('left','right')):
         return None
     heads = {}
@@ -36,18 +36,26 @@ def frontal_field(mesh,front,views):
     eyes=sorted([d['box'] for d in views['front'] if d['label']=='eye'
                  and d['score']>=.20 and x0<d['box'][0]<d['box'][2]<x1
                  and y0<d['box'][1]<d['box'][3]<y1])
+    from .face_regions import detect_regions,cheek_field
+    regions=detect_regions(images,heads) if images else {}
+    cheeks=cheek_field(images,heads,regions,cheek) if 'whiskers' in regions else None
+    if len(eyes)!=2 and 'eyes' in regions:
+        eyes=regions['eyes']
     anchor=None
     if len(eyes)==2:
         l,r=np.array(eyes).reshape(2,2,2).mean(axis=1)
         if abs(l[1]-r[1])<.06*h and .32*w<r[0]-l[0]<.72*w:
             for role in ('left','right'):
-                for det in views[role]:
+                evidence=views[role]
+                if 'profiles' in regions:
+                    evidence=evidence+[dict(label='eye',score=1.,box=regions['profiles'][role])]
+                for det in evidence:
                     if det['label']!='eye' or det['score']<.22:
                         continue
                     a,b,c,d=heads[role]
                     u,v=np.reshape(det['box'],(2,2)).mean(axis=0)
                     ratio=(u-a)/(c-a) if role=='left' else (c-u)/(c-a)
-                    if .25<ratio<.48 and abs((v-b)/(d-b)-(l[1]-y0)/h)<.12:
+                    if .15<ratio<.48 and abs((v-b)/(d-b)-(l[1]-y0)/h)<.12:
                         # Use a compromise between the frontal and profile
                         # bearings. Transfer the stroke only, keeping the muzzle fixed.
                         anchor=(l,r,np.arccos(1-2*ratio))
@@ -96,11 +104,16 @@ def frontal_field(mesh,front,views):
         sample += mix[:,None]*(cheek-sample)
         if anchor:
             for mask,angle,eye in strokes:
-                uv=[py[use],eye[0]+(theta[use]-angle)*w*.35]
+                uv=[py[use],eye[0]+(theta[use]-angle)*w*(.43 if cheeks else .35)]
                 stroke=map_coordinates(mask,uv,order=1)
                 ink=np.column_stack([map_coordinates(c,uv,order=1) for c in source.transpose(2,0,1)])
                 sample+=stroke[:,None]*(ink-sample)
+        if cheeks:
+            lateral=(points[use,0]-center[0])/radii[0]
+            forward=(points[use,2]-center[2])/radii[2]
+            cheeks(theta[use],py[use],sample,lateral,forward)
         out[use]+=fade[use,None]*(sample-out[use])
         return out
+    paint.regions=regions
     paint.eye_anchor=anchor is not None
     return paint

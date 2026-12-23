@@ -1,13 +1,16 @@
 from study_region_shape import ROOT, RUN, CASES, OUT, json
 from PIL import Image,ImageDraw,ImageFont
 from measure_region_shape import seams
-import numpy as np
+import sys
+parts="--parts" in sys.argv
 
-dest=ROOT/'docs/images/muzzle'
+dest=ROOT/('docs/images/face-parts' if parts else 'docs/images/muzzle')
 dest.mkdir(exist_ok=True)
-new=RUN.parent/'muzzle-v1'
+new=RUN.parent/('face-parts-v1' if parts else 'muzzle-v1')
 for name in ['capy','cat']:
     previous=RUN/name/'product'
+    if parts:
+        previous=RUN.parent/'muzzle-v1'/name/('balanced' if name=='capy' else 'product')
     current=new/name/('balanced' if name=='capy' else 'product')
     if not (current/'front_left.png').exists():
         continue

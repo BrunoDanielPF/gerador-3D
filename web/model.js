@@ -121,6 +121,12 @@ async function showResult(job){
   if(meta.settings?.local_paint_completion)$('appearance-summary').textContent+=' Pequenas lacunas receberam cores estimadas da vizinhança.';
   if(meta.settings?.precise_visibility)$('appearance-summary').textContent+=' Oclusão conferida por raios; regiões sem fonte válida usam cor estimada.';
   if(meta.geometry_engine?.regional_head?.muzzle?.applied)$('appearance-summary').textContent+=' Profundidade do focinho ajustada pelos perfis.';
+  if(meta.geometry_engine?.regional_head?.muzzle?.applied){
+    const bands=meta.geometry_engine.regional_head.muzzle.regions;
+    if(bands?.mouth?.applied)$('appearance-summary').textContent+=' Profundidade da boca ajustada.';
+    if(bands?.eyes?.applied)$('appearance-summary').textContent+=' Profundidade na altura dos olhos ajustada.';
+  }
+  if(meta.face_regions?.whiskers)$('appearance-summary').textContent+=' Bigodes projetados de cada perfil.';
   if(meta.eye_anchor_applied)$('appearance-summary').textContent+=' Olhos alinhados com a vista lateral.';
   if(meta.settings?.regional_head)$('appearance-summary').textContent+=meta.geometry_engine?.regional_head?.applied?' Proporções da cabeça ajustadas.':' Proporções originais mantidas.';
   if(meta.settings?.wheel_atlas)$('appearance-summary').textContent+=meta.wheel_atlas_applied?' Pintura lateral das rodas aplicada.':' Pintura padrão das rodas mantida.';

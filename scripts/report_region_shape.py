@@ -4,8 +4,8 @@ from PIL import Image, ImageDraw, ImageFont
 import zipfile,sys
 out=ROOT/'docs/images/regional'
 if '--muzzle' in sys.argv:
-    RUN=RUN.parent/'muzzle-v1'
-    out=ROOT/'docs/images/muzzle'
+    RUN=RUN.parent/('face-parts-v1' if '--parts' in sys.argv else 'muzzle-v1')
+    out=ROOT/('docs/images/face-parts' if '--parts' in sys.argv else 'docs/images/muzzle')
 out.mkdir(exist_ok=True,parents=True)
 game=RUN/'game'
 expected=json.loads((game/'expected.json').read_text())

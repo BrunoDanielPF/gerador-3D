@@ -7,8 +7,11 @@ from app.coherent_control import known_cameras
 from compare_painted_levels import passes,rgba_image
 import shutil,numpy as np
 
-RUN=RUN.parent/'muzzle-v1'
+import sys
+RUN=RUN.parent/('face-parts-v1' if '--parts' in sys.argv else 'muzzle-v1')
 for name in ['capy','cat','fisher','chest']:
+    if '--cat-only' in sys.argv and name!='cat':
+        continue
     src=ROOT/'data/models'/CASES[name]
     d=RUN/name/('balanced' if name=='capy' else 'product')
     d.mkdir(parents=True,exist_ok=False)
