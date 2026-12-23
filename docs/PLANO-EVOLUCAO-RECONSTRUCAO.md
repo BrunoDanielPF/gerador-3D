@@ -405,3 +405,7 @@ A [seleção por raios](OITO-REFERENCIAS.md#seleção-inicial-por-raios) confirm
 ### Reconstrução de orelhas, cabelo e acessórios
 
 [Estudo regional e validação no Godot](ORELHAS-ACESSORIOS.md). O ajuste por faixa e a conciliação de cor nas emendas estão disponíveis como opção de jogos. A próxima meta é separar a aba da faixa do chapéu e o cabelo da sombra, com máscaras por material e comparação da transição entre níveis. A validação deve incluir personagens sem chapéu, com cabelos claros e com orelhas parcialmente ocultas. Manter as verificações de contorno nas oito vistas e medir também a fidelidade das estampas em relação às referências.
+
+### Materiais e oclusões parciais
+
+[Separação da copa, faixa e aba](MATERIAIS.md). A etapa experimental cobre o chapéu com faixa contrastante e pequenas depressões radiais. Próximas verificações incluem transferir a segmentação entre níveis, medir o salto ao trocar de distância e validar outros chapéus reais. A extensão a cabelo, sombras e acessórios assimétricos exige novas evidências por componente. Manter um conjunto de referências inéditas e comparar a cor reprojetada com as vistas originais.

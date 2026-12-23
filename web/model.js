@@ -135,8 +135,10 @@ async function showResult(job){
   if(meta.settings?.frontal_owner)$('appearance-summary').textContent+=meta.frontal_owner_applied?' Projeção facial única aplicada.':' Evidência facial insuficiente. Pintura original mantida.';
   if(meta.settings?.preserve_thin_parts)$('appearance-summary').textContent+=' Redução com proteção geométrica de regiões finas.';
   if(meta.settings?.head_details){
-    const painted=meta.lods.filter(l=>l.head_details?.seams?.applied).length;
-    const changed=meta.lods.filter(l=>Object.values(l.head_details?.geometry||{}).some(g=>g.applied)).length;
+    const restored=meta.lods.filter(l=>l.head_details?.materials?.applied).length;
+    if(restored)$('appearance-summary').textContent+=' Materiais do chapéu reconstruídos em '+restored+' de '+meta.lods.length+' níveis.';
+    const painted=meta.lods.filter(l=>l.head_details?.materials?.applied||l.head_details?.seams?.applied).length;
+    const changed=meta.lods.filter(l=>l.head_details?.materials?.rim?.applied||Object.values(l.head_details?.geometry||{}).some(g=>g.applied)).length;
     $('appearance-summary').textContent+=' Detalhes da cabeça em '+meta.lods.length+' níveis. Forma ajustada em '+changed+', pintura em '+painted+'.';
   }
   if(meta.lods.some(lod=>lod.normal_map))$('appearance-summary').textContent+=' Relevo do mestre incorporado por mapas de normais.';

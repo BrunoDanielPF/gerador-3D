@@ -51,7 +51,7 @@ def main():
         for row in meta["lods"]:
             file = row["file"]
             m = mesh(source(k), file)
-            result = apply_zones(m, p)
+            result = apply_zones(m, p, materials_enabled=False)
             if result["applied"]:
                 m.export(out / file)
             else:

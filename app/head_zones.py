@@ -309,7 +309,7 @@ def shape(mesh, plan):
     return stats
 
 
-def stitch(mesh, plan, probe=None, midpoint=False):
+def stitch(mesh, plan, probe=None, midpoint=False, only=None):
     """Reconcile paired UV cut edges without blurring the entire texture."""
     from scipy.sparse import csr_matrix
 
@@ -347,6 +347,8 @@ def stitch(mesh, plan, probe=None, midpoint=False):
         else:
             mask &= lateral < 1
         flags[name] = mask
+    if only:
+        flags = {only: flags[only]}
     use = (a != b).any(1) & np.logical_or.reduce(list(flags.values()))
     if not use.any():
         return dict(applied=False)
@@ -450,7 +452,7 @@ def stitch(mesh, plan, probe=None, midpoint=False):
     )
 
 
-def apply_zones(mesh, plan):
+def apply_zones(mesh, plan, *, materials_enabled=True):
     if not plan or mesh.extents[1] <= 0 or getattr(mesh.visual, "uv", None) is None:
         return dict(applied=False)
     texture = getattr(mesh.visual.material, "baseColorTexture", None)
@@ -467,4 +469,12 @@ def apply_zones(mesh, plan):
     if moved:
         mesh.vertices = candidate.vertices.copy()
     seams = stitch(mesh, plan)
-    return dict(applied=moved or seams["applied"], geometry=geometry, seams=seams)
+    from .material_regions import complete_hat
+
+    materials = complete_hat(mesh, plan) if materials_enabled else dict(applied=False)
+    return dict(
+        applied=moved or seams["applied"] or materials["applied"],
+        geometry=geometry,
+        seams=seams,
+        materials=materials,
+    )

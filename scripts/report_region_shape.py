@@ -12,6 +12,9 @@ if '--portrait' in sys.argv:
 if '--zones' in sys.argv:
     RUN=RUN.parent/'head-zones-v1'
     out=ROOT/'docs/images/head-zones'
+if '--materials' in sys.argv:
+    RUN=RUN.parent/'materials-v1'
+    out=ROOT/'docs/images/materials'
 out.mkdir(exist_ok=True,parents=True)
 game=RUN/'game'
 expected=json.loads((game/'expected.json').read_text())

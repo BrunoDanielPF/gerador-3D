@@ -12,6 +12,8 @@ if portrait:
     RUN=RUN.parent/'visibility-v1'
 if '--zones' in sys.argv:
     RUN=RUN.parent/'head-zones-v1'
+if '--materials' in sys.argv:
+    RUN=RUN.parent/'materials-v1'
 project=RUN/'game'
 project.mkdir(exist_ok=True)
 expected={}
