@@ -128,8 +128,10 @@ def dense_plan(mesh, references, folder, size):
     plan = initial_parts(mesh,references,observations)
     plan['features'] = observed_features(observations,plan['kind'])
     if plan['kind']=='head':
-        from .biped import biped
+        from .biped import biped, locate_accessories
         plan['rig']=biped(mesh,plan['level'],plan['features'])
+        if plan['rig'] and any(k in plan['features'] for k in ('fishing rod','bag')):
+            locate_accessories(mesh,plan['rig'],observations,references/'front.png')
     return plan
 
 

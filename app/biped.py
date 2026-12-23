@@ -58,6 +58,61 @@ def weights(vertices, rig, names):
     for side,portion in [('L',left),('R',1-left)]:
         for key,mass in [('Arm',arm*(1-elbow)),('Elbow',arm*elbow),('Thigh',leg*(1-knee)),('Knee',leg*knee)]:
             matrix[:,names.index(key+side)]=mass*portion
+    for joint,blend in accessory_weights(vertices,rig).items():
+        matrix*=1-blend[:,None]
+        matrix[:,names.index(joint)]+=blend
     indices=np.argsort(-matrix,axis=1)[:,:4]
     values=np.take_along_axis(matrix,indices,axis=1)
     return indices,values/values.sum(axis=1,keepdims=True)
+
+
+def locate_accessories(mesh, rig, observations, reference):
+    from PIL import Image
+    with Image.open(reference) as img:
+        bounds=img.convert('RGBA').resize((512,512)).getchannel('A').getbbox()
+        if not bounds:
+            return
+        left,top,right,bottom=bounds
+    for item in observations['views']['front']:
+        label=item['label']
+        if label not in ('bag','fishing rod') or item['score']<=.25:
+            continue
+        if label in rig.get('accessories',{}) or sum(
+            any(d['label']==label and d['score']>.25 for d in view)
+            for view in observations['views'].values())<2:
+            continue
+        a,b,c,d=item['box']
+        mid=((a+c)/2-left)/(right-left)-.5
+        sign=1 if mid>0 else -1
+        width=mesh.extents[0]/rig['height']
+        lo,hi=(bottom-d)/(bottom-top),(bottom-b)/(bottom-top)
+        if abs(mid)<.15 or not .20<lo<.41:
+            continue
+        if label=='fishing rod':
+            if hi<.85 or (c-a)/(right-left)>.34:
+                continue
+        elif hi>.52 or hi-lo<.06:
+            continue
+        rig.setdefault('accessories',{})[label]=dict(sign=sign,
+            inner=min(abs(a-left-(right-left)/2),abs(c-left-(right-left)/2))*width/(right-left),
+            low=lo*mesh.extents[1]/rig['height'],high=hi*mesh.extents[1]/rig['height'])
+
+
+def accessory_weights(vertices,rig):
+    # Front observations define the lateral and vertical envelope. Depth
+    # excludes the back of the jacket and the arm behind the prop.
+    x,y,z=vertices.T/rig['height']
+    def ramp(v):
+        t=np.clip(v,0,1)
+        return t*t*(3-2*t)
+    result={}
+    for label,box in rig.get('accessories',{}).items():
+        side=box['sign']
+        outer=x*side-box['inner']
+        if label=='fishing rod':
+            blend=ramp((outer+.035)/.045)*ramp((z-.025)/.07)*ramp((y-box['low']+.04)/.04)
+            result['ElbowL' if side>0 else 'ElbowR']=blend
+        else:
+            blend=ramp((outer+.025)/.055)*ramp((z-.025)/.12)
+            result['Body']=blend*ramp((y-box['low']+.05)/.07)*ramp((box['high']+.03-y)/.06)
+    return result

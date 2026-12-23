@@ -207,13 +207,18 @@ test('facial ownership and full UV resolution only travel with compatible modes'
   p.el('engine').value='hunyuan-mv';
   p.el('export-mode').value='game';
   refresh();
-  for (const key of ['frontal-owner','full-lod-texture']){
+  for (const key of ['frontal-owner','full-lod-texture','regional-head','wheel-atlas']){
     assert.equal(p.el(key).disabled,false);
     assert.equal(p.el(key).checked,false);
     p.el(key).checked=true;
   }
   await vm.runInContext("asset={id:'test'}; $('generate').onclick()",p.context);
   const body=JSON.parse(p.requests.find(([path,method])=>path==='/api/models'&&method==='POST')[2]);
+  assert.equal(body.regional_head,true);
+  assert.equal(body.wheel_atlas,true);
+  p.el('regular-wheels').checked=true;
+  refresh();
+  assert.equal(p.el('wheel-atlas').checked,false);
   assert.equal(body.frontal_owner,true);
   assert.equal(body.full_lod_texture,true);
   p.el('export-mode').value='faithful';

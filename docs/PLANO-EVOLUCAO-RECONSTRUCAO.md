@@ -1,5 +1,15 @@
 # Plano de evolução da reconstrução e da pintura
 
+## Prioridade atual
+
+A [avaliação regional](RECONSTRUCAO-REGIONAL.md) registra o ajuste de proporções da cabeça, a continuidade nas rodas e a influência dos acessórios no movimento. O README apresenta funcionalidades e resultados vigentes. Comparações, critérios de aceitação e recusas ficam nos relatórios de pesquisa.
+
+1. Isolar focinho, testa e orelhas com máscaras por vista. Medir duplicações e deslocamento de pontos do rosto separadamente do contorno externo.
+2. Reduzir a descontinuidade nas rodas do nível 2 sem perder as estampas. Verificar o percentil 95 em cada nível.
+3. Validar os pesos em novos personagens com acessórios e medir a transição junto às mãos e ao cinto. Conferir a deformação global no nível 1.
+
+## Escopo original
+
 Criado em **11/12/2026**. Referência inicial do código: `2730b50`.
 
 **Objetivo:** obter modelos estáticos com forma, profundidade, posições e pintura suficientemente fiéis às referências para uso em jogos. A geração deve funcionar em diferentes classes de objetos. O modo experimental de animação preserva os arquivos estáticos de referência.

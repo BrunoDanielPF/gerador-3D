@@ -24,7 +24,7 @@ def main():
     journal.publish(22,'Contornos e paleta das referências disponíveis para conferência.','contours',
         dict(file='process/contours-colors.png',label='Contornos e cores',kind='image',description='Verde: limite do objeto; lilás: bordas da imagem. Paleta observada. Visualização auxiliar, sem condicionamento extra da IA.'))
     animated=settings.get('animated_parts',False)
-    if animated or settings.get('frontal_owner'):
+    if animated or any(settings.get(k) for k in ('frontal_owner','regional_head','wheel_atlas')):
         from app.semantic_generation import begin_generation,dense_plan,deliver
         journal.publish(24,'Procurando membros, acessórios e peças nas oito vistas…','geometry')
         plan=begin_generation(references,folder)
@@ -32,17 +32,37 @@ def main():
     journal.publish(25,'Reconstruindo com frente, laterais e traseira na GPU…','geometry')
     mesh,stats=generate_hunyuan(images,settings['resolution'],8,multiview=True,notify=lambda m:journal.publish(35,m,'geometry'))
     mesh=clean_fragments(mesh)
-    if animated and plan is None:
+    original=mesh
+    geometry_preview(original,folder/'process',settings['size_m'])
+    if settings.get('regional_head') and plan is None:
+        journal.publish(52,'Conferindo proporções da cabeça nas quatro diagonais…','geometry')
+        from app.region_shape import refine
+        obs=json.loads((folder/'observations.json').read_text())
+        try:
+            mesh,stats['regional_head']=refine(mesh,references,obs['views'])
+        except ValueError as exc:
+            stats['regional_head']=dict(applied=False,reason=str(exc))
+    if (animated or settings.get('wheel_atlas')) and plan is None:
         try:
             plan=dense_plan(mesh,references,folder,settings['size_m'])
         except (ValueError,RuntimeError,ImportError) as exc:
             plan=dict(kind='review',reason=str(exc))
-    geometry_preview(mesh,folder/'process',settings['size_m'])
+    if settings.get('wheel_atlas'):
+        stats['wheel_plan']=plan
     journal.publish(55,'Volume reconstruído; prévia sem textura e profundidade disponíveis.','geometry',
         dict(file='process/volume-depth.png',label='Volume e profundidade',kind='image',description='Profundidade relativa calculada da malha estimada. Não é uma medição física da imagem.'))
     journal.publish(56,'Malha inicial disponível para explorar em 3D.','geometry',
         dict(file='process/volume.glb',label='Explorar volume inicial',kind='model',description='Malha reconstruída reduzida para prévia; ainda sem textura nem refinamento de partes.'))
     metadata=export_turnaround(mesh,references,folder,settings,stats,notify=progress)
+    if stats.get('regional_head',{}).get('applied'):
+        import trimesh, numpy as np
+        from app.mesh import godot_transform
+        original=original.copy()
+        original.apply_transform(trimesh.transformations.rotation_matrix(np.pi/2,[1,0,0]))
+        original.apply_transform(godot_transform(original,settings['size_m']))
+        (folder/'model-high.glb').replace(folder/'model-regional.glb')
+        original.export(folder/'model-high.glb',file_type='glb',include_normals=True)
+        metadata['regional_mesh']='model-regional.glb'
     if animated:
         progress(98,'Validando pivôs e criando animações…')
         try:

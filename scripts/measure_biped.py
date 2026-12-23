@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 
-def measure(path):
+def measure(path, regions=None):
     doc=GLTF2.load(str(path))
     blob=doc.binary_blob()
     def read(index):
@@ -52,7 +52,13 @@ def measure(path):
             np.testing.assert_allclose(result,xyz,atol=1e-6)
         valid=lengths>1e-5
         ratio=distance(result)[valid]/lengths[valid]
-        frames.append(dict(frame=frame,p99=float(np.quantile(abs(ratio-1),.99)),
+        detail={}
+        if regions:
+            for label,mask in regions(xyz).items():
+                selected=mask[edges].all(axis=1)[valid]
+                if selected.any():
+                    detail[label]=float(np.quantile(abs(ratio[selected]-1),.99))
+        frames.append(dict(**detail,frame=frame,p99=float(np.quantile(abs(ratio-1),.99)),
             inverted=int((np.sum(normal*normals(result),axis=1)<0).sum()),
             max_shift=float(np.linalg.norm(result-xyz,axis=1).max())))
     return frames

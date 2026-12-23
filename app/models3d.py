@@ -47,6 +47,8 @@ class Reconstruction(BaseModel):
     normal_maps: bool=False
     wheel_paint: bool=False
     preserve_thin_parts: bool=False
+    regional_head: bool=False
+    wheel_atlas: bool=False
     frontal_owner: bool=False
     full_lod_texture: bool=False
     animated_parts: bool=False
@@ -63,6 +65,10 @@ class Reconstruction(BaseModel):
             raise ValueError('Completar lacunas exige prancha multivista e verificação por raios.')
         if self.precise_visibility and self.engine!='hunyuan-mv':
             raise ValueError('A verificação por raios exige prancha multivista.')
+        if (self.regional_head or self.wheel_atlas) and self.engine!='hunyuan-mv':
+            raise ValueError('A reconstrução regional exige oito vistas.')
+        if self.wheel_atlas and self.regular_wheels:
+            raise ValueError('Pintura lateral exige as rodas da malha original.')
         if self.frontal_owner and (self.engine!='hunyuan-mv' or self.head_quality_cycle):
             raise ValueError('A projeção facial única exige multivista e ciclo de cabeça desativado.')
         if self.full_lod_texture and (self.export_mode!='game' or self.engine!='hunyuan-mv'):
