@@ -53,7 +53,7 @@ def main():
         dict(file='process/volume-depth.png',label='Volume e profundidade',kind='image',description='Profundidade relativa calculada da malha estimada. Não é uma medição física da imagem.'))
     journal.publish(56,'Malha inicial disponível para explorar em 3D.','geometry',
         dict(file='process/volume.glb',label='Explorar volume inicial',kind='model',description='Malha reconstruída reduzida para prévia; ainda sem textura nem refinamento de partes.'))
-    metadata=export_turnaround(mesh,references,folder,settings,stats,notify=progress)
+    metadata=export_turnaround(mesh,references,folder,settings,stats,notify=progress,original=original)
     if stats.get('regional_head',{}).get('applied'):
         import trimesh, numpy as np
         from app.mesh import godot_transform

@@ -6,7 +6,8 @@ from .vehicle_structure import select_road_wheels
 
 def frontal_field(mesh,front,views,images=None):
     if not all(len(select_road_wheels(views.get(side,[])))==2 for side in ('left','right')):
-        return None
+        from .portrait import portrait_field
+        return portrait_field(mesh,front,views)
     heads = {}
     for role in ('front','left','right'):
         candidates=[v for v in views[role] if v['label']=='a head' and v['score']>=.38]

@@ -73,7 +73,8 @@ def refine(mesh,references,views):
     def refuse(reason):
         return mesh,dict(applied=False,reason=reason)
     if not all(len(select_road_wheels(views.get(r,[])))==2 for r in ('left','right')):
-        return refuse('Unconfirmed vehicle')
+        from .portrait import nose_volume
+        return nose_volume(mesh,references,views)
     heads=[]
     for r in ('front','left','right'):
         candidates=[d for d in views.get(r,[]) if d['label']=='a head' and d['score']>=.38]

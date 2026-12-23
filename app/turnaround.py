@@ -10,10 +10,15 @@ from app.reference_views import ReferenceSetBaker
 CANONICAL_AZIMUTHS={'front':270,'left':0,'back':90,'right':180,
                      'front_left':315,'back_left':45,'back_right':135,'front_right':225}
 
-def export_turnaround(mesh_y_up,references,folder,settings,geometry_stats,notify=lambda p,m:None):
+def export_turnaround(mesh_y_up,references,folder,settings,geometry_stats,notify=lambda p,m:None,original=None):
     if settings.get('export_mode','faithful')=='faithful' and settings.get('regular_wheels'):
         raise ValueError('A malha fiel não aceita substituição geométrica de rodas; escolha otimização para jogos.')
-    source=mesh_y_up.copy();source.apply_transform(trimesh.transformations.rotation_matrix(np.pi/2,[1,0,0]))
+    regional=geometry_stats.get('regional_head',{})
+    portrait_game=(original is not None and settings.get('export_mode')=='game'
+                   and regional.get('portrait') and regional.get('applied'))
+    # Keep camera fitting and the UV atlas independent of local nose changes.
+    source=(original if portrait_game else mesh_y_up).copy()
+    source.apply_transform(trimesh.transformations.rotation_matrix(np.pi/2,[1,0,0]))
     source.visual.vertex_colors=[183,123,62,255]
     np.savez_compressed(folder/'reconstruction.npz',vertices=source.vertices,faces=source.faces,colors=source.visual.vertex_colors)
     coarse=source.simplify_quadric_decimation(face_count=8000) if len(source.faces)>8000 else source.copy()
@@ -73,6 +78,13 @@ def export_turnaround(mesh_y_up,references,folder,settings,geometry_stats,notify
         except (OSError,RuntimeError,ImportError,ValueError) as error:
             paint_report={'applied':False,'reason':'Wheel masks unavailable: '+str(error)}
     baker=ReferenceSetBaker(source,views,settings.get('texture_resolution',1024),head_alignment=alignment,wheel_paint=wheel_paint,precise_visibility=settings.get('precise_visibility',False),local_paint_completion=settings.get('local_paint_completion',False))
+    if portrait_game:
+        from .portrait import transfer_to_lod
+        observed=json.loads((folder/'observations.json').read_text())
+        baker.regional_master=mesh_y_up.copy()
+        baker.regional_master.apply_transform(trimesh.transformations.rotation_matrix(np.pi/2,[1,0,0]))
+        if not settings.get('normal_maps'):
+            baker.depth_transfer=transfer_to_lod(original,mesh_y_up,references,observed['views'])
     baker.full_lod_texture=settings.get('full_lod_texture',False)
     baker.frontal_owner=None
     if settings.get('frontal_owner') and (folder/'observations.json').exists():

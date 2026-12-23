@@ -36,6 +36,7 @@ class SurfaceRenderer:
     def __init__(self,mesh,clay=False,normal_pass=False,normal_mapped=False):
         self.ctx=moderngl.create_standalone_context()
         self.texture=None
+        self.depth_prepass=False
         if normal_mapped:
             from .normal_maps import tangent_mesh
             mesh=tangent_mesh(mesh)
@@ -48,6 +49,12 @@ class SurfaceRenderer:
             self.setup_clay(mesh)
             layout='3f 3f';attributes=('position','normal')
         elif mesh.visual.kind=='texture':
+            # Resolve depth before shading. Overlapping triangles can leave
+            # stale color in one attachment even when depth is correct.
+            if not getattr(mesh.visual.material,'doubleSided',False):
+                vertices,weld=np.unique(mesh.vertices,axis=0,return_inverse=True)
+                welded=trimesh.Trimesh(vertices,weld.reshape(-1)[mesh.faces],process=False)
+                self.depth_prepass=bool(welded.is_volume)
             self.program=self.ctx.program(vertex_shader='''#version 330
                 uniform mat4 mvp;in vec3 position;in vec2 uv;
                 out vec2 texture_uv;out vec3 vposition;
@@ -155,7 +162,18 @@ class SurfaceRenderer:
             rotation/=np.linalg.norm(rotation,axis=1,keepdims=True)
             self.program['normal_to_view'].write(np.asarray(rotation.T,dtype='f4').tobytes())
         self.program['mvp'].write(np.asarray(matrix.T,dtype='f4').tobytes())
-        self.vao.render()
+        try:
+            if self.depth_prepass:
+                self.ctx.enable(moderngl.CULL_FACE)
+                self.vao.render()
+                self.ctx.depth_func='=='
+                frame.depth_mask=False
+            self.vao.render()
+        finally:
+            if self.depth_prepass:
+                frame.depth_mask=True
+                self.ctx.depth_func='<'
+                self.ctx.disable(moderngl.CULL_FACE)
         index=1 if positions else 0
         return np.frombuffer(frame.color_attachments[index].read(),dtype='f4').reshape(resolution,resolution,4)[::-1].copy()
 

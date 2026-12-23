@@ -22,6 +22,9 @@ for name in ['capy','cat','fisher','chest']:
     adjusted,stats=refine(mesh,src/'references',json.loads(obs.read_text())['views'])
     (d/'shape.json').write_text(json.dumps(stats))
     print(name,stats.get('muzzle',stats.get('reason')),flush=True)
+    if name=='fisher' and stats.get('portrait'):
+        # The portrait study exports this character independently.
+        continue
     if name not in ('capy','cat'):
         from app.frontal_field import frontal_field
         from PIL import Image

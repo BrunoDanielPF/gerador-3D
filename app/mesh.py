@@ -94,7 +94,8 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
     source=source.copy()
     source.fix_normals()
     transform=godot_transform(source,size_m)
-    normalized=source.copy();normalized.apply_transform(transform)
+    normalized=getattr(appearance,'regional_master',source).copy()
+    normalized.apply_transform(transform)
     normalized.export(folder/'model-high.glb',file_type='glb',include_normals=True)
     if topology_mode:
         from .collapsed_faces import closed_reduction_source
@@ -124,6 +125,8 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
         name = "model.glb" if index == 0 else f"model-lod{index}.glb"
         if appearance is not None:
             mesh=appearance(mesh,name,folder)
+            if getattr(appearance,'depth_transfer',None) is not None:
+                appearance.last_stats['portrait_depth']=appearance.depth_transfer(mesh)
         if faithful and len(mesh.faces)!=len(source.faces):
             raise ValueError('A pintura alterou a contagem de faces da malha densa.')
         mesh.apply_transform(transform)

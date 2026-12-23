@@ -127,6 +127,7 @@ async function showResult(job){
     if(bands?.eyes?.applied)$('appearance-summary').textContent+=' Profundidade na altura dos olhos ajustada.';
   }
   if(meta.face_regions?.whiskers)$('appearance-summary').textContent+=' Bigodes projetados de cada perfil.';
+  if(meta.face_regions?.mouth&&meta.frontal_owner_applied)$('appearance-summary').textContent+=' Pintura frontal restrita ao nariz.';
   if(meta.eye_anchor_applied)$('appearance-summary').textContent+=' Olhos alinhados com a vista lateral.';
   if(meta.settings?.regional_head)$('appearance-summary').textContent+=meta.geometry_engine?.regional_head?.applied?' Proporções da cabeça ajustadas.':' Proporções originais mantidas.';
   if(meta.settings?.wheel_atlas)$('appearance-summary').textContent+=meta.wheel_atlas_applied?' Pintura lateral das rodas aplicada.':' Pintura padrão das rodas mantida.';

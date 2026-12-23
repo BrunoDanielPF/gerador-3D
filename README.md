@@ -4,7 +4,7 @@ O Forma Local transforma uma imagem ou uma prancha de oito vistas em um modelo 3
 
 ## Resultados no Godot
 
-![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/face-parts/godot.jpg)
+![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/visibility/godot.jpg)
 
 Capturas do Godot 4.7.1 no desktop, com o nível de maior detalhe do pacote otimizado. Os quatro modelos têm três níveis de detalhe cada. As 12 cenas foram carregadas com animação e colisores.
 
@@ -30,9 +30,9 @@ A cabeça da capivara apresenta erro médio de largura de **1,59%** na vista fro
 
 ### Recursos experimentais para pranchas
 
-- **Ajustar proporções da cabeça** modifica largura e profundidade na região superior de personagens sobre veículos. O sistema avalia a profundidade do focinho e das faixas da boca e dos olhos separadamente, com validação nas diagonais.
+- **Ajustar proporções da cabeça** modifica largura e profundidade na região superior de personagens sobre veículos. O sistema avalia a profundidade do focinho, boca e olhos. Em retratos sem veículo com olhos e boca confirmados, o ajuste do nariz usa os dois perfis e as diagonais frontais. Nos níveis de jogo, a transferência de relevo exige mapas de normais desativados.
 - **Pintar rodas pelas vistas laterais** usa uma referência por roda, com transição na borda do pneu. Requer duas rodas reconhecidas de cada lado.
-- **Projeção facial única** utiliza uma fonte frontal para os traços do rosto em personagens sobre veículos. Os contornos dos olhos podem complementar o detector. Quando dois pares de bigodes são confirmados, cada bochecha recebe a textura do perfil correspondente.
+- **Projeção facial única** utiliza uma fonte frontal para os traços do rosto em personagens sobre veículos. Em retratos sem veículo a projeção local cobre a região do nariz. Os contornos dos olhos podem complementar o detector. Quando dois pares de bigodes são confirmados, cada bochecha recebe a textura do perfil correspondente.
 - **Preparar peças animadas** gera cenas adicionais em modelos compatíveis. A vara pode acompanhar o antebraço e a bolsa pode receber influência do tronco. Ambos permanecem integrados à malha.
 - **Preservar topologia** e **Manter resolução da textura nos níveis leves** permitem controlar a redução para jogos.
 
@@ -180,7 +180,7 @@ npm run check
 
 ## Documentação técnica
 
-[Regiões faciais](docs/REGIOES-FACIAIS.md) · [Forma e pintura do rosto](docs/FOCINHO.md) · [Reconstrução regional e medições](docs/RECONSTRUCAO-REGIONAL.md) · [Plano de pesquisa](docs/PLANO-EVOLUCAO-RECONSTRUCAO.md) · [Histórico de estudos](RESEARCH.md)
+[Visibilidade e retratos](docs/VISIBILIDADE-RETRATOS.md) · [Regiões faciais](docs/REGIOES-FACIAIS.md) · [Forma e pintura do rosto](docs/FOCINHO.md) · [Reconstrução regional e medições](docs/RECONSTRUCAO-REGIONAL.md) · [Plano de pesquisa](docs/PLANO-EVOLUCAO-RECONSTRUCAO.md) · [Histórico de estudos](RESEARCH.md)
 
 ## Componentes e licenças
 

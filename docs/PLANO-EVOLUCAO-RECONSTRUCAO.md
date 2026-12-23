@@ -4,7 +4,7 @@
 
 A [avaliação regional](RECONSTRUCAO-REGIONAL.md) registra o ajuste de proporções da cabeça, a continuidade nas rodas e a influência dos acessórios no movimento. O README apresenta funcionalidades e resultados vigentes. Comparações, critérios de aceitação e recusas ficam nos relatórios de pesquisa.
 
-1. A [avaliação por região facial](REGIOES-FACIAIS.md) mede boca, olhos e bigodes. Priorizar a preservação simultânea da largura e do contorno do perfil, ancorar os olhos em relação às orelhas e verificar os vazamentos da textura UV sob a boca. Validar um personagem sem veículo com referências anotadas antes de ampliar o uso automático.
+1. A [avaliação por região facial](REGIOES-FACIAIS.md) mede boca, olhos e bigodes. Priorizar a preservação simultânea da largura e do contorno do perfil, ancorar os olhos em relação às orelhas e verificar os vazamentos da textura UV sob a boca. O [estudo de visibilidade e retratos](VISIBILIDADE-RETRATOS.md) inclui o pescador sem veículo. Ampliar o conjunto com outros personagens de olhos abertos e dados anotados, verificando relevo, continuidade da barba e encaixe entre orelhas e chapéu. Medir também o custo da passagem de profundidade para malhas densas.
 2. Reduzir a descontinuidade nas rodas do nível 2 sem perder as estampas. Verificar o percentil 95 em cada nível.
 3. Validar os pesos em novos personagens com acessórios e medir a transição junto às mãos e ao cinto. Conferir a deformação global no nível 1.
 

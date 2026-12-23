@@ -6,14 +6,20 @@ import zipfile,shutil,sys
 muzzle='--muzzle' in sys.argv
 if muzzle:
     RUN=RUN.parent/('face-parts-v1' if '--parts' in sys.argv else 'muzzle-v1')
+baseline=RUN
+portrait='--portrait' in sys.argv
+if portrait:
+    RUN=RUN.parent/'visibility-v1'
 project=RUN/'game'
 project.mkdir(exist_ok=True)
 expected={}
 for name,ident in CASES.items():
     src=ROOT/'data/models'/ident
-    prior=RUN/name/'product' if name in ('cat','capy') else RUN.parent/'paint-detail-v1'/'production'/name/'single-v2'
+    prior=baseline/name/'product' if name in ('cat','capy') else RUN.parent/'paint-detail-v1'/'production'/name/'single-v2'
     if muzzle and name=='capy':
-        prior=RUN/name/'balanced'
+        prior=baseline/name/'balanced'
+    if portrait and name=='fisher':
+        prior=RUN/'stable'
     folder=RUN/'packaged'/name
     folder.mkdir(parents=True,exist_ok=True)
     metadata=json.loads((prior/'metadata.json').read_text())
@@ -21,7 +27,7 @@ for name,ident in CASES.items():
         shutil.copyfile(prior/row['file'],folder/row['file'])
     shutil.copyfile(prior/'observations.json',folder/'observations.json')
     if muzzle:
-        source=prior/'model-high.glb' if name in ('cat','capy') else src/'model-high.glb'
+        source=prior/'model-high.glb' if name in ('cat','capy') or (portrait and name=='fisher') else src/'model-high.glb'
     else:
         adjusted=json.loads((RUN/name/'shape.json').read_text())['applied']
         source=RUN/name/'regional.glb' if adjusted else src/'model-high.glb'

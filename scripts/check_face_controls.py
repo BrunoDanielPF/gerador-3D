@@ -19,4 +19,7 @@ if __name__=='__main__':
         images={role:Image.open(ref/(role+'.png')).convert('RGBA') for role in ('front','left','right')}
         paint=frontal_field(mesh,images['front'],views,images)
         print(case,stats.get('reason'),paint is None)
-        assert mesh is result and paint is None
+        if case=='fisher':
+            assert stats.get('portrait') and paint is not None
+        else:
+            assert mesh is result and paint is None
