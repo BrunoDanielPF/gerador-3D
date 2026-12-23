@@ -14,7 +14,7 @@ def package_asset(folder):
     with zipfile.ZipFile(folder/"godot-asset.zip","w",zipfile.ZIP_DEFLATED) as archive:
         for path in folder.iterdir():
             if faithful and path.name in {f'model-lod{i}{suffix}' for i in (1,2) for suffix in ('.glb','-texture.png','-normal.png')}:continue
-            if path.is_file() and (path.suffix == ".glb" or path.name.endswith(('-texture.png','-normal.png')) or (path.name.startswith('reference-') and path.suffix=='.png') or path.name in ("metadata.json","GODOT.md","model.tscn","godot_vertex_colors.gd","reference.png","quality-report.json","head-alignment.json","parts.json","process.json")):
+            if path.is_file() and (path.name in ("motion_body.gd","motion-0.tscn","motion-1.tscn","motion-2.tscn") or path.suffix == ".glb" or path.name.endswith(('-texture.png','-normal.png')) or (path.name.startswith('reference-') and path.suffix=='.png') or path.name in ("metadata.json","GODOT.md","model.tscn","godot_vertex_colors.gd","reference.png","quality-report.json","head-alignment.json","parts.json","process.json")):
                 archive.write(path,path.name)
         for name in ('diagnostics','process'):
             diagnostics=folder/name

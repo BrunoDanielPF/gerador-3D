@@ -6,6 +6,14 @@ Protótipo de reconstrução de imagens em modelos 3D com animação opcional de
 
 O [plano de pesquisa](docs/PLANO-EVOLUCAO-RECONSTRUCAO.md) organiza hipóteses, experimentos, controles e critérios de adoção. Resultados locais, variantes recusadas e estratégias pendentes são registrados separadamente; ganhos de projeção não equivalem a ganhos de geometria ou textura.
 
+## Qualidade da pintura e movimento
+
+A opção experimental **Projeção facial única** reduziu a duplicação de olhos e focinhos nas duas diagonais dos veículos com personagens. A geometria permaneceu idêntica. As referências do pescador e do baú foram preservadas. A opção **Manter resolução da textura nos níveis leves** reduziu o erro de bordas em 43,7% no LOD 1 e 68,3% no LOD 2 na comparação com os mestres. O custo médio do GLB no LOD 2 passou de 223 para 884 KB.
+
+![Antes e depois nos dois lados e na vista frontal](docs/images/paint-detail/faces.jpg)
+
+O [estudo de pintura e colisão](docs/PINTURA-E-COLISAO.md) reúne os recortes de nitidez, as capturas do Godot, as medições no Android emulado e as limitações. O pacote animado inclui cenas opcionais com colisores por componente, ferragens no baú e articulações de membros em personagens compatíveis.
+
 ## Peças animadas no navegador e no Godot
 
 O modo multivista para jogos inclui a opção **Preparar peças animadas**. O gerador registra observações nas oito vistas, calcula cortes no mestre e compartilha os pivôs entre três níveis de detalhe. O navegador reproduz o clipe e permite pausá-lo e baixar cada GLB animado. O modelo estático permanece disponível.

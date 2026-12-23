@@ -6,6 +6,10 @@ Criado em **11/12/2026**. Referência inicial do código: `2730b50`.
 
 Este arquivo organiza as próximas explorações. Os critérios novos abaixo são **propostas para os próximos experimentos**, não resultados alcançados nem funcionalidades já implementadas. O [plano anterior](PLANO-IMPLEMENTACAO.md) e os relatórios permanecem como histórico; este passa a orientar a ordem das explorações de arquitetura.
 
+## Rodada de nitidez, rosto e colisão
+
+[Resultados e critérios](PINTURA-E-COLISAO.md). A projeção frontal controlada foi avaliada nos dois veículos e em dois controles negativos. O atlas integral melhorou as 80 comparações de cor e bordas contra os mestres. O teste de movimento verificou oito novos ossos no pescador, as peças internas e ferragens do baú e 66 corpos de colisão nas 12 cenas. A validação móvel da rodada utilizou emulador. Mantêm-se pendentes o ensaio em aparelho físico, a correspondência facial em personagens inéditos, a separação de acessórios deformáveis e testes de contato em jogo.
+
 ## Validação de articulação e uso em jogos
 
 A [rodada de articulação](ARTICULACAO.md) avaliou seis frentes. A análise inicial das referências e o corte do mestre produziram pivôs compartilhados entre níveis. As observações de membros, acessórios e rosto permanecem diagnósticas. O interior do baú recebeu uma cavidade geométrica. O visualizador passou a reproduzir os clipes de ossos rígidos. O Godot validou 15 arquivos e o Android emulado forneceu três séries de medições.

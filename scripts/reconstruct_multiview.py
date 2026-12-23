@@ -24,7 +24,7 @@ def main():
     journal.publish(22,'Contornos e paleta das referências disponíveis para conferência.','contours',
         dict(file='process/contours-colors.png',label='Contornos e cores',kind='image',description='Verde: limite do objeto; lilás: bordas da imagem. Paleta observada. Visualização auxiliar, sem condicionamento extra da IA.'))
     animated=settings.get('animated_parts',False)
-    if animated:
+    if animated or settings.get('frontal_owner'):
         from app.semantic_generation import begin_generation,dense_plan,deliver
         journal.publish(24,'Procurando membros, acessórios e peças nas oito vistas…','geometry')
         plan=begin_generation(references,folder)
@@ -52,7 +52,7 @@ def main():
         if metadata['motion']['accepted']:
             metadata['limitations']=[x for x in metadata['limitations'] if x!='No rig or animation']
             with (folder/'GODOT.md').open('a',encoding='utf8') as f:
-                f.write('\nImporte motion-0.glb para usar o clipe Motion. Os outros arquivos motion são níveis alternativos com os mesmos pivôs.\n')
+                f.write('\nAbra motion-0.tscn para os colisores e acessórios procedurais ou use motion-0.glb apenas para o clipe Motion. Mantenha motion_body.gd junto às cenas. Os outros níveis usam os mesmos pivôs.\n')
     metadata.update(generation_seconds=round(time.monotonic()-started,1),gpu=torch.cuda.get_device_name(0),
                     peak_vram_mb=round(torch.cuda.max_memory_allocated()/1024**2))
     (folder/'metadata.json').write_text(json.dumps(metadata,indent=2,ensure_ascii=False),encoding='utf-8');package_asset(folder)

@@ -47,6 +47,8 @@ class Reconstruction(BaseModel):
     normal_maps: bool=False
     wheel_paint: bool=False
     preserve_thin_parts: bool=False
+    frontal_owner: bool=False
+    full_lod_texture: bool=False
     animated_parts: bool=False
     preserve_topology: bool=False
     precise_visibility: bool=False
@@ -61,6 +63,10 @@ class Reconstruction(BaseModel):
             raise ValueError('Completar lacunas exige prancha multivista e verificação por raios.')
         if self.precise_visibility and self.engine!='hunyuan-mv':
             raise ValueError('A verificação por raios exige prancha multivista.')
+        if self.frontal_owner and (self.engine!='hunyuan-mv' or self.head_quality_cycle):
+            raise ValueError('A projeção facial única exige multivista e ciclo de cabeça desativado.')
+        if self.full_lod_texture and (self.export_mode!='game' or self.engine!='hunyuan-mv'):
+            raise ValueError('A textura integral dos níveis exige multivista para jogos.')
         if self.animated_parts and (self.engine!='hunyuan-mv' or self.export_mode!='game' or self.flat or self.regular_wheels or self.normal_maps):
             raise ValueError('Peças animadas exigem multivista para jogos sem faces planas, rodas substituídas ou mapas normais.')
         if self.preserve_topology and (self.export_mode!='game' or self.engine!='hunyuan-mv' or self.preserve_thin_parts or self.regular_wheels):

@@ -39,6 +39,16 @@ def test_hollow_body_and_clip(tmp_path):
     result=prepare(path,tmp_path,plan=plan)
     assert result['accepted'] and result['removed_interior_volume']==pytest.approx(.216)
     assert result['relative_volume_error']<1e-5 and digest(path)==before
+    from app.motion_delivery import build_proxies,write_scene
+    from app.mesh import package_asset
+    proxies=build_proxies(tmp_path/'parts.glb',plan)
+    assert len(proxies['shapes']['Body'])==5
+    assert len(proxies['shapes']['Lid'])==1
+    write_scene(tmp_path,'motion-0.glb',proxies)
+    package_asset(tmp_path)
+    from zipfile import ZipFile
+    with ZipFile(tmp_path/'godot-asset.zip') as archive:
+        assert {'motion-0.tscn','motion_body.gd'}<=set(archive.namelist())
     outfile=tmp_path/'animated.glb'
     animate(tmp_path/'parts.glb',outfile,result['parts'])
     output=GLTF2.load(str(outfile))
@@ -55,7 +65,9 @@ def test_failed_level_does_not_publish_partial_rig(tmp_path,monkeypatch):
     def fake(path,folder,plan):
         return dict(accepted=folder.name=='0',reason='inconsistent',parts={})
     monkeypatch.setattr(rigid_parts,'prepare',fake)
-    monkeypatch.setattr(rig_skin,'animate',lambda path,out,parts:out.write_bytes(b'test'))
+    from app import motion_delivery
+    monkeypatch.setattr(motion_delivery,'build_proxies',lambda *args:dict(shapes={}))
+    monkeypatch.setattr(rig_skin,'animate',lambda path,out,parts,rig:out.write_bytes(b'test'))
     meta={'lods':[dict(file='model.glb'),dict(file='model-lod1.glb')]}
     result=deliver(tmp_path,meta,dict(kind='head'))
     assert not result['accepted'] and result['level']==1

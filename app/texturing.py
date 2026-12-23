@@ -280,7 +280,7 @@ class TextureBaker:
 
     def __call__(self,mesh,filename,folder):
         level=0 if filename=='model.glb' else int(filename.split('lod')[1].split('.')[0])
-        resolution=max(256,self.resolution//(2**level))
+        resolution=self.resolution if getattr(self,'full_lod_texture',False) else max(256,self.resolution//(2**level))
         atlas=xatlas.Atlas();atlas.add_mesh(np.asarray(mesh.vertices,dtype='f4'),np.asarray(mesh.faces,dtype='u4'))
         options=xatlas.PackOptions();options.resolution=resolution;options.padding=4;options.bilinear=True
         atlas.generate(pack_options=options)
@@ -323,6 +323,10 @@ class TextureBaker:
             completion_report.update(applied_texels=int(selected.sum()),applied_fraction=float(selected.mean()),protected_texels=int(protected.sum()))
             diagnostic=np.tile([.22,.25,.3],(len(points),1));diagnostic[observed]=[.15,.65,.35];diagnostic[selected]=[.7,.2,.95]
             self.color_sampler.last_diagnostics['paint-completion']=diagnostic
+        owner=getattr(self,'frontal_owner',None)
+        if owner is not None:
+            # The baker uses Z-up coordinates until export.
+            colors=owner(points[:,[0,2,1]]*[1,1,-1],colors)
         pixels=np.zeros((resolution,resolution,3),dtype=np.float32);pixels[occupied]=colors
         # Fill a small gutter around UV islands to avoid dark seams under filtering.
         distance,nearest=distance_transform_edt(~occupied,return_indices=True)

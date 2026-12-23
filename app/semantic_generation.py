@@ -79,6 +79,7 @@ def deliver(folder, metadata, plan):
     """Publish a complete matching set only after all levels pass."""
     from .rigid_parts import prepare
     from .rig_skin import animate
+    from .motion_delivery import build_proxies, write_scene
     from tempfile import TemporaryDirectory
     if plan['kind']=='review':
         return dict(accepted=False, reason=plan['reason'])
@@ -91,12 +92,18 @@ def deliver(folder, metadata, plan):
             if not report['accepted']:
                 return dict(accepted=False,reason=report['reason'],level=index)
             name = f'motion-{index}.glb'
-            animate(directory/'parts.glb',Path(stage)/name,report['parts'])
+            animate(directory/'parts.glb',Path(stage)/name,report['parts'],plan.get('rig'))
+            proxies = build_proxies(directory/'parts.glb',plan)
+            write_scene(Path(stage),name,proxies)
+            report['scene'] = Path(name).stem+'.tscn'
+            report['colliders'] = list(proxies['shapes'])
             report['file'] = name
             report['motion_sha256'] = digest(Path(stage)/name)
             results.append(report)
         for row in results:
-            (Path(stage)/row['file']).replace(folder/row['file'])
+            for key in ('file','scene'):
+                (Path(stage)/row[key]).replace(folder/row[key])
+        (Path(stage)/'motion_body.gd').replace(folder/'motion_body.gd')
     return dict(accepted=True,levels=results,observations=plan.get('features',{}))
 
 
@@ -120,6 +127,9 @@ def dense_plan(mesh, references, folder, size):
     observations = json.loads((folder/'observations.json').read_text())
     plan = initial_parts(mesh,references,observations)
     plan['features'] = observed_features(observations,plan['kind'])
+    if plan['kind']=='head':
+        from .biped import biped
+        plan['rig']=biped(mesh,plan['level'],plan['features'])
     return plan
 
 

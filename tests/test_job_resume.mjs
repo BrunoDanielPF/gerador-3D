@@ -199,3 +199,27 @@ test('motion export is opt-in, compatible with topology and disabled on conflict
   refresh();
   assert.equal(p.el('animated-parts').checked,false);
 });
+
+test('facial ownership and full UV resolution only travel with compatible modes',async()=>{
+  state.clear();
+  const p=await page('http://localhost:8765/');
+  const refresh=()=>vm.runInContext('updateEngineMode()',p.context);
+  p.el('engine').value='hunyuan-mv';
+  p.el('export-mode').value='game';
+  refresh();
+  for (const key of ['frontal-owner','full-lod-texture']){
+    assert.equal(p.el(key).disabled,false);
+    assert.equal(p.el(key).checked,false);
+    p.el(key).checked=true;
+  }
+  await vm.runInContext("asset={id:'test'}; $('generate').onclick()",p.context);
+  const body=JSON.parse(p.requests.find(([path,method])=>path==='/api/models'&&method==='POST')[2]);
+  assert.equal(body.frontal_owner,true);
+  assert.equal(body.full_lod_texture,true);
+  p.el('export-mode').value='faithful';
+  refresh();
+  assert.equal(p.el('full-lod-texture').checked,false);
+  p.el('engine').value='triposr';
+  refresh();
+  assert.equal(p.el('frontal-owner').checked,false);
+});
