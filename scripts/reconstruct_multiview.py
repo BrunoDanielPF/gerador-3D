@@ -24,10 +24,10 @@ def main():
     journal.publish(22,'Contornos e paleta das referências disponíveis para conferência.','contours',
         dict(file='process/contours-colors.png',label='Contornos e cores',kind='image',description='Verde: limite do objeto; lilás: bordas da imagem. Paleta observada. Visualização auxiliar, sem condicionamento extra da IA.'))
     animated=settings.get('animated_parts',False)
-    if animated or any(settings.get(k) for k in ('frontal_owner','regional_head','wheel_atlas')):
+    if animated or any(settings.get(k) for k in ('head_details','frontal_owner','regional_head','wheel_atlas')):
         from app.semantic_generation import begin_generation,dense_plan,deliver
         journal.publish(24,'Procurando membros, acessórios e peças nas oito vistas…','geometry')
-        plan=begin_generation(references,folder)
+        plan=begin_generation(references,folder,head_details=True) if settings.get("head_details") else begin_generation(references,folder)
     images={role:Image.open(references/f'{role}.png').convert('RGBA') for role in ('front','left','back','right')}
     journal.publish(25,'Reconstruindo com frente, laterais e traseira na GPU…','geometry')
     mesh,stats=generate_hunyuan(images,settings['resolution'],8,multiview=True,notify=lambda m:journal.publish(35,m,'geometry'))

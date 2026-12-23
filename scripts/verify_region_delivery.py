@@ -10,6 +10,8 @@ baseline=RUN
 portrait='--portrait' in sys.argv
 if portrait:
     RUN=RUN.parent/'visibility-v1'
+if '--zones' in sys.argv:
+    RUN=RUN.parent/'head-zones-v1'
 project=RUN/'game'
 project.mkdir(exist_ok=True)
 expected={}
@@ -20,6 +22,8 @@ for name,ident in CASES.items():
         prior=baseline/name/'balanced'
     if portrait and name=='fisher':
         prior=RUN/'stable'
+    if '--zones' in sys.argv:
+        prior=RUN/name/'product'
     folder=RUN/'packaged'/name
     folder.mkdir(parents=True,exist_ok=True)
     metadata=json.loads((prior/'metadata.json').read_text())

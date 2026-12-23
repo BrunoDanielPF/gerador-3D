@@ -4,7 +4,7 @@ O Forma Local transforma uma imagem ou uma prancha de oito vistas em um modelo 3
 
 ## Resultados no Godot
 
-![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/visibility/godot.jpg)
+![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/head-zones/godot.jpg)
 
 Capturas do Godot 4.7.1 no desktop, com o nível de maior detalhe do pacote otimizado. Os quatro modelos têm três níveis de detalhe cada. As 12 cenas foram carregadas com animação e colisores.
 
@@ -30,6 +30,7 @@ A cabeça da capivara apresenta erro médio de largura de **1,59%** na vista fro
 
 ### Recursos experimentais para pranchas
 
+- **Refinar orelhas, cabelo e acessórios** avalia a forma e a continuidade da pintura por nível de detalhe. A opção experimental exige oito vistas, modo de jogos, superfície suave e mapas de normais desativados. A detecção exige orelhas confirmadas na frente e nos dois perfis. Na região superior dos GLBs principais, a diferença média entre as cores dos dois lados das emendas é de 2,66 no pescador, 4,71 no gato e 5,68 na capivara, em escala de 0 a 255. [Método de medição e limites](docs/ORELHAS-ACESSORIOS.md).
 - **Ajustar proporções da cabeça** modifica largura e profundidade na região superior de personagens sobre veículos. O sistema avalia a profundidade do focinho, boca e olhos. Em retratos sem veículo com olhos e boca confirmados, o ajuste do nariz usa os dois perfis e as diagonais frontais. Nos níveis de jogo, a transferência de relevo exige mapas de normais desativados.
 - **Pintar rodas pelas vistas laterais** usa uma referência por roda, com transição na borda do pneu. Requer duas rodas reconhecidas de cada lado.
 - **Projeção facial única** utiliza uma fonte frontal para os traços do rosto em personagens sobre veículos. Em retratos sem veículo a projeção local cobre a região do nariz. Os contornos dos olhos podem complementar o detector. Quando dois pares de bigodes são confirmados, cada bochecha recebe a textura do perfil correspondente.

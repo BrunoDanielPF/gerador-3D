@@ -8,7 +8,7 @@ from .coherent_control import ANGLES
 DETAILS = 'arm. leg. boot. hand. fishing rod. bag. scarf. eye. nose. mouth. ear.'
 
 
-def observe(cases):
+def observe(cases,extra_prompts=()):
     import torch
     from transformers import AutoProcessor, AutoModelForZeroShotObjectDetection
     processor = AutoProcessor.from_pretrained(PART_MODEL, revision=PART_REVISION)
@@ -16,7 +16,7 @@ def observe(cases):
         PART_MODEL, revision=PART_REVISION, use_safetensors=True
     ).to('cuda' if torch.cuda.is_available() else 'cpu').eval()
     for references, output in cases:
-        views, hashes = {}, {}
+        views, hashes, zones = {}, {}, {}
         for role in ANGLES:
             path = references/f'{role}.png'
             hashes[role] = digest(path)
@@ -24,15 +24,18 @@ def observe(cases):
             image = Image.new('RGB',rgba.size,'white')
             image.paste(rgba,mask=rgba.getchannel('A'))
             views[role] = []
-            for prompt in (PROMPT,DETAILS):
+            zones[role] = []
+            for prompt in (PROMPT,DETAILS,*extra_prompts):
                 inputs = processor(images=image,text=prompt,return_tensors='pt').to(model.device)
                 with torch.inference_mode():
                     outputs = model(**inputs)
                 found = processor.post_process_grounded_object_detection(
                     outputs,inputs.input_ids,threshold=.22,text_threshold=.2,target_sizes=[(512,512)])[0]
                 for label,score,box in zip(found['text_labels'],found['scores'],found['boxes']):
-                    views[role].append(dict(label=label,score=float(score),box=box.tolist()))
+                    (zones if prompt in extra_prompts else views)[role].append(dict(label=label,score=float(score),box=box.tolist()))
         report = dict(views=views,sha256=hashes,revision=PART_REVISION,prompts=[PROMPT,DETAILS])
+        if extra_prompts:
+            report.update(head_zones=zones,zone_prompts=extra_prompts)
         output.parent.mkdir(parents=True,exist_ok=True)
         output.write_text(json.dumps(report,indent=2))
         print(output,flush=True)
@@ -107,11 +110,16 @@ def deliver(folder, metadata, plan):
     return dict(accepted=True,levels=results,observations=plan.get('features',{}))
 
 
-def begin_generation(references,folder):
+def begin_generation(references,folder,head_details=False):
     import torch
     import gc
     try:
-        observe([(references,folder/'observations.json')])
+        cases=[(references,folder/'observations.json')]
+        if head_details:
+            from .head_zones import PROMPTS
+            observe(cases,extra_prompts=PROMPTS)
+        else:
+            observe(cases)
     except (OSError,ValueError,RuntimeError,ImportError) as exc:
         return dict(kind='review',reason=f'Observação indisponível ({type(exc).__name__})')
     finally:

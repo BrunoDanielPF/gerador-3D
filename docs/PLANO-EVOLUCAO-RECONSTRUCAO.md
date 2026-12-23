@@ -401,3 +401,7 @@ A [seleção por raios](OITO-REFERENCIAS.md#seleção-inicial-por-raios) confirm
 ### Avaliação reservada da chaleira e integração
 
 [Protocolo congelado e validação](CHALEIRA.md). O redutor passou nos três níveis e está disponível como opção de jogos. O Godot validou os 13 arquivos de estudo e mais três do pacote integrado. A pintura melhorou nesta entrada, mas continua fora do padrão pelo histórico das demais classes. A repetição com três sementes e a revisão das correspondências originais permanecem como verificações de generalização.
+
+### Reconstrução de orelhas, cabelo e acessórios
+
+[Estudo regional e validação no Godot](ORELHAS-ACESSORIOS.md). O ajuste por faixa e a conciliação de cor nas emendas estão disponíveis como opção de jogos. A próxima meta é separar a aba da faixa do chapéu e o cabelo da sombra, com máscaras por material e comparação da transição entre níveis. A validação deve incluir personagens sem chapéu, com cabelos claros e com orelhas parcialmente ocultas. Manter as verificações de contorno nas oito vistas e medir também a fidelidade das estampas em relação às referências.

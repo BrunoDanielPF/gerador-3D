@@ -85,6 +85,12 @@ def export_turnaround(mesh_y_up,references,folder,settings,geometry_stats,notify
         baker.regional_master.apply_transform(trimesh.transformations.rotation_matrix(np.pi/2,[1,0,0]))
         if not settings.get('normal_maps'):
             baker.depth_transfer=transfer_to_lod(original,mesh_y_up,references,observed['views'])
+    if settings.get('head_details') and (folder/'observations.json').exists():
+        from app.head_zones import evidence, ANGLES
+        from app.rigid_parts import digest
+        observed=json.loads((folder/'observations.json').read_text())
+        if all(observed['sha256'].get(r)==digest(references/f'{r}.png') for r in ANGLES):
+            baker.head_zones=evidence(references,observed.get('head_zones',{}))
     baker.full_lod_texture=settings.get('full_lod_texture',False)
     baker.frontal_owner=None
     if settings.get('frontal_owner') and (folder/'observations.json').exists():

@@ -9,6 +9,9 @@ if '--muzzle' in sys.argv:
 if '--portrait' in sys.argv:
     RUN=RUN.parent/'visibility-v1'
     out=ROOT/'docs/images/visibility'
+if '--zones' in sys.argv:
+    RUN=RUN.parent/'head-zones-v1'
+    out=ROOT/'docs/images/head-zones'
 out.mkdir(exist_ok=True,parents=True)
 game=RUN/'game'
 expected=json.loads((game/'expected.json').read_text())
