@@ -1,0 +1,40 @@
+<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0;background:#222}#stage{width:360px;height:400px}canvas{width:100%;height:100%}</style>
+<div id="stage"></div>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+<script type="module">
+import {ModelViewer} from '/viewer.js';
+const viewer=new ModelViewer(document.querySelector('#stage'));
+const next=()=>new Promise(resolve=>requestAnimationFrame(resolve));
+viewer.setRotate(false);
+const frames=[];
+try {
+  for(const asset of ['fisher','cat','capy','chest']){
+    for(const kind of ['light','motion','base']){
+      const start=performance.now();
+      await viewer.load('/'+asset+'-'+kind+'.glb');
+      await next();await next();
+      const elapsed=performance.now()-start;
+      const animated=!!viewer.mixer;
+      if(animated!==(kind!=='base'))throw Error('Clip missing');
+      for(let i=0;i<12;i++)await next();
+      const samples=[];
+      let previous=await next();
+      const initial=viewer.mixer?.time;
+      for(let i=0;i<60;i++){
+        const now=await next();samples.push(now-previous);previous=now;
+      }
+      if(animated && !(viewer.mixer.time>initial))throw Error('Mixer stalled');
+      const row={asset,kind,elapsed,animated,triangles:viewer.renderer.info.render.triangles,samples};
+      if(animated)viewer.mixer.setTime(asset==='chest'?1:.5);
+      viewer.renderFrame();
+      const blob=await new Promise(resolve=>viewer.renderer.domElement.toBlob(resolve));
+      await fetch('/capture/'+asset+'-'+kind,{method:'POST',body:blob});
+      frames.push(row);console.log('measured '+asset+' '+kind);
+    }
+  }
+  const {width,height}=viewer.renderer.domElement;
+  await fetch('/results',{method:'POST',body:JSON.stringify({width,height,ua:navigator.userAgent,frames})});
+  console.log('completed');
+}catch(e){console.error(e.stack||String(e))}
+</script>

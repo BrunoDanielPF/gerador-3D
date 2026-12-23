@@ -172,3 +172,30 @@ test('topology option requires game multiview and excludes competing reducers',a
   refresh();
   assert.equal(p.el('preserve-topology').disabled,true);
 });
+
+test('motion export is opt-in, compatible with topology and disabled on conflicting settings',async()=>{
+  state.clear();
+  const p=await page('http://localhost:8765/',{capabilities:{topology_available:true,part_refinement_available:true,normal_maps_available:true}});
+  const refresh=()=>vm.runInContext('updateEngineMode()',p.context);
+  p.el('engine').value='hunyuan-mv';
+  p.el('export-mode').value='game';
+  refresh();
+  assert.equal(p.el('animated-parts').checked,false);
+  for(const id of ['flat','regular-wheels','normal-maps']){
+    p.el('animated-parts').checked=true;
+    p.el(id).checked=true;
+    refresh();
+    assert.equal(p.el('animated-parts').disabled,true);
+    assert.equal(p.el('animated-parts').checked,false);
+    p.el(id).checked=false;
+    refresh();
+  }
+  p.el('preserve-topology').checked=true;
+  p.el('animated-parts').checked=true;
+  await vm.runInContext("asset={id:'test'}; $('generate').onclick()",p.context);
+  const payload=JSON.parse(p.requests.find(([path,method])=>path==='/api/models'&&method==='POST')[2]);
+  assert.equal(payload.animated_parts,true);
+  p.el('export-mode').value='faithful';
+  refresh();
+  assert.equal(p.el('animated-parts').checked,false);
+});

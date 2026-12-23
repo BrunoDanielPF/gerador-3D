@@ -20,7 +20,7 @@ export class ModelViewer {
     this.grid=new THREE.GridHelper(6,30,0x51576b,0x292e40);this.grid.position.y=-.005;this.scene.add(this.grid);
     this.loader=new GLTFLoader();this.loadVersion=0;this.wire=false;
     this.observer=new ResizeObserver(()=>this.resize());this.observer.observe(container);this.resize();
-    if(!fixed)this.renderer.setAnimationLoop(()=>{this.controls.update();this.renderer.render(this.scene,this.camera);});
+    if(!fixed)this.renderer.setAnimationLoop(time=>{if(this.mixer)this.mixer.update(Math.min(.1,(time-(this.lastFrame??time))/1000));this.lastFrame=time;this.controls.update();this.renderer.render(this.scene,this.camera);});
   }
   resize(){const w=this.container.clientWidth,h=this.container.clientHeight;if(!w||!h)return;this.renderer.setSize(w,h,false);this.camera.aspect=w/h;if(this.referenceFov)this.camera.fov=THREE.MathUtils.radToDeg(2*Math.atan(Math.tan(THREE.MathUtils.degToRad(this.referenceFov)/2)/Math.min(1,w/h)));this.camera.updateProjectionMatrix();if(this.fixed)this.renderFrame();}
   renderFrame(){this.renderer.render(this.scene,this.camera);}
@@ -28,7 +28,9 @@ export class ModelViewer {
   referenceView(camera){this.referenceFov=camera.fov;this.camera.position.fromArray(camera.position);this.controls.target.fromArray(camera.target);this.camera.near=.01;this.camera.far=1000;this.controls.autoRotate=false;this.controls.update();this.resize();}
   reset(){if(!this.object)return;this.referenceFov=null;this.camera.fov=35;this.resize();const bounds=new THREE.Box3().setFromObject(this.object),center=bounds.getCenter(new THREE.Vector3()),size=bounds.getSize(new THREE.Vector3()).length();const frame=fitBoxDistance(bounds.min.toArray(),bounds.max.toArray(),this.camera.aspect,this.camera.fov);this.controls.target.copy(center);this.camera.position.copy(center).add(new THREE.Vector3(...frame.direction).multiplyScalar(frame.distance));this.camera.near=Math.max(.001,size/1000);this.camera.far=Math.max(100,size*20,frame.distance*2);this.camera.updateProjectionMatrix();this.controls.update();if(this.fixed)this.renderFrame();}
   disposeObject(object){const textures=new Set(),materials=new Set();object.traverse(o=>{if(o.isMesh){o.geometry.dispose();for(const m of Array.isArray(o.material)?o.material:[o.material]){materials.add(m);for(const value of Object.values(m))if(value?.isTexture)textures.add(value);}}});for(const texture of textures)texture.dispose();for(const material of materials)material.dispose();}
-  async load(url){const version=++this.loadVersion;const gltf=await this.loader.loadAsync(url);if(version!==this.loadVersion){this.disposeObject(gltf.scene);return;}if(this.object){this.scene.remove(this.object);this.disposeObject(this.object);}this.object=gltf.scene;this.object.traverse(o=>{if(o.isMesh){o.material.side=THREE.DoubleSide;o.material.wireframe=this.wire;}});this.scene.add(this.object);this.reset();if(this.fixed)this.renderFrame();}
+  async load(url){const version=++this.loadVersion;const gltf=await this.loader.loadAsync(url);if(version!==this.loadVersion){this.disposeObject(gltf.scene);return;}if(this.object){this.scene.remove(this.object);this.disposeObject(this.object);}this.mixer?.stopAllAction();this.mixer=null;this.object=gltf.scene;
+    if(!this.fixed&&gltf.animations?.length){this.mixer=new THREE.AnimationMixer(this.object);this.mixer.clipAction(gltf.animations[0]).play();}
+    this.object.traverse(o=>{if(o.isMesh){o.material.side=THREE.DoubleSide;o.material.wireframe=this.wire;}});this.scene.add(this.object);this.reset();if(this.fixed)this.renderFrame();}
   async inspectBounds(url){
     const {scene}=await this.loader.loadAsync(url);
     try {
@@ -37,7 +39,7 @@ export class ModelViewer {
     } finally {this.disposeObject(scene);}
   }
   dispose(){
-    this.loadVersion++;
+    this.mixer?.stopAllAction();this.mixer=null;this.loadVersion++;
     this.observer.disconnect();this.controls.dispose();this.renderer.setAnimationLoop(null);
     if(this.object)this.disposeObject(this.object);
     this.grid.geometry.dispose();

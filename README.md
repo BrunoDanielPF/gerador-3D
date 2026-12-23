@@ -1,12 +1,20 @@
 # Forma Local · gerador 3D
 
-Protótipo de reconstrução de imagens em modelos 3D estáticos, com inspeção no navegador e exportação GLB para Godot 4. O processamento utiliza a GPU NVIDIA local, com inferência sem chave de API.
+Protótipo de reconstrução de imagens em modelos 3D com animação opcional de peças rígidas, com inspeção no navegador e exportação GLB para Godot 4. O processamento utiliza a GPU NVIDIA local, com inferência sem chave de API.
 
 **Estado: pesquisa aplicada e protótipo experimental.** O estudo avalia fidelidade de forma, profundidade, componentes e pintura. Os modelos exportados exigem revisão para uso em jogos.
 
 O [plano de pesquisa](docs/PLANO-EVOLUCAO-RECONSTRUCAO.md) organiza hipóteses, experimentos, controles e critérios de adoção. Resultados locais, variantes recusadas e estratégias pendentes são registrados separadamente; ganhos de projeção não equivalem a ganhos de geometria ou textura.
 
-## Reconhecimento de peças móveis
+## Peças animadas no navegador e no Godot
+
+O modo multivista para jogos inclui a opção **Preparar peças animadas**. O gerador registra observações nas oito vistas, calcula cortes no mestre e compartilha os pivôs entre três níveis de detalhe. O navegador reproduz o clipe e permite pausá-lo e baixar cada GLB animado. O modelo estático permanece disponível.
+
+O [estudo de articulação](docs/ARTICULACAO.md) avaliou quatro modelos em três níveis, uma geração completa do baú e três controles adicionais. O Godot 4.7.1 importou e reproduziu os 15 clipes verificados. A comparação utiliza capturas do visualizador em Android 15 emulado. O nível mais leve reduziu o tempo de abertura, com perda visível de detalhes nos rostos.
+
+![Visualizador no Android emulado com modelos estáticos e animados](docs/images/articulation/android.jpg)
+
+## Estudo anterior de peças móveis
 
 A [reconstrução por partes](docs/PECAS-RIGIDAS.md) separou oito rodas, a tampa do baú e a cabeça do pescador em quatro GLBs. O Godot verificou dez pivôs em 200 poses. Lanterna e chaleira ficaram para revisão. A ferramenta experimental de linha de comando preserva o original e acrescenta entre 2,1% e 19,4% de triângulos nas quatro amostras aceitas.
 
@@ -216,7 +224,7 @@ O ciclo experimental separa mestre cinza, LOD cinza e pintura, com rejeição de
 
 ![Pescador: referência, volumes cinza, pintura atual e controle mantido](docs/images/pipeline/08-avaliacao.webp)
 
-O pacote disponibiliza malha principal, materiais e colisão para Godot, com LODs somente no modo de otimização. A animação permanece futura. Os registros de referência/análise utilizam [um script reproduzível](scripts/build_readme_images.py) e [fontes rastreáveis](docs/images/pipeline/sources.json); a etapa UV densa utiliza [seu próprio ensaio reproduzível](scripts/smoke_dense_uv.py) e [fontes das novas imagens](docs/images/regional-profiles/sources.json).
+O pacote disponibiliza malha principal, materiais e colisão para Godot, com LODs somente no modo de otimização. A exportação opcional de peças acrescenta arquivos com esqueleto e um clipe de demonstração. Os registros de referência/análise utilizam [um script reproduzível](scripts/build_readme_images.py) e [fontes rastreáveis](docs/images/pipeline/sources.json); a etapa UV densa utiliza [seu próprio ensaio reproduzível](scripts/smoke_dense_uv.py) e [fontes das novas imagens](docs/images/regional-profiles/sources.json).
 
 ## Auditoria de qualidade: mestre, LOD e pintura
 
@@ -391,7 +399,7 @@ Copie os GLBs para o projeto Godot e arraste o modelo para uma cena 3D. Os LODs 
 
 A reconstrução é uma estimativa. Peças pequenas podem desaparecer ou se fundir; regiões ocultas, proporções e posições podem divergir. A pintura ainda pode apresentar emendas, projeções duplicadas e vazamento de cor entre elementos. A iluminação presente na referência pode ficar gravada na textura; não há separação física completa de materiais.
 
-Os resultados são **estáticos, sem rig ou animações**. Rodas regularizadas continuam consolidadas na malha. Animação de rodas, personagens e acessórios é uma etapa futura.
+O modelo principal é estático. A regularização de rodas e o modo de peças animadas são alternativas de exportação distintas.
 
 Aumentar a densidade da malha não garante fidelidade. No controle do gato, passar da extração Turbo 256 para 384 aumentou de cerca de 490 mil para 1,10 milhão de faces com pouca mudança visual. Um ensaio separado com **Hunyuan multivista Standard, outros pesos e 30 passos** melhorou alguns detalhes, mas manteve defeitos de traseira e proporção. Esse perfil permanece experimental e não está selecionável na interface padrão.
 
@@ -468,7 +476,7 @@ Os resultados são restritos aos controles e protocolos documentados. [Testes ad
 2. Avaliação de calibração e identidade com controles preservados; o ajuste angular conjunto permanece diagnóstico.
 3. Aparência coerente no mestre, preservando identidade de peças, marcas e regiões oclusas.
 4. Correção topológica dos LODs menores do gato e validação dos materiais na engine.
-5. Separação de peças e pivôs para animação, após validação dos modelos estáticos.
+5. Validar articulações deformáveis, rastreamento bilateral e colisão por peça em aparelhos físicos.
 
 O [plano de evolução](docs/PLANO-EVOLUCAO-RECONSTRUCAO.md) define hipóteses e critérios de adoção. O [plano de implementação](docs/PLANO-IMPLEMENTACAO.md) e a [progressão histórica](docs/PROGRESSAO.md) registram a execução. Variantes experimentais permanecem identificadas e separadas do fluxo padrão.
 

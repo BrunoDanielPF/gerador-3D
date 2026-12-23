@@ -238,9 +238,10 @@ def inspect_rest(mesh, result):
     return scores
 
 
-def prepare(path, folder):
+def prepare(path, folder, *, plan=None):
     folder = Path(folder)
-    report = json.loads((folder/'detections.json').read_text())
+    report = (json.loads((folder/'detections.json').read_text()) if plan is None
+              else dict(source=digest(path)))
     if digest(path)!=report['source']:
         raise ValueError('Source changed since detection')
     scene = trimesh.load(path,force='scene',process=False)
@@ -249,11 +250,27 @@ def prepare(path, folder):
     mesh = scene.to_mesh()
     if mesh.visual.kind!='texture' or getattr(mesh.visual.material,'baseColorTexture',None) is None:
         raise ValueError('Missing base color atlas')
-    proposal = recognize(mesh,report['views'])
+    proposal = recognize(mesh,report['views']) if plan is None else plan
     result = dict(source=report['source'],proposal=proposal,accepted=False)
     if proposal['kind']=='review':
         return result
     body,moving,original = partition(mesh,proposal)
+    removed = 0.
+    if plan is not None:
+        if set(moving)!=set(plan['pivots']):
+            raise ValueError('Part mismatch between levels')
+        moving = {n:(piece,plan['pivots'][n],axis,deg) for n,(piece,_,axis,deg) in moving.items()}
+        if proposal['kind']=='lid':
+            import manifold3d as mf
+            size = np.array(plan['cavity'])
+            origin = np.array([-size[0]/2,proposal['level']-size[1],-size[2]/2])
+            cutter = mf.Manifold.cube(size*[1,1.05,1]).translate(origin)
+            hollow = body - cutter
+            removed = float(body.volume()-hollow.volume())
+            if abs(removed-np.prod(size))>1e-5*mesh.volume or len(hollow.decompose())!=1:
+                raise ValueError('Cavity breaches outer wall')
+            body = hollow
+            result['removed_interior_volume'] = removed
     swatch = cap_uv(mesh.visual.material,proposal['kind'])
     exported = trimesh.Scene()
     parts = {}
@@ -288,7 +305,7 @@ def prepare(path, folder):
     rest = assembled(checked,parts,0)
     views = inspect_rest(mesh,rest)
     result.update(parts=parts,views=views,triangles=len(rest.faces),original_triangles=len(mesh.faces),
-                  relative_volume_error=float(abs(volume-mesh.volume)/mesh.volume))
+                  relative_volume_error=float(abs(volume+removed-mesh.volume)/mesh.volume))
     if (result['relative_volume_error']>1e-5 or any(v['iou']<.999 or v['mae']>.005 for v in views.values())
             or any(max(p['overlap'])>.001 for p in parts.values())):
         result['reason']='Rest fidelity or sampled collision check failed'

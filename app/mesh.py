@@ -180,7 +180,7 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
 5. collision.glb é uma aproximação convexa separada. Gere uma colisão convexa no editor a partir dessa malha, e adicione-a ao corpo físico correto.
 6. No modo refinado, os GLBs incorporam a textura UV; os PNGs também são fornecidos separadamente. A cena fornecida ativa Vertex Color > Use As Albedo nas superfícies com cores por vértice. Ao importar diretamente um GLB colorido ou substituir seu material, confira essa opção.
 
-O modelo é estático: não há esqueleto, rodas separadas nem animações. Revise a silhueta, as costas e a topologia antes de usá-lo no jogo. A imagem única não define as partes ocultas.
+O arquivo model.glb é estático. As versões animadas opcionais usam arquivos motion separados. Revise a silhueta, as costas e a topologia antes de usá-lo no jogo. A imagem única não define as partes ocultas.
 Para mobile e web, comece com a versão menor e o renderizador Compatibility. O orçamento de triângulos é uma meta de redução, não garantia de desempenho do jogo inteiro.
 """,encoding="utf-8")
     if faithful:

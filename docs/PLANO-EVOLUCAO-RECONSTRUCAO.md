@@ -2,9 +2,15 @@
 
 Criado em **11/12/2026**. Referência inicial do código: `2730b50`.
 
-**Objetivo:** obter modelos estáticos com forma, profundidade, posições e pintura suficientemente fiéis às referências para uso em jogos. A geração deve funcionar em diferentes classes de objetos. Animações entram depois de validar essa qualidade.
+**Objetivo:** obter modelos estáticos com forma, profundidade, posições e pintura suficientemente fiéis às referências para uso em jogos. A geração deve funcionar em diferentes classes de objetos. O modo experimental de animação preserva os arquivos estáticos de referência.
 
 Este arquivo organiza as próximas explorações. Os critérios novos abaixo são **propostas para os próximos experimentos**, não resultados alcançados nem funcionalidades já implementadas. O [plano anterior](PLANO-IMPLEMENTACAO.md) e os relatórios permanecem como histórico; este passa a orientar a ordem das explorações de arquitetura.
+
+## Validação de articulação e uso em jogos
+
+A [rodada de articulação](ARTICULACAO.md) avaliou seis frentes. A análise inicial das referências e o corte do mestre produziram pivôs compartilhados entre níveis. As observações de membros, acessórios e rosto permanecem diagnósticas. O interior do baú recebeu uma cavidade geométrica. O visualizador passou a reproduzir os clipes de ossos rígidos. O Godot validou 15 arquivos e o Android emulado forneceu três séries de medições.
+
+Próximos critérios de adoção geral incluem identidade bilateral em personagens inéditos, redução do erro visual em níveis leves, encaixe de fechos e dobradiças, colisores por componente e medições em dispositivos físicos. A geração estática continua como controle.
 
 ## Meta de reconhecimento semântico e reconstrução por partes
 
