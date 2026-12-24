@@ -413,3 +413,7 @@ A [seleção por raios](OITO-REFERENCIAS.md#seleção-inicial-por-raios) confirm
 ### Segmentação da superfície e fidelidade de cor
 
 [Máscaras por material nos três níveis de jogo](SUPERFICIES.md). Os perfis laterais do gato e da capivara servem como verificação adicional da paleta dos olhos. O passo seguinte é testar personagens inéditos com cabelo claro, sem chapéu, roupas estampadas e iluminação assimétrica. Medir os contornos dos olhos contra anotações externas e a estabilidade espacial das máscaras durante a troca de nível. A simetria só deve recuperar falhas com apoio local.
+
+### Auditoria da plataforma
+
+[Exportações equivalentes, alinhamento lateral e perdas por vista](AUDITORIA-PINTURA.md). A prioridade passa a ser o perfil direito do pescador e a preservação de detalhes finos. Validar com referências inéditas antes de estender o segundo ajuste lateral a outras classes. Separar a posição dos traços, a nitidez e o erro de cor. O teste com mestre fixo não cobre a variação entre sementes da inferência.

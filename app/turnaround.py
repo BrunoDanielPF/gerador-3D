@@ -27,7 +27,8 @@ def export_turnaround(mesh_y_up,references,folder,settings,geometry_stats,notify
     for index,role in enumerate(roles):
         notify(60+round(index*18/len(roles)),f'Alinhando a referência {role} com a superfície…')
         image=Image.open(references/f'{role}.png').convert('RGBA')
-        camera,matrix=fit_reference_camera(coarse,image,color_weight=0,azimuth_hint=CANONICAL_AZIMUTHS[role])
+        options={'retry_profile':True} if settings.get('wheel_atlas') and role in ('left','right') else {}
+        camera,matrix=fit_reference_camera(coarse,image,color_weight=0,azimuth_hint=CANONICAL_AZIMUTHS[role],**options)
         views[role]=(image,camera,matrix);image.save(folder/f'reference-{role}.png')
     views['front'][0].save(folder/'reference.png')
     alignment=None;head_report={'applied':False,'reason':'Part refinement is disabled.'}

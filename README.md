@@ -2,9 +2,15 @@
 
 O Forma Local transforma uma imagem ou uma prancha de oito vistas em um modelo 3D texturizado. A geração utiliza a GPU local. O navegador permite acompanhar o processamento, inspecionar o volume em 360° e exportar arquivos para o Godot.
 
+## Perfis e inspeção de cor
+
+No motor **Prancha 4 × 2**, os perfis **Personagem ou objeto** e **Veículo com personagem** preparam a próxima geração com 12 mil triângulos no nível principal, textura de 1024 px nos três níveis, escala de 2 m e solicitação de animações. O perfil de veículo ativa também a pintura lateral das rodas. A validação das peças determina se o pacote terá animação.
+
+A análise usa oito referências. A reconstrução inicial e a projeção principal utilizam frente, traseira e perfis. O botão **Cor original** exibe a textura sem as luzes de estúdio. As opções do formulário só alteram novas gerações. [Auditoria de fidelidade e limites](docs/AUDITORIA-PINTURA.md).
+
 ## Resultados no Godot
 
-![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/surface/godot.jpg)
+![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/audit/godot.jpg)
 
 Capturas do Godot 4.7.1 no desktop, com o nível de maior detalhe do pacote otimizado. Os quatro modelos têm três níveis de detalhe cada. As 12 cenas foram carregadas com animação e colisores.
 

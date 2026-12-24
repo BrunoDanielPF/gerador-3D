@@ -18,6 +18,9 @@ if '--materials' in sys.argv:
 if '--surface' in sys.argv:
     RUN=RUN.parent/'surface-v1'
     out=ROOT/'docs/images/surface'
+if '--audit' in sys.argv:
+    RUN=RUN.parent/'audit-v1'
+    out=ROOT/'docs/images/audit'
 out.mkdir(exist_ok=True,parents=True)
 game=RUN/'game'
 expected=json.loads((game/'expected.json').read_text())

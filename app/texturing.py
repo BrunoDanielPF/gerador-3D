@@ -187,7 +187,7 @@ class SurfaceRenderer:
         self.ctx.release()
 
 
-def fit_reference_camera(mesh,reference,resolution=96,color_weight=.25,azimuth_hint=None,landmarks=None,edge_weight=0):
+def fit_reference_camera(mesh,reference,resolution=96,color_weight=.25,azimuth_hint=None,landmarks=None,edge_weight=0,retry_profile=False):
     if not np.isfinite(edge_weight) or edge_weight<0:raise ValueError('Edge weight must be finite and nonnegative.')
     renderer=SurfaceRenderer(mesh)
     ref=np.asarray(reference.resize((resolution,resolution),Image.Resampling.LANCZOS),dtype=float)/255
@@ -231,6 +231,15 @@ def fit_reference_camera(mesh,reference,resolution=96,color_weight=.25,azimuth_h
             best.append((float(result.fun),result.x.tolist()))
         _,parameters=min(best,key=lambda p:p[0])
         cost,iou,color=score(parameters,True)
+        # Silhouettes can have a second minimum below the horizon.
+        # Probe centered profiles before accepting a tilted projection.
+        if retry_profile and azimuth_hint is not None and abs(parameters[0]-azimuth_hint)>5 and parameters[1]<0:
+            for elevation in (4,9,14):
+                seed=[azimuth_hint,elevation,parameters[2],0,parameters[4]]
+                trial=minimize(score,seed,method='Powell',bounds=bounds,options={'maxiter':8,'maxfev':450,'xtol':.005,'ftol':.0003})
+                if trial.fun<cost-.008 and abs(trial.x[0]-azimuth_hint)<5:
+                    parameters=trial.x.tolist()
+                    cost,iou,color=score(parameters,True)
         matrix,eye,target=camera_matrices(parameters,center)
         camera={'fit_version':'grid-v2' if azimuth_hint is None else 'canonical-view-v1','azimuth_hint':azimuth_hint,
                 'parameters':list(parameters),'center':center.tolist(),'position':eye.tolist(),'target':target.tolist(),'fov':40,

@@ -20,7 +20,7 @@ async function page(initial, {cancelRequested=false, sheet={ready:true,roles:[]}
   const fetch=async(path,options)=>{
     requests.push([path,options?.method,options?.body]);
     let data={};
-    if(path==='/api/models/engine')data=capabilities;
+    if(path==='/api/models/engine')data=await capabilities;
     if(path==='/api/models')data={id:'B',status:'queued'};
     if(path==='/api/models/A')data={id:'A',status:'failed',message:'Previous attempt'};
     if(path==='/api/models/B')data={id:'B',status:'running',progress:25,cancel_requested:cancelRequested};
@@ -229,4 +229,50 @@ test('facial ownership and full UV resolution only travel with compatible modes'
   p.el('engine').value='triposr';
   refresh();
   assert.equal(p.el('frontal-owner').checked,false);
+});
+
+for(const vehicle of [false,true])test('audit preset posts production parameters, vehicle='+vehicle,async()=>{
+  state.clear();
+  const p=await page('http://localhost:8765/',{capabilities:{topology_available:true,part_refinement_available:true}});
+  for(const key of ['flat','normal-maps','regular-wheels','coherent-parts','segmented-head','preserve-thin-parts'])p.el(key).checked=true;
+  p.el(vehicle?'audit-vehicle':'audit-character').onclick();
+  await vm.runInContext("asset={id:'test'}; $('generate').onclick()",p.context);
+  const body=JSON.parse(p.requests.find(([path,method])=>path==='/api/models'&&method==='POST')[2]);
+  assert.equal(body.wheel_atlas,vehicle);
+  assert.equal(body.export_mode,'game');
+  assert.equal(body.engine,'hunyuan-mv');
+  assert.equal(body.triangles,12000);
+  assert.equal(body.texture_resolution,1024);
+  assert.equal(body.resolution,256);
+  for(const key of ['head_details','regional_head','frontal_owner','full_lod_texture','animated_parts','preserve_topology'])assert.equal(body[key],true,key);
+  for(const key of ['coherent_parts','segmented_head','normal_maps','regular_wheels','flat','preserve_thin_parts'])assert.equal(body[key],false,key);
+});
+test('legacy multiview game output retains its reduction mode',async()=>{
+  const p=await page('http://localhost:8765/');
+  assert.equal(vm.runInContext("outputMode({engine:'hunyuan-mv',triangles:8000})",p.context),'game');
+  assert.equal(vm.runInContext("outputMode({engine:'hunyuan-mv',triangles:8000,export_mode:'faithful'})",p.context),'faithful');
+});
+
+test('saved animation and topology wait for engine capabilities',async()=>{
+  state.clear();
+  let resolveEngine;
+  const capabilities=new Promise(resolve=>{resolveEngine=resolve});
+  const p=await page('http://localhost:8765/',{capabilities});
+  p.context.ComparisonView=class{setJob(){}};
+  vm.runInContext('inspectExport=()=>{};loadModel=async()=>{}',p.context);
+  p.el('mesh-stats').append=p.el('lods').append=()=>{};
+  p.el('result').hidden=true;
+  p.context.document.createTextNode=text=>text;
+  p.context.document.createElement=()=>({append(){},classList:{toggle(){}}});
+  for(const key of ['quality-controls','mesh-stats','lods'])p.el(key).replaceChildren=()=>{};
+  const pending=vm.runInContext(`showResult({id:'X',name:'test',metadata:{
+    settings:{asset_id:'A',engine:'hunyuan-mv',export_mode:'game',animated_parts:true,preserve_topology:true},
+    lods:[{triangles:12000,bytes:1000}],colors:'UV'
+  }})`,p.context);
+  await new Promise(setImmediate);
+  assert.equal(p.el('animated-parts').checked,false);
+  resolveEngine({part_refinement_available:true,topology_available:true});
+  await pending;
+  assert.equal(p.el('animated-parts').checked,true);
+  assert.equal(p.el('preserve-topology').checked,true);
 });

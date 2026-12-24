@@ -27,10 +27,27 @@ export class ModelViewer {
   originHeight(){this.camera.updateMatrixWorld();return (1-new THREE.Vector3(0,0,0).project(this.camera).y)*50;}
   referenceView(camera){this.referenceFov=camera.fov;this.camera.position.fromArray(camera.position);this.controls.target.fromArray(camera.target);this.camera.near=.01;this.camera.far=1000;this.controls.autoRotate=false;this.controls.update();this.resize();}
   reset(){if(!this.object)return;this.referenceFov=null;this.camera.fov=35;this.resize();const bounds=new THREE.Box3().setFromObject(this.object),center=bounds.getCenter(new THREE.Vector3()),size=bounds.getSize(new THREE.Vector3()).length();const frame=fitBoxDistance(bounds.min.toArray(),bounds.max.toArray(),this.camera.aspect,this.camera.fov);this.controls.target.copy(center);this.camera.position.copy(center).add(new THREE.Vector3(...frame.direction).multiplyScalar(frame.distance));this.camera.near=Math.max(.001,size/1000);this.camera.far=Math.max(100,size*20,frame.distance*2);this.camera.updateProjectionMatrix();this.controls.update();if(this.fixed)this.renderFrame();}
-  disposeObject(object){const textures=new Set(),materials=new Set();object.traverse(o=>{if(o.isMesh){o.geometry.dispose();for(const m of Array.isArray(o.material)?o.material:[o.material]){materials.add(m);for(const value of Object.values(m))if(value?.isTexture)textures.add(value);}}});for(const texture of textures)texture.dispose();for(const material of materials)material.dispose();}
+  setRaw(value){
+    this.raw=value;
+    this.object?.traverse(o=>{
+      if(!o.isMesh||Array.isArray(o.material))return;
+      if(value&&!o.studioMaterial){
+        const m=o.material;
+        o.studioMaterial=m;
+        o.material=new THREE.MeshBasicMaterial({map:m.map,color:m.color,vertexColors:m.vertexColors,side:m.side,wireframe:this.wire,toneMapped:false,transparent:m.transparent,opacity:m.opacity,alphaTest:m.alphaTest});
+      }else if(!value&&o.studioMaterial){
+        o.material.dispose();
+        o.material=o.studioMaterial;
+        delete o.studioMaterial;
+        o.material.wireframe=this.wire;
+      }
+    });
+    if(this.fixed)this.renderFrame();
+  }
+  disposeObject(object){const textures=new Set(),materials=new Set();object.traverse(o=>{if(o.isMesh){if(o.studioMaterial){o.material.dispose();o.material=o.studioMaterial;}o.geometry.dispose();for(const m of Array.isArray(o.material)?o.material:[o.material]){materials.add(m);for(const value of Object.values(m))if(value?.isTexture)textures.add(value);}}});for(const texture of textures)texture.dispose();for(const material of materials)material.dispose();}
   async load(url){const version=++this.loadVersion;const gltf=await this.loader.loadAsync(url);if(version!==this.loadVersion){this.disposeObject(gltf.scene);return;}if(this.object){this.scene.remove(this.object);this.disposeObject(this.object);}this.mixer?.stopAllAction();this.mixer=null;this.object=gltf.scene;
     if(!this.fixed&&gltf.animations?.length){this.mixer=new THREE.AnimationMixer(this.object);this.mixer.clipAction(gltf.animations[0]).play();}
-    this.object.traverse(o=>{if(o.isMesh){o.material.side=THREE.DoubleSide;o.material.wireframe=this.wire;}});this.scene.add(this.object);this.reset();if(this.fixed)this.renderFrame();}
+    this.object.traverse(o=>{if(o.isMesh){o.material.side=THREE.DoubleSide;o.material.wireframe=this.wire;}});this.scene.add(this.object);if(this.raw)this.setRaw(true);this.reset();if(this.fixed)this.renderFrame();}
   async inspectBounds(url){
     const {scene}=await this.loader.loadAsync(url);
     try {

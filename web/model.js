@@ -1,6 +1,6 @@
 import {ProcessView} from './process.js?v=reused-evidence-v6';
 import {ReferenceSheetCheck} from './reference-sheet.js?v=2';
-import {ModelViewer} from './viewer.js?v=motion-v1';
+import {ModelViewer} from './viewer.js?v=audit-v1';
 import {ComparisonView} from './compare.js?v=head-quality-v4';
 import {buildExportChecks,renderExportChecks} from './export-check.js?v=1';
 const $=id=>document.getElementById(id);
@@ -9,7 +9,7 @@ function toast(message){$('toast').textContent=message;$('toast').hidden=false;c
 async function api(path,options){const r=await fetch(path,options);const data=await r.json();if(!r.ok)throw new Error(typeof data.detail==='string'?data.detail:'Verifique as configurações do modelo.');return data;}
 try{viewer=new ModelViewer($('viewport'));}catch(e){toast('Prévia 3D indisponível. Você ainda pode gerar e baixar o modelo.');}
 api('/api/hardware').then(h=>{$('hardware').textContent=h.cuda?`● ${h.name.replace('NVIDIA GeForce ','')} · ${h.vram_gb} GB`:'○ CUDA indisponível';$('hardware').classList.toggle('warn',!h.cuda);}).catch(()=>{$('hardware').textContent='Servidor indisponível';});
-api('/api/models/engine').then(e=>{supportsHeadCycle=!!e.head_quality_cycle_available;supportsPartRefinement=!!e.part_refinement_available;supportsRegionRefinement=!!e.region_refinement_available;supportsNormalMaps=!!e.normal_maps_available;supportsWheelPaint=!!e.wheel_paint_available;supportsTopology=!!e.topology_available;supportsThinParts=!!e.thin_parts_available;supportsPreciseVisibility=!!e.precise_visibility_available;supportsLocalPaint=!!e.local_paint_completion_available;updateEngineMode();}).catch(()=>{});
+const engineReady=api('/api/models/engine').then(e=>{supportsHeadCycle=!!e.head_quality_cycle_available;supportsPartRefinement=!!e.part_refinement_available;supportsRegionRefinement=!!e.region_refinement_available;supportsNormalMaps=!!e.normal_maps_available;supportsWheelPaint=!!e.wheel_paint_available;supportsTopology=!!e.topology_available;supportsThinParts=!!e.thin_parts_available;supportsPreciseVisibility=!!e.precise_visibility_available;supportsLocalPaint=!!e.local_paint_completion_available;updateEngineMode();}).catch(()=>{});
 const processView=new ProcessView($('process-inspector'),(url,artifact)=>{$('process-model-label').hidden=false;$('process-model-label').textContent=artifact.label+' · '+artifact.description;return loadModel(url,false);},$('pipeline-overview'));
 const sheetCheck=new ReferenceSheetCheck($('sheet-preflight'),refresh);
 function refresh(){$('generate').disabled=!asset||!!jobId||!sheetCheck.ready;}
@@ -72,6 +72,29 @@ function updateEngineMode(reset=false){
   if(mv){$('remove-bg').checked=true;$('appearance').value='texture';$('texture-settings').hidden=false;}
   if(reset&&experimental)$('resolution').value='256';
 }
+function outputMode(settings){
+  return settings.export_mode || (settings.engine==='hunyuan-mv'&&settings.triangles?'game':'faithful');
+}
+function applyStudy(vehicle){
+  if(jobId)return toast('Aguarde a geração em andamento.');
+  if(!supportsTopology||!supportsPartRefinement)return toast('O perfil exige suporte à topologia e às peças animadas.');
+  $('engine').value='hunyuan-mv';
+  $('export-mode').value='game';
+  for(const id of ['flat','coherent-parts','regular-wheels','segmented-head','normal-maps','wheel-paint','head-quality-cycle','preserve-thin-parts','precise-visibility','local-paint-completion'])$(id).checked=false;
+  for(const id of ['head-details','regional-head','frontal-owner','animated-parts','full-lod-texture','preserve-topology'])$(id).checked=true;
+  $('wheel-atlas').checked=vehicle;
+  $('triangles').value='12000';
+  $('triangles').oninput();
+  $('texture-resolution').value='1024';
+  $('size-m').value='2';
+  $('projection-strength').value='0.95';
+  $('projection-strength').oninput();
+  updateEngineMode(true);
+  refresh();
+  toast('Perfil aplicado à próxima geração. A prévia atual continua sendo o arquivo salvo.');
+}
+$('audit-character').onclick=()=>applyStudy(false);
+$('audit-vehicle').onclick=()=>applyStudy(true);
 $('export-mode').onchange=()=>updateEngineMode();
 $('segmented-head').onchange=()=>updateEngineMode();
 $('precise-visibility').onchange=()=>updateEngineMode();
@@ -84,7 +107,7 @@ async function loadModel(url,applyReference=!referenceVariants||$('reference-vie
   $('pause-motion').hidden=!viewer.mixer;
   $('pause-motion').textContent='Pausar movimento';
   if(referenceVariants&&!applyReference){viewer.setRotate(false);$('rotate').setAttribute('aria-pressed','false');}if(applyReference&&referenceCamera){viewer.referenceView(referenceCamera);$('rotate').setAttribute('aria-pressed','false');}$('viewer-empty').hidden=true;}catch(e){toast('Não foi possível exibir o GLB. Baixe o arquivo para abrir no Godot.');}finally{$('viewer-loading').hidden=true;}}
-function restoreInputs(settings,name){$('export-mode').value=settings.export_mode||'faithful';asset={id:settings.asset_id,url:'/assets/'+settings.asset_id+'.png'};sheetCheck.setSource(asset.url,settings.reference_roles,!!settings.reference_roles);$('reference').src=asset.url;$('reference').hidden=false;$('empty').hidden=true;$('image-info').textContent='Referência da última geração';$('name').value=name;$('triangles').value=settings.triangles;$('size-m').value=settings.size_m;$('resolution').value=settings.resolution;$('flat').checked=settings.flat;$('remove-bg').checked=settings.remove_bg;$('appearance').value=settings.appearance||'vertex';$('texture-resolution').value=settings.texture_resolution||1024;$('projection-strength').value=settings.projection_strength??.95;$('projection-value').value=Math.round(+$('projection-strength').value*100)+'%';$('texture-settings').hidden=$('appearance').value!=='texture';document.querySelectorAll('.profile').forEach(b=>b.classList.toggle('selected',+b.dataset.triangles===settings.triangles));refresh();$('engine').value=settings.engine;updateEngineMode();$('coherent-parts').checked=settings.coherent_parts??true;$('regular-wheels').checked=settings.regular_wheels??false;$('segmented-head').checked=settings.segmented_head??false;$('head-quality-cycle').checked=settings.head_quality_cycle??false;$('head-details').checked=settings.head_details??false;$('regional-head').checked=settings.regional_head??false;$('wheel-atlas').checked=settings.wheel_atlas??false;$('frontal-owner').checked=settings.frontal_owner??false;$('full-lod-texture').checked=settings.full_lod_texture??false;$('animated-parts').checked=settings.animated_parts??false;$('preserve-topology').checked=settings.preserve_topology??false;$('preserve-thin-parts').checked=settings.preserve_thin_parts??false;$('precise-visibility').checked=settings.precise_visibility??false;$('local-paint-completion').checked=settings.local_paint_completion??false;$('normal-maps').checked=settings.normal_maps??false;$('wheel-paint').checked=settings.wheel_paint??false;updateEngineMode();}
+function restoreInputs(settings,name){$('export-mode').value=outputMode(settings);asset={id:settings.asset_id,url:'/assets/'+settings.asset_id+'.png'};sheetCheck.setSource(asset.url,settings.reference_roles,!!settings.reference_roles);$('reference').src=asset.url;$('reference').hidden=false;$('empty').hidden=true;$('image-info').textContent='Referência da última geração';$('name').value=name;$('triangles').value=settings.triangles;$('size-m').value=settings.size_m;$('resolution').value=settings.resolution;$('flat').checked=settings.flat;$('remove-bg').checked=settings.remove_bg;$('appearance').value=settings.appearance||'vertex';$('texture-resolution').value=settings.texture_resolution||1024;$('projection-strength').value=settings.projection_strength??.95;$('projection-value').value=Math.round(+$('projection-strength').value*100)+'%';$('texture-settings').hidden=$('appearance').value!=='texture';document.querySelectorAll('.profile').forEach(b=>b.classList.toggle('selected',+b.dataset.triangles===settings.triangles));refresh();$('engine').value=settings.engine;updateEngineMode();$('coherent-parts').checked=settings.coherent_parts??true;$('regular-wheels').checked=settings.regular_wheels??false;$('segmented-head').checked=settings.segmented_head??false;$('head-quality-cycle').checked=settings.head_quality_cycle??false;$('head-details').checked=settings.head_details??false;$('regional-head').checked=settings.regional_head??false;$('wheel-atlas').checked=settings.wheel_atlas??false;$('frontal-owner').checked=settings.frontal_owner??false;$('full-lod-texture').checked=settings.full_lod_texture??false;$('animated-parts').checked=settings.animated_parts??false;$('preserve-topology').checked=settings.preserve_topology??false;$('preserve-thin-parts').checked=settings.preserve_thin_parts??false;$('precise-visibility').checked=settings.precise_visibility??false;$('local-paint-completion').checked=settings.local_paint_completion??false;$('normal-maps').checked=settings.normal_maps??false;$('wheel-paint').checked=settings.wheel_paint??false;updateEngineMode();}
 let exportCheckVersion=0;
 async function inspectExport(job){
   const version=++exportCheckVersion, meta=job.metadata;
@@ -110,6 +133,7 @@ async function inspectExport(job){
   collisionButton.onclick=()=>preview(collisionUrl,'Malha de colisão');
 }
 async function showResult(job){
+  await engineReady;
   comparison??=new ComparisonView({toggle:$('compare-toggle'),root:$('comparison'),angles:$('compare-angles'),models:$('compare-models'),image:$('compare-image'),imageError:$('compare-image-error'),viewport:$('compare-viewport'),status:$('compare-status'),close:$('compare-close'),floor:$('compare-panes')},container=>new ModelViewer(container,{fixed:true}));
   comparison.setJob(job.url,job.metadata);
   processView.update(job);if(!processView.hasPinnedModel)$('process-model-label').hidden=true;const meta=job.metadata;rememberJob(job.id);
@@ -117,7 +141,15 @@ async function showResult(job){
   referenceCamera=meta.reference_camera||null;$('reference-view').disabled=!referenceCamera;
   referenceVariants=meta.reference_cameras?{cameras:meta.reference_cameras,images:meta.reference_images,url:job.url,sheet:'/assets/'+meta.settings.asset_id+'.png'}:null;
   $('reference-view-select').hidden=!referenceVariants;$('reference-view-select').value='all';if(referenceVariants)$('reference-view').disabled=true;
-  $('appearance-summary').textContent=referenceVariants?'Textura de quatro vistas. Confira as emendas e o topo.':meta.colors.includes('UV')?(meta.paint?'Textura multivista experimental. Confira as partes ocultas.':meta.reference_camera?.projection_enabled===false?'A imagem não alinhou com a malha. O modelo mantém as cores estimadas.':'Textura UV incluída no GLB.'):'Com cores nos vértices, menos triângulos significa menos detalhe.';
+  const saved=meta.settings||{};
+  $('audit-summary').textContent=referenceVariants?[
+    meta.reused_master?'Reexportação de mestre salvo. Tempo sem inferência.':'Resultado salvo.',
+    meta.lods[0].triangles+' triângulos.',
+    saved.head_details?'Refinamento por material solicitado.':'Sem refinamento por material.',
+    saved.full_lod_texture?'Textura integral nos níveis.':'',
+    meta.motion?.accepted?'Animação validada.':''
+  ].join(' '):'';
+  $('appearance-summary').textContent=referenceVariants?'Textura projetada de '+(meta.texture_reference_count??Object.keys(meta.reference_cameras).length)+' vistas. Confira as emendas e o topo.':meta.colors.includes('UV')?(meta.paint?'Textura multivista experimental. Confira as partes ocultas.':meta.reference_camera?.projection_enabled===false?'A imagem não alinhou com a malha. O modelo mantém as cores estimadas.':'Textura UV incluída no GLB.'):'Com cores nos vértices, menos triângulos significa menos detalhe.';
   if(meta.spare_component_paint?.experimental)$('appearance-summary').textContent+=' Estepe: candidato parcial por componente; emendas amplas permanecem. Compare com o controle.';
   if(meta.settings?.local_paint_completion)$('appearance-summary').textContent+=' Pequenas lacunas receberam cores estimadas da vizinhança.';
   if(meta.settings?.precise_visibility)$('appearance-summary').textContent+=' Oclusão conferida por raios; regiões sem fonte válida usam cor estimada.';
@@ -161,7 +193,7 @@ async function showResult(job){
   if(meta.head_alignment?.surface_anchors){const anchors=meta.head_alignment.surface_anchors;if(anchors.third_view_analysis){const tracks=Object.values(anchors.third_view_analysis.tracks);const complete=tracks.filter(t=>t.observations?.length===3).length;$('parts-summary').textContent+=' Análise: '+complete+'/'+tracks.length+' olhos com três observações.';}$('parts-summary').textContent+=anchors.accepted?' Referências alinhadas para análise, sem alterar a malha.':' As referências não alinharam com a malha.';const link=document.createElement('a');link.className='text-button';link.href=job.url+'/diagnostics/anchors/surface-anchors.json';link.download='surface-anchors.json';link.textContent='↓ Relatório de correspondências';$('quality-controls').append(link);}
   if(meta.head_alignment?.surface_anchors?.joint_calibration){const calibration=meta.head_alignment.surface_anchors.joint_calibration;const complete=Object.keys(calibration.tracks||{}).length;$('parts-summary').textContent+=' Calibração cruzada: '+complete+' traços; '+(calibration.accepted?'passou nos testes, sem alterar o modelo.':'não passou; textura mantida.');const link=document.createElement('a');link.className='text-button';link.href=job.url+'/diagnostics/anchors/joint-calibration.json';link.download='joint-calibration.json';link.textContent='↓ Relatório de calibração cruzada';$('quality-controls').append(link);}
   if(meta.head_alignment?.surface_anchors?.joint_calibration?.angular_calibration){const angular=meta.head_alignment.surface_anchors.joint_calibration.angular_calibration;$('parts-summary').textContent+=' Ângulos: '+(angular.accepted?'passou nos testes, sem alterar o modelo.':'não passou; modelo mantido.');const link=document.createElement('a');link.className='text-button';link.href=job.url+'/diagnostics/anchors/angular-calibration.json';link.download='angular-calibration.json';link.textContent='↓ Relatório dos ângulos';$('quality-controls').append(link);}
-  $('result').hidden=false;void inspectExport(job);$('result-name').textContent=job.name;$('download').href=job.url+'/godot-asset.zip';$('status-label').textContent='MODELO CONCLUÍDO';$('mesh-stats').replaceChildren();for(const [value,label] of [[meta.lods[0].triangles.toLocaleString('pt-BR'),'triângulos'],[(meta.lods[0].bytes/1024).toFixed(0)+' KB','GLB principal'],[meta.size_m+' m','maior dimensão'],[meta.generation_seconds+' s',meta.review_asset?'preparação da prévia':meta.geometry_reused_from?'refinamento (cache)':'geração local']]){const item=document.createElement('div'),strong=document.createElement('strong');strong.textContent=value;item.append(strong,document.createTextNode(label));$('mesh-stats').append(item);}$('lods').replaceChildren();meta.lods.forEach((lod,i)=>{const card=document.createElement('div');card.className='lod-card';const title=document.createElement('h4');title.textContent=i?'LOD '+i:'Principal';const count=document.createElement('p');count.textContent=lod.triangles.toLocaleString('pt-BR')+' tris';const preview=document.createElement('button');preview.className='text-button';preview.textContent='Ver';preview.onclick=()=>loadModel(job.url+'/'+lod.file);const link=document.createElement('a');link.href=job.url+'/'+lod.file;link.download=lod.file;link.textContent='↓ GLB';card.append(title,count,preview,link);
+  $('result').hidden=false;void inspectExport(job);$('result-name').textContent=job.name;$('download').href=job.url+'/godot-asset.zip';$('status-label').textContent='MODELO CONCLUÍDO';$('mesh-stats').replaceChildren();for(const [value,label] of [[meta.lods[0].triangles.toLocaleString('pt-BR'),'triângulos'],[(meta.lods[0].bytes/1024).toFixed(0)+' KB','GLB principal'],[meta.size_m+' m','maior dimensão'],[meta.generation_seconds+' s',meta.review_asset?'preparação da prévia':meta.reused_master?'reexportação':meta.geometry_reused_from?'refinamento (cache)':'geração local']]){const item=document.createElement('div'),strong=document.createElement('strong');strong.textContent=value;item.append(strong,document.createTextNode(label));$('mesh-stats').append(item);}$('lods').replaceChildren();meta.lods.forEach((lod,i)=>{const card=document.createElement('div');card.className='lod-card';const title=document.createElement('h4');title.textContent=i?'LOD '+i:'Principal';const count=document.createElement('p');count.textContent=lod.triangles.toLocaleString('pt-BR')+' tris';const preview=document.createElement('button');preview.className='text-button';preview.textContent='Ver';preview.onclick=()=>loadModel(job.url+'/'+lod.file);const link=document.createElement('a');link.href=job.url+'/'+lod.file;link.download=lod.file;link.textContent='↓ GLB';card.append(title,count,preview,link);
     const motion=meta.motion?.levels?.[i];
     if(motion && meta.motion.accepted){
       if(i===0&&Object.keys(meta.motion.observations||{}).length){
@@ -180,8 +212,14 @@ async function showResult(job){
       const note=document.createElement('p');note.textContent='Peças para revisão. Exportação estática preservada.';card.append(note);
     }
     $('lods').append(card);});if(!processView.hasPinnedModel)await loadModel(job.url+'/model.glb');}
-async function poll(){if(!jobId)return;try{const job=await api('/api/models/'+jobId);processView.update(job);$('cancel').disabled=!!job.cancel_requested;if(job.process&&!asset){const settings=await api('/models/'+job.id+'/request.json');restoreInputs(settings,job.name);$('image-info').textContent=settings.engine==='hunyuan-mv'?'Prancha da geração em andamento':'Imagem da geração em andamento';}$('progress').value=job.progress;$('progress-message').textContent=job.message;$('status-label').textContent=job.status==='failed'?'FALHA':job.status==='cancelled'?'CANCELADO':'RECONSTRUINDO';if(['completed','failed','cancelled'].includes(job.status)){jobId=null;$('cancel').hidden=true;refresh();if(job.status==='completed')await showResult(job);else toast(job.message);return;}setTimeout(poll,1500);}catch(e){$('progress-message').textContent='Sem conexão. Tentando reconectar…';setTimeout(poll,3000);}}
+async function poll(){if(!jobId)return;try{const job=await api('/api/models/'+jobId);processView.update(job);$('cancel').disabled=!!job.cancel_requested;if(job.process&&!asset){const settings=await api('/models/'+job.id+'/request.json');await engineReady;restoreInputs(settings,job.name);$('image-info').textContent=settings.engine==='hunyuan-mv'?'Prancha da geração em andamento':'Imagem da geração em andamento';}$('progress').value=job.progress;$('progress-message').textContent=job.message;$('status-label').textContent=job.status==='failed'?'FALHA':job.status==='cancelled'?'CANCELADO':'RECONSTRUINDO';if(['completed','failed','cancelled'].includes(job.status)){jobId=null;$('cancel').hidden=true;refresh();if(job.status==='completed')await showResult(job);else toast(job.message);return;}setTimeout(poll,1500);}catch(e){$('progress-message').textContent='Sem conexão. Tentando reconectar…';setTimeout(poll,3000);}}
 $('cancel').onclick=async()=>{try{await api('/api/models/'+jobId+'/cancel',{method:'POST'});$('cancel').disabled=true;}catch(e){toast(e.message);}};
+$('raw-color').onclick=()=>{
+  if(!viewer)return;
+  const next=$('raw-color').getAttribute('aria-pressed')!=='true';
+  viewer.setRaw(next);
+  $('raw-color').setAttribute('aria-pressed',String(next));
+};
 $('wireframe').onclick=()=>{if(!viewer)return;const next=$('wireframe').getAttribute('aria-pressed')!=='true';viewer.setWire(next);$('wireframe').setAttribute('aria-pressed',String(next));};
 $('pause-motion').onclick=()=>{
   if(!viewer?.mixer)return;
