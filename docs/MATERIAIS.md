@@ -6,7 +6,7 @@ As três primeiras linhas mostram frente, diagonal e perfil no nível principal.
 
 ## Reconstrução
 
-A opção **Refinar orelhas, cabelo e acessórios** compara as cores normalizadas das referências. Pelo menos seis vistas precisam concordar sobre duas cores contrastantes. A posição dos elementos da textura na superfície 3D permite ajustar um anel inclinado aos trechos visíveis da faixa. O ajuste exige suporte em pelo menos 13 de 16 setores.
+A opção **Refinar cabeça, roupas e acessórios** compara as cores normalizadas das referências. Pelo menos seis vistas precisam concordar sobre duas cores contrastantes. A posição dos elementos da textura na superfície 3D permite ajustar um anel inclinado aos trechos visíveis da faixa. O ajuste exige suporte em pelo menos 13 de 16 setores.
 
 A segmentação usa altura e raio relativos ao anel para separar copa, faixa e aba. Uma curva periódica estima o trajeto da faixa nas lacunas. Cada trecho recupera a mediana de oito amostras do mesmo material próximas em posição e orientação. A etapa final concilia as emendas da textura e rejeita aumento da média ou do percentil 95 nos pontos de validação.
 

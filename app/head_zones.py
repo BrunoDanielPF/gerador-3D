@@ -472,8 +472,16 @@ def apply_zones(mesh, plan, *, materials_enabled=True):
     from .material_regions import complete_hat
 
     materials = complete_hat(mesh, plan) if materials_enabled else dict(applied=False)
+    from .surface_materials import paint
+
+    surface = (
+        paint(mesh, plan, plan.get("features"))
+        if materials_enabled
+        else dict(applied=False)
+    )
     return dict(
-        applied=moved or seams["applied"] or materials["applied"],
+        applied=moved or seams["applied"] or materials["applied"] or surface["applied"],
+        surface=surface,
         geometry=geometry,
         seams=seams,
         materials=materials,

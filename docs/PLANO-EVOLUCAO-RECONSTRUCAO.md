@@ -409,3 +409,7 @@ A [seleção por raios](OITO-REFERENCIAS.md#seleção-inicial-por-raios) confirm
 ### Materiais e oclusões parciais
 
 [Separação da copa, faixa e aba](MATERIAIS.md). A etapa experimental cobre o chapéu com faixa contrastante e pequenas depressões radiais. Próximas verificações incluem transferir a segmentação entre níveis, medir o salto ao trocar de distância e validar outros chapéus reais. A extensão a cabelo, sombras e acessórios assimétricos exige novas evidências por componente. Manter um conjunto de referências inéditas e comparar a cor reprojetada com as vistas originais.
+
+### Segmentação da superfície e fidelidade de cor
+
+[Máscaras por material nos três níveis de jogo](SUPERFICIES.md). Os perfis laterais do gato e da capivara servem como verificação adicional da paleta dos olhos. O passo seguinte é testar personagens inéditos com cabelo claro, sem chapéu, roupas estampadas e iluminação assimétrica. Medir os contornos dos olhos contra anotações externas e a estabilidade espacial das máscaras durante a troca de nível. A simetria só deve recuperar falhas com apoio local.

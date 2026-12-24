@@ -14,6 +14,8 @@ if '--zones' in sys.argv:
     RUN=RUN.parent/'head-zones-v1'
 if '--materials' in sys.argv:
     RUN=RUN.parent/'materials-v1'
+if '--surface' in sys.argv:
+    RUN=RUN.parent/'surface-v1'
 project=RUN/'game'
 project.mkdir(exist_ok=True)
 expected={}

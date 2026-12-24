@@ -137,7 +137,13 @@ async function showResult(job){
   if(meta.settings?.head_details){
     const restored=meta.lods.filter(l=>l.head_details?.materials?.applied).length;
     if(restored)$('appearance-summary').textContent+=' Materiais do chapéu reconstruídos em '+restored+' de '+meta.lods.length+' níveis.';
-    const painted=meta.lods.filter(l=>l.head_details?.materials?.applied||l.head_details?.seams?.applied).length;
+    const regions={eyes:'olhos',skin:'pele ou pelagem',muzzle:'focinho',hair:'cabelo',clothing:'roupa'};
+    const adjusted=Object.keys(regions).filter(key=>meta.lods.some(l=>{
+      const region=l.head_details?.surface?.regions?.[key];
+      return region && region.method!=='keep';
+    }));
+    if(adjusted.length)$('appearance-summary').textContent+=' Cor ajustada em '+adjusted.map(key=>regions[key]).join(', ')+'.';
+    const painted=meta.lods.filter(l=>l.head_details?.surface?.applied||l.head_details?.materials?.applied||l.head_details?.seams?.applied).length;
     const changed=meta.lods.filter(l=>l.head_details?.materials?.rim?.applied||Object.values(l.head_details?.geometry||{}).some(g=>g.applied)).length;
     $('appearance-summary').textContent+=' Detalhes da cabeça em '+meta.lods.length+' níveis. Forma ajustada em '+changed+', pintura em '+painted+'.';
   }

@@ -134,7 +134,7 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
             from .head_zones import apply_zones
             details=apply_zones(mesh,appearance.head_zones)
             appearance.last_stats['head_details']=details
-            if details.get('seams',{}).get('applied') or details.get('materials',{}).get('applied'):
+            if any(details.get(k,{}).get('applied') for k in ('seams','materials','surface')):
                 mesh.visual.material.baseColorTexture.save(folder/name.replace('.glb','-texture.png'))
         if '_TANGENT' in mesh.vertex_attributes:
             tangent=mesh.vertex_attributes['_TANGENT'].copy()
