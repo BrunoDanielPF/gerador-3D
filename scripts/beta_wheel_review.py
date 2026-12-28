@@ -39,18 +39,18 @@ def godot(base, script, args, headless=True):
     )
 
 
-def stage(base, folders):
+def stage(base, folders, rig="car"):
     (base / "source").mkdir(exist_ok=True, parents=True)
     items = []
     for name, folder in folders.items():
         meta = read_verified_export(folder)
         if not meta["motion"]["accepted"]:
             raise ValueError(name)
-        stage = base / name / "car"
+        stage = base / name / rig
         stage.mkdir(exist_ok=True, parents=True)
         package = stage / "godot-asset.zip"
         shutil.copyfile(folder / package.name, package)
-        godot(stage.parent, "check_package_motion.gd", ["car"])
+        godot(stage.parent, "check_package_motion.gd", [rig])
         with zipfile.ZipFile(package) as z:
             for i in range(3):
                 clip = "motion-%d.glb" % i

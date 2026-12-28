@@ -1,0 +1,146 @@
+{
+  "animatedwomen__Female_Casual": {
+    "result": {
+      "id": "animatedwomen__Female_Casual",
+      "stage": "missing-motion",
+      "technical": false,
+      "seconds": 192.5,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "55ec1209feb47510ff4c1406ed08b192b498315170365bae1b7a9b3ef8f8c289",
+      "godot": true,
+      "motion": false,
+      "elapsed": 200.5
+    },
+    "review": {
+      "model_sha256": "55ec1209feb47510ff4c1406ed08b192b498315170365bae1b7a9b3ef8f8c289",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        }
+      },
+      "notes": "Faixas na cabeça e na calça, braço projetado no tronco. Faltou o clipe solicitado."
+    }
+  },
+  "farmanimal__Sheep": {
+    "result": {
+      "id": "farmanimal__Sheep",
+      "stage": "review",
+      "technical": true,
+      "seconds": 203.4,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "256e88d46d50630fa82e0c520fe894430afcb28e00c583c0b857a33c80f383f2",
+      "godot": true,
+      "motion": false,
+      "elapsed": 212.3
+    },
+    "review": {
+      "model_sha256": "256e88d46d50630fa82e0c520fe894430afcb28e00c583c0b857a33c80f383f2",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Faixas marrons no dorso e nas pernas e perda de definição no focinho."
+    }
+  }
+}

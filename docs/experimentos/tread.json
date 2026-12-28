@@ -1,0 +1,166 @@
+{
+  "taxi": {
+    "levels": [
+      {
+        "color": [
+          3,
+          3,
+          3
+        ],
+        "band": 24038,
+        "changed": 8869,
+        "protected": 66491,
+        "extra_bytes": 625168
+      },
+      {
+        "color": [
+          3,
+          3,
+          3
+        ],
+        "band": 25526,
+        "changed": 9273,
+        "protected": 68463,
+        "extra_bytes": 601604
+      },
+      {
+        "color": [
+          3,
+          3,
+          3
+        ],
+        "band": 25600,
+        "changed": 9041,
+        "protected": 67720,
+        "extra_bytes": 361404
+      }
+    ],
+    "poses_equal": 99,
+    "alpha_pixel_changes": 0,
+    "changed_pixels_gt10": 36937,
+    "unchanged_by_probe": 0
+  },
+  "cat": {
+    "levels": [
+      {
+        "color": [
+          84,
+          54,
+          39
+        ],
+        "band": 24724,
+        "changed": 7900,
+        "protected": 24987,
+        "extra_bytes": 1092744
+      },
+      {
+        "color": [
+          84,
+          54,
+          39
+        ],
+        "band": 24835,
+        "changed": 8550,
+        "protected": 23862,
+        "extra_bytes": 1086176
+      },
+      {
+        "color": [
+          84,
+          54,
+          39
+        ],
+        "band": 26005,
+        "changed": 9613,
+        "protected": 30581,
+        "extra_bytes": 1075240
+      }
+    ],
+    "poses_equal": 99,
+    "alpha_pixel_changes": 0,
+    "changed_pixels_gt10": 26693,
+    "unchanged_by_probe": 0
+  },
+  "capy": {
+    "levels": [
+      {
+        "color": [
+          71,
+          46,
+          37
+        ],
+        "band": 13831,
+        "changed": 4275,
+        "protected": 20265,
+        "extra_bytes": 1017736
+      },
+      {
+        "color": [
+          71,
+          46,
+          37
+        ],
+        "band": 15831,
+        "changed": 5427,
+        "protected": 22486,
+        "extra_bytes": 995844
+      },
+      {
+        "color": [
+          71,
+          46,
+          37
+        ],
+        "band": 17274,
+        "changed": 6894,
+        "protected": 21802,
+        "extra_bytes": 991844
+      }
+    ],
+    "poses_equal": 99,
+    "alpha_pixel_changes": 0,
+    "changed_pixels_gt10": 21073,
+    "unchanged_by_probe": 0
+  },
+  "car": {
+    "levels": [
+      {
+        "color": [
+          3,
+          3,
+          3
+        ],
+        "band": 22598,
+        "changed": 8617,
+        "protected": 59882,
+        "extra_bytes": 421652
+      },
+      {
+        "color": [
+          3,
+          3,
+          3
+        ],
+        "band": 22863,
+        "changed": 8771,
+        "protected": 60955,
+        "extra_bytes": 421700
+      },
+      {
+        "color": [
+          3,
+          3,
+          3
+        ],
+        "band": 23760,
+        "changed": 9287,
+        "protected": 57551,
+        "extra_bytes": 423416
+      }
+    ],
+    "poses_equal": 99,
+    "alpha_pixel_changes": 0,
+    "changed_pixels_gt10": 15097,
+    "unchanged_by_probe": 0
+  }
+}

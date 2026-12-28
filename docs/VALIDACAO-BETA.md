@@ -203,3 +203,24 @@ O ensaio de movimento compara o pacote original com uma cópia após o refinamen
 No nível principal, a variação do raio de apoio dos pneus traseiros caiu de 9,70 para 7,31 mm à esquerda e de 9,52 para 7,47 mm à direita. Os pneus dianteiros permaneceram com 19,88 e 19,28 mm de variação. A proporção entre oscilação e raio ultrapassou o limite de 12% da correção. Ainda há pintura da carroceria nos pneus. O preenchimento permanece experimental. [Medidas por roda e nível](experimentos/taxi-motion.json).
 
 O comando `python scripts/beta_wheel_review.py` prepara a cópia, verifica os pacotes e produz `data/experiments/taxi/audit/comparison.gif` e `poses.png`. As mídias permanecem locais.
+
+## Inspeção dos casos 26 e 27
+
+[Personagem e ovelha](experimentos/beta-26-27.json) mantiveram orientação, escala e silhueta nas oito vistas. Faixas marrons atravessam a roupa e a cabeça da personagem e o dorso e as pernas da ovelha. A personagem ficou sem o clipe solicitado. Com 27 reprovações em pintura, o máximo possível nesta rodada é 73 aprovações em 100. A coleta continua para medir a distribuição das falhas.
+
+## Banda de rodagem e malha fixa
+
+Ensaio em cópias dos pacotes já refinados. Quatro amostras laterais de borracha escura orientam um material compartilhado apenas pelas rodas. A máscara exclui o centro e protege a borda das estampas. A textura original continua na carroceria. O ensaio acrescenta uma segunda imagem ao arquivo e permanece fora da geração padrão.
+
+| Modelo | Pontos da textura alterados no nível principal | Pixels com diferença acima de 10 no ciclo |
+|---|---:|---:|
+| Táxi | 8.869 | 36.937 |
+| Gato | 7.900 | 26.693 |
+| Capivara | 4.275 | 21.073 |
+| Viatura | 8.617 | 15.097 |
+
+No Godot, as 396 comparações de pose coincidiram nos três níveis de detalhe. No nível principal, 24 instantes × 8 câmeras × 4 veículos produziram 768 pares com transparência idêntica. A contagem de cor soma pixels com diferença superior a 10 em pelo menos um canal RGB de 8 bits, incluindo repetições entre quadros. Mede a extensão da alteração, sem atribuir uma nota de fidelidade.
+
+Uma terceira renderização pinta as rodas móveis de azul. Nenhum pixel acima do limite de diferença ficou em regiões inalteradas por essa marcação. Ainda aparecem faixas marrons fixas atrás dos pneus e amarelo no contorno da roda dianteira do táxi. O ganho visual é limitado. A próxima avaliação deve incluir a geometria da carroceria abaixo dos eixos.
+
+`python scripts/beta_tread.py` requer os pacotes locais dos testes de pneus e táxi. Produz `data/experiments/tread/rodas.gif` e `comparison.gif`. Os recortes fixos do GIF servem apenas à apresentação. As medições usam as imagens completas. [Dados por veículo e nível](experimentos/tread.json).

@@ -16,7 +16,8 @@ A meta cobre as fases 1 a 3. O serviço continua local. A abertura para usuário
 - [x] [Medir correspondências faciais em duas diagonais e conferir o GLB exportado](VALIDACAO-BETA.md#correspondências-faciais-e-profundidade). A verificação do experimento rejeita perdas locais mesmo com melhora média.
 - [x] [Validar a profundidade por região com restrição de enquadramento após exportação](VALIDACAO-BETA.md#profundidade-local-com-textura-preservada). As duas variantes elegíveis são do mesmo personagem e continuam experimentais.
 - [ ] Expandir a detecção para olhos pequenos em humanos e focinhos sem par frontal confirmado. Conferir a convexidade dos olhos de perfil e a consistência entre níveis de detalhe.
-- [ ] Isolar a pintura da banda de rodagem da carroceria sem alterar o cubo, as estampas ou a posição dos eixos. Verificar também os pneus com oscilação acima da faixa de correção atual.
+- [x] [Testar a pintura independente da banda de rodagem](VALIDACAO-BETA.md#banda-de-rodagem-e-malha-fixa) com proteção do cubo e das estampas, inclusive nos pneus dianteiros do táxi com oscilação elevada.
+- [ ] Corrigir a parte fixa que aparece sob o veículo atrás dos pneus. Comparar a profundidade do corte com a largura observada nas vistas frontal e traseira e verificar a folga no giro antes de integrar a nova pintura.
 - [x] Comparar a qualidade do mestre, dos níveis exportados e da pintura no pacote final. Cobrir os casos com e sem rosto e testar regressões no Godot. [Resultados e reprodução](QUALIDADE-PACOTE.md).
 - [x] Conferir a orientação e o enquadramento das vistas oblíquas antes de ajustar a forma do mestre. [Comparação com a geometria fixa](QUALIDADE-PACOTE.md#orientação-e-enquadramento).
 
