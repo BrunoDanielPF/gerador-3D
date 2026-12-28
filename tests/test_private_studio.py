@@ -124,6 +124,25 @@ def test_access(studio):
     assert c.get("/api/projects").status_code == 401
 
 
+def test_heading_advisory_only_for_owner_of_completed_job(studio):
+    c, s = studio
+    enter(c, s, "user")
+    key = create(c, upload(c)).json()["id"]
+    assert s.next() == key
+    folder = s.home / "models" / key
+    endpoint = "/api/models/" + key
+    (folder / "metadata.json").write_text("{}")
+    marker = folder / "heading-check.json"
+    marker.write_text('{"state":"review"}')
+    assert "heading_review" not in c.get(endpoint).json()
+    s.finish(key, "completed")
+    assert c.get(endpoint).json()["heading_review"]
+    marker.write_text("incomplete")
+    assert "heading_review" not in c.get(endpoint).json()
+    enter(c, s, "other")
+    assert c.get(endpoint).status_code == 404
+
+
 def test_fifo_restart_cancel(studio):
     c, s = studio
     enter(c, s, "user")

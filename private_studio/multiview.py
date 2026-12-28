@@ -121,6 +121,16 @@ def refine_tires(folder, meta):
         return publish(folder, stage, meta)
 
 
+def heading_check(folder):
+    from app.asset_attributes import load_paint_mesh
+    from .heading import inspect
+
+    if not (folder / "references").is_dir():
+        return {"state": "unavailable"}
+    report = inspect(load_paint_mesh(folder / "model.glb"), folder)
+    return {"state": "review" if report["suspect"] else "clear", "diagnostic": report}
+
+
 def generate():
     from scripts.reconstruct_multiview import main
 
@@ -148,6 +158,16 @@ def generate():
         # Optional variant failures must not hide a verified original.
         read_verified_export(folder)
         atomic_job_json(marker, dict(state="unavailable"))
+
+    try:
+        heading = heading_check(folder)
+    except Exception:
+        # An advisory cannot invalidate a verified export.
+        heading = {"state": "unavailable"}
+    try:
+        atomic_job_json(folder / "heading-check.json", heading)
+    except OSError:
+        read_verified_export(folder)
 
 
 if __name__ == "__main__":

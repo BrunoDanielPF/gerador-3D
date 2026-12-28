@@ -162,7 +162,7 @@ def diffuse(mesh, ids, rgb, observed):
     return result, fill
 
 
-def proposals(folder, stem):
+def proposals(folder, stem, *, visibility=False):
     mesh = load_paint_mesh(folder / (stem + ".glb"))
     tex = np.asarray(mesh.visual.material.baseColorTexture.convert("RGB"))[::-1].copy()
     with Image.open(folder / "diagnostics" / (stem + "-conflicts.png")) as im:
@@ -217,6 +217,19 @@ def proposals(folder, stem):
         votes=texture(repair, accepted),
         anchored=texture(anchored, more | accepted),
     )
+    if visibility:
+        from .visible_fill import visible_fill
+
+        holes = np.zeros_like(surface)
+        holes[surface] = target
+        values, keep = visible_fill(mesh, folder, holes)
+        evidence = rgb.copy()
+        evidence[target] = values
+        matched = np.zeros_like(target)
+        matched[target] = keep
+        variants["visible"] = texture(evidence, matched)
+        guided, rest = diffuse(mesh, ids, evidence, observed | matched)
+        variants["guided"] = texture(guided, matched | rest)
     scores = assess(mesh, refs, variants, {}, {})
     selected = select_repair(scores)
     face_map = np.full(surface.shape, -1, dtype=np.int32)

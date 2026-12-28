@@ -224,3 +224,38 @@ No Godot, as 396 comparações de pose coincidiram nos três níveis de detalhe.
 Uma terceira renderização pinta as rodas móveis de azul. Nenhum pixel acima do limite de diferença ficou em regiões inalteradas por essa marcação. Ainda aparecem faixas marrons fixas atrás dos pneus e amarelo no contorno da roda dianteira do táxi. O ganho visual é limitado. A próxima avaliação deve incluir a geometria da carroceria abaixo dos eixos.
 
 `python scripts/beta_tread.py` requer os pacotes locais dos testes de pneus e táxi. Produz `data/experiments/tread/rodas.gif` e `comparison.gif`. Os recortes fixos do GIF servem apenas à apresentação. As medições usam as imagens completas. [Dados por veículo e nível](experimentos/tread.json).
+
+## Inspeção dos casos 28 a 30
+
+Os [três modelos](experimentos/beta-28-30.json) apresentam áreas marrons. A luminária preservou a forma. Na ambulância, o capô aparece do lado oposto ao esperado e há faces pretas nas rodas em movimento. Os três clipes passaram pela verificação estrutural no Godot. A inspeção visual reprovou o movimento. A criatura apresenta duplicação parcial dos olhos em diagonais e perfis. As primeiras 30 avaliações, seis por categoria, reprovaram em pintura. A rodada permanece contabilizada com as saídas originais.
+
+## Recuperação de cor pela superfície visível
+
+A cor fixa RGB (165, 107, 56) representa lacunas no método original. A correção considera apenas os pontos com essa cor e diagnóstico explícito de falta de observação. O ensaio renderiza o endereço de textura visível em cada câmera ortográfica. Descarta amostras de alto contraste dentro do mesmo ponto de textura e seleciona uma vista com mais de 60% do apoio ponderado. A variante guiada propaga essas amostras pelas faces conectadas dentro de cada peça. A pintura observada permanece intacta.
+
+Comparação dos dez primeiros casos, dois por categoria, no nível principal. As oitenta vistas renderizadas no Godot usam a mesma geometria em cada par. A transparência foi idêntica. Valores menores indicam menor diferença em relação à referência.
+
+| Método | Erro médio RGB (0–255) | Contornos afastados mais de 3 px | Pontos ainda com cor de preenchimento |
+|---|---:|---:|---:|
+| Original | 31,23 | 58,43% | 1.697.434 |
+| Preenchimento anterior | 27,88 | 58,25% | 2.945 |
+| Somente amostras visíveis | 30,09 | 59,21% | 1.575.298 |
+| Propagação guiada | 27,75 | 57,47% | 2.945 |
+
+Na comparação com o preenchimento anterior, a propagação guiada reduziu o erro de cor em 42 vistas e aumentou em 38. Melhorou os contornos em 49 e piorou em 31. A viatura e a estante tiveram redução média nas duas medidas. No automóvel comum as duas pioraram. Nenhuma variante nova passou pelo seletor de qualidade da plataforma, que usa as câmeras de produção e também mede contraste. A geração padrão continua inalterada.
+
+`python scripts/beta_visible.py` reproduz a comparação local em `data/experiments/visible/comparison.png`. [Medições no Godot por vista](experimentos/visible.json) na ordem erro de cor e fração de contornos desalinhados. A seleção automática registrada em `selected` usa as medições internas, separadas da comparação no Godot.
+
+## Orientação da frente e da traseira
+
+O estúdio privado testa a hipótese de rotação de 180° pela troca de vistas opostas no nível principal. O alerta requer ganho médio de sobreposição acima de 3 pontos percentuais, acima de 3,5 em cada perfil e acima de 1,5 em pelo menos três diagonais. As câmeras são ortográficas e assumem uma pequena elevação. O teste é indicativo e pode ser inconclusivo em objetos simétricos ou desenhos com mudança de pose. O campo `rotate` registra a condição adicional de perda inferior a 2,5 pontos em cada vista. O estúdio apenas exibe o aviso, mesmo quando essa condição é satisfeita.
+
+A ambulância foi o único caso sinalizado entre os 29 primeiros. O experimento no Godot aplicou a mesma projeção ortográfica de pintura a duas cópias estáticas. A comparação usa as oito câmeras sem reajuste posterior.
+
+| Ambulância | Sobreposição média | Erro médio RGB | Contornos desalinhados |
+|---|---:|---:|---:|
+| Original | 75,83% | 46,04 | 81,17% |
+| Nova pintura | 75,83% | 31,46 | 71,50% |
+| Rotação de 180° e nova pintura | 86,96% | 31,09 | 71,26% |
+
+A rotação recuperou o sentido do capô nas laterais. A vista frontal perdeu 3,04 pontos de sobreposição em relação ao original. As rodas permanecem incompletas. A variante estática não valida o movimento. O comando `python scripts/beta_heading.py` produz a comparação em `data/experiments/heading/publictransport__Ambulance/comparison.png`. [Resultados por vista](experimentos/heading.json). Os trios do campo `godot` representam sobreposição, erro de cor e fração de contornos desalinhados, nas três versões da tabela.

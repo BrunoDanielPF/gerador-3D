@@ -11,6 +11,9 @@ A meta cobre as fases 1 a 3. O serviço continua local. A abertura para usuário
 - [x] Corrigir diferenças de cor em emendas de baixo contraste fora da região facial, com proteção da pintura em oito vistas.
 - [x] Separar lacunas confirmadas de bordas observadas dentro de um triângulo e conservar as possíveis estampas. [Medição em 27 texturas](PINTURA-LACUNAS.md).
 - [ ] Distinguir estampas de projeções incorretas quando os dois lados da borda têm observações. Incluir fronteiras entre triângulos e medir contornos por região.
+- [x] [Comparar a recuperação de lacunas por visibilidade](VALIDACAO-BETA.md#recuperação-de-cor-pela-superfície-visível) com a pintura anterior e o original em cinco categorias.
+- [x] Avisar sobre [possível inversão do modelo](VALIDACAO-BETA.md#orientação-da-frente-e-da-traseira) no estúdio privado.
+- [ ] Reavaliar a orientação antes da pintura do mestre e da criação dos eixos. Exigir ganho nas vistas laterais e preservar a frente e a traseira. Verificar movimento após nova segmentação.
 - [x] [Avaliar excedentes de volume por silhuetas opostas e diagonais](VALIDACAO-BETA.md#correção-experimental-de-volumes-e-projeção-ortográfica) e conferir a projeção ortográfica no Godot.
 - [ ] Separar aberturas reais de áreas brancas, preservar limites de material nas partes ocultas e exigir correspondência por região antes de escolher uma câmera para olhos e boca.
 - [x] [Medir correspondências faciais em duas diagonais e conferir o GLB exportado](VALIDACAO-BETA.md#correspondências-faciais-e-profundidade). A verificação do experimento rejeita perdas locais mesmo com melhora média.

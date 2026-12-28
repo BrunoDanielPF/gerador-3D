@@ -341,6 +341,14 @@ def build(home=HOME, *, run_queue=True):
             )
             if (folder / "paint" / "godot-asset.zip").is_file():
                 job["paint_available"] = True
+            try:
+                heading = json.loads(
+                    (folder / "heading-check.json").read_text(encoding="utf8")
+                )
+                if isinstance(heading, dict) and heading.get("state") == "review":
+                    job["heading_review"] = True
+            except (ValueError, OSError):
+                pass
         if state == "failed":
             job.update(message="Falha durante a geração.", reason=task["reason"])
         if state == "cancelled":

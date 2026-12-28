@@ -189,6 +189,7 @@ async function showResult(job){
   $('reference-view-select').hidden=!referenceVariants;$('reference-view-select').value='all';if(referenceVariants)$('reference-view').disabled=true;
   const saved=meta.settings||{};
   $('audit-summary').textContent=referenceVariants?[
+    job.heading_review?'Possível inversão da frente e da traseira. Confira as duas laterais na comparação antes de exportar.':'',
     meta.reused_master?'Reexportação de mestre salvo. Tempo sem inferência.':'Resultado salvo.',
     meta.lods[0].triangles+' triângulos.',
     saved.head_details?'Refinamento por material solicitado.':'Sem refinamento por material.',
