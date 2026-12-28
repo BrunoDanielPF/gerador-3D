@@ -66,4 +66,4 @@ Cada caso precisa passar em todos os critérios aplicáveis. Uma avaliação inc
 - [x] Fila com limites por usuário, exclusão mútua da GPU, cancelamento e recuperação após reinício.
 - [x] Monitoramento de falhas, duração e recursos sem registrar imagens ou credenciais.
 - [ ] Inventário de licenças de código e pesos, política de privacidade, retenção e exclusão de dados. Registrar pendências antes de distribuir.
-- [ ] Instalação simplificada, diagnóstico de requisitos e teste em ambiente limpo.
+- [x] [Instalação simplificada](ESTUDIO-PRIVADO.md#instalação-e-acesso), diagnóstico de requisitos e teste em ambiente limpo.

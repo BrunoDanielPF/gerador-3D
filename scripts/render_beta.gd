@@ -77,6 +77,8 @@ func render_set():
         pivot.scale=Vector3.ONE*factor
         pivot.position=-bounds.get_center()*factor
         var motion = item.get("motion", false)
+        camera.size = item.get("size", 2.7)
+        var target_point = Vector3(0,item.get("height",0.0),0)
         var width = 384 if motion else 768
         port.size = Vector2i(width,width)
         var player
@@ -92,8 +94,8 @@ func render_set():
             for i in range(8):
                 var angle=deg_to_rad(i*45.0+item.get("yaw",0))
                 light.rotation_degrees=Vector3(-48,rad_to_deg(angle)-32,0)
-                camera.position=Vector3(sin(angle),0.14,cos(angle))*5
-                camera.look_at(Vector3.ZERO)
+                camera.position=target_point+Vector3(sin(angle),0.14,cos(angle))*5
+                camera.look_at(target_point)
                 await RenderingServer.frame_post_draw
                 var im=port.get_texture().get_image()
                 im.convert(Image.FORMAT_RGBA8)

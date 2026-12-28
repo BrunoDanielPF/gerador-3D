@@ -67,6 +67,8 @@ func run():
     }
     expected.capy=expected.cat
     expected.car=expected.cat
+    expected.head=["BoneHead"]
+    expected.head2=expected.head
     for i in range(1,args.size()):
         var key = args[i]
         var path = args[0].path_join(key+".txt")
