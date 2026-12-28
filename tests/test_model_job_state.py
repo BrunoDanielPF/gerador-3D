@@ -28,6 +28,34 @@ def test_atomic_job_status_retries_a_transient_replace_lock(tmp_path,monkeypatch
     assert json.loads(path.read_text())=={"status":"completed"}
     assert not (tmp_path/"job.tmp").exists()
 
+
+@pytest.mark.parametrize("stale", [
+    "motion-1.glb", "motion-0.tscn", "motion_body.gd",
+    "model-lod2-texture.png", "model-high.glb", "metadata.json"
+])
+def test_verify_full_motion_package(tmp_path, stale):
+    glb = put_export(tmp_path)
+    files = {"model-high.glb": glb, "motion_body.gd": b"extends Node3D"}
+    lods, levels = [], []
+    for i in range(3):
+        texture = "model-texture.png" if not i else f"model-lod{i}-texture.png"
+        name, scene = f"motion-{i}.glb", f"motion-{i}.tscn"
+        lods.append(dict(texture=texture))
+        levels.append(dict(file=name, scene=scene))
+        files.update({texture:b"texture", name:glb, scene:b"scene"})
+    metadata = dict(high_mesh="model-high.glb", lods=lods,
+                    motion=dict(accepted=True, levels=levels))
+    files["metadata.json"] = json.dumps(metadata).encode()
+    with zipfile.ZipFile(tmp_path/"godot-asset.zip", "a") as archive:
+        for name, data in files.items():
+            (tmp_path/name).write_bytes(data)
+            archive.writestr(name, data)
+    assert state.read_verified_export(tmp_path) == metadata
+    with (tmp_path/stale).open("ab") as out:
+        out.write(b" ")
+    with pytest.raises(ValueError):
+        state.read_verified_export(tmp_path)
+
 def test_retry_never_turns_permanent_permission_or_other_errors_into_success():
     waits=[]
     def fail():raise PermissionError("persistent lock")

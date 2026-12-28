@@ -145,6 +145,13 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
         if (settings or {}).get('part_geometry') and appearance is not None:
             from .paint_guard import guarded_fit
             appearance.last_stats['part_geometry']=guarded_fit(mesh,getattr(appearance,'head_zones',None),getattr(appearance,'projection_inputs',None))
+        if (settings or {}).get('body_seams') and appearance is not None:
+            from .body_seams import repair
+            inputs=getattr(appearance,'projection_inputs',None)
+            seams=repair(mesh,*inputs) if inputs else dict(applied=False,reason="missing evidence")
+            appearance.last_stats['body_seams']=seams
+            if seams['applied']:
+                mesh.visual.material.baseColorTexture.save(folder/name.replace('.glb','-texture.png'))
         if '_TANGENT' in mesh.vertex_attributes:
             tangent=mesh.vertex_attributes['_TANGENT'].copy()
             tangent[:,:3]=trimesh.util.unitize(tangent[:,:3]@transform[:3,:3].T)

@@ -171,7 +171,10 @@ def shape(mesh, plan):
             zone = smooth(((1.06 if name == "hat" else 0.38) - radius) / 0.16)
             move[:, 0] = x * vertical * zone
             move[:, 2] = z * vertical * zone
-        score = lambda e, idx: float(e[idx][:, mask].mean())
+
+        def score(e, idx):
+            return float(e[idx][:, mask].mean())
+
         best = score(baseline, train)
         winner = None
         bases = []
@@ -309,7 +312,7 @@ def shape(mesh, plan):
     return stats
 
 
-def stitch(mesh, plan, probe=None, midpoint=False, only=None):
+def stitch(mesh, plan, probe=None, midpoint=False, only=None, *, body=False):
     """Reconcile paired UV cut edges without blurring the entire texture."""
     from scipy.sparse import csr_matrix
 
@@ -324,29 +327,39 @@ def stitch(mesh, plan, probe=None, midpoint=False, only=None):
     _, groups, counts = np.unique(
         np.sort(keys, axis=1), axis=0, return_inverse=True, return_counts=True
     )
-    pairs = ordered[np.argsort(groups.reshape(-1))]
+    first = np.argsort(groups.reshape(-1))
+    pairs = ordered[first]
     start = np.cumsum(counts) - counts
     start = start[counts == 2]
     a, b = pairs[start], pairs[start + 1]
     mid = mesh.vertices[a].mean(1)
     t = (mesh.bounds[1, 1] - mid[:, 1]) / mesh.extents[1]
-    lateral = (
-        abs((mid[:, 0] - mesh.bounds[:, 0].mean()) / mesh.extents[1] - plan["cx"])
-        / plan["span"]
-    )
-    lo, hi = plan["bands"]["ears"]
-    flags = {"ears": (t > lo) & (t < hi) & (lateral > 0.28) & (lateral < 0.75)}
-    for name, (top, bottom) in plan["bands"].items():
-        if name == "ears":
-            continue
-        mask = (t >= top) & (t <= bottom)
-        if name == "hair":
-            mask &= (mid[:, 2] < mesh.bounds[:, 2].mean()) & (lateral < 0.48)
-        elif name == "ornament":
-            mask &= lateral < 0.38
-        else:
-            mask &= lateral < 1
-        flags[name] = mask
+    if body:
+        # Both ends must lie below the protected portrait band. Reject creases
+        # where adjacent surfaces could carry different materials.
+        normals = mesh.face_normals[mesh.edges_face[first]]
+        smooth = np.sum(normals[start] * normals[start + 1], axis=1) > 0.90
+        lower = (mesh.bounds[1, 1] - mesh.vertices[a, 1].max(axis=1)) / mesh.extents[1]
+        allowed = smooth & (lower >= 0.4)
+        flags = {"middle": allowed & (t < 0.72), "base": allowed & (t >= 0.72)}
+    else:
+        lateral = (
+            abs((mid[:, 0] - mesh.bounds[:, 0].mean()) / mesh.extents[1] - plan["cx"])
+            / plan["span"]
+        )
+        lo, hi = plan["bands"]["ears"]
+        flags = {"ears": (t > lo) & (t < hi) & (lateral > 0.28) & (lateral < 0.75)}
+        for name, (top, bottom) in plan["bands"].items():
+            if name == "ears":
+                continue
+            mask = (t >= top) & (t <= bottom)
+            if name == "hair":
+                mask &= (mid[:, 2] < mesh.bounds[:, 2].mean()) & (lateral < 0.48)
+            elif name == "ornament":
+                mask &= lateral < 0.38
+            else:
+                mask &= lateral < 1
+            flags[name] = mask
     if only:
         flags = {only: flags[only]}
     use = (a != b).any(1) & np.logical_or.reduce(list(flags.values()))
@@ -419,6 +432,13 @@ def stitch(mesh, plan, probe=None, midpoint=False, only=None):
     denom = np.asarray(train.multiply(train).sum(axis=1)).ravel()
     step = train.T @ (residual / np.maximum(denom[:, None], 0.1))
     step /= np.maximum(1, np.asarray(abs(train).sum(axis=0)).reshape(-1, 1))
+    if body:
+        # Freeze the entire sampling footprint of high-contrast boundaries.
+        strong = np.max(abs(objective).reshape(-1, len(a), 3), axis=(0, 2)) > 32
+        if strong.any():
+            step[
+                np.unique(train[np.tile(strong, train.shape[0] // len(a))].indices)
+            ] = 0
     active = np.flatnonzero(np.any(step != 0, axis=1))
     best = before
     selected = None

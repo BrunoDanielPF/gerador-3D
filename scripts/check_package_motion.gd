@@ -1,0 +1,72 @@
+extends SceneTree
+
+func _initialize():
+    call_deferred("run")
+
+func check_clip(data: PackedByteArray, expected: Array) -> bool:
+    var doc = GLTFDocument.new()
+    var state = GLTFState.new()
+    if doc.append_from_buffer(data, "", state) != OK:
+        return false
+    var scene = doc.generate_scene(state)
+    if scene == null:
+        return false
+    root.add_child(scene)
+    var players = scene.find_children("*","AnimationPlayer",true,false)
+    var rigs = scene.find_children("*","Skeleton3D",true,false)
+    if players.size()!=1 or rigs.size()!=1 or not players[0].has_animation("Motion"):
+        return false
+    var skeleton = rigs[0]
+    var player = players[0]
+    var meshes = scene.find_children("*","MeshInstance3D",true,false)
+    if meshes.is_empty():
+        return false
+    for mesh in meshes:
+        if mesh.skin==null or mesh.get_active_material(0).albedo_texture==null:
+            return false
+    player.play("Motion")
+    player.pause()
+    var moved = {}
+    for step in range(33):
+        player.seek(step*player.current_animation_length/32.0,true)
+        await process_frame
+        for i in range(skeleton.get_bone_count()):
+            var name = skeleton.get_bone_name(i)
+            var pose = skeleton.get_bone_pose(i)
+            var rest = skeleton.get_bone_rest(i)
+            if not pose.is_finite() or not pose.origin.is_equal_approx(rest.origin):
+                printerr("Invalid pivot ", name, " at ", step)
+                return false
+            if not pose.basis.is_equal_approx(rest.basis):
+                if step==0 or step==32 or not expected.has(name):
+                    printerr("Unexpected rotation ", name, " at ", step)
+                    return false
+                moved[name]=true
+    scene.free()
+    return moved.size()==expected.size()
+
+func run():
+    var args = OS.get_cmdline_user_args()
+    var expected = {
+        "cat":["BoneWheelFrontLeft","BoneWheelFrontRight","BoneWheelRearLeft","BoneWheelRearRight"],
+        "chest":["BoneLid"],
+        "fisher":["BoneHead","BoneArmR","BoneElbowR","BoneThighR","BoneKneeR","BoneArmL","BoneElbowL","BoneThighL","BoneKneeL"]
+    }
+    expected.capy=expected.cat
+    for i in range(1,args.size()):
+        var key = args[i]
+        var path = args[0].path_join(key+".txt")
+        var id = FileAccess.get_file_as_string(path).strip_edges()
+        var zip = ZIPReader.new()
+        if zip.open(args[0].get_base_dir().get_base_dir().path_join("models/"+id+"/godot-asset.zip"))!=OK:
+            quit(1)
+            return
+        for level in range(3):
+            var data = zip.read_file("motion-%d.glb"%level)
+            if not await check_clip(data,expected[key]):
+                printerr("Invalid clip ",key,level)
+                quit(2)
+                return
+        zip.close()
+        print(key," 3 clips x 33 poses verified")
+    quit()

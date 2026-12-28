@@ -49,10 +49,37 @@ def read_verified_export(folder):
             if meta['lods'][0].get('triangles')!=meta.get('source_triangles'):
                 raise ValueError('Faithful package changed the source triangle count.')
             required=('model.glb','model-high.glb','collision.glb')
+        sidecars = []
+        if meta.get("high_mesh") == "model-high.glb":
+            if "model-high.glb" not in required:
+                required += ("model-high.glb",)
+            sidecars.append("metadata.json")
+            for index, lod in enumerate(meta["lods"]):
+                if lod.get("texture"):
+                    name = "model-texture.png" if not index else f"model-lod{index}-texture.png"
+                    if lod["texture"] != name:
+                        raise ValueError("Unexpected texture file.")
+                    sidecars.append(name)
+        motion = meta.get("motion", {})
+        if motion.get("accepted"):
+            levels = motion.get("levels", [])
+            if not levels or len(levels) != len(meta["lods"]):
+                raise ValueError("Incomplete motion levels.")
+            sidecars.append("motion_body.gd")
+            for index, level in enumerate(levels):
+                name, scene = f"motion-{index}.glb", f"motion-{index}.tscn"
+                if level.get("file") != name or level.get("scene") != scene:
+                    raise ValueError("Unexpected motion files.")
+                required += (name,)
+                sidecars.append(scene)
         with zipfile.ZipFile(folder / "godot-asset.zip") as archive:
             corrupt = archive.testzip()
             if corrupt is not None:
                 raise zipfile.BadZipFile(f"Invalid CRC for {corrupt!r}.")
+            for name in sidecars:
+                data = (folder / name).read_bytes()
+                if not data or archive.read(name) != data:
+                    raise ValueError(f"Missing or stale asset: {name}")
             for name in required:
                 actual = (folder / name).read_bytes()
                 if len(actual) < 20:

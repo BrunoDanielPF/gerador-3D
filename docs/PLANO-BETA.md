@@ -7,8 +7,10 @@ A meta cobre as fases 1 a 3. O serviço continua local. A abertura para usuário
 - [x] Conferir a pintura nas oito vistas após ajustar a geometria por partes quando a projeção regional estiver ativa. Restaurar os vértices anteriores ao ajuste se a pintura ultrapassar os limites.
 - [ ] Integrar a reconstrução e articulação por componentes ao fluxo da interface, com validação do GLB em repouso e movimento.
 - [x] Recalcular apenas as regiões com ajuste geométrico rejeitado pela pintura, com limite de tentativas e restauração do controle.
-- [ ] Expandir a recuperação para falhas de cor e emendas fora da região facial.
-- [ ] Comparar a qualidade do mestre, dos níveis exportados e da pintura no pacote final. Cobrir os casos com e sem rosto e testar regressões no Godot.
+- [x] Corrigir diferenças de cor em emendas de baixo contraste fora da região facial, com proteção da pintura em oito vistas.
+- [ ] Distinguir falhas de projeção de estampas nas transições de alto contraste.
+- [x] Comparar a qualidade do mestre, dos níveis exportados e da pintura no pacote final. Cobrir os casos com e sem rosto e testar regressões no Godot. [Resultados e reprodução](QUALIDADE-PACOTE.md).
+- [ ] Conferir a orientação e o enquadramento das vistas oblíquas antes de ajustar a forma do mestre.
 
 ### Evidência do controle conjunto de forma e pintura
 

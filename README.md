@@ -42,6 +42,8 @@ O [estudo de articulação do pescoço](docs/MONTAGEM-E-GESTOS.md#articulação-
 
 Quando a projeção regional e o ajuste de geometria por partes estão ativos, a exportação verifica a pintura em oito vistas. Se o ajuste ultrapassar os limites de cor, contornos ou contraste, o sistema testa até cinco alternativas nas peças envolvidas. A geometria anterior permanece quando nenhuma alternativa passa. A nitidez adaptativa acrescenta a avaliação das regiões faciais detectadas. [Critérios e resultados nos quatro controles](docs/PLANO-BETA.md#evidência-do-controle-conjunto-de-forma-e-pintura).
 
+**Corrigir emendas de textura no corpo** é uma opção experimental da projeção regional. A rotina compara as cores nas duas bordas de um mesmo corte da textura e preserva transições de alto contraste. A opção começa desativada. [Comparação entre referência, mestre 3D e níveis de detalhe do pacote Godot](docs/QUALIDADE-PACOTE.md).
+
 ## Resultados no Godot
 
 ![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/projection/godot.jpg)

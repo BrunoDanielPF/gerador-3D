@@ -27,7 +27,8 @@ from reconstruct_multiview import finish
 import uuid, sys, time, shutil
 
 
-def replay(k, regional=False, adaptive=False):
+def replay(k, regional=False, adaptive=False, body_seams=False):
+    adaptive = adaptive or body_seams
     regional = regional or adaptive
     src = models / CASES[k]
     name = {"capy": "Capivara", "cat": "Gato", "fisher": "Pescador", "chest": "Baú"}[
@@ -45,6 +46,12 @@ def replay(k, regional=False, adaptive=False):
                 "auditoria multivista",
                 "nitidez adaptativa" if adaptive else "projeção regional",
             ),
+        )
+    if body_seams:
+        config.update(
+            body_seams=True,
+            part_geometry=True,
+            name=name.replace("auditoria multivista", "emendas de textura"),
         )
     settings = Reconstruction(**config).model_dump()
     folder = models / str(uuid.uuid4())
@@ -109,7 +116,7 @@ def replay(k, regional=False, adaptive=False):
             message="Reexportação com mestre reutilizado.",
             metadata=result,
             url="/models/" + folder.name,
-            **read_final_progress(folder)
+            **read_final_progress(folder),
         ),
     )
     output = (
@@ -117,6 +124,8 @@ def replay(k, regional=False, adaptive=False):
         if regional
         else audit
     )
+    if body_seams:
+        output = audit.parent / "body-seams-replay"
     output.mkdir(exist_ok=True)
     (output / (k + ".txt")).write_text(folder.name)
     print(
@@ -126,7 +135,9 @@ def replay(k, regional=False, adaptive=False):
 
 if __name__ == "__main__":
     for key in [
-        arg for arg in sys.argv[1:] if arg not in ("--regional", "--adaptive")
+        arg
+        for arg in sys.argv[1:]
+        if arg not in ("--regional", "--adaptive", "--body-seams")
     ] or [
         "capy",
         "cat",
@@ -138,5 +149,6 @@ if __name__ == "__main__":
                 key,
                 regional="--regional" in sys.argv,
                 adaptive="--adaptive" in sys.argv,
+                body_seams="--body-seams" in sys.argv,
             )
         )
