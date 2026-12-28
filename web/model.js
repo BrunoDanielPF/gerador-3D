@@ -179,6 +179,9 @@ async function showResult(job){
   if(meta.settings?.part_geometry){
     const levels=meta.lods.filter(l=>l.part_geometry?.applied).length;
     $('appearance-summary').textContent+=' Geometria por partes ajustada em '+levels+' de '+meta.lods.length+' níveis.';
+    const checks=meta.lods.map(l=>l.part_geometry?.paint_guard).filter(Boolean);
+    const rejected=checks.filter(c=>!c.accepted).length;
+    if(checks.length)$('appearance-summary').textContent+=' Conferência da pintura após o ajuste em '+checks.length+' níveis. Ajustes descartados para preservar a pintura: '+rejected+'.';
   }
   if(meta.settings?.regional_projection){
     const levels=meta.lods.filter(l=>l.regional_projection?.applied).length;

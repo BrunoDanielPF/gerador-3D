@@ -143,8 +143,8 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
             if report['applied']:
                 mesh.visual.material.baseColorTexture.save(folder/name.replace('.glb','-texture.png'))
         if (settings or {}).get('part_geometry') and appearance is not None:
-            from .part_geometry import fit
-            appearance.last_stats['part_geometry']=fit(mesh,getattr(appearance,'head_zones',None))
+            from .paint_guard import guarded_fit
+            appearance.last_stats['part_geometry']=guarded_fit(mesh,getattr(appearance,'head_zones',None),getattr(appearance,'projection_inputs',None))
         if '_TANGENT' in mesh.vertex_attributes:
             tangent=mesh.vertex_attributes['_TANGENT'].copy()
             tangent[:,:3]=trimesh.util.unitize(tangent[:,:3]@transform[:3,:3].T)
