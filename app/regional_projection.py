@@ -110,12 +110,12 @@ def align(color, ref, items, prioritize=False):
     return target, offsets
 
 
-def observe(mesh, refs, obs, size=512):
+def observe(mesh, refs, obs, size=512, *, cameras=None):
     import cv2
 
     renderer = SurfaceRenderer(mesh, uv_pass=True)
     try:
-        for role, (_, matrix) in known_cameras(mesh).items():
+        for role, (_, matrix) in (cameras or known_cameras(mesh)).items():
             color = renderer.render(matrix, size)[:, :, :3] * 255
             uv = renderer.render(matrix, size, positions=True)
             mask = uv[:, :, 3] > 0.5
@@ -144,14 +144,20 @@ def observe(mesh, refs, obs, size=512):
             )
             if use.sum() < 1000:
                 raise ValueError("Insufficient paired area")
-            yield role, uv[use, :2], color, ref[:, :, :3], aligned[
-                :, :, :3
-            ], use, offsets
+            yield (
+                role,
+                uv[use, :2],
+                color,
+                ref[:, :, :3],
+                aligned[:, :, :3],
+                use,
+                offsets,
+            )
     finally:
         renderer.close()
 
 
-def propose(mesh, refs, obs):
+def propose(mesh, refs, obs, *, cameras=None):
     image = np.array(mesh.visual.material.baseColorTexture)[::-1].copy()
     size = len(image)
     base = image.reshape(-1, 3).astype("f")
@@ -162,7 +168,9 @@ def propose(mesh, refs, obs):
     adaptive = np.zeros(len(base), "f")
     shifts = {}
     front = np.zeros(len(base), bool)
-    for role, uv, rgb, ref, aligned, use, offsets in observe(mesh, refs, obs):
+    for role, uv, rgb, ref, aligned, use, offsets in observe(
+        mesh, refs, obs, cameras=cameras
+    ):
         shifts[role] = offsets
         color = rgb[use]
         high = color - gaussian_filter(rgb, (1, 1, 0))[use]
@@ -227,6 +235,16 @@ def propose(mesh, refs, obs):
     guided = total[:, 3:6]
     mixed = (guided + total[:, :3]) * 0.5
     high = total[:, 6:7]
+    if cameras is not None:
+        # A second pass already has the selected texture. Avoid sharpening twice.
+        return shifts, {
+            name: candidate(np.where(front[:, None], 0, step))
+            for name, step in (
+                ("colour", mixed * 0.60),
+                ("light", guided * 0.28),
+                ("detail", mixed * 0.48 + high * 0.10),
+            )
+        }
     return shifts, {
         name: candidate(step)
         for name, step in [
@@ -242,14 +260,14 @@ def propose(mesh, refs, obs):
     }
 
 
-def assess(mesh, refs, candidates, obs, facial, footprints=None):
+def assess(mesh, refs, candidates, obs, facial, footprints=None, *, cameras=None):
     """Evaluate each texture on identical geometry from all eight directions."""
     import cv2
 
     results = {name: [] for name in candidates}
     renderer = SurfaceRenderer(mesh, uv_pass=True)
     try:
-        for role, (_, matrix) in known_cameras(mesh).items():
+        for role, (_, matrix) in (cameras or known_cameras(mesh)).items():
             coords = renderer.render(matrix, 576, positions=True)
             mask = coords[:, :, 3] > 0.5
             center, span = grid(mask)
@@ -350,13 +368,18 @@ def prepare(folder, obs, plan):
                     dict(label="eye contour", score=1.0, box=eye + [-4, -4, 4, 4])
                 )
             if not marks["human"]:
-                l, t, r, b = marks["head"]
+                left, _, right, b = marks["head"]
                 cx, cy = marks["cx"], marks["cy"]
                 items.append(
                     dict(
                         label="muzzle",
                         score=1.0,
-                        box=[cx - 0.25 * (r - l), cy, cx + 0.25 * (r - l), b],
+                        box=[
+                            cx - 0.25 * (right - left),
+                            cy,
+                            cx + 0.25 * (right - left),
+                            b,
+                        ],
                     )
                 )
             obs = dict(

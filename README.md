@@ -44,6 +44,8 @@ Quando a projeção regional e o ajuste de geometria por partes estão ativos, a
 
 **Corrigir emendas de textura no corpo** é uma opção experimental da projeção regional. A rotina compara as cores nas duas bordas de um mesmo corte da textura e preserva transições de alto contraste. A opção começa desativada. [Comparação entre referência, mestre 3D e níveis de detalhe do pacote Godot](docs/QUALIDADE-PACOTE.md).
 
+**Conferir diagonais e ajustar a pintura** testa câmeras em perspectiva e ortográficas, com a projeção regional ativa. A opção experimental sinaliza possíveis trocas de lado, preserva a ordem da prancha e verifica as alternativas de cor nas câmeras originais e ajustadas. [Comparação das vistas diagonais](docs/QUALIDADE-PACOTE.md#orientação-e-enquadramento).
+
 ## Resultados no Godot
 
 ![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/projection/godot.jpg)

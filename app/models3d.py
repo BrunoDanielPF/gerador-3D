@@ -51,6 +51,7 @@ class Reconstruction(BaseModel):
     regional_projection: bool=False
     adaptive_paint: bool=False
     body_seams: bool=False
+    diagonal_views: bool=False
     part_geometry: bool=False
     regional_head: bool=False
     wheel_atlas: bool=False
@@ -80,6 +81,8 @@ class Reconstruction(BaseModel):
             raise ValueError("A nitidez adaptativa requer projeção regional.")
         if self.body_seams and not self.regional_projection:
             raise ValueError("A correção de emendas exige projeção regional.")
+        if self.diagonal_views and not self.regional_projection:
+            raise ValueError("A conferência das diagonais exige projeção regional.")
         if self.part_geometry and not self.head_details:
             raise ValueError("A geometria por partes requer análise de cabeça e acessórios.")
         if self.regional_projection and not self.head_details:

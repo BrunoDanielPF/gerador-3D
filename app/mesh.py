@@ -108,6 +108,7 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
         notify(80,'Medindo espessura e protegendo regiões finas na redução…')
         thin_reducer=ThicknessReducer(source)
     lods = [];collision_source=normalized
+    diagonals=None
     targets=(len(source.faces),) if faithful else (budget,max(100,budget//2),max(100,budget//4))
     for index, target in enumerate(targets):
         notify(81+index*4,f'Preparando geometria e textura do nível {index}…')
@@ -152,6 +153,15 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
             appearance.last_stats['body_seams']=seams
             if seams['applied']:
                 mesh.visual.material.baseColorTexture.save(folder/name.replace('.glb','-texture.png'))
+        if (settings or {}).get('diagonal_views') and appearance is not None:
+            from .diagonal_views import diagnose, refine
+            inputs=getattr(appearance,'projection_inputs',None)
+            if inputs and index==0:
+                diagonals=diagnose(mesh,inputs[0])
+            result=refine(mesh,*inputs,diagonals) if inputs and diagonals else dict(applied=False,reason="missing evidence")
+            appearance.last_stats['diagonal_paint']=result
+            if result['applied']:
+                mesh.visual.material.baseColorTexture.save(folder/name.replace('.glb','-texture.png'))
         if '_TANGENT' in mesh.vertex_attributes:
             tangent=mesh.vertex_attributes['_TANGENT'].copy()
             tangent[:,:3]=trimesh.util.unitize(tangent[:,:3]@transform[:3,:3].T)
@@ -188,6 +198,8 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
                 "lods":lods,"collision":{"file":"collision.glb","type":"convex approximation","triangles":len(hull.faces)},
                 "colors":"UV texture + visible reference projection" if appearance is not None else "vertex colors (COLOR_0), no texture atlas",
                 "high_mesh":"model-high.glb", "godot_scene":"model.tscn", "rigged":False, "animations":[], "settings":settings or {}}
+    if diagonals:
+        metadata['diagonal_views']=diagonals
     if appearance is not None:
         camera=appearance.camera.copy()
         for key in ('position','target'):camera[key]=trimesh.transform_points([camera[key]],transform)[0].tolist()

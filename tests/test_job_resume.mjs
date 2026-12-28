@@ -256,11 +256,14 @@ test('adaptive paint is opt-in and depends on regional projection',async()=>{
   p.el('adaptive-paint').checked=true;
   assert.equal(p.el('body-seams').checked,false);
   p.el('body-seams').checked=true;
+  assert.equal(p.el('diagonal-views').checked,false);
+  p.el('diagonal-views').checked=true;
   p.el('part-geometry').checked=true;
   await vm.runInContext("asset={id:'test'}; $('generate').onclick()",p.context);
   const body=JSON.parse(p.requests.find(([path,method])=>path==='/api/models'&&method==='POST')[2]);
   assert.equal(body.adaptive_paint,true);
   assert.equal(body.body_seams,true);
+  assert.equal(body.diagonal_views,true);
   assert.equal(body.part_geometry,true);
   p.el('regional-projection').checked=false;
   p.el('regional-projection').onchange();
@@ -268,6 +271,8 @@ test('adaptive paint is opt-in and depends on regional projection',async()=>{
   assert.equal(p.el('adaptive-paint').disabled,true);
   assert.equal(p.el('body-seams').checked,false);
   assert.equal(p.el('body-seams').disabled,true);
+  assert.equal(p.el('diagonal-views').checked,false);
+  assert.equal(p.el('diagonal-views').disabled,true);
   assert.equal(p.el('part-geometry').checked,true);
   p.el('head-details').checked=false;
   p.el('head-details').onchange();
