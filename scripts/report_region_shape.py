@@ -24,6 +24,9 @@ if '--audit' in sys.argv:
 if '--regional' in sys.argv:
     RUN=RUN.parent/'projection-v1'
     out=ROOT/'docs/images/projection'
+if '--adaptive' in sys.argv:
+    RUN=RUN.parent/'projection-v2'
+    out=ROOT/'docs/images/adaptive'
 out.mkdir(exist_ok=True,parents=True)
 game=RUN/'game'
 expected=json.loads((game/'expected.json').read_text())

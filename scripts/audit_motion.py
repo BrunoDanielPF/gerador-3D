@@ -1,7 +1,9 @@
 from replay_paint import models, CASES, audit, meta, ROOT, json
 import zipfile, shutil, sys
 
-if "--regional" in sys.argv:
+if "--adaptive" in sys.argv:
+    audit = audit.parent / "projection-v2"
+elif "--regional" in sys.argv:
     audit = audit.parent / "projection-v1"
 
 project = audit / "game"

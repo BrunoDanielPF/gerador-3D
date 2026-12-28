@@ -22,7 +22,58 @@ def strength(rgb):
     return np.hypot(sobel(g, 0), sobel(g, 1)) / 8
 
 
-def align(color, ref, items):
+def wheel_support(views):
+    """Require a pair of separated, comparable wheels in each profile."""
+    for role in ("left", "right"):
+        pairs = []
+        for item in views.get(role, []):
+            if item["score"] < 0.26 or item["label"] != "a car wheel":
+                continue
+            x, y, u, v = item["box"]
+            w, h = u - x, v - y
+            if min(w, h) >= 32 and 0.65 * h <= w <= 1.45 * h:
+                pairs.append(((x + u) / 2, v, w))
+        if not any(
+            abs(x - u) > max(w, h)
+            and abs(y - v) < min(w, h) * 0.4
+            and min(w, h) > max(w, h) * 0.6
+            for x, y, w in pairs
+            for u, v, h in pairs
+        ):
+            return False
+    return True
+
+
+def semantic_regions(obs):
+    wheels = wheel_support(obs["views"])
+
+    def keep(item):
+        label = item["label"]
+        if "wheel" in label:
+            return wheels and label == "a car wheel"
+        return "teapot" not in label or label == "a teapot"
+
+    return {
+        **obs,
+        "wheel_support": wheels,
+        **{
+            group: {
+                role: [i for i in items if keep(i)]
+                for role, items in obs.get(group, {}).items()
+            }
+            for group in ("views", "head_zones")
+        },
+    }
+
+
+def adaptive_gain(rendered, reference):
+    # Compare local edge energy, damping already over-contrasted regions.
+    source = gaussian_filter(strength(reference), 4)
+    current = gaussian_filter(strength(rendered), 4)
+    return np.clip(0.27 + 1.8 * (source - current) / (current + 3), -0.35, 0.85)
+
+
+def align(color, ref, items, prioritize=False):
     import cv2
 
     # Reference detections are first expressed in the shared frame.
@@ -51,9 +102,10 @@ def align(color, ref, items):
         if max(abs(dx), abs(dy)) == pad:
             continue
         dest = np.s_[y + dy : v + dy, x + dx : u + dx]
-        select = score[dest] < best
+        priority = best + int(prioritize and label in ("eye contour", "muzzle"))
+        select = score[dest] < priority
         target[dest][select] = ref[y:v, x:u][select]
-        score[dest][select] = best
+        score[dest][select] = priority
         offsets.append([label, dx, dy, round(best, 3)])
     return target, offsets
 
@@ -84,7 +136,9 @@ def observe(mesh, refs, obs, size=512):
                         np.rint((box - center) * scale + c).astype(int).ravel(),
                     )
                 )
-            aligned, offsets = align(color, ref, boxes)
+            aligned, offsets = align(
+                color, ref, boxes, obs.get("adaptive_paint", False)
+            )
             use = binary_erosion(
                 mask & (ref[:, :, 3] > 200) & (aligned[:, :, 3] > 200), iterations=3
             )
@@ -104,12 +158,16 @@ def propose(mesh, refs, obs):
     protect = protect_edges(mesh, size).ravel()
     anchors = np.zeros((size * size, 4), "f")
     total = np.zeros((size * size, 8), "f")
+    enhanced = obs.get("adaptive_paint", False)
+    adaptive = np.zeros(len(base), "f")
     shifts = {}
     front = np.zeros(len(base), bool)
     for role, uv, rgb, ref, aligned, use, offsets in observe(mesh, refs, obs):
         shifts[role] = offsets
         color = rgb[use]
         high = color - gaussian_filter(rgb, (1, 1, 0))[use]
+        if enhanced:
+            detail = adaptive_gain(rgb, aligned)[use] * high.mean(1).clip(-20, 20)
 
         def local(field):
             den = gaussian_filter(use.astype("f"), 2)[use]
@@ -143,6 +201,8 @@ def propose(mesh, refs, obs):
                     np.column_stack([values[:, :3], values[:, 7]]) * w[:, None],
                 )
             np.add.at(total, y * size + x, values * w[:, None])
+            if enhanced:
+                np.add.at(adaptive, y * size + x, detail * w)
     covered = total[:, 7] > 0.08
     # Smooth the correction on each chart, leaving the underlying texture intact.
     import cv2
@@ -152,6 +212,8 @@ def propose(mesh, refs, obs):
     total[:, :6] = blurred[:, :6] / np.maximum(blurred[:, 7:], 0.6)
     total[:, 6:7] /= np.maximum(total[:, 7:], 1.0)
     total[protect | ~covered] = 0
+    adaptive[protect | ~covered] = 0
+    adjusted = adaptive[:, None] / np.maximum(total[:, 7:], 1.0)
 
     def candidate(step):
         out = np.rint((base + step.clip(-18, 18)).clip(0, 255)).astype("uint8")
@@ -172,12 +234,15 @@ def propose(mesh, refs, obs):
             ("register", core * 0.36 + guided * 0.47 + high * 0.49),
             ("balanced", mixed * 0.77 + high * 0.5),
             ("crisp", mixed * 0.85 + high * 0.83),
+            ("adaptive", mixed * 1.08 + adjusted),
+            ("adaptive_anchor", core * 0.52 + guided * 0.57 + adjusted + high * 0.18),
             ("protected", np.where(front[:, None], 0, mixed * 0.8 + high * 0.5)),
         ]
+        if enhanced or not name.startswith("adaptive")
     }
 
 
-def assess(mesh, refs, candidates):
+def assess(mesh, refs, candidates, obs, facial, footprints=None):
     """Evaluate each texture on identical geometry from all eight directions."""
     import cv2
 
@@ -206,6 +271,31 @@ def assess(mesh, refs, candidates):
                 return cv2.distanceTransform((~edges).astype("uint8"), cv2.DIST_L2, 5)
 
             distance = distances(ref_edges)
+            regions = []
+            if role == "front" and obs.get("adaptive_paint"):
+                for item in obs["views"][role]:
+                    if (
+                        item["label"] not in ("a head", "eye contour", "muzzle")
+                        or item["score"] < 0.26
+                    ):
+                        continue
+                    x, y, u, v = (
+                        np.clip(
+                            np.rint(
+                                (np.array(item["box"]).reshape(2, 2) - source) * scale
+                                + center
+                            ),
+                            0,
+                            576,
+                        )
+                        .astype(int)
+                        .ravel()
+                    )
+                    region = np.s_[y:v, x:u]
+                    if valid[region].sum() >= 30:
+                        regions.append(region)
+                        if footprints is not None:
+                            footprints.append(coords[region][valid[region], :2].copy())
             for name, texture in candidates.items():
                 xy = coords[:, :, :2] * texture.width - 0.5
                 rgb = cv2.remap(
@@ -213,6 +303,14 @@ def assess(mesh, refs, candidates):
                 )
                 delta = abs(ref[:, :, :3] - rgb).mean(2)
                 detail = strength(rgb)
+                if role == "front":
+                    facial[name] = [
+                        [
+                            float(field[r][valid[r]].mean())
+                            for field in (delta, abs(detail - gradient))
+                        ]
+                        for r in regions
+                    ]
                 edges = (detail > 18) & valid
                 drift = (
                     np.sum(distance[edges] > 3) / max(edges.sum(), 1)
@@ -267,16 +365,24 @@ def prepare(folder, obs, plan):
     return refs, obs
 
 
-def winner(values):
+def winner(values, facial=None):
     base = values["original"]
     if base.shape != (8, 3) or not np.isfinite(base).all():
         return "original"
     best = "original"
     gain = 0.0
     for name, scores in values.items():
-        if name == "original" or scores.shape != base.shape or not np.isfinite(scores).all():
+        if (
+            name == "original"
+            or scores.shape != base.shape
+            or not np.isfinite(scores).all()
+        ):
             continue
         delta = scores - base
+        if facial and facial.get("original"):
+            change = np.array(facial[name]) - np.array(facial["original"])
+            if not np.isfinite(change).all() or (change > [0.25, 0.35]).any():
+                continue
         color, edges, sharpness = delta.mean(0)
         if (
             color >= -0.25
@@ -289,10 +395,35 @@ def winner(values):
             or delta[:, 2].max() > 0.14
         ):
             continue
-        value = -color - 110 * edges
+        value = (
+            -color
+            - 110 * edges
+            - (9 if facial is not None else 0)
+            * (abs(scores[:, 2].mean() - 1) - abs(base[:, 2].mean() - 1))
+        )
         if value > gain:
             best, gain = name, value
     return best
+
+
+def preserve_regions(original, candidate, footprints, change):
+    """Restore only UV footprints vetoed by the frontal check, feathering outwards."""
+    import cv2
+
+    size = original.width
+    mask = np.zeros((size, size), np.uint8)
+    for uv, delta in zip(footprints, change):
+        if (delta > [0.25, 0.35]).any():
+            x, y = np.clip((uv * size).astype(int), 0, size - 1).T
+            mask[size - 1 - y, x] = 1
+    if not mask.any():
+        return None
+    distance = cv2.distanceTransform(1 - mask, cv2.DIST_L2, 5)
+    weight = np.clip((distance - 3) / 5, 0, 1)[:, :, None]
+    base = np.asarray(original, dtype="f")
+    return Image.fromarray(
+        np.rint(base + weight * (np.asarray(candidate) - base)).astype("uint8")
+    )
 
 
 def select_projection(mesh, refs, obs):
@@ -301,17 +432,33 @@ def select_projection(mesh, refs, obs):
     if texture is None or texture.mode != "RGB" or texture.width != texture.height:
         return dict(applied=False, reason="texture")
     try:
+        enhanced = obs.get("adaptive_paint", False)
+        if enhanced:
+            obs = semantic_regions(obs)
         shifts, variants = propose(mesh, refs, obs)
         variants = {"original": texture, **variants}
-        scores = assess(mesh, refs, variants)
+        facial = {}
+        footprints = []
+        scores = assess(mesh, refs, variants, obs, facial, footprints)
+        if footprints and winner(scores, facial) == "original":
+            change = np.array(facial["adaptive_anchor"]) - facial["original"]
+            retry = preserve_regions(
+                texture, variants["adaptive_anchor"], footprints, change
+            )
+            if retry is not None:
+                extra = {"adaptive_local": retry}
+                scores.update(assess(mesh, refs, extra, obs, facial))
+                variants.update(extra)
     except ValueError as exc:
         return dict(applied=False, reason=str(exc))
-    name = winner(scores)
+    name = winner(scores, facial if enhanced else None)
     if name != "original":
         material.baseColorTexture = variants[name]
     return dict(
         applied=name != "original",
         selected=name,
+        wheel_support=obs.get("wheel_support"),
+        facial=facial,
         offsets=shifts,
         roles=list(known_cameras(mesh)),
         scores={k: v.round(6).tolist() for k, v in scores.items()},

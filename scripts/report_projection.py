@@ -22,8 +22,10 @@ from audit_paint import (
 from app.surface_materials import protect_edges
 import sys
 
-run = audit.parent / "projection-v1"
-out = ROOT / "docs/images/projection"
+adaptive = "--adaptive" in sys.argv
+prior = audit.parent / "projection-v1" if adaptive else audit
+run = audit.parent / ("projection-v2" if adaptive else "projection-v1")
+out = ROOT / ("docs/images/adaptive" if adaptive else "docs/images/projection")
 out.mkdir(exist_ok=True, parents=True)
 
 
@@ -44,13 +46,43 @@ def verify_border(mesh, change, seams):
         print("outer margin", center, distance, flush=True)
 
 
+def frontal_head(current):
+    """Use the highest confidence frontal head box, mapped like audit_paint.frame."""
+    obs = json.loads((current / "observations.json").read_text(encoding="utf8"))
+    heads = [
+        item
+        for item in obs["views"]["front"]
+        if item["label"] == "a head" and item["score"] >= 0.26
+    ]
+    if not heads:
+        return None
+    with Image.open(current / "references/front.png") as im:
+        x, y, u, v = im.getchannel("A").point(lambda a: 255 if a > 127 else 0).getbbox()
+        mid = np.array([(x + u) // 2, (y + v) // 2])
+        rad = int(max(u - x, v - y) * 0.55)
+        bounds = np.array(max(heads, key=lambda item: item["score"])["box"]).reshape(
+            2, 2
+        )
+        return (
+            np.clip(
+                np.rint((bounds * np.array(im.size) / 512 - mid) * 224 / rad + 224),
+                0,
+                448,
+            )
+            .astype(int)
+            .ravel()
+            .tolist()
+        )
+
+
 def compare(key):
     src = models / CASES[key]
     old = demo if key == "capy" else src
-    previous = models / (audit / (key + ".txt")).read_text()
+    previous = models / (prior / (key + ".txt")).read_text()
     current = models / (run / (key + ".txt")).read_text()
     camera = known_cameras(mesh(src, "model-high.glb"))
     data = meta(current)
+    head = frontal_head(current)
     assert data["motion"]["accepted"]
     rows = []
 
@@ -77,7 +109,11 @@ def compare(key):
         ]
         np.testing.assert_array_equal(b, np.array(Image.open(current / lod["texture"])))
         change = abs(a - b)
-        assert change.max() <= 19
+        baseline = mesh(models / (audit / (key + ".txt")).read_text(), file)
+        initial = np.asarray(baseline.visual.material.baseColorTexture, dtype=int)
+        # Both variants start at this atlas and can independently move by 18.
+        for texture in (a, b):
+            assert abs(texture - initial).max() <= 19
         seams = protect_edges(before, len(a))[::-1]
         verify_border(before, change, seams)
         verify_border(after, change, protect_edges(after, len(b))[::-1])
@@ -103,6 +139,10 @@ def compare(key):
         rows.append(
             dict(
                 method=report["selected"],
+                wheel_support=report.get("wheel_support"),
+                head=(
+                    metrics([im.crop(head) for im in images["front"]]) if head else None
+                ),
                 scores=scores,
                 changed=int((change > 0).any(2).sum()),
                 max_boundary=int(change[seams].max()),
@@ -117,7 +157,10 @@ def board(rows, path):
     h = 314 if path.endswith(".jpg") else 273
     canvas = Image.new("RGB", (3 * w, len(rows) * h + 54), "#162636")
     draw = ImageDraw.Draw(canvas)
-    for i, title in enumerate(["Referência", "Auditoria anterior", "Atual"]):
+    label = "Projeção v1" if adaptive else "Auditoria anterior"
+    for i, title in enumerate(
+        ["Referência", label, "Adaptativa" if adaptive else "Atual"]
+    ):
         draw.text(
             (w * (i + 0.5), 26),
             title,
@@ -136,7 +179,12 @@ def board(rows, path):
 
 if __name__ == "__main__":
     panels = []
-    for k in sys.argv[1:] or ["fisher", "cat", "capy", "chest"]:
+    for k in [k for k in sys.argv[1:] if k != "--adaptive"] or [
+        "fisher",
+        "cat",
+        "capy",
+        "chest",
+    ]:
         images = compare(k)
         box = (120, 10, 328, 191) if k != "chest" else (0, 30, 448, 418)
         board([(v, (0, 0, 448, 448)) for v in images.values()], k + ".jpg")

@@ -239,6 +239,7 @@ for(const vehicle of [false,true])test('audit preset posts production parameters
   await vm.runInContext("asset={id:'test'}; $('generate').onclick()",p.context);
   const body=JSON.parse(p.requests.find(([path,method])=>path==='/api/models'&&method==='POST')[2]);
   assert.equal(body.wheel_atlas,vehicle);
+  assert.equal(body.adaptive_paint,false);
   assert.equal(body.export_mode,'game');
   assert.equal(body.engine,'hunyuan-mv');
   assert.equal(body.triangles,12000);
@@ -246,6 +247,19 @@ for(const vehicle of [false,true])test('audit preset posts production parameters
   assert.equal(body.resolution,256);
   for(const key of ['regional_projection','head_details','regional_head','frontal_owner','full_lod_texture','animated_parts','preserve_topology'])assert.equal(body[key],true,key);
   for(const key of ['coherent_parts','segmented_head','normal_maps','regular_wheels','flat','preserve_thin_parts'])assert.equal(body[key],false,key);
+});
+test('adaptive paint is opt-in and depends on regional projection',async()=>{
+  state.clear();
+  const p=await page('http://localhost:8765/',{capabilities:{topology_available:true,part_refinement_available:true}});
+  p.el('audit-character').onclick();
+  p.el('adaptive-paint').checked=true;
+  await vm.runInContext("asset={id:'test'}; $('generate').onclick()",p.context);
+  const body=JSON.parse(p.requests.find(([path,method])=>path==='/api/models'&&method==='POST')[2]);
+  assert.equal(body.adaptive_paint,true);
+  p.el('regional-projection').checked=false;
+  p.el('regional-projection').onchange();
+  assert.equal(p.el('adaptive-paint').checked,false);
+  assert.equal(p.el('adaptive-paint').disabled,true);
 });
 test('legacy multiview game output retains its reduction mode',async()=>{
   const p=await page('http://localhost:8765/');

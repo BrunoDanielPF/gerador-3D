@@ -1,6 +1,55 @@
 import numpy as np
 import pytest
-from app.regional_projection import align, grid, winner
+from PIL import Image
+from app.regional_projection import preserve_regions
+from app.regional_projection import align, grid, winner, semantic_regions, adaptive_gain
+
+
+def test_restore_only_vetoed_region_and_keep_uv_orientation():
+    base = Image.new("RGB", (64, 64), (10, 10, 10))
+    other = Image.new("RGB", (64, 64), (30, 30, 30))
+    footprints = [np.array([[0.25, 0.25]]), np.array([[0.25, 0.75]])]
+    safe = np.zeros((2, 2))
+    assert preserve_regions(base, other, footprints, safe) is None
+    safe[0, 1] = 0.6
+    out = np.asarray(preserve_regions(base, other, footprints, safe))
+    assert out[47, 16, 0] == 10
+    assert out[15, 16, 0] == 30
+    assert 10 < out[47, 21, 0] < 30
+
+
+def test_wheels_require_two_spaced_pairs_and_preserve_raw_observations():
+    def wheels(size):
+        return [
+            dict(label="a car wheel", score=0.8, box=[x, 300, x + size, 300 + size])
+            for x in (100, 300)
+        ]
+
+    obs = {"views": {"left": wheels(60), "right": wheels(60)}}
+    assert semantic_regions(obs)["wheel_support"]
+    for other in (wheels(14), wheels(60)[:1], wheels(60)[:1] * 2, []):
+        obs["views"]["right"] = other
+        filtered = semantic_regions(obs)
+        assert not filtered["views"]["left"]
+        assert len(obs["views"]["left"]) == 2
+
+
+def test_local_contrast_damps_excess_and_recovers_weak_edges():
+    image = np.zeros((64, 64, 3), dtype="f")
+    image[:, 32:] = 200
+    assert adaptive_gain(image, image / 4)[32, 32] < 0
+    assert adaptive_gain(image / 4, image)[32, 32] > 0.5
+
+
+def test_local_face_regression_blocks_global_gain():
+    base = np.tile([40, 0.3, 0.9], (8, 1))
+    values = dict(original=base, good=base + [-1, -0.01, 0.02])
+    face = dict(original=[[20, 4], [30, 6]], good=[[12, 3], [30, 7]])
+    assert winner(values, face) == "original"
+    face["good"][1][1] = 5
+    assert winner(values, face) == "good"
+
+
 from app.models3d import Reconstruction
 
 
@@ -52,5 +101,11 @@ def test_requires_verified_game_inputs():
     with pytest.raises(ValueError):
         Reconstruction(**params)
     assert Reconstruction(**params, head_details=True).regional_projection
+    assert not Reconstruction(**params, head_details=True).adaptive_paint
+    assert Reconstruction(
+        **params, head_details=True, adaptive_paint=True
+    ).adaptive_paint
+    with pytest.raises(ValueError):
+        Reconstruction(asset_id="test", adaptive_paint=True)
     with pytest.raises(ValueError):
         Reconstruction(**params, head_details=True, normal_maps=True)

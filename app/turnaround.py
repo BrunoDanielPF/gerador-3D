@@ -94,7 +94,7 @@ def export_turnaround(mesh_y_up,references,folder,settings,geometry_stats,notify
             baker.head_zones=evidence(references,observed.get('head_zones',{}))
             if settings.get('regional_projection'):
                 from app.regional_projection import prepare
-                baker.projection_inputs=prepare(references,observed,baker.head_zones)
+                baker.projection_inputs=prepare(references,dict(observed,adaptive_paint=settings.get('adaptive_paint',False)),baker.head_zones)
             if baker.head_zones:
                 from app.surface_materials import features
                 baker.head_zones['features']=features(baker.head_zones,observed)

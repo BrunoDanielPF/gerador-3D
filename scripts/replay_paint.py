@@ -27,7 +27,8 @@ from reconstruct_multiview import finish
 import uuid, sys, time, shutil
 
 
-def replay(k, regional=False):
+def replay(k, regional=False, adaptive=False):
+    regional = regional or adaptive
     src = models / CASES[k]
     name = {"capy": "Capivara", "cat": "Gato", "fisher": "Pescador", "chest": "Baú"}[
         k
@@ -39,7 +40,11 @@ def replay(k, regional=False):
     if regional:
         config.update(
             regional_projection=True,
-            name=name.replace("auditoria multivista", "projeção regional"),
+            adaptive_paint=adaptive,
+            name=name.replace(
+                "auditoria multivista",
+                "nitidez adaptativa" if adaptive else "projeção regional",
+            ),
         )
     settings = Reconstruction(**config).model_dump()
     folder = models / str(uuid.uuid4())
@@ -107,7 +112,11 @@ def replay(k, regional=False):
             **read_final_progress(folder)
         ),
     )
-    output = audit.parent / "projection-v1" if regional else audit
+    output = (
+        audit.parent / ("projection-v2" if adaptive else "projection-v1")
+        if regional
+        else audit
+    )
     output.mkdir(exist_ok=True)
     (output / (k + ".txt")).write_text(folder.name)
     print(
@@ -116,10 +125,18 @@ def replay(k, regional=False):
 
 
 if __name__ == "__main__":
-    for key in [arg for arg in sys.argv[1:] if arg != "--regional"] or [
+    for key in [
+        arg for arg in sys.argv[1:] if arg not in ("--regional", "--adaptive")
+    ] or [
         "capy",
         "cat",
         "fisher",
         "chest",
     ]:
-        run_exclusive(lambda: replay(key, regional="--regional" in sys.argv))
+        run_exclusive(
+            lambda: replay(
+                key,
+                regional="--regional" in sys.argv,
+                adaptive="--adaptive" in sys.argv,
+            )
+        )

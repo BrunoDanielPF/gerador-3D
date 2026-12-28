@@ -10,6 +10,8 @@ A análise usa oito referências. A reconstrução inicial e a projeção princi
 
 **Comparar projeções e recuperar nitidez** é uma opção experimental dos dois perfis. O sistema alinha detalhes locais nas oito vistas, compara cinco pinturas com a textura de entrada e seleciona uma versão por nível de detalhe. A textura de entrada permanece quando nenhuma alternativa atende aos limites de cor, contornos e nitidez. A geometria e os pivôs permanecem intactos. [Critérios e resultados por modelo](docs/PROJECAO-REGIONAL.md).
 
+**Testar nitidez adaptativa e proteção facial** acrescenta duas alternativas de pintura e uma tentativa de correção localizada quando há conflito no rosto. A comparação considera o contraste da referência, as regiões faciais frontais e a presença de pares de rodas nos dois perfis. A opção experimental fica desligada nos dois perfis de geração. O resumo informa quantos níveis receberam a correção. [Comparação dos quatro modelos](docs/NITIDEZ-ADAPTATIVA.md).
+
 ## Resultados no Godot
 
 ![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/projection/godot.jpg)
