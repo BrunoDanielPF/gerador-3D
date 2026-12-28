@@ -1,0 +1,146 @@
+{
+  "cutemonsters__Cactus": {
+    "result": {
+      "id": "cutemonsters__Cactus",
+      "stage": "review",
+      "technical": true,
+      "seconds": 229.8,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "ff96e53b14c9c477124591246536c5532055380ab437560f993449b853b892b9",
+      "godot": true,
+      "motion": false,
+      "elapsed": 240.1
+    },
+    "review": {
+      "model_sha256": "ff96e53b14c9c477124591246536c5532055380ab437560f993449b853b892b9",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Lacunas na base e braços. Olhos e sobrancelhas duplicados e boca deslocada."
+    }
+  },
+  "animatedwomen__Female_Alternative": {
+    "result": {
+      "id": "animatedwomen__Female_Alternative",
+      "stage": "missing-motion",
+      "technical": false,
+      "seconds": 226.1,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "5a62a0bbbcf12595758056bd9e2b09cc7e6c36c15fcc2b14e7a92ab2276a14d1",
+      "godot": true,
+      "motion": false,
+      "elapsed": 236.6
+    },
+    "review": {
+      "model_sha256": "5a62a0bbbcf12595758056bd9e2b09cc7e6c36c15fcc2b14e7a92ab2276a14d1",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        }
+      },
+      "notes": "Clipe ausente. Projeção do braço no tronco e preenchimento nas pernas e no pescoço."
+    }
+  }
+}

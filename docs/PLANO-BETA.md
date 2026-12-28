@@ -13,6 +13,8 @@ A meta cobre as fases 1 a 3. O serviço continua local. A abertura para usuário
 - [ ] Distinguir estampas de projeções incorretas quando os dois lados da borda têm observações. Incluir fronteiras entre triângulos e medir contornos por região.
 - [x] [Avaliar excedentes de volume por silhuetas opostas e diagonais](VALIDACAO-BETA.md#correção-experimental-de-volumes-e-projeção-ortográfica) e conferir a projeção ortográfica no Godot.
 - [ ] Separar aberturas reais de áreas brancas, preservar limites de material nas partes ocultas e exigir correspondência por região antes de escolher uma câmera para olhos e boca.
+- [x] [Medir correspondências faciais em duas diagonais e conferir o GLB exportado](VALIDACAO-BETA.md#correspondências-faciais-e-profundidade). A verificação do experimento rejeita perdas locais mesmo com melhora média.
+- [ ] Validar a profundidade por região com restrição de enquadramento frontal após exportação. Expandir a detecção para olhos pequenos em humanos e focinhos sem par frontal confirmado.
 - [x] Comparar a qualidade do mestre, dos níveis exportados e da pintura no pacote final. Cobrir os casos com e sem rosto e testar regressões no Godot. [Resultados e reprodução](QUALIDADE-PACOTE.md).
 - [x] Conferir a orientação e o enquadramento das vistas oblíquas antes de ajustar a forma do mestre. [Comparação com a geometria fixa](QUALIDADE-PACOTE.md#orientação-e-enquadramento).
 

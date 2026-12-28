@@ -13,7 +13,7 @@ from app.regional_projection import grid
 from app.texturing import SurfaceRenderer
 
 
-def align(mesh, folder, size=320):
+def align(mesh, folder, size=320, *, transforms=None):
     views = {}
     center = mesh.bounds.mean(axis=0)
     radius = np.linalg.norm(mesh.vertices - center, axis=1).max()
@@ -35,6 +35,8 @@ def align(mesh, folder, size=320):
         span = np.ptp(xy, axis=0).max()
         anchor = (xy.min(0) + xy.max(0)) / 2
         scale = span / width
+        if transforms is not None:
+            transforms[name] = (scale, anchor - scale * origin)
         projected = cv2.warpAffine(
             ref,
             np.column_stack((np.eye(2) * scale, anchor - scale * origin)),
@@ -143,7 +145,7 @@ def propose(mesh, region, offset):
     return cut
 
 
-def bake(mesh, folder, resolution=1024, *, front_priority=False):
+def bake(mesh, folder, resolution=1024, *, front_priority=False, registered=None):
     from app.texturing import rasterize_uv
     from scipy.ndimage import distance_transform_edt
     import xatlas
@@ -169,7 +171,7 @@ def bake(mesh, folder, resolution=1024, *, front_priority=False):
     rgb = np.zeros_like(xyz, dtype=np.uint8)
     renderer = SurfaceRenderer(mesh, clay=True)
     try:
-        for role, (matrix, ref) in align(mesh, folder, 512).items():
+        for role, (matrix, ref) in (registered or align(mesh, folder, 512)).items():
             depth = renderer.render(matrix, len(ref), positions=True)
             pts = xyz @ matrix[:2, :3].T + matrix[:2, 3]
             x, y = (

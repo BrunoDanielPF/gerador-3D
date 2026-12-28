@@ -136,3 +136,34 @@ python scripts/check_silhouette.py --priority
 ```
 
 Os GLBs e as comparações ficam em `data/experiments/silhouette-v1/`. O ensaio reutiliza os GLBs já calculados após conferir os resumos dos arquivos. Para avaliar outra versão do algoritmo, reservar uma pasta de saída nova.
+
+## Inspeção dos casos 20 a 22
+
+O [cacto e a personagem de cabelo colorido](experimentos/beta-20-21.json) e o [pug](experimentos/beta-22.json) abriram no Godot. O cacto apresentou olhos e sobrancelhas duplicados. A personagem ficou sem movimento e com o braço projetado no tronco. No pug, a pintura do focinho se sobrepôs ao rosto. Todos apresentaram áreas visíveis com a cor de preenchimento. Os 22 primeiros casos da versão congelada reprovaram em pintura.
+
+## Correspondências faciais e profundidade
+
+O detector geral atribuiu aos olhos do morcego a classe de roda. Uma segunda consulta ao Grounding DINO, com vocabulário facial e recorte da cabeça quando disponível, localizou dois olhos e a boca. O ensaio verifica simetria, proporções e profundidade da superfície frontal. Cada diagonal precisa confirmar o olho mais próximo. A posição amostrada na referência pode mudar localmente antes da projeção da cor na malha.
+
+O teste abrangeu dez casos de desenvolvimento. Houve correspondência nas duas diagonais do morcego, da abelha, do alienígena e do cacto. O processo se absteve nos dois humanos, na vaca, no porco, na viatura e na cadeira. A ausência de correspondência nos humanos ainda limita o uso com rostos pequenos. A verificação não demonstra reconhecimento geral de focinhos.
+
+### Erro absoluto de cor nas regiões faciais
+
+| Modelo | Regiões | Original | Projeção ortográfica | Correspondência e prioridade frontal |
+| --- | ---: | ---: | ---: | ---: |
+| Morcego | 9 | 20,58 | 14,17 | 16,27 |
+| Abelha | 5 | 23,78 | 17,41 | 16,36 |
+| Alienígena | 7 | 20,12 | 13,14 | 13,03 |
+| Cacto | 8 | 23,26 | 9,63 | 10,13 |
+
+Cada região compreende uma caixa expandida em torno do detalhe identificado em determinada vista. O cálculo usa a área interna comum aos arquivos renderizados. Não há anotação humana independente dos limites das caixas. O ensaio compara a cor e a fração de bordas a mais de três pixels da referência com as duas versões anteriores. A tolerância por região é 0,25 em cor e 0,006 em bordas, sem piora média. Nenhum dos quatro casos satisfez todos os limites. O [relatório por região](experimentos/face-match.json) apresenta os pares de cor e bordas na ordem das três colunas de resultados.
+
+### Teste de geometria
+
+No morcego, o centro de cada olho projetado desviou cerca de 41 pixels na horizontal em sentidos opostos nas diagonais de 512 pixels. O ajuste estima uma mudança comum de profundidade ao longo da direção frontal. Três intensidades de deformação preservam a ordenação dos pontos em cada raio. O teste rejeita inversões de faces, perda de volume fechado e queda de sobreposição de silhueta acima de 0,2 ponto percentual em qualquer vista. A melhora média precisa superar 0,5 ponto.
+
+Apenas o morcego passou na seleção interna, com 65% do deslocamento estimado. Após o reenquadramento pelo Godot, a sobreposição média subiu de 85,98% para 88,64%. As laterais ganharam cerca de 7,15 pontos cada. A frente perdeu 0,95 ponto. A verificação final rejeitou o GLB experimental. A avaliação de cor nas nove regiões passou de 16,27 para 15,12 com a mudança de forma e a nova projeção. As comparações são estáticas e não alteram os clipes nem a geração padrão.
+
+O [relatório de profundidade](experimentos/eye-depth.json) separa a intensidade escolhida internamente em `winner` da aprovação após exportação em `passed`. O valor zero de `winner` indica que a malha original foi mantida. As medições locais desse relatório comparam original, correspondência sem ajuste de profundidade e correspondência após o ajuste.
+
+Para reproduzir o ensaio após a revisão inicial dos modelos, executar `python scripts/beta_faces.py` e depois `python scripts/beta_eye_depth.py`. As imagens de comparação ficam em `data/experiments/face-match/owner/` e `data/experiments/face-match/depth/`. As detecções são reutilizadas por identificador apenas para a amostra congelada. Uma amostra nova requer uma pasta de trabalho separada.
