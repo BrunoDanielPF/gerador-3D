@@ -18,6 +18,8 @@ O [estudo de segmentação volumétrica](docs/VOLUMES.md) exporta máscaras fron
 
 O [acabamento de peças independentes](docs/ACABAMENTO-PECAS.md) gera máscaras nas oito vistas, estima o acabamento interno e exporta GLBs com textura e movimento local. O estudo por script abrange gato, capivara e pescador, com um baú como controle estático. A geração padrão do navegador permanece inalterada.
 
+O [estudo de refinamento neural local](docs/DETALHE-LOCAL.md) usa a GPU para segmentar componentes e ajustar proporções. Inclui dois controles sintéticos com forma conhecida e comparações de pintura em movimento. O experimento preservou a geometria dos quatro modelos anteriores e permanece separado do navegador.
+
 ## Resultados no Godot
 
 ![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/projection/godot.jpg)

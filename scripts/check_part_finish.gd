@@ -5,14 +5,21 @@ func _initialize():
 
 func check():
     var tracks = 0
-    for key in ["cat","capy","fisher","chest"]:
-        for level in range(3):
+    var detail = "--detail" in OS.get_cmdline_user_args()
+    var keys = ["cat","capy","fisher","chest"]
+    if detail:
+        keys.append_array(["rabbit","bear"])
+    for key in keys:
+        for level in range(1 if detail else 3):
             var folder = "res://" + key + str(level) + "/"
-            var report = JSON.parse_string(FileAccess.get_file_as_string(folder+"report.json"))
+            var report = {"control":true} if key in ["rabbit","bear"] else JSON.parse_string(FileAccess.get_file_as_string(folder+"report.json"))
             var doc = GLTFDocument.new()
             var state = GLTFState.new()
             var control = report.has("control")
             var file = "static.glb" if control else "motion.glb"
+            if detail:
+                folder = "res://../local-detail-v1/" + key + "/"
+                file = "result.glb"
             assert(doc.append_from_file(ProjectSettings.globalize_path(folder+file),state)==OK)
             var scene = doc.generate_scene(state)
             root.add_child(scene)
