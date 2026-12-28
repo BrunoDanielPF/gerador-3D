@@ -99,3 +99,40 @@ O [16º modelo](experimentos/beta-16.json) abriu no Godot, mas ficou sem o clipe
 ## Terceira rodada de inspeção
 
 Os [casos 11 a 15](experimentos/beta-11-15.json) abriram no Godot. A maior dimensão ficou entre 1,9999 e 2,0009 metros. As 40 vistas apresentaram problemas de pintura. A camiseta recebeu trechos do braço, as patas da lhama perderam a cor, o SUV apresentou lanternas duplicadas e as antenas da abelha ficaram manchadas. O humano também ficou sem o movimento solicitado. Na cadeira, a lateral revelou uma segunda parede vertical diante do assento. A correção de textura isolada conserva essa geometria indevida.
+
+## Inspeção do porco, esportivo e armário
+
+Nos [casos 17 a 19](experimentos/beta-17-19.json), o Godot carregou as três malhas. A pintura falhou nos três casos. O porco apresentou faixas marrons no dorso e nas patas. No esportivo, o vidro avançou sobre o capô, as lanternas ficaram duplicadas e faltou a animação. No armário, as diagonais perderam as divisões das portas. Os 19 primeiros casos reprovaram. Os resultados de desenvolvimento a seguir mantêm os registros originais intactos.
+
+## Correção experimental de volumes e projeção ortográfica
+
+O ensaio usa cópias estáticas dos 18 primeiros modelos. A câmera ortográfica reproduz a elevação das referências renderizadas. Cada vértice candidato precisa cair no fundo de duas vistas opostas e de pelo menos uma diagonal. A busca avalia regiões conectadas maiores que 5% da área da superfície, estreitas em um eixo horizontal e junto a uma extremidade vertical. Quatro profundidades de corte competem pela sobreposição de silhuetas. A seleção exige volume fechado, preservação do número de corpos, ganho médio superior a três pontos percentuais e perda máxima de 0,2 ponto por vista com enquadramento ajustado.
+
+Apenas a cadeira recebeu o corte nos três níveis de detalhe. Na avaliação interna, manter o enquadramento anterior à remoção reduziu a sobreposição em até 4,52 pontos em uma câmera. A divergência motivou uma segunda medição no Godot. O [relatório interno](experimentos/silhouette-v1.json) apresenta as médias de sobreposição, cobertura da referência e erro de cor, nessa ordem.
+
+### Medição no Godot
+
+O Godot renderizou os arquivos exportados com a câmera do conjunto de entrada e a mesma regra de normalização pelo tamanho da caixa de cada objeto. As imagens não recebem ajuste posterior de posição. A referência mantém sua iluminação de origem. Os dois GLBs em comparação usam textura sem iluminação adicional. A cor e os contornos são avaliados no interior comum às três imagens, com recuo de dois pixels. A silhueta é avaliada integralmente, incluindo os vazios.
+
+| Indicador | Original | Experimento |
+| --- | ---: | ---: |
+| Sobreposição média da cadeira em oito vistas | 69,5% | 84,6% |
+| Sobreposição da lateral esquerda da cadeira | 62,3% | 73,9% |
+| Erro absoluto médio de cor em 144 vistas, escala de 0 a 255 | 31,71 | 23,74 |
+| Fração média de bordas afastadas mais de três pixels | 57,4% | 42,1% |
+
+A pintura escolhe amostras visíveis segundo a profundidade e a orientação da superfície. As áreas ocultas herdam a cor da amostra vizinha em 3D. Esse preenchimento pode cruzar limites de materiais. O erro de cor diminuiu nas 144 vistas. O desalinhamento de contornos piorou em 20 vistas e na média do humano de terno. A cadeira ainda tem uma faixa branca no lugar de uma abertura real. O morcego ganhou uma duplicação do olho na diagonal. Dar prioridade à vista frontal reduziu a duplicação, mas deixou um arco escuro. A média de erro de cor do morcego subiu de 10,30 para 10,54 nessa variante.
+
+As variantes ficam fora da geração padrão e não substituem pacotes animados. Os dados de [projeção ortográfica](experimentos/godot-silhouette.json) e [prioridade frontal](experimentos/godot-priority.json) seguem a ordem das oito vistas da prancha. Cada par contém o original e o teste com sobreposição, erro de cor e fração de bordas desalinhadas. Esses números não representam aprovação visual.
+
+### Reprodução local
+
+Após gerar e inspecionar os 18 primeiros casos com o protocolo original, executar no ambiente do projeto.
+
+```powershell
+python scripts/beta_silhouette.py
+python scripts/check_silhouette.py
+python scripts/check_silhouette.py --priority
+```
+
+Os GLBs e as comparações ficam em `data/experiments/silhouette-v1/`. O ensaio reutiliza os GLBs já calculados após conferir os resumos dos arquivos. Para avaliar outra versão do algoritmo, reservar uma pasta de saída nova.

@@ -1,0 +1,214 @@
+{
+  "farmanimal__Pig": {
+    "result": {
+      "id": "farmanimal__Pig",
+      "stage": "review",
+      "technical": true,
+      "seconds": 179.0,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "a9776614e88bb242b23e7fa0f771052a4b0305b544fd16c1ea3eb63c062d0b35",
+      "godot": true,
+      "motion": false,
+      "elapsed": 186.6
+    },
+    "review": {
+      "model_sha256": "a9776614e88bb242b23e7fa0f771052a4b0305b544fd16c1ea3eb63c062d0b35",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Patas e dorso com preenchimento marrom, trechos das orelhas e focinho projetados fora de lugar."
+    }
+  },
+  "cars__SportsCar": {
+    "result": {
+      "id": "cars__SportsCar",
+      "stage": "missing-motion",
+      "technical": false,
+      "seconds": 209.2,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "0295a8f275f3a928669b18188b92de4607584e084eb93ba42f1c14617dfbf0cb",
+      "godot": true,
+      "motion": false,
+      "elapsed": 217.5
+    },
+    "review": {
+      "model_sha256": "0295a8f275f3a928669b18188b92de4607584e084eb93ba42f1c14617dfbf0cb",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        }
+      },
+      "notes": "Clipe ausente, lanternas duplicadas, para-brisa transferido ao capô e marcas no teto."
+    }
+  },
+  "furniture__Closet": {
+    "result": {
+      "id": "furniture__Closet",
+      "stage": "review",
+      "technical": true,
+      "seconds": 204.2,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "d25ec04a2eb386c28f56b176748ea83e5655f5e019e60256a3b9e6d05c9715c9",
+      "godot": true,
+      "motion": false,
+      "elapsed": 212.5
+    },
+    "review": {
+      "model_sha256": "d25ec04a2eb386c28f56b176748ea83e5655f5e019e60256a3b9e6d05c9715c9",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Faixas marrons na base e nos contornos. Perda das divisões das portas e das maçanetas nas diagonais."
+    }
+  }
+}

@@ -11,6 +11,8 @@ A meta cobre as fases 1 a 3. O serviço continua local. A abertura para usuário
 - [x] Corrigir diferenças de cor em emendas de baixo contraste fora da região facial, com proteção da pintura em oito vistas.
 - [x] Separar lacunas confirmadas de bordas observadas dentro de um triângulo e conservar as possíveis estampas. [Medição em 27 texturas](PINTURA-LACUNAS.md).
 - [ ] Distinguir estampas de projeções incorretas quando os dois lados da borda têm observações. Incluir fronteiras entre triângulos e medir contornos por região.
+- [x] [Avaliar excedentes de volume por silhuetas opostas e diagonais](VALIDACAO-BETA.md#correção-experimental-de-volumes-e-projeção-ortográfica) e conferir a projeção ortográfica no Godot.
+- [ ] Separar aberturas reais de áreas brancas, preservar limites de material nas partes ocultas e exigir correspondência por região antes de escolher uma câmera para olhos e boca.
 - [x] Comparar a qualidade do mestre, dos níveis exportados e da pintura no pacote final. Cobrir os casos com e sem rosto e testar regressões no Godot. [Resultados e reprodução](QUALIDADE-PACOTE.md).
 - [x] Conferir a orientação e o enquadramento das vistas oblíquas antes de ajustar a forma do mestre. [Comparação com a geometria fixa](QUALIDADE-PACOTE.md#orientação-e-enquadramento).
 

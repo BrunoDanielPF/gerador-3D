@@ -1,0 +1,358 @@
+{
+  "animatedmen__Male_Casual": {
+    "model": {
+      "cut": null,
+      "before": [
+        0.81134,
+        0.92111,
+        17.61499
+      ],
+      "after": [
+        0.81134,
+        0.92111,
+        10.42116
+      ],
+      "worst_color_change": -4.3002,
+      "worst_fixed_iou_change": 0.0,
+      "observed": 0.9125
+    }
+  },
+  "farmanimal__Cow": {
+    "model": {
+      "cut": null,
+      "before": [
+        0.81258,
+        0.95201,
+        39.64494
+      ],
+      "after": [
+        0.81258,
+        0.95201,
+        18.2539
+      ],
+      "worst_color_change": -10.1176,
+      "worst_fixed_iou_change": 0.0,
+      "observed": 0.8394
+    }
+  },
+  "cars__Cop": {
+    "model": {
+      "cut": null,
+      "before": [
+        0.88676,
+        0.94338,
+        32.80216
+      ],
+      "after": [
+        0.88676,
+        0.94338,
+        15.74632
+      ],
+      "worst_color_change": -10.3841,
+      "worst_fixed_iou_change": 0.0,
+      "observed": 0.6765
+    }
+  },
+  "furniture__Bed": {
+    "model": {
+      "cut": null,
+      "before": [
+        0.72006,
+        0.9397,
+        24.115
+      ],
+      "after": [
+        0.72006,
+        0.9397,
+        9.53715
+      ],
+      "worst_color_change": -6.7152,
+      "worst_fixed_iou_change": 0.0,
+      "observed": 0.6123
+    }
+  },
+  "cutemonsters__Alien": {
+    "model": {
+      "cut": null,
+      "before": [
+        0.90023,
+        0.98929,
+        13.87941
+      ],
+      "after": [
+        0.90023,
+        0.98929,
+        3.22496
+      ],
+      "worst_color_change": -5.8302,
+      "worst_fixed_iou_change": 0.0,
+      "observed": 0.9162
+    }
+  },
+  "animatedmen__Male_LongSleeve": {
+    "model": {
+      "cut": null,
+      "before": [
+        0.77336,
+        0.89632,
+        13.91677
+      ],
+      "after": [
+        0.77336,
+        0.89632,
+        7.69311
+      ],
+      "worst_color_change": -3.5061,
+      "worst_fixed_iou_change": 0.0,
+      "observed": 0.9004
+    }
+  },
+  "farmanimal__Horse": {
+    "model": {
+      "cut": null,
+      "before": [
+        0.80582,
+        0.9134,
+        12.87757
+      ],
+      "after": [
+        0.80582,
+        0.9134,
+        7.11347
+      ],
+      "worst_color_change": -3.2225,
+      "worst_fixed_iou_change": 0.0,
+      "observed": 0.8558
+    }
+  },
+  "cars__NormalCar1": {
+    "model": {
+      "cut": null,
+      "before": [
+        0.88164,
+        0.94938,
+        37.86398
+      ],
+      "after": [
+        0.88164,
+        0.94938,
+        16.54119
+      ],
+      "worst_color_change": -13.4558,
+      "worst_fixed_iou_change": 0.0,
+      "observed": 0.6655
+    }
+  },
+  "furniture__BookCaseBooks": {
+    "model": {
+      "cut": null,
+      "before": [
+        0.92379,
+        0.92875,
+        16.11162
+      ],
+      "after": [
+        0.92379,
+        0.92875,
+        9.66368
+      ],
+      "worst_color_change": -4.5803,
+      "worst_fixed_iou_change": 0.0,
+      "observed": 0.8661
+    }
+  },
+  "cutemonsters__Bat": {
+    "model": {
+      "cut": null,
+      "before": [
+        0.83468,
+        0.99353,
+        13.58226
+      ],
+      "after": [
+        0.83468,
+        0.99353,
+        4.05307
+      ],
+      "worst_color_change": -3.7688,
+      "worst_fixed_iou_change": 0.0,
+      "observed": 0.9031
+    }
+  },
+  "animatedmen__Male_Shirt": {
+    "model": {
+      "cut": null,
+      "before": [
+        0.81786,
+        0.92601,
+        16.36932
+      ],
+      "after": [
+        0.81786,
+        0.92601,
+        8.37273
+      ],
+      "worst_color_change": -2.4437,
+      "worst_fixed_iou_change": 0.0,
+      "observed": 0.9176
+    }
+  },
+  "farmanimal__Llama": {
+    "model": {
+      "cut": null,
+      "before": [
+        0.86183,
+        0.95035,
+        15.05291
+      ],
+      "after": [
+        0.86183,
+        0.95035,
+        7.39616
+      ],
+      "worst_color_change": -2.7286,
+      "worst_fixed_iou_change": 0.0,
+      "observed": 0.9179
+    }
+  },
+  "cars__SUV": {
+    "model": {
+      "cut": null,
+      "before": [
+        0.89594,
+        0.94918,
+        39.904
+      ],
+      "after": [
+        0.89594,
+        0.94918,
+        17.62062
+      ],
+      "worst_color_change": -14.1844,
+      "worst_fixed_iou_change": 0.0,
+      "observed": 0.6861
+    }
+  },
+  "furniture__Chair": {
+    "model": {
+      "cut": 0.055,
+      "before": [
+        0.69891,
+        0.89254,
+        27.58883
+      ],
+      "after": [
+        0.85422,
+        0.90756,
+        9.39343
+      ],
+      "worst_color_change": -8.9665,
+      "worst_fixed_iou_change": -0.04508,
+      "observed": 0.7859
+    },
+    "model-lod1": {
+      "cut": 0.055,
+      "before": [
+        0.69863,
+        0.89212,
+        27.62488
+      ],
+      "after": [
+        0.85536,
+        0.90891,
+        9.32404
+      ],
+      "worst_color_change": -8.9617,
+      "worst_fixed_iou_change": -0.04508,
+      "observed": 0.7874
+    },
+    "model-lod2": {
+      "cut": 0.055,
+      "before": [
+        0.69904,
+        0.89272,
+        27.6069
+      ],
+      "after": [
+        0.85246,
+        0.90924,
+        9.40915
+      ],
+      "worst_color_change": -9.1577,
+      "worst_fixed_iou_change": -0.04517,
+      "observed": 0.7983
+    }
+  },
+  "cutemonsters__Bee": {
+    "model": {
+      "cut": null,
+      "before": [
+        0.79445,
+        0.98779,
+        20.88378
+      ],
+      "after": [
+        0.79445,
+        0.98779,
+        7.17995
+      ],
+      "worst_color_change": -8.784,
+      "worst_fixed_iou_change": 0.0,
+      "observed": 0.8524
+    }
+  },
+  "animatedmen__Male_Suit": {
+    "model": {
+      "cut": null,
+      "before": [
+        0.79334,
+        0.91273,
+        15.58096
+      ],
+      "after": [
+        0.79334,
+        0.91273,
+        8.18281
+      ],
+      "worst_color_change": -0.9193,
+      "worst_fixed_iou_change": 0.0,
+      "observed": 0.9004
+    }
+  },
+  "farmanimal__Pig": {
+    "model": {
+      "cut": null,
+      "before": [
+        0.83542,
+        0.96128,
+        18.50091
+      ],
+      "after": [
+        0.83542,
+        0.96128,
+        9.19775
+      ],
+      "worst_color_change": -4.9822,
+      "worst_fixed_iou_change": 0.0,
+      "observed": 0.7997
+    }
+  },
+  "cars__SportsCar": {
+    "model": {
+      "cut": null,
+      "before": [
+        0.89807,
+        0.95587,
+        30.67849
+      ],
+      "after": [
+        0.89807,
+        0.95587,
+        11.70236
+      ],
+      "worst_color_change": -11.8955,
+      "worst_fixed_iou_change": 0.0,
+      "observed": 0.6645
+    }
+  }
+}
