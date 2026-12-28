@@ -249,7 +249,21 @@ def eye_depth(views, anchors):
     return float(np.mean(shifts)), direction
 
 
-def adjust_depth(mesh, views, anchors, records, transform, factor):
+def reframed(source, target, views):
+    """Predict the centered diagonal fit used by render_beta without refitting references."""
+    ratio = np.linalg.norm(source.extents) / np.linalg.norm(target.extents)
+    out = {}
+    for role, (matrix, ref) in views.items():
+        new = matrix.copy()
+        new[:3, :3] *= ratio
+        new[:3, 3] = -new[:3, :3] @ target.bounds.mean(0)
+        out[role] = (new, ref)
+    return out
+
+
+def adjust_depth(
+    mesh, views, anchors, records, transform, factor, *, width_in_spans=None
+):
     from private_studio.silhouette import geometry
 
     fit = eye_depth(views, anchors)
@@ -266,6 +280,11 @@ def adjust_depth(mesh, views, anchors, records, transform, factor):
     pixels = (vertices @ matrix[:2, :3].T + matrix[:2, 3]) * [256, -256] + 255.5
     relative = (pixels - (a + b) * 0.5) / span
     radial = np.exp(-0.5 * ((relative / [1.0, 0.85]) ** 2).sum(1))
+    if width_in_spans is not None:
+        if not 0.2 <= width_in_spans <= 0.8:
+            raise ValueError("Invalid landmark radius")
+        distances = [np.sum(((pixels - c) / span) ** 2, axis=1) for c in (a, b)]
+        radial = np.exp(-0.5 * np.minimum(*distances) / width_in_spans**2)
     depth = vertices @ axis
     width = np.ptp(depth)
     if width < 1e-8:

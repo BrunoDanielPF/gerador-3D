@@ -21,7 +21,7 @@ from scripts.beta_faces import (
     patches,
     guard,
 )
-from private_studio.face_match import adjust_depth, eye_depth
+from private_studio.face_match import adjust_depth, eye_depth, reframed
 from private_studio.silhouette import align, metrics, geometry
 import trimesh
 
@@ -53,10 +53,10 @@ def final_gate(scores, regions):
     )
 
 
-def main():
+def main(local=False):
     report = {}
     selected = {}
-    check.BASE = BASE / "depth"
+    check.BASE = BASE / ("local-depth" if local else "depth")
     check.VIEW = check.BASE / "godot"
     for key in CASES:
         folder = HOME / "jobs" / key
@@ -71,13 +71,27 @@ def main():
         base = metrics(mesh, views)
         changes = {}
         trials = {}
-        for factor in [0.35, 0.65, 1.0]:
-            trial = adjust_depth(mesh, views, anchors, records, trans["front"], factor)
+        options = (
+            [(w, f) for w in [0.22, 0.30, 0.42, 0.56] for f in [0.20, 0.35, 0.50, 0.65]]
+            if local
+            else [(None, f) for f in [0.35, 0.65, 1.0]]
+        )
+        for width, factor in options:
+            label = f"{width}/{factor}" if local else factor
+            trial = adjust_depth(
+                mesh,
+                views,
+                anchors,
+                records,
+                trans["front"],
+                factor,
+                width_in_spans=width,
+            )
             if trial is None:
                 continue
-            score = metrics(trial, views)
-            changes[factor] = [score[r]["iou"] - base[r]["iou"] for r in ANGLES]
-            trials[factor] = trial
+            score = metrics(trial, reframed(mesh, trial, views) if local else views)
+            changes[label] = [score[r]["iou"] - base[r]["iou"] for r in ANGLES]
+            trials[label] = trial
         winner = choose(changes)
         report[key] = dict(depth=fit[0], changes=changes, winner=winner)
         if not winner:
@@ -127,10 +141,11 @@ def main():
                 regions=regions,
                 passed=final_gate(scores[key], regions),
             )
-    (ROOT / "docs/experimentos/eye-depth.json").write_text(
+    filename = "local-eye-depth.json" if local else "eye-depth.json"
+    (ROOT / "docs/experimentos" / filename).write_text(
         json.dumps(report, indent=2) + "\n", encoding="utf8"
     )
 
 
 if __name__ == "__main__":
-    main()
+    main("--local" in sys.argv)

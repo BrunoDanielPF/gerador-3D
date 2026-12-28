@@ -1,0 +1,214 @@
+{
+  "cars__Taxi": {
+    "result": {
+      "id": "cars__Taxi",
+      "stage": "review",
+      "technical": true,
+      "seconds": 205.9,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "c7238ab9cd90894238e89713bef5eb2c4edf8b9f327575035f4ea645dead1e87",
+      "godot": true,
+      "motion": true,
+      "elapsed": 213.5
+    },
+    "review": {
+      "model_sha256": "c7238ab9cd90894238e89713bef5eb2c4edf8b9f327575035f4ea645dead1e87",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": true
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": true
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": true
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": true
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": true
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": true
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": true
+        }
+      },
+      "notes": "Rodas giram com pivôs fixos e retorno ao repouso, mas a superfície oscila. Pintura do teto, letreiro, pneus e lanternas duplicada ou fora de posição."
+    }
+  },
+  "furniture__CoffeeTable": {
+    "result": {
+      "id": "furniture__CoffeeTable",
+      "stage": "review",
+      "technical": true,
+      "seconds": 196.1,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "88e8ff456711a218834e6c600df253cb1cf213b5ffba5531c12a06d8b79c6283",
+      "godot": true,
+      "motion": false,
+      "elapsed": 204.1
+    },
+    "review": {
+      "model_sha256": "88e8ff456711a218834e6c600df253cb1cf213b5ffba5531c12a06d8b79c6283",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        }
+      },
+      "notes": "Faixas marrons atravessam o tampo e as pernas. Falta definição na divisão do tampo e da base."
+    }
+  },
+  "cutemonsters__Crab": {
+    "result": {
+      "id": "cutemonsters__Crab",
+      "stage": "review",
+      "technical": true,
+      "seconds": 219.9,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "e424e74cffc153b33d1758ea1cc52111ae0a53b926b6ed7aa49ad467b03c9029",
+      "godot": true,
+      "motion": false,
+      "elapsed": 228.8
+    },
+    "review": {
+      "model_sha256": "e424e74cffc153b33d1758ea1cc52111ae0a53b926b6ed7aa49ad467b03c9029",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Olhos e sobrancelhas repetidos, falhas nas patas e na lateral."
+    }
+  }
+}

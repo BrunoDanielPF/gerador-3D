@@ -167,3 +167,39 @@ Apenas o morcego passou na seleção interna, com 65% do deslocamento estimado. 
 O [relatório de profundidade](experimentos/eye-depth.json) separa a intensidade escolhida internamente em `winner` da aprovação após exportação em `passed`. O valor zero de `winner` indica que a malha original foi mantida. As medições locais desse relatório comparam original, correspondência sem ajuste de profundidade e correspondência após o ajuste.
 
 Para reproduzir o ensaio após a revisão inicial dos modelos, executar `python scripts/beta_faces.py` e depois `python scripts/beta_eye_depth.py`. As imagens de comparação ficam em `data/experiments/face-match/owner/` e `data/experiments/face-match/depth/`. As detecções são reutilizadas por identificador apenas para a amostra congelada. Uma amostra nova requer uma pasta de trabalho separada.
+
+## Profundidade local com textura preservada
+
+A câmera do ensaio usa o centro da caixa do objeto e a extensão da diagonal para enquadrar cada modelo. A alteração de profundidade muda ambos, mesmo que o deslocamento dos vértices siga a direção da câmera frontal. A seleção interna passou a simular esse efeito mantendo as referências fixas. A influência da deformação diminui conforme a distância projetada ao olho mais próximo. Os raios são expressos em frações do intervalo entre os olhos.
+
+A [busca inicial](experimentos/local-eye-depth.json) cruzou quatro raios e quatro intensidades em cada um dos quatro personagens. Oito variantes do morcego e cinco do alienígena passaram pela seleção de silhueta. Nenhuma combinação da abelha ou do cacto passou. As 13 geometrias elegíveis foram exportadas de duas maneiras e medidas novamente após carregamento no Godot.
+
+| Método | Morcego | Alienígena |
+| --- | ---: | ---: |
+| [Reprojetar após a deformação](experimentos/depth-retry.json) | 0 de 8 | 0 de 5 |
+| [Preservar a pintura facial calculada antes da deformação](experimentos/depth-frozen.json) | 2 de 8 | 0 de 5 |
+
+A segunda estratégia preserva a textura e as coordenadas UV da variante com correspondência e prioridade frontal. A seleção exige aprovação da silhueta, da cor e dos contornos nas oito câmeras e nas regiões faciais. Entre as variantes elegíveis, vence a de maior ganho médio de silhueta. As duas aprovações pertencem ao mesmo objeto de desenvolvimento e não contam como aprovações da amostra independente.
+
+| Medida do morcego | Original | Raio 0,30 e intensidade 0,65 |
+| --- | ---: | ---: |
+| Sobreposição frontal | 93,533% | 93,534% |
+| Sobreposição média | 85,98% | 86,87% |
+| Erro de cor em nove regiões faciais | 20,58 | 14,51 |
+| Bordas desalinhadas nas nove regiões | 67,7% | 46,8% |
+
+O segundo olho na testa deixou de aparecer nas diagonais avaliadas. A projeção lateral do olho ainda parece rasa e há marcas próximas das asas. A verificação cobre o GLB estático principal. A geração padrão permanece inalterada.
+
+Para reproduzir, executar `python scripts/beta_eye_depth.py --local`, `python scripts/beta_depth_retry.py` e `python scripts/beta_depth_retry.py --keep-uv` após o ensaio de correspondências. A comparação local fica em `data/experiments/face-match/retry-frozen/comparison.png`.
+
+## Inspeção dos casos 23 a 25
+
+O [táxi, a mesa e o caranguejo](experimentos/beta-23-25.json) abriram no Godot. O táxi apresenta transferência de cor entre vidros, carroceria e rodas. A mesa apresenta faixas marrons atravessando o tampo. O caranguejo apresenta duplicação dos olhos e das sobrancelhas. Nos primeiros 25 casos da versão congelada, cinco por categoria, todos reprovaram em pintura.
+
+### Movimento do táxi
+
+O ensaio de movimento compara o pacote original com uma cópia após o refinamento dos pneus e o preenchimento de pintura do estúdio privado. Os seis clipes foram verificados no Godot em 33 posições por nível e pacote. A rotação dos quatro ossos das rodas manteve os pivôs e retornou ao repouso. O GIF compara 24 instantes do nível principal. A conferência visual do movimento considerou as oito vistas.
+
+No nível principal, a variação do raio de apoio dos pneus traseiros caiu de 9,70 para 7,31 mm à esquerda e de 9,52 para 7,47 mm à direita. Os pneus dianteiros permaneceram com 19,88 e 19,28 mm de variação. A proporção entre oscilação e raio ultrapassou o limite de 12% da correção. Ainda há pintura da carroceria nos pneus. O preenchimento permanece experimental. [Medidas por roda e nível](experimentos/taxi-motion.json).
+
+O comando `python scripts/beta_wheel_review.py` prepara a cópia, verifica os pacotes e produz `data/experiments/taxi/audit/comparison.gif` e `poses.png`. As mídias permanecem locais.

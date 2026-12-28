@@ -2,7 +2,7 @@ import numpy as np
 from private_studio.face_match import front_landmarks, links, remap, candidates
 from scripts.beta_faces import guard, local_scores
 from scripts.beta_eye_depth import final_gate
-from private_studio.face_match import eye_depth
+from private_studio.face_match import eye_depth, reframed
 
 
 def landmark(x, y=220, w=50, kind="eye"):
@@ -103,3 +103,22 @@ def test_depth_needs_two_consistent_disparities():
     assert eye_depth(views, anchors) is None
     del anchors["front_right"]
     assert eye_depth(views, anchors) is None
+
+
+def test_reframing_matches_centered_godot_bounds_without_moving_reference():
+    import trimesh
+
+    source = trimesh.creation.box(extents=[2, 1, 1])
+    target = trimesh.creation.box(extents=[2, 1, 0.8])
+    target.apply_translation([0.1, 3.0, -0.1])
+    matrix = np.eye(4)
+    matrix[:3, :3] *= 2 / np.linalg.norm(source.extents)
+    ref = np.zeros((4, 4, 4))
+    adjusted, image = reframed(source, target, {"front": (matrix, ref)})["front"]
+    assert image is ref
+    projected = target.vertices @ adjusted[:3, :3].T + adjusted[:3, 3]
+    expected = (
+        (target.vertices - target.bounds.mean(0)) * 2 / np.linalg.norm(target.extents)
+    )
+    np.testing.assert_allclose(projected, expected)
+    np.testing.assert_array_equal(matrix[:3, 3], np.zeros(3))
