@@ -65,3 +65,25 @@ O amostrador multivista inicia as regiões sem cor disponível com RGB (165, 107
 | Baú | 22,89 | 6,41 | 58.736 de 201.073 |
 
 Os pontos observados são preservados. A melhoria em faces ocultadas artificialmente ainda precisa ser confirmada em regiões extensas e transições entre materiais. O lote v1 conserva a geração original.
+
+## Continuidade na superfície e conferência por ângulo
+
+Os [cinco registros do piloto](experimentos/beta-piloto.json) incluem as avaliações originais das oito vistas. No objeto, surgiram lacunas no colchão e na cabeceira. Na criatura, surgiram manchas nas antenas e no corpo, além de marcas duplicadas na região dos olhos. As cinco primeiras tentativas reprovaram em pintura. As tentativas permanecem no denominador de 100.
+
+O ensaio em `scripts/beta_paint_trial.py --pilot` compara cópias estáticas de quatro controles anteriores em três níveis de detalhe e dos cinco primeiros modelos do lote no nível principal. As revisões do piloto servem para diagnóstico após a geração. Qualquer versão modificada precisa de outro conjunto independente antes de confirmar generalização.
+
+![Entrada, exportação original e proposta combinada](images/beta-superficie.png)
+
+A terceira coluna mostra a proposta combinada antes do filtro de qualidade. O método propaga a cor entre faces conectadas, penaliza mudanças abruptas de direção e respeita identificadores de peças quando disponíveis. As oito vistas fornecem evidência adicional em regiões de cor estável após verificação de profundidade. A correção se restringe a lacunas identificadas pelo mapa de observação que ainda têm a cor padrão. O teste reabre cada GLB e compara vértices, faces, UVs e textura com os dados de exportação.
+
+| Modelo | Erro de cor original | Proposta combinada | Escolha após conferir as oito vistas |
+|---|---:|---:|---|
+| Humano | 15,66 | 15,21 | Original |
+| Vaca | 48,40 | 43,93 | Original |
+| Carro | 28,85 | 28,19 | Original |
+| Cama | 14,33 | 10,98 | Original |
+| Criatura | 11,73 | 7,84 | Combinada |
+
+A seleção exige redução média do erro absoluto de cor superior a 0,001 em escala de 0 a 255. O aumento máximo permitido por vista é 0,05 em cor, 0,006 na fração de bordas desalinhadas e 0,01 no desvio de contraste. Os dois últimos limites médios são 0,001 e 0,002. A cama melhorou a cor em todos os ângulos, mas a fração de bordas desalinhadas aumentou 0,1439 na diagonal frontal direita. O controle manteve o original.
+
+Nos três níveis do gato e da capivara, a variante apoiada apenas nas regiões confirmadas pelas vistas foi selecionada. No pescador e no baú permaneceram os originais. Entre as 17 malhas, sete receberam uma alternativa e dez permaneceram iguais. O Godot abriu os 17 GLBs selecionados com textura e UVs. Os resultados estão em [medidas por nível, variante e ângulo](experimentos/surface-repair.json), na ordem frontal, frontal esquerda, esquerda, traseira esquerda, traseira, traseira direita, direita e frontal direita. Cada linha contém erro de cor, fração de bordas desalinhadas e razão de contraste. A validação destas cópias não altera as notas originais, os pacotes animados ou o gerador padrão.

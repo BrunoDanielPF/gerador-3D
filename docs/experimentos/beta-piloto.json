@@ -1,0 +1,358 @@
+{
+  "animatedmen__Male_Casual": {
+    "result": {
+      "id": "animatedmen__Male_Casual",
+      "stage": "missing-motion",
+      "technical": false,
+      "seconds": 219.5,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "52393c01f123c2f4db5ad4fda7673cdadc953d81d86c2f16813dad351b524d09",
+      "godot": true,
+      "motion": false,
+      "elapsed": 227.8
+    },
+    "review": {
+      "model_sha256": "52393c01f123c2f4db5ad4fda7673cdadc953d81d86c2f16813dad351b524d09",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        }
+      },
+      "notes": "No motion; paint on shoulders and legs"
+    }
+  },
+  "cars__Cop": {
+    "result": {
+      "id": "cars__Cop",
+      "stage": "review",
+      "technical": true,
+      "seconds": 213.6,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "d054f67664f50219647417c28cb955ca8aa4db7232d9f32f470fe45e15a13f24",
+      "godot": true,
+      "motion": true,
+      "elapsed": 224.0
+    },
+    "review": {
+      "model_sha256": "d054f67664f50219647417c28cb955ca8aa4db7232d9f32f470fe45e15a13f24",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": true
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": true
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": true
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": true
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": true
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": true
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": true
+        }
+      },
+      "notes": "Four-wheel rotation checked in Godot at 33 poses per level. Missing paint on roof, lights and tires."
+    }
+  },
+  "cutemonsters__Alien": {
+    "result": {
+      "id": "cutemonsters__Alien",
+      "stage": "review",
+      "technical": true,
+      "seconds": 246.0,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "d36f058708cf067bb04e5771597c7071dd45ed704ec24bc1d88b617511af3a4d",
+      "godot": true,
+      "motion": false,
+      "elapsed": 256.9
+    },
+    "review": {
+      "model_sha256": "d36f058708cf067bb04e5771597c7071dd45ed704ec24bc1d88b617511af3a4d",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Brown on antennae and body; arms joined to body, extra brow marks"
+    }
+  },
+  "farmanimal__Cow": {
+    "result": {
+      "id": "farmanimal__Cow",
+      "stage": "review",
+      "technical": true,
+      "seconds": 200.8,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "7d2b232c88968611147a0bf5742daa2e52611f89ef59d54ae439513355b4ea3e",
+      "godot": true,
+      "motion": false,
+      "elapsed": 210.6
+    },
+    "review": {
+      "model_sha256": "7d2b232c88968611147a0bf5742daa2e52611f89ef59d54ae439513355b4ea3e",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Brown on legs and belly; displaced muzzle texture"
+    }
+  },
+  "furniture__Bed": {
+    "result": {
+      "id": "furniture__Bed",
+      "stage": "review",
+      "technical": true,
+      "seconds": 202.5,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "80b8c363a133f596ad12d8fe93acaf92f2615fdf79d13c91c5bf9b031be4a3e6",
+      "godot": true,
+      "motion": false,
+      "elapsed": 212.2
+    },
+    "review": {
+      "model_sha256": "80b8c363a133f596ad12d8fe93acaf92f2615fdf79d13c91c5bf9b031be4a3e6",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Brown on mattress and bedposts, distorted front base"
+    }
+  }
+}

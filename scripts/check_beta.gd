@@ -41,6 +41,8 @@ func check_mesh(path: String, motion: bool) -> bool:
 func _initialize():
     var args = OS.get_cmdline_user_args()
     var files = ["model.glb", "model-lod1.glb", "model-lod2.glb"]
+    if args[1] == "primary":
+        files = ["model.glb"]
     if args[1] == "motion":
         files.append_array(["motion-0.glb", "motion-1.glb", "motion-2.glb"])
     for file in files:
