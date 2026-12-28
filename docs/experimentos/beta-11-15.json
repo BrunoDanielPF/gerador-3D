@@ -1,0 +1,358 @@
+{
+  "animatedmen__Male_Shirt": {
+    "result": {
+      "id": "animatedmen__Male_Shirt",
+      "stage": "missing-motion",
+      "technical": false,
+      "seconds": 189.1,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "fedc3e87e2e8c3f3196836f5908f3ba5061090edb16dc3b7b9b88c00d0e5e7e0",
+      "godot": true,
+      "motion": false,
+      "elapsed": 197.2
+    },
+    "review": {
+      "model_sha256": "fedc3e87e2e8c3f3196836f5908f3ba5061090edb16dc3b7b9b88c00d0e5e7e0",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        }
+      },
+      "notes": "Projeção da manga e do braço no tronco, faixas na calça e falha na geração do movimento."
+    }
+  },
+  "farmanimal__Llama": {
+    "result": {
+      "id": "farmanimal__Llama",
+      "stage": "review",
+      "technical": true,
+      "seconds": 196.3,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "ef3bfc8036d21ca4b28ad8df895a44371d7db3f8ee76a96736e539415a6d6247",
+      "godot": true,
+      "motion": false,
+      "elapsed": 204.6
+    },
+    "review": {
+      "model_sha256": "ef3bfc8036d21ca4b28ad8df895a44371d7db3f8ee76a96736e539415a6d6247",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Lacunas nas patas e na face, cascos mal definidos nas diagonais."
+    }
+  },
+  "cars__SUV": {
+    "result": {
+      "id": "cars__SUV",
+      "stage": "review",
+      "technical": true,
+      "seconds": 196.2,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "dd4f715cf6754da8913a63824e8156e923a7cdd0e1acc2627068706584ef2f2a",
+      "godot": true,
+      "motion": true,
+      "elapsed": 205.2
+    },
+    "review": {
+      "model_sha256": "dd4f715cf6754da8913a63824e8156e923a7cdd0e1acc2627068706584ef2f2a",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        }
+      },
+      "notes": "Faixas no teto e nas rodas, lanternas duplicadas atrás e faróis deslocados."
+    }
+  },
+  "furniture__Chair": {
+    "result": {
+      "id": "furniture__Chair",
+      "stage": "review",
+      "technical": true,
+      "seconds": 189.8,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "1bfde038ae9ed033adb268bbcad1af4dce683841796946e2c3ca3a6be1c52aee",
+      "godot": true,
+      "motion": false,
+      "elapsed": 197.7
+    },
+    "review": {
+      "model_sha256": "1bfde038ae9ed033adb268bbcad1af4dce683841796946e2c3ca3a6be1c52aee",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Encosto extra na frente do assento e faces internas marrons."
+    }
+  },
+  "cutemonsters__Bee": {
+    "result": {
+      "id": "cutemonsters__Bee",
+      "stage": "review",
+      "technical": true,
+      "seconds": 200.8,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "5d5a6f5c0668db6ec8a550c0635bb086b8294a82876eb34e7cd8c03f32ce2cdc",
+      "godot": true,
+      "motion": false,
+      "elapsed": 209.1
+    },
+    "review": {
+      "model_sha256": "5d5a6f5c0668db6ec8a550c0635bb086b8294a82876eb34e7cd8c03f32ce2cdc",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Faixas em antenas, asas e corpo. Asas engrossadas e manchas junto aos olhos."
+    }
+  }
+}

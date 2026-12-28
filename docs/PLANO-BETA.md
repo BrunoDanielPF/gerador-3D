@@ -66,5 +66,6 @@ Cada caso precisa passar em todos os critérios aplicáveis. Uma avaliação inc
 - [x] Autenticação e isolamento de projetos, histórico, originais, diagnósticos e downloads. Testar com duas contas e acesso anônimo.
 - [x] Fila com limites por usuário, exclusão mútua da GPU, cancelamento e recuperação após reinício.
 - [x] Monitoramento de falhas, duração e recursos sem registrar imagens ou credenciais.
-- [ ] Inventário de licenças de código e pesos, política de privacidade, retenção e exclusão de dados. Registrar pendências antes de distribuir.
+- [x] [Inventário de código e pesos e pendências de distribuição](../THIRD_PARTY_NOTICES.md), [privacidade, retenção e exclusão de dados](ESTUDIO-PRIVADO.md#dados-e-retenção). O levantamento não autoriza a distribuição.
+- [ ] Conferir mídias públicas, direitos de uso e termos dos binários e pesos pendentes antes da distribuição.
 - [x] [Instalação simplificada](ESTUDIO-PRIVADO.md#instalação-e-acesso), diagnóstico de requisitos e teste em ambiente limpo.

@@ -6,6 +6,8 @@ O Forma Local transforma uma imagem ou uma prancha de oito vistas em um modelo 3
 
 ## Estúdio privado local
 
+Em **Projetos**, cada pessoa pode excluir os próprios projetos e encerrar a conta com a chave de acesso. A exclusão da conta encerra todas as sessões. [Retenção de dados e limites da exclusão](docs/ESTUDIO-PRIVADO.md#dados-e-retenção).
+
 Nas exportações de oito vistas para jogos, o estúdio pode oferecer uma segunda pintura para preencher áreas sem referência visível. O original continua selecionado por padrão. Cada versão tem prévia e pacote próprios. [Comparação de nove modelos e limites de uso](docs/PINTURA-LACUNAS.md).
 
 O [modo privado 3D](docs/ESTUDIO-PRIVADO.md) reúne contas por chave de acesso, projetos com histórico, fila persistente e métricas por conta. O comando `./estudio-privado.ps1 -Diagnostico` verifica os requisitos locais. A biblioteca deste modo fica separada da instalação individual.

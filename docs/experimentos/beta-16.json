@@ -1,0 +1,78 @@
+{
+  "animatedmen__Male_Suit": {
+    "result": {
+      "id": "animatedmen__Male_Suit",
+      "stage": "missing-motion",
+      "technical": false,
+      "seconds": 187.1,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "6135f01f8d2a07e0e6ccd27392c88ebbcdcb3d68706fe6ebec9d80d244e56615",
+      "godot": true,
+      "motion": false,
+      "elapsed": 194.2
+    },
+    "review": {
+      "model_sha256": "6135f01f8d2a07e0e6ccd27392c88ebbcdcb3d68706fe6ebec9d80d244e56615",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        }
+      },
+      "notes": "Faltou o clipe solicitado. Cor de preenchimento na calça e no cabelo, braço projetado no tronco nas laterais."
+    }
+  }
+}

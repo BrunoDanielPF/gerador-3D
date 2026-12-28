@@ -19,6 +19,8 @@ Cada conta recebe uma chave aleatória exibida no terminal durante a criação. 
 
 ## Dados e retenção
 
+As sessões expiram após oito horas. O login remove registros de sessões expiradas. **Sair** revoga a sessão atual. Em **Projetos → Excluir minha conta**, a chave da própria conta confirma a remoção do cadastro e de todas as sessões. É necessário excluir os projetos primeiro. A operação não garante apagamento forense de arquivos, páginas do SQLite, cópias externas ou dados já abertos em outros navegadores.
+
 - O modo privado usa `data/private`, excluído do Git. A base SQLite contém nomes de contas, resumos das chaves e sessões, nomes dos projetos, estado e duração das gerações, categoria de falha e pico de memória quando disponível.
 - Cada importação cria um projeto. Gerações sobre a mesma imagem formam o histórico. Originais processados, referências, diagnósticos, parâmetros e arquivos para Godot ficam na máquina até exclusão. Não existe expiração automática dos projetos.
 - Em **Projetos**, expandir **Excluir projeto** e confirmar. Uma tarefa ativa precisa ser cancelada primeiro. A exclusão remove o arquivo da imagem, as pastas das gerações e os registros do projeto. Downloads, backups e cópias de sincronização do sistema ficam fora dessa operação. Verificar a configuração do OneDrive quando a instalação estiver em uma pasta sincronizada.
@@ -31,7 +33,7 @@ Uma instalação executa uma geração privada por vez. A fila admite até duas 
 
 ## Limites de distribuição
 
-O [inventário de terceiros](../THIRD_PARTY_NOTICES.md) documenta os principais componentes. A revisão completa das dependências indiretas, das licenças dos pesos, dos termos de distribuição e dos direitos sobre as imagens permanece pendente. A interface autenticada cobre a reconstrução 3D. O gerador de sprites e a biblioteca legada ficam fora desse modo.
+O [inventário de terceiros](../THIRD_PARTY_NOTICES.md) registra os componentes, as revisões dos pesos e as pendências de distribuição. A interface autenticada cobre a reconstrução 3D. O gerador de sprites e a biblioteca legada ficam fora desse modo.
 
 ## Movimento de cabeça em pose T
 

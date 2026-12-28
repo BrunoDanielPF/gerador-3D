@@ -33,6 +33,43 @@ def create(c, p):
     return c.post("/api/models", json={"asset_id": p, "name": "<b>nome</b>"})
 
 
+def test_remove_account_requires_own_key_and_no_projects(studio):
+    c, s = studio
+    key = s.invite("A")
+    other = s.invite("B")
+    foreign = s.login(other)
+    session = s.login(key)
+    route = "/account/delete"
+    assert c.post(route, data={"key": key}).status_code == 401
+    c.post("/login", data={"key": key})
+    assert c.post(route, data={"key": other}).status_code == 403
+    project = upload(c)
+    assert c.post(route, data={"key": key}).status_code == 409
+    assert s.user(session)
+    assert c.post(f"/projects/{project}/delete").status_code == 200
+    assert c.post(route, data={"key": key}).status_code == 200
+    assert not s.user(session) and not s.login(key) and s.user(foreign)
+    assert c.get("/projects").status_code == 401
+
+
+def test_upload_failure_removes_partial_image(studio, monkeypatch):
+    c, s = studio
+    enter(c, s, "test")
+    original = Image.Image.save
+
+    def fail(image, path, *args, **kwargs):
+        if isinstance(path, io.BytesIO):
+            return original(image, path, *args, **kwargs)
+        path.write_bytes(b"partial")
+        raise OSError("disk full")
+
+    monkeypatch.setattr(Image.Image, "save", fail)
+    with pytest.raises(OSError):
+        upload(c)
+    assert not list((s.home / "assets").iterdir())
+    assert c.get("/api/projects").json() == []
+
+
 def test_access(studio):
     c, s = studio
     assert c.get("/api/projects").status_code == 401

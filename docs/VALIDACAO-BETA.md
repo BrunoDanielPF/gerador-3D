@@ -91,3 +91,11 @@ Nos três níveis do gato e da capivara, a variante apoiada apenas nas regiões 
 ## Segunda rodada de inspeção
 
 Os [casos 6 a 10](experimentos/beta-06-10.json) abriram no Godot. As oito vistas do segundo humano, cavalo, sedã, estante e morcego mostraram cor de preenchimento em áreas visíveis. No humano e no sedã o clipe exigido também ficou ausente. O morcego apresentou marcas duplicadas junto aos olhos. As dez primeiras gerações do protocolo v1 reprovaram em pintura. A análise das cópias corrigidas permanece separada do resultado inicial.
+
+## Limite da primeira versão
+
+O [16º modelo](experimentos/beta-16.json) abriu no Godot, mas ficou sem o clipe solicitado e mostrou falhas na calça, no cabelo e na projeção dos braços. Com 16 reprovações, a pontuação máxima da versão congelada passou a 84/100, abaixo da meta de 85/100. A execução dos demais casos serve ao diagnóstico por categoria. A avaliação da próxima versão exigirá outras 100 referências inéditas. As variantes corrigidas e as revisões da primeira rodada permanecem separadas.
+
+## Terceira rodada de inspeção
+
+Os [casos 11 a 15](experimentos/beta-11-15.json) abriram no Godot. A maior dimensão ficou entre 1,9999 e 2,0009 metros. As 40 vistas apresentaram problemas de pintura. A camiseta recebeu trechos do braço, as patas da lhama perderam a cor, o SUV apresentou lanternas duplicadas e as antenas da abelha ficaram manchadas. O humano também ficou sem o movimento solicitado. Na cadeira, a lateral revelou uma segunda parede vertical diante do assento. A correção de textura isolada conserva essa geometria indevida.

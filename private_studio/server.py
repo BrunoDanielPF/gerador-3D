@@ -16,7 +16,7 @@ from starlette.middleware.trustedhost import TrustedHostMiddleware
 from filelock import FileLock
 from PIL import Image, ImageOps, UnidentifiedImageError
 from app import models3d, gpu
-from .store import Store, TTL, HOME
+from .store import Store, TTL, HOME, digest
 from .queue import Queue, ROOT
 
 COOKIE = "forma_private"
@@ -144,7 +144,30 @@ def build(home=HOME, *, run_queue=True):
                     <form method="post" action="/projects/{previous}/delete"><p>Excluir a imagem, todas as tentativas e os arquivos de {html.escape(row["name"])}?</p>
                     <button class="button small">Excluir definitivamente</button></form></details>""")
             items.append("<p>" + title + "</p>")
+        items.append("""<hr><details><summary>Excluir minha conta</summary>
+          <p>Exclua primeiro todos os projetos. A exclusão da conta apaga o cadastro e encerra todas as sessões. Downloads e backups ficam fora dessa operação.</p>
+          <form method="post" action="/account/delete">
+          <label>Confirme sua chave de acesso <input type="password" name="key" required maxlength="100" autocomplete="off"></label>
+          <button class="button small">Excluir conta definitivamente</button></form></details>""")
         return page("Meus projetos", "".join(items))
+
+    @app.post("/account/delete")
+    def delete_account(
+        request: Request, key: str = Form(..., max_length=100), owner=Depends(current)
+    ):
+        with store.db() as db:
+            if not db.execute(
+                "SELECT 1 FROM accounts WHERE id=? AND credential=?",
+                (owner, digest(key.strip())),
+            ).fetchone():
+                raise HTTPException(403, "Chave inválida.")
+            if db.execute("SELECT 1 FROM projects WHERE owner=?", (owner,)).fetchone():
+                raise HTTPException(
+                    409, "Exclua seus projetos antes de remover a conta."
+                )
+            db.execute("DELETE FROM sessions WHERE owner=?", (owner,))
+            db.execute("DELETE FROM accounts WHERE id=?", (owner,))
+        return logout(request)
 
     @app.post("/projects/{key}/delete")
     def delete_project(key: str, owner=Depends(current)):
@@ -207,7 +230,6 @@ def build(home=HOME, *, run_queue=True):
                 image = ImageOps.exif_transpose(im).convert("RGBA")
                 image.thumbnail((2048, 2048))
                 image.info.clear()
-                image.save(path)
         except (
             UnidentifiedImageError,
             Image.DecompressionBombError,
@@ -215,11 +237,20 @@ def build(home=HOME, *, run_queue=True):
             ValueError,
         ):
             raise HTTPException(400, "Imagem inválida.")
-        with store.db() as db:
-            db.execute(
-                "INSERT INTO projects VALUES(?,?,?,?)",
-                (key, owner, (file.filename or "Projeto")[:96], time.time()),
-            )
+        try:
+            with store.db() as db:
+                if not db.execute(
+                    "SELECT 1 FROM accounts WHERE id=?", (owner,)
+                ).fetchone():
+                    raise HTTPException(401, "Conta indisponível.")
+                db.execute(
+                    "INSERT INTO projects VALUES(?,?,?,?)",
+                    (key, owner, (file.filename or "Projeto")[:96], time.time()),
+                )
+                image.save(path)
+        except Exception:
+            path.unlink(missing_ok=True)
+            raise
         return dict(
             id=key, url=f"/assets/{key}.png", width=image.width, height=image.height
         )
