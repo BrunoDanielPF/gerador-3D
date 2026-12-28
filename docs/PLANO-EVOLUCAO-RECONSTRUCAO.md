@@ -2,7 +2,9 @@
 
 ## Prioridade atual
 
-O [estudo de peças completas](PECAS-COMPLETAS.md) avaliou reconhecimento automático, reconstrução de volumes inteiros e repintura de superfícies existentes. A próxima etapa é validar o recorte da peça antiga na malha unificada, fechar a cavidade e conferir pivô, encaixe e oclusão em vistas intermediárias antes de permitir a troca no gerador. O triciclo serve como primeiro teste de três rodas com dois eixos. Robô, rádio e baú permanecem controles contra falsas detecções.
+O [estudo do triciclo](RODAS-TRICICLO.md) validou a troca das três rodas, o fechamento do corte e a articulação em dois eixos. A próxima etapa consiste em separar caixa, banco e guidão para corrigir a pintura superior. A generalização da troca exige uma segunda prancha de triciclo, validação com ângulos reservados e detecção completa dos dois pares de rodas em veículos de quatro rodas.
+
+O [estudo de peças completas](PECAS-COMPLETAS.md) fornece os candidatos para a substituição. Robô, rádio e baú permanecem controles contra falsas detecções.
 
 A [validação de volumes independentes](VOLUMES-INDEPENDENTES.md) cobre associação de máscaras a componentes existentes nas oito vistas, reconstrução de regiões ausentes e pintura exclusiva das novas peças. A próxima validação deve identificar peças de malhas sem rótulos, medir a fidelidade da pintura nas partes originais e reduzir o custo das adições em triângulos. Preservar as comparações por vista e as verificações de movimento no Godot.
 
