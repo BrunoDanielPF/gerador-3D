@@ -14,6 +14,8 @@ A análise usa oito referências. A reconstrução inicial e a projeção princi
 
 **Ajustar orelhas, bigodes, focinho e acessórios** testa alterações independentes na malha durante a exportação. A opção experimental exige análise de cabeça e fica desligada por padrão. A validação usa as silhuetas das oito vistas e mantém a textura existente. [Comparações sem pintura e mapas de deslocamento](docs/GEOMETRIA-POR-PARTES.md).
 
+O [estudo de segmentação volumétrica](docs/VOLUMES.md) exporta máscaras frontais e GLBs com volumes fechados para inspeção. O protótipo é executado por script e preserva os modelos de jogo existentes.
+
 ## Resultados no Godot
 
 ![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/projection/godot.jpg)

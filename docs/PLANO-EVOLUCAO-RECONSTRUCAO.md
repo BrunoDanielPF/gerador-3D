@@ -420,6 +420,8 @@ A [seleção por raios](OITO-REFERENCIAS.md#seleção-inicial-por-raios) confirm
 
 ## Projeção regional e validação de pintura
 
+O [estudo volumétrico](VOLUMES.md) separou regiões fechadas a partir da superfície existente. As próximas medições devem verificar a correspondência das máscaras laterais, a continuidade das superfícies internas, as ilhas desconectadas e a transferência da pintura. A reconstrução de geometria ausente requer validação independente do teste de remontagem.
+
 O [ensaio geométrico por partes](GEOMETRIA-POR-PARTES.md) distingue deslocamentos da malha de alterações de textura. A próxima avaliação deve medir profundidade e contornos internos com máscaras locais, verificar as transições de nível em movimento e testar pranchas inéditas antes de ativar o recurso por padrão.
 
 O [ensaio de nitidez adaptativa](NITIDEZ-ADAPTATIVA.md) registra a validação de pares de rodas, a proteção de regiões frontais e a segunda tentativa localizada. O critério para ativação por padrão exige comparação direta com a projeção anterior em cada nível, com controle dos erros de cor e de contornos em vistas oblíquas e pranchas inéditas.
