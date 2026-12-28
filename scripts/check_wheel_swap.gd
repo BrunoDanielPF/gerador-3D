@@ -15,6 +15,37 @@ func check():
             return
         var scene = gltf.generate_scene(state)
         root.add_child(scene)
+        if report.get("look",false):
+            var player = scene.find_children("*","AnimationPlayer",true,false)[0]
+            player.play("Look")
+            player.pause()
+            var start = {}
+            var offsets = {}
+            var neck = scene.find_child("NeckPivot",true,false)
+            var labels = ["head","nose","eye1","eye-1","muzzle","ear1","ear-1","body"]
+            for sample in range(33):
+                player.seek(sample/16.0,true)
+                await process_frame
+                for label in labels:
+                    var obj = scene.find_child(label,true,false)
+                    var pose = obj.global_transform
+                    if sample == 0:
+                        start[label]=pose
+                        offsets[label]=neck.global_transform.affine_inverse()*pose
+                    if (sample == 32 or label=="body") and not pose.is_equal_approx(start[label]):
+                        quit(4)
+                        return
+                    if not label.begins_with("ear") and label!="body":
+                        if not (neck.global_transform.affine_inverse()*pose).is_equal_approx(offsets[label]):
+                            quit(5)
+                            return
+                    if sample==8 and label.begins_with("ear") and (neck.global_transform.affine_inverse()*pose).is_equal_approx(offsets[label]):
+                        quit(7)
+                        return
+                    if sample==8 and label!="body" and pose.is_equal_approx(start[label]):
+                        quit(6)
+                        return
+            print(key," 33 poses verified")
         if report.accepted:
             var player = scene.find_children("*","AnimationPlayer",true,false)[0]
             var wheels = ["Front", "RearLeft", "RearRight"]

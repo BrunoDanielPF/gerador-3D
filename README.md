@@ -26,9 +26,11 @@ O [refinamento volumétrico por peça](docs/VOLUMES-INDEPENDENTES.md) cria super
 
 O [estudo de peças completas](docs/PECAS-COMPLETAS.md) usa Grounding DINO e SAM locais para associar máscaras em oito vistas. A avaliação inclui 30 volumes candidatos exportados separadamente e uma correção de textura no pescador. A geração de peças permanece experimental, sem substituição automática na interface.
 
-O [estudo de substituição de rodas](docs/RODAS-TRICICLO.md) exporta um triciclo com três rodas independentes, chassi reconstruído e animação `Roll` de dois segundos. A rotina experimental é executada separadamente da interface e foi validada no Godot 4.7.1.
+O [estudo de montagem e articulação](docs/MONTAGEM-E-GESTOS.md) exporta o triciclo com caixa, banco, guidão e três rodas independentes. O clipe `Roll` preserva os eixos durante a rotação. O coelho e o urso incluem o clipe `Look` para cabeça e orelhas. Essas rotinas experimentais são executadas separadamente da interface e foram verificadas no Godot 4.7.1.
 
-![Rotação das rodas do triciclo com marcadores de inspeção](docs/images/wheel-swap/giro.gif)
+![Rotação das rodas do triciclo com marcadores de inspeção](docs/images/cargo/giro.gif)
+
+![Movimento de cabeça e orelhas nos controles sintéticos](docs/images/cargo/gestos.gif)
 
 ## Resultados no Godot
 

@@ -2,7 +2,7 @@
 
 ## Prioridade atual
 
-O [estudo do triciclo](RODAS-TRICICLO.md) validou a troca das três rodas, o fechamento do corte e a articulação em dois eixos. A próxima etapa consiste em separar caixa, banco e guidão para corrigir a pintura superior. A generalização da troca exige uma segunda prancha de triciclo, validação com ângulos reservados e detecção completa dos dois pares de rodas em veículos de quatro rodas.
+O [estudo de montagem e articulação](MONTAGEM-E-GESTOS.md) avaliou a reconstrução superior do triciclo, o encaixe de quatro rodas e os movimentos de cabeça e orelhas. As prioridades seguintes são preservar a textura nas cavidades dos para-lamas, validar o perfil de carga em uma segunda prancha com ângulos reservados e separar ombros e braços antes de animar o pescador.
 
 O [estudo de peças completas](PECAS-COMPLETAS.md) fornece os candidatos para a substituição. Robô, rádio e baú permanecem controles contra falsas detecções.
 

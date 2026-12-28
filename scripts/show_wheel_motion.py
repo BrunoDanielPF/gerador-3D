@@ -8,7 +8,7 @@ import trimesh
 from PIL import Image, ImageDraw, ImageFont
 
 
-def preview(k):
+def preview(k, run=run, docs=docs):
     path = run / k / "result.glb"
     shell, chassis, wheels = reopen(path)
     doc = gl.GLTF2.load(str(path))
