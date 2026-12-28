@@ -417,3 +417,7 @@ A [seleção por raios](OITO-REFERENCIAS.md#seleção-inicial-por-raios) confirm
 ### Auditoria da plataforma
 
 [Exportações equivalentes, alinhamento lateral e perdas por vista](AUDITORIA-PINTURA.md). A prioridade passa a ser o perfil direito do pescador e a preservação de detalhes finos. Validar com referências inéditas antes de estender o segundo ajuste lateral a outras classes. Separar a posição dos traços, a nitidez e o erro de cor. O teste com mestre fixo não cobre a variação entre sementes da inferência.
+
+## Projeção regional e validação de pintura
+
+A [avaliação por componente](PROJECAO-REGIONAL.md) cobre a seleção automática da textura, a integridade das malhas e a importação de cenas animadas. A próxima meta é medir a fidelidade em pranchas inéditas e ângulos intermediários, com avaliações separadas de olhos, focinho, acessórios e rodas. Comparar o contraste local com a referência para evitar halos e rejeitar ganhos globais que escondam duplicação de traços. Validar a geometria das regiões ocultas em um ensaio separado.

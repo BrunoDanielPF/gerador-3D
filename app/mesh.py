@@ -136,6 +136,12 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
             appearance.last_stats['head_details']=details
             if any(details.get(k,{}).get('applied') for k in ('seams','materials','surface')):
                 mesh.visual.material.baseColorTexture.save(folder/name.replace('.glb','-texture.png'))
+        if getattr(appearance,'projection_inputs',None):
+            from .regional_projection import select_projection
+            report=select_projection(mesh,*appearance.projection_inputs)
+            appearance.last_stats['regional_projection']=report
+            if report['applied']:
+                mesh.visual.material.baseColorTexture.save(folder/name.replace('.glb','-texture.png'))
         if '_TANGENT' in mesh.vertex_attributes:
             tangent=mesh.vertex_attributes['_TANGENT'].copy()
             tangent[:,:3]=trimesh.util.unitize(tangent[:,:3]@transform[:3,:3].T)

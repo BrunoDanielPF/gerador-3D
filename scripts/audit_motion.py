@@ -1,5 +1,8 @@
 from replay_paint import models, CASES, audit, meta, ROOT, json
-import zipfile, shutil
+import zipfile, shutil, sys
+
+if "--regional" in sys.argv:
+    audit = audit.parent / "projection-v1"
 
 project = audit / "game"
 project.mkdir(exist_ok=True)

@@ -92,6 +92,9 @@ def export_turnaround(mesh_y_up,references,folder,settings,geometry_stats,notify
         observed=json.loads((folder/'observations.json').read_text())
         if all(observed['sha256'].get(r)==digest(references/f'{r}.png') for r in ANGLES):
             baker.head_zones=evidence(references,observed.get('head_zones',{}))
+            if settings.get('regional_projection'):
+                from app.regional_projection import prepare
+                baker.projection_inputs=prepare(references,observed,baker.head_zones)
             if baker.head_zones:
                 from app.surface_materials import features
                 baker.head_zones['features']=features(baker.head_zones,observed)

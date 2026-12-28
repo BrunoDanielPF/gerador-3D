@@ -48,6 +48,7 @@ class Reconstruction(BaseModel):
     wheel_paint: bool=False
     preserve_thin_parts: bool=False
     head_details: bool=False
+    regional_projection: bool=False
     regional_head: bool=False
     wheel_atlas: bool=False
     frontal_owner: bool=False
@@ -72,6 +73,8 @@ class Reconstruction(BaseModel):
             raise ValueError('Pintura lateral exige as rodas da malha original.')
         if self.frontal_owner and (self.engine!='hunyuan-mv' or self.head_quality_cycle):
             raise ValueError('A projeção facial única exige multivista e ciclo de cabeça desativado.')
+        if self.regional_projection and not self.head_details:
+            raise ValueError('A projeção regional requer a análise de cabeça, roupas e acessórios.')
         if self.head_details and (self.export_mode!='game' or self.engine!='hunyuan-mv' or self.normal_maps or self.flat):
             raise ValueError('Detalhes da cabeça exigem multivista para jogos com superfície suave e sem mapa normal.')
         if self.full_lod_texture and (self.export_mode!='game' or self.engine!='hunyuan-mv'):

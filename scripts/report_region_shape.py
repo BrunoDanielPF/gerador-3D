@@ -21,6 +21,9 @@ if '--surface' in sys.argv:
 if '--audit' in sys.argv:
     RUN=RUN.parent/'audit-v1'
     out=ROOT/'docs/images/audit'
+if '--regional' in sys.argv:
+    RUN=RUN.parent/'projection-v1'
+    out=ROOT/'docs/images/projection'
 out.mkdir(exist_ok=True,parents=True)
 game=RUN/'game'
 expected=json.loads((game/'expected.json').read_text())

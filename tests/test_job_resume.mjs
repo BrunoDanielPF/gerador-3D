@@ -244,7 +244,7 @@ for(const vehicle of [false,true])test('audit preset posts production parameters
   assert.equal(body.triangles,12000);
   assert.equal(body.texture_resolution,1024);
   assert.equal(body.resolution,256);
-  for(const key of ['head_details','regional_head','frontal_owner','full_lod_texture','animated_parts','preserve_topology'])assert.equal(body[key],true,key);
+  for(const key of ['regional_projection','head_details','regional_head','frontal_owner','full_lod_texture','animated_parts','preserve_topology'])assert.equal(body[key],true,key);
   for(const key of ['coherent_parts','segmented_head','normal_maps','regular_wheels','flat','preserve_thin_parts'])assert.equal(body[key],false,key);
 });
 test('legacy multiview game output retains its reduction mode',async()=>{

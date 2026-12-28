@@ -33,7 +33,7 @@ def camera_matrices(parameters, center, fov=40):
 
 
 class SurfaceRenderer:
-    def __init__(self,mesh,clay=False,normal_pass=False,normal_mapped=False):
+    def __init__(self,mesh,clay=False,normal_pass=False,normal_mapped=False,uv_pass=False):
         self.ctx=moderngl.create_standalone_context()
         self.texture=None
         self.depth_prepass=False
@@ -60,10 +60,11 @@ class SurfaceRenderer:
                 out vec2 texture_uv;out vec3 vposition;
                 void main(){gl_Position=mvp*vec4(position,1);texture_uv=uv;vposition=position;}
             ''',fragment_shader='''#version 330
-                uniform sampler2D albedo;in vec2 texture_uv;in vec3 vposition;
+                uniform sampler2D albedo;uniform bool uv_pass;in vec2 texture_uv;in vec3 vposition;
                 layout(location=0)out vec4 appearance;layout(location=1)out vec4 world_position;
-                void main(){appearance=vec4(texture(albedo,texture_uv).rgb,1);world_position=vec4(vposition,1);}
+                void main(){appearance=vec4(texture(albedo,texture_uv).rgb,1);world_position=uv_pass?vec4(texture_uv,0,1):vec4(vposition,1);}
             ''')
+            self.program['uv_pass']=uv_pass
             image=mesh.visual.material.baseColorTexture.convert('RGB')
             self.texture=self.ctx.texture(image.size,3,np.asarray(image)[::-1].copy().tobytes())
             self.texture.filter=(moderngl.LINEAR,moderngl.LINEAR);self.program['albedo']=0

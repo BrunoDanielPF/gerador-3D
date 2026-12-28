@@ -8,9 +8,11 @@ No motor **Prancha 4 × 2**, os perfis **Personagem ou objeto** e **Veículo com
 
 A análise usa oito referências. A reconstrução inicial e a projeção principal utilizam frente, traseira e perfis. O botão **Cor original** exibe a textura sem as luzes de estúdio. As opções do formulário só alteram novas gerações. [Auditoria de fidelidade e limites](docs/AUDITORIA-PINTURA.md).
 
+**Comparar projeções e recuperar nitidez** é uma opção experimental dos dois perfis. O sistema alinha detalhes locais nas oito vistas, compara cinco pinturas com a textura de entrada e seleciona uma versão por nível de detalhe. A textura de entrada permanece quando nenhuma alternativa atende aos limites de cor, contornos e nitidez. A geometria e os pivôs permanecem intactos. [Critérios e resultados por modelo](docs/PROJECAO-REGIONAL.md).
+
 ## Resultados no Godot
 
-![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/audit/godot.jpg)
+![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/projection/godot.jpg)
 
 Capturas do Godot 4.7.1 no desktop, com o nível de maior detalhe do pacote otimizado. Os quatro modelos têm três níveis de detalhe cada. As 12 cenas foram carregadas com animação e colisores.
 

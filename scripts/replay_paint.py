@@ -27,7 +27,7 @@ from reconstruct_multiview import finish
 import uuid, sys, time, shutil
 
 
-def replay(k):
+def replay(k, regional=False):
     src = models / CASES[k]
     name = {"capy": "Capivara", "cat": "Gato", "fisher": "Pescador", "chest": "Baú"}[
         k
@@ -36,6 +36,11 @@ def replay(k):
     config.update(
         name=name, asset_id=meta(src)["settings"]["asset_id"], animated_parts=True
     )
+    if regional:
+        config.update(
+            regional_projection=True,
+            name=name.replace("auditoria multivista", "projeção regional"),
+        )
     settings = Reconstruction(**config).model_dump()
     folder = models / str(uuid.uuid4())
     folder.mkdir()
@@ -102,13 +107,19 @@ def replay(k):
             **read_final_progress(folder)
         ),
     )
-    audit.mkdir(exist_ok=True)
-    (audit / (k + ".txt")).write_text(folder.name)
+    output = audit.parent / "projection-v1" if regional else audit
+    output.mkdir(exist_ok=True)
+    (output / (k + ".txt")).write_text(folder.name)
     print(
         k, result["motion"].get("accepted"), result["motion"].get("reason"), flush=True
     )
 
 
 if __name__ == "__main__":
-    for key in sys.argv[1:] or ["capy", "cat", "fisher", "chest"]:
-        run_exclusive(lambda: replay(key))
+    for key in [arg for arg in sys.argv[1:] if arg != "--regional"] or [
+        "capy",
+        "cat",
+        "fisher",
+        "chest",
+    ]:
+        run_exclusive(lambda: replay(key, regional="--regional" in sys.argv))
