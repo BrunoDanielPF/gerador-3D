@@ -41,6 +41,22 @@ O clipe `Look` de dois segundos usa um pivô no pescoço e dois nas bases das or
 
 A conferência compara os vértices e as transformações em repouso antes e depois da exportação. O Godot importou os 11 arquivos e validou 33 poses por personagem, incluindo retorno ao repouso, posição relativa dos traços faciais e movimento das orelhas.
 
+## Articulação do pescoço
+
+O estudo separado `look-v1` acrescenta um giro de ±6° ao clipe `Motion`. O pivô usa as posições das orelhas. Os pesos variam gradualmente no pescoço e consideram a profundidade e a conexão entre triângulos. O chapéu, as orelhas e os demais acessórios faciais mantêm os movimentos locais. A vara fica fora da região móvel. As rodas e os braços permanecem estáticos.
+
+O Godot 4.7.1 reproduziu 33 poses de cada GLB original e articulado. A renderização local aplica as transformações dos ossos lidas do Godot aos vértices e pesos dos GLBs. Os GIFs mostram um recorte frontal fixo com paleta compartilhada entre quadros.
+
+| Modelo | Pixels acima da tolerância em repouso em duas execuções | Maior variação de comprimento de uma aresta durante o gesto |
+|---|---:|---:|
+| [Capivara](images/cargo/capivara.gif) | 0 a 3 | 14,39 mm |
+| [Gato](images/cargo/gato.gif) | 0 | 12,60 mm |
+| [Pescador](images/cargo/pescador.gif) | 3 a 4 | 4,15 mm |
+
+A geometria retorna ao repouso nos três modelos. Após a renderização e conversão para GIF, o primeiro e o último quadro coincidem no gato e no pescador. Na capivara, 29 dos 380.160 pixels diferem entre esses quadros.
+
+A comparação em repouso usa oito vistas de 384 × 384 por modelo, antes da conversão para GIF. Conta pixels com diferença superior a 1/255 em algum canal RGBA. As faces e coordenadas UV da malha texturizada são iguais. Os vértices retornam à posição original com tolerância absoluta de 0,000001 m. A variação das arestas mede a deformação da malha texturizada na escala de 2 m. A avaliação não garante ausência de interseções durante o movimento ou fidelidade da pintura nas regiões ocultas.
+
 ## Reprodução
 
 A rotina usa o ambiente 3D, os resultados locais das etapas anteriores e o Godot. A execução ocorre fora do navegador.
@@ -49,6 +65,9 @@ A rotina usa o ambiente 3D, os resultados locais das etapas anteriores e o Godot
 .venv\Scripts\python.exe scripts/study_cargo.py
 .venv\Scripts\python.exe scripts/report_cargo.py
 godot_console --headless --path data/experiments/parts-finish-v1 --script (Resolve-Path scripts/check_wheel_swap.gd).Path -- (Resolve-Path data/experiments/cargo-v1).Path
+.venv\Scripts\python.exe scripts/study_look.py
+godot_console --headless --path data/experiments/parts-finish-v1 --script (Resolve-Path scripts/check_look.gd).Path -- (Resolve-Path data/experiments/look-v1).Path
+.venv\Scripts\python.exe scripts/report_look.py
 ```
 
 Em `data/experiments/cargo-v1`, o arquivo `modelos.zip` reúne os 11 GLBs selecionados e seus relatórios. Os candidatos ficam em `cat/axles.glb` e `capy/axles.glb`.

@@ -34,6 +34,12 @@ O [estudo de montagem e articulação](docs/MONTAGEM-E-GESTOS.md) exporta o tric
 
 Animações individuais para celular · [Coelho](docs/images/cargo/coelho.gif) · [Urso](docs/images/cargo/urso.gif) · [Triciclo](docs/images/cargo/giro.gif)
 
+O [estudo de articulação do pescoço](docs/MONTAGEM-E-GESTOS.md#articulação-do-pescoço) aplica o giro da cabeça a três modelos texturizados. O Godot reproduziu 33 poses de cada versão. Os arquivos experimentais ficam separados da geração padrão.
+
+| [Capivara](docs/images/cargo/capivara.gif) | [Gato](docs/images/cargo/gato.gif) | [Pescador](docs/images/cargo/pescador.gif) |
+|---|---|---|
+| ![Capivara](docs/images/cargo/capivara.gif) | ![Gato](docs/images/cargo/gato.gif) | ![Pescador](docs/images/cargo/pescador.gif) |
+
 ## Resultados no Godot
 
 ![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/projection/godot.jpg)
