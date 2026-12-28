@@ -12,6 +12,8 @@ A análise usa oito referências. A reconstrução inicial e a projeção princi
 
 **Testar nitidez adaptativa e proteção facial** acrescenta duas alternativas de pintura e uma tentativa de correção localizada quando há conflito no rosto. A comparação considera o contraste da referência, as regiões faciais frontais e a presença de pares de rodas nos dois perfis. A opção experimental fica desligada nos dois perfis de geração. O resumo informa quantos níveis receberam a correção. [Comparação dos quatro modelos](docs/NITIDEZ-ADAPTATIVA.md).
 
+**Ajustar orelhas, bigodes, focinho e acessórios** testa alterações independentes na malha durante a exportação. A opção experimental exige análise de cabeça e fica desligada por padrão. A validação usa as silhuetas das oito vistas e mantém a textura existente. [Comparações sem pintura e mapas de deslocamento](docs/GEOMETRIA-POR-PARTES.md).
+
 ## Resultados no Godot
 
 ![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/projection/godot.jpg)

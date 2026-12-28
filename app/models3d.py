@@ -50,6 +50,7 @@ class Reconstruction(BaseModel):
     head_details: bool=False
     regional_projection: bool=False
     adaptive_paint: bool=False
+    part_geometry: bool=False
     regional_head: bool=False
     wheel_atlas: bool=False
     frontal_owner: bool=False
@@ -76,6 +77,8 @@ class Reconstruction(BaseModel):
             raise ValueError('A projeção facial única exige multivista e ciclo de cabeça desativado.')
         if self.adaptive_paint and not self.regional_projection:
             raise ValueError("A nitidez adaptativa requer projeção regional.")
+        if self.part_geometry and not self.head_details:
+            raise ValueError("A geometria por partes requer análise de cabeça e acessórios.")
         if self.regional_projection and not self.head_details:
             raise ValueError('A projeção regional requer a análise de cabeça, roupas e acessórios.')
         if self.head_details and (self.export_mode!='game' or self.engine!='hunyuan-mv' or self.normal_maps or self.flat):

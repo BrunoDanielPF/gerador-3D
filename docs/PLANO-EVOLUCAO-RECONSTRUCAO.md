@@ -420,6 +420,8 @@ A [seleção por raios](OITO-REFERENCIAS.md#seleção-inicial-por-raios) confirm
 
 ## Projeção regional e validação de pintura
 
+O [ensaio geométrico por partes](GEOMETRIA-POR-PARTES.md) distingue deslocamentos da malha de alterações de textura. A próxima avaliação deve medir profundidade e contornos internos com máscaras locais, verificar as transições de nível em movimento e testar pranchas inéditas antes de ativar o recurso por padrão.
+
 O [ensaio de nitidez adaptativa](NITIDEZ-ADAPTATIVA.md) registra a validação de pares de rodas, a proteção de regiões frontais e a segunda tentativa localizada. O critério para ativação por padrão exige comparação direta com a projeção anterior em cada nível, com controle dos erros de cor e de contornos em vistas oblíquas e pranchas inéditas.
 
 A [avaliação por componente](PROJECAO-REGIONAL.md) cobre a seleção automática da textura, a integridade das malhas e a importação de cenas animadas. A próxima meta é medir a fidelidade em pranchas inéditas e ângulos intermediários, com avaliações separadas de olhos, focinho, acessórios e rodas. Comparar o contraste local com a referência para evitar halos e rejeitar ganhos globais que escondam duplicação de traços. Validar a geometria das regiões ocultas em um ensaio separado.
