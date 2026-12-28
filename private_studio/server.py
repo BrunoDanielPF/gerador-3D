@@ -286,6 +286,17 @@ def build(home=HOME, *, run_queue=True):
                     if k in progress
                 }
             )
+        marker = folder / "paint-progress.json"
+        if state == "running" and marker.exists():
+            try:
+                level = json.loads(marker.read_text(encoding="utf8")).get("level")
+                if level in (0, 1, 2):
+                    job.update(
+                        progress=99,
+                        message=f"Conferindo a pintura nas oito vistas · nível {level + 1} de 3",
+                    )
+            except (OSError, ValueError):
+                pass
         if state == "cancelling":
             job.update(status="running", cancel_requested=True, message="Cancelando…")
         if state == "completed":
@@ -297,6 +308,8 @@ def build(home=HOME, *, run_queue=True):
                 ),
                 message="Modelo pronto.",
             )
+            if (folder / "paint" / "godot-asset.zip").is_file():
+                job["paint_available"] = True
         if state == "failed":
             job.update(message="Falha durante a geração.", reason=task["reason"])
         if state == "cancelled":

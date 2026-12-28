@@ -47,7 +47,9 @@ class Queue:
             else "reconstruct.py"
         )
         command = [ROOT / "scripts" / worker]
-        if settings["engine"] == "hunyuan-mv" and settings.get("animated_parts"):
+        if settings["engine"] == "hunyuan-mv" and (
+            settings.get("animated_parts") or settings.get("export_mode") == "game"
+        ):
             command = ["-m", "private_studio.multiview"]
         p = subprocess.Popen(
             [sys.executable, "-u", *command, "--job", folder],

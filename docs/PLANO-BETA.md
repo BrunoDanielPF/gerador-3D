@@ -9,7 +9,8 @@ A meta cobre as fases 1 a 3. O serviço continua local. A abertura para usuário
 - [x] [Medir irregularidades](PNEUS.md) dos pneus no giro e testar correções sem alterar a pintura dos para-lamas.
 - [x] Recalcular apenas as regiões com ajuste geométrico rejeitado pela pintura, com limite de tentativas e restauração do controle.
 - [x] Corrigir diferenças de cor em emendas de baixo contraste fora da região facial, com proteção da pintura em oito vistas.
-- [ ] Distinguir falhas de projeção de estampas nas transições de alto contraste.
+- [x] Separar lacunas confirmadas de bordas observadas dentro de um triângulo e conservar as possíveis estampas. [Medição em 27 texturas](PINTURA-LACUNAS.md).
+- [ ] Distinguir estampas de projeções incorretas quando os dois lados da borda têm observações. Incluir fronteiras entre triângulos e medir contornos por região.
 - [x] Comparar a qualidade do mestre, dos níveis exportados e da pintura no pacote final. Cobrir os casos com e sem rosto e testar regressões no Godot. [Resultados e reprodução](QUALIDADE-PACOTE.md).
 - [x] Conferir a orientação e o enquadramento das vistas oblíquas antes de ajustar a forma do mestre. [Comparação com a geometria fixa](QUALIDADE-PACOTE.md#orientação-e-enquadramento).
 

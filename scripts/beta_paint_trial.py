@@ -16,7 +16,8 @@ from app.texturing import rasterize_uv, SurfaceRenderer
 from app.coherent_control import known_cameras, ANGLES
 from app.local_paint import recorded_paint_masks
 from app.geodesic_paint import complete
-from app.regional_projection import assess, grid
+from app.regional_projection import assess
+from private_studio.paint import supported, select_repair
 
 if __package__:
     from .beta_paint_control import FALLBACK, ROOT, CONTROLS
@@ -62,100 +63,6 @@ def extend(mesh, ids, rgb, seen, limit=0.16):
     fill = (~seen) & np.isfinite(dist[ids])
     out[fill] = means[origin[ids[fill]]]
     return out, fill
-
-
-def supported(mesh, refs, positions, normals, eligible, estimate, roles=ANGLES):
-    import cv2
-    from scipy.ndimage import minimum_filter, maximum_filter
-
-    # Compare proposals against flat interiors only. Depth rejects hidden faces.
-    samples = positions[eligible].astype("f")
-    direction = normals[eligible].astype("f")
-    direction /= np.maximum(np.linalg.norm(direction, axis=1, keepdims=True), 1e-7)
-    points = np.column_stack([samples, np.ones(len(samples), dtype="f")])
-    cameras = known_cameras(mesh)
-    rr = SurfaceRenderer(mesh)
-    total = np.zeros(len(points))
-    evidence = np.zeros_like(samples)
-    squared = np.zeros(len(points))
-    try:
-        for role in roles:
-            camera, matrix = cameras[role]
-            depth = rr.render(matrix, 512, positions=True)
-            center, span = grid(depth[:, :, 3] > 0.5)
-            src, width = grid(refs[role][:, :, 3] > 127)
-            ratio = span / width
-            ref = cv2.warpAffine(
-                refs[role],
-                np.column_stack([np.eye(2) * ratio, center - src * ratio]),
-                (512, 512),
-            )
-            # Never drag a printed edge onto an unobserved face.
-            contrast = maximum_filter(ref, size=(7, 7, 1)) - minimum_filter(
-                ref, size=(7, 7, 1)
-            )
-            stable = (contrast.max(2) < 38) & (ref[:, :, 3] > 245)
-            clip = points @ matrix.T
-            xy = clip[:, :2] / clip[:, 3:4]
-            x, y = np.floor((xy * [1, -1] + 1) * 256).astype(int).clip(0, 511).T
-            to_camera = camera["position"] - samples
-            facing = (direction * to_camera).sum(1) / np.maximum(
-                np.linalg.norm(to_camera, axis=1), 1e-8
-            )
-            good = (
-                (facing > 0.25)
-                & stable[y, x]
-                & (depth[y, x, 3] > 0.5)
-                & (
-                    np.linalg.norm(depth[y, x, :3] - samples, axis=1)
-                    < mesh.extents.max() * 0.012
-                )
-            )
-            weight = facing**2 * good
-            color = ref[y, x, :3].astype(float)
-            evidence += weight[:, None] * color
-            total += weight
-            squared += weight * (color**2).mean(1)
-    finally:
-        rr.close()
-    denom = np.maximum(total, 1e-8)
-    avg = evidence / denom[:, None]
-    variance = squared / denom - (avg**2).mean(1)
-    old = np.abs(avg - FALLBACK).mean(1)
-    new = np.abs(avg - estimate[eligible]).mean(1)
-    reliable = (total > 0.14) & (variance < 18**2) & (old > 12)
-    repair = estimate.copy()
-    repair[eligible] = np.where(
-        (new < 20)[:, None], 0.75 * estimate[eligible] + 0.25 * avg, avg
-    )
-    accepted = np.zeros(len(eligible), bool)
-    accepted[eligible] = reliable
-    return repair, accepted
-
-
-def select_repair(scores):
-    """Require a real color gain and the existing per-view and average paint limits."""
-
-    def error(metrics):
-        values = np.array(metrics, dtype=float, copy=True)
-        if values.shape != (8, 3) or not np.isfinite(values).all():
-            raise ValueError("Incomplete view measurements")
-        values[:, 2] = abs(values[:, 2] - 1)
-        return values
-
-    baseline = error(scores["original"])
-    winner = "original"
-    best = -0.001
-    for name, metrics in scores.items():
-        diff = error(metrics) - baseline
-        avg = diff.mean(axis=0)
-        if (diff.max(axis=0) > [0.05, 0.006, 0.01]).any() or (
-            avg > [0, 0.001, 0.002]
-        ).any():
-            continue
-        if avg[0] < best:
-            winner, best = name, avg[0]
-    return winner
 
 
 def select_files(folder, output, stem, result):
@@ -273,12 +180,18 @@ PILOT = {
 }
 
 
-def board(output, rows):
+def board(
+    output,
+    rows,
+    variant="model-combined.glb",
+    title="Teste combinado",
+    destination="beta-superficie.png",
+):
     width, height = 300, 236
     sheet = Image.new("RGB", (width * 3, height * len(rows) + 56), "#f2f5f9")
     draw = ImageDraw.Draw(sheet)
     draw.rectangle((0, 0, width * 3, 55), fill="#20334b")
-    for i, name in enumerate(["Entrada", "GLB original", "Teste combinado"]):
+    for i, name in enumerate(["Entrada", "GLB original", title]):
         draw.text(
             (width * i + width // 2, 28),
             name,
@@ -296,7 +209,7 @@ def board(output, rows):
                 np.uint8(np.min(np.asarray(tile), axis=2) < 245) * 255
             ).getbbox()
             tiles = [tile.crop(box)]
-        for path in (folder / "model.glb", output / key / "model-combined.glb"):
+        for path in (folder / "model.glb", output / key / variant):
             mesh = trimesh.load(path, force="mesh", process=False)
             rr = SurfaceRenderer(mesh)
             try:
@@ -314,7 +227,7 @@ def board(output, rows):
                 (x + (width - tile.width) // 2, y + (height - tile.height) // 2),
                 tile if tile.mode == "RGBA" else None,
             )
-    sheet.save(ROOT / "docs/images/beta-superficie.png")
+    sheet.save(ROOT / "docs/images" / destination)
 
 
 if __name__ == "__main__":

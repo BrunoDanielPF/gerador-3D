@@ -6,6 +6,19 @@ import vm from 'node:vm';
 const source=readFileSync(new URL('../web/model.js',import.meta.url),'utf8').replace(/^import .*;\r?$/gm,'');
 const state=new Map();
 
+test('alternate paint requires an explicit choice confined to one project',async()=>{
+  state.clear();
+  const run=p=>vm.runInContext("paintResult({id:'A',url:'/models/A',paint_available:true,metadata:{}})",p.context);
+  const original=await page('http://localhost:8766/?model=A');
+  assert.equal((await run(original)).url,'/models/A');
+  const alt=await page(original.el('paint-link').href);
+  assert.equal((await run(alt)).url,'/models/A/paint');
+  assert.match(alt.el('paint-note').textContent,/experimental/);
+  assert.equal(alt.el('paint-link').href,'http://localhost:8766/?model=A');
+  vm.runInContext("rememberJob('B')",alt.context);
+  assert.equal(alt.url().search,'?model=B');
+});
+
 async function page(initial, {cancelRequested=false, sheet={ready:true,roles:[]},capabilities={}}={}){
   let url=new URL(initial);
   const elements=new Map(), requests=[];

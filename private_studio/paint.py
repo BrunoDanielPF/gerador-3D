@@ -1,0 +1,242 @@
+"""Recover unobserved paint with surface diffusion and flat-region votes."""
+
+import numpy as np
+from PIL import Image
+import trimesh
+from scipy.ndimage import distance_transform_edt
+from scipy.sparse import coo_matrix, diags
+from scipy.sparse.csgraph import connected_components
+from scipy.sparse.linalg import spsolve
+from app.asset_attributes import load_paint_mesh
+from app.coherent_control import ANGLES, known_cameras
+from app.local_paint import recorded_paint_masks
+from app.regional_projection import assess, grid
+from app.texturing import rasterize_uv, SurfaceRenderer
+
+FALLBACK = np.array([165, 107, 56])
+
+
+def sharp_edges(texture, faces, seen, gaps):
+    """Count strong transitions within a triangle. Ignore unknowns and atlas cuts."""
+    design = seams = 0
+    for axis in (0, 1):
+        f, s, g, t = (a.swapaxes(axis, 0) for a in (faces, seen, gaps, texture))
+        valid = (f[:-1] >= 0) & (f[:-1] == f[1:])
+        edge = valid & (np.abs(np.diff(t.astype(np.int16), axis=0)).max(axis=2) >= 50)
+        design += int(np.count_nonzero(edge & s[:-1] & s[1:]))
+        seams += int(np.count_nonzero(edge & ((s[:-1] & g[1:]) | (g[:-1] & s[1:]))))
+    return dict(observed_edges=design, gap_edges=seams)
+
+
+def supported(mesh, refs, positions, normals, eligible, estimate, roles=ANGLES):
+    import cv2
+    from scipy.ndimage import minimum_filter, maximum_filter
+
+    # Compare proposals against flat interiors only. Depth rejects hidden faces.
+    samples = positions[eligible].astype("f")
+    direction = normals[eligible].astype("f")
+    direction /= np.maximum(np.linalg.norm(direction, axis=1, keepdims=True), 1e-7)
+    points = np.column_stack([samples, np.ones(len(samples), dtype="f")])
+    cameras = known_cameras(mesh)
+    rr = SurfaceRenderer(mesh)
+    total = np.zeros(len(points))
+    evidence = np.zeros_like(samples)
+    squared = np.zeros(len(points))
+    try:
+        for role in roles:
+            camera, matrix = cameras[role]
+            depth = rr.render(matrix, 512, positions=True)
+            center, span = grid(depth[:, :, 3] > 0.5)
+            src, width = grid(refs[role][:, :, 3] > 127)
+            ratio = span / width
+            ref = cv2.warpAffine(
+                refs[role],
+                np.column_stack([np.eye(2) * ratio, center - src * ratio]),
+                (512, 512),
+            )
+            # Never drag a printed edge onto an unobserved face.
+            contrast = maximum_filter(ref, size=(7, 7, 1)) - minimum_filter(
+                ref, size=(7, 7, 1)
+            )
+            stable = (contrast.max(2) < 38) & (ref[:, :, 3] > 245)
+            clip = points @ matrix.T
+            xy = clip[:, :2] / clip[:, 3:4]
+            x, y = np.floor((xy * [1, -1] + 1) * 256).astype(int).clip(0, 511).T
+            to_camera = camera["position"] - samples
+            facing = (direction * to_camera).sum(1) / np.maximum(
+                np.linalg.norm(to_camera, axis=1), 1e-8
+            )
+            good = (
+                (facing > 0.25)
+                & stable[y, x]
+                & (depth[y, x, 3] > 0.5)
+                & (
+                    np.linalg.norm(depth[y, x, :3] - samples, axis=1)
+                    < mesh.extents.max() * 0.012
+                )
+            )
+            weight = facing**2 * good
+            color = ref[y, x, :3].astype(float)
+            evidence += weight[:, None] * color
+            total += weight
+            squared += weight * (color**2).mean(1)
+    finally:
+        rr.close()
+    denom = np.maximum(total, 1e-8)
+    avg = evidence / denom[:, None]
+    variance = squared / denom - (avg**2).mean(1)
+    old = np.abs(avg - FALLBACK).mean(1)
+    new = np.abs(avg - estimate[eligible]).mean(1)
+    reliable = (total > 0.14) & (variance < 18**2) & (old > 12)
+    repair = estimate.copy()
+    repair[eligible] = np.where(
+        (new < 20)[:, None], 0.75 * estimate[eligible] + 0.25 * avg, avg
+    )
+    accepted = np.zeros(len(eligible), bool)
+    accepted[eligible] = reliable
+    return repair, accepted
+
+
+def select_repair(scores):
+    """Require a real color gain and the existing per-view and average paint limits."""
+
+    def error(metrics):
+        values = np.array(metrics, dtype=float, copy=True)
+        if values.shape != (8, 3) or not np.isfinite(values).all():
+            raise ValueError("Incomplete view measurements")
+        values[:, 2] = abs(values[:, 2] - 1)
+        return values
+
+    baseline = error(scores["original"])
+    winner = "original"
+    best = -0.001
+    for name, metrics in scores.items():
+        diff = error(metrics) - baseline
+        avg = diff.mean(axis=0)
+        if (diff.max(axis=0) > [0.05, 0.006, 0.01]).any() or (
+            avg > [0, 0.001, 0.002]
+        ).any():
+            continue
+        if avg[0] < best:
+            winner, best = name, avg[0]
+    return winner
+
+
+def diffuse(mesh, ids, rgb, observed):
+    """Solve for unobserved faces on each connected material independently."""
+    v, index = np.unique(mesh.vertices, axis=0, return_inverse=True)
+    geom = trimesh.Trimesh(v, index.ravel()[mesh.faces], process=False)
+    n = len(mesh.faces)
+    part = np.asarray(
+        mesh.vertex_attributes.get("_PART_ID", np.zeros(len(mesh.vertices)))
+    ).ravel()[mesh.faces]
+    if np.any(part != part[:, :1]):
+        raise ValueError("Ambiguous material boundary")
+    a, b = geom.face_adjacency.T
+    valid = part[a, 0] == part[b, 0]
+    a, b = a[valid], b[valid]
+    dot = (geom.face_normals[a] * geom.face_normals[b]).sum(1).clip(-1, 1)
+    centers = geom.triangles_center
+    delta = np.linalg.norm(centers[a] - centers[b], axis=1)
+    w = geom.extents.max() / (np.maximum(delta, 1e-8) * (1 + 8 * (1 - dot)))
+    graph = coo_matrix((w, (a, b)), shape=(n, n)).tocsr()
+    graph = graph + graph.T
+    count = np.bincount(ids[observed], minlength=n)
+    known = count > 0
+    _, labels = connected_components(graph, directed=False)
+    linked = np.isin(labels, labels[known])
+    averages = np.zeros((n, 3))
+    np.add.at(averages, ids[observed], rgb[observed])
+    averages /= np.maximum(count[:, None], 1)
+    unknown = linked & ~known
+    if unknown.any():
+        laplace = diags(np.asarray(graph.sum(axis=1)).ravel()) - graph
+        averages[unknown] = spsolve(
+            laplace[unknown][:, unknown], graph[unknown] @ averages
+        )
+    if not np.isfinite(averages).all():
+        raise ValueError("Invalid diffusion")
+    result = rgb.copy()
+    fill = linked[ids] & ~observed
+    result[fill] = averages[ids[fill]]
+    return result, fill
+
+
+def proposals(folder, stem):
+    mesh = load_paint_mesh(folder / (stem + ".glb"))
+    tex = np.asarray(mesh.visual.material.baseColorTexture.convert("RGB"))[::-1].copy()
+    with Image.open(folder / "diagnostics" / (stem + "-conflicts.png")) as im:
+        seen, missing, protected = recorded_paint_masks(
+            np.asarray(im.convert("RGB"))[::-1]
+        )
+    pos, norm = rasterize_uv(
+        mesh,
+        mesh.faces,
+        mesh.visual.uv,
+        np.arange(len(mesh.vertices)),
+        len(tex),
+        record_faces=True,
+    )
+    surface = pos[:, :, 3] > 0.5
+    ids = np.rint(norm[surface, 3] - 1).astype(int)
+    rgb = tex[surface].astype(float)
+    observed = (seen & ~protected)[surface]
+    target = (missing & ~protected)[surface] & np.all(rgb == FALLBACK, axis=1)
+    if not observed.any() or not target.any():
+        return None, None
+    dist, nearest = distance_transform_edt(~surface, return_indices=True)
+
+    def texture(colors, changed):
+        image = tex.copy()
+        change = np.zeros_like(surface)
+        change[surface] = changed & target
+        image[change] = np.rint(colors[changed & target]).clip(0, 255).astype("uint8")
+        gutter = (
+            (~surface)
+            & (dist <= 8)
+            & change[tuple(nearest)]
+            & np.all(image == FALLBACK, axis=2)
+        )
+        image[gutter] = image[nearest[0, gutter], nearest[1, gutter]]
+        if not np.array_equal(image[surface][~target], rgb[~target]):
+            raise ValueError("Changed confirmed paint")
+        return Image.fromarray(image[::-1])
+
+    refs = {}
+    for role in ANGLES:
+        with Image.open(folder / "references" / (role + ".png")) as im:
+            refs[role] = np.array(im.convert("RGBA").resize((512, 512)))
+    base, reachable = diffuse(mesh, ids, rgb, observed)
+    repair, accepted = supported(
+        mesh, refs, pos[surface, :3], norm[surface, :3], target, base
+    )
+    anchored, more = diffuse(mesh, ids, repair, observed | accepted)
+    variants = dict(
+        original=Image.fromarray(tex[::-1]),
+        diffuse=texture(base, reachable),
+        votes=texture(repair, accepted),
+        anchored=texture(anchored, more | accepted),
+    )
+    scores = assess(mesh, refs, variants, {}, {})
+    selected = select_repair(scores)
+    face_map = np.full(surface.shape, -1, dtype=np.int32)
+    face_map[surface] = ids
+    holes = np.zeros_like(surface)
+    holes[surface] = target
+    stats = dict(
+        strong_transitions=sharp_edges(tex, face_map, seen & ~protected, holes),
+        selected=selected,
+        gaps=int(target.sum()),
+        observed=int(observed.sum()),
+        protected=int(protected.sum()),
+        remaining={
+            name: int(
+                np.sum(
+                    target & np.all(np.asarray(img)[::-1][surface] == FALLBACK, axis=1)
+                )
+            )
+            for name, img in variants.items()
+        },
+        scores={name: a.tolist() for name, a in scores.items()},
+    )
+    return stats, variants

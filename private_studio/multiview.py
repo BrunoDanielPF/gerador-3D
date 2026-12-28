@@ -130,6 +130,24 @@ def generate():
         recover(folder)
     except (ValueError, RuntimeError, OSError, ImportError, KeyError):
         read_verified_export(folder)
+    from app.model_job_state import atomic_job_json
+
+    marker = folder / "paint-progress.json"
+
+    def notify(level):
+        atomic_job_json(marker, dict(level=level))
+
+    try:
+        from .paint_package import build_variant
+
+        if build_variant(folder, notify):
+            atomic_job_json(marker, dict(state="ready"))
+        else:
+            atomic_job_json(marker, dict(state="unchanged"))
+    except Exception:
+        # Optional variant failures must not hide a verified original.
+        read_verified_export(folder)
+        atomic_job_json(marker, dict(state="unavailable"))
 
 
 if __name__ == "__main__":

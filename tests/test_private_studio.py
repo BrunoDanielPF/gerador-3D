@@ -58,7 +58,10 @@ def test_access(studio):
     (folder / "process").mkdir()
     (folder / "process" / "details.json").write_text("{}")
     (folder / "model.zip").write_bytes(b"archive")
+    (folder / "paint").mkdir()
+    (folder / "paint" / "godot-asset.zip").write_bytes(b"variant")
     routes = [
+        f"/models/{k}/paint/godot-asset.zip",
         f"/assets/{p}.png",
         f"/api/models/{k}",
         f"/models/{k}/request.json",

@@ -1,0 +1,731 @@
+{
+  "animatedmen__Male_LongSleeve": {
+    "approved": false,
+    "motion": true,
+    "levels": [
+      {
+        "level": 0,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 113946,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 359,
+          "gap_edges": 6416,
+          "mean": [
+            9.76926,
+            0.78998,
+            1.41494
+          ]
+        },
+        "alternative": {
+          "observed_edges": 359,
+          "gap_edges": 44,
+          "mean": [
+            9.12389,
+            0.76053,
+            1.39513
+          ]
+        }
+      },
+      {
+        "level": 1,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 109450,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 392,
+          "gap_edges": 7037,
+          "mean": [
+            9.71498,
+            0.79311,
+            1.42674
+          ]
+        },
+        "alternative": {
+          "observed_edges": 392,
+          "gap_edges": 46,
+          "mean": [
+            9.10681,
+            0.76492,
+            1.40361
+          ]
+        }
+      },
+      {
+        "level": 2,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 104801,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 468,
+          "gap_edges": 7973,
+          "mean": [
+            9.72261,
+            0.78185,
+            1.43578
+          ]
+        },
+        "alternative": {
+          "observed_edges": 468,
+          "gap_edges": 85,
+          "mean": [
+            9.15077,
+            0.74861,
+            1.41591
+          ]
+        }
+      }
+    ]
+  },
+  "cars__Cop": {
+    "approved": false,
+    "motion": true,
+    "levels": [
+      {
+        "level": 0,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 237194,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 7012,
+          "gap_edges": 4109,
+          "mean": [
+            28.8496,
+            0.44898,
+            1.2181
+          ]
+        },
+        "alternative": {
+          "observed_edges": 7012,
+          "gap_edges": 285,
+          "mean": [
+            28.10299,
+            0.45896,
+            1.2291
+          ]
+        }
+      },
+      {
+        "level": 1,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 235672,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 7822,
+          "gap_edges": 5241,
+          "mean": [
+            28.52565,
+            0.44575,
+            1.21258
+          ]
+        },
+        "alternative": {
+          "observed_edges": 7822,
+          "gap_edges": 414,
+          "mean": [
+            27.86026,
+            0.45461,
+            1.21389
+          ]
+        }
+      },
+      {
+        "level": 2,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 219932,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 8459,
+          "gap_edges": 7373,
+          "mean": [
+            28.26062,
+            0.4489,
+            1.21441
+          ]
+        },
+        "alternative": {
+          "observed_edges": 8459,
+          "gap_edges": 1262,
+          "mean": [
+            27.65565,
+            0.45549,
+            1.21
+          ]
+        }
+      }
+    ]
+  },
+  "cars__NormalCar1": {
+    "approved": false,
+    "motion": false,
+    "levels": [
+      {
+        "level": 0,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 273588,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 7759,
+          "gap_edges": 3535,
+          "mean": [
+            26.37109,
+            0.43025,
+            1.16803
+          ]
+        },
+        "alternative": {
+          "observed_edges": 7759,
+          "gap_edges": 227,
+          "mean": [
+            26.11977,
+            0.43172,
+            1.18173
+          ]
+        }
+      },
+      {
+        "level": 1,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 270604,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 8118,
+          "gap_edges": 3525,
+          "mean": [
+            26.37208,
+            0.42936,
+            1.15422
+          ]
+        },
+        "alternative": {
+          "observed_edges": 8118,
+          "gap_edges": 197,
+          "mean": [
+            26.14013,
+            0.43256,
+            1.16886
+          ]
+        }
+      },
+      {
+        "level": 2,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 262271,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 8841,
+          "gap_edges": 3799,
+          "mean": [
+            26.55371,
+            0.43692,
+            1.157
+          ]
+        },
+        "alternative": {
+          "observed_edges": 8841,
+          "gap_edges": 249,
+          "mean": [
+            26.34133,
+            0.43861,
+            1.16932
+          ]
+        }
+      }
+    ]
+  },
+  "cutemonsters__Alien": {
+    "approved": true,
+    "motion": false,
+    "levels": [
+      {
+        "level": 0,
+        "variant": "anchored",
+        "approved": true,
+        "gaps": 145985,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 596,
+          "gap_edges": 6116,
+          "mean": [
+            11.72774,
+            0.78432,
+            1.4568
+          ]
+        },
+        "alternative": {
+          "observed_edges": 596,
+          "gap_edges": 95,
+          "mean": [
+            7.81719,
+            0.59767,
+            0.99678
+          ]
+        }
+      },
+      {
+        "level": 1,
+        "variant": "anchored",
+        "approved": true,
+        "gaps": 142240,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 635,
+          "gap_edges": 6528,
+          "mean": [
+            11.73369,
+            0.78748,
+            1.44851
+          ]
+        },
+        "alternative": {
+          "observed_edges": 635,
+          "gap_edges": 113,
+          "mean": [
+            7.81298,
+            0.59619,
+            0.99345
+          ]
+        }
+      },
+      {
+        "level": 2,
+        "variant": "anchored",
+        "approved": true,
+        "gaps": 150950,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 785,
+          "gap_edges": 7016,
+          "mean": [
+            11.74521,
+            0.78956,
+            1.45497
+          ]
+        },
+        "alternative": {
+          "observed_edges": 785,
+          "gap_edges": 85,
+          "mean": [
+            7.85692,
+            0.60752,
+            0.99458
+          ]
+        }
+      }
+    ]
+  },
+  "cutemonsters__Bat": {
+    "approved": false,
+    "motion": false,
+    "levels": [
+      {
+        "level": 0,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 123853,
+        "remaining": 2945,
+        "original": {
+          "observed_edges": 154,
+          "gap_edges": 5180,
+          "mean": [
+            13.60319,
+            0.8061,
+            1.56721
+          ]
+        },
+        "alternative": {
+          "observed_edges": 154,
+          "gap_edges": 21,
+          "mean": [
+            8.35625,
+            0.76401,
+            0.82052
+          ]
+        }
+      },
+      {
+        "level": 1,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 124514,
+        "remaining": 2888,
+        "original": {
+          "observed_edges": 166,
+          "gap_edges": 5623,
+          "mean": [
+            13.67079,
+            0.80707,
+            1.55313
+          ]
+        },
+        "alternative": {
+          "observed_edges": 166,
+          "gap_edges": 19,
+          "mean": [
+            8.37104,
+            0.76256,
+            0.81998
+          ]
+        }
+      },
+      {
+        "level": 2,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 122422,
+        "remaining": 2761,
+        "original": {
+          "observed_edges": 106,
+          "gap_edges": 6420,
+          "mean": [
+            13.82755,
+            0.80919,
+            1.5361
+          ]
+        },
+        "alternative": {
+          "observed_edges": 106,
+          "gap_edges": 24,
+          "mean": [
+            8.38461,
+            0.7629,
+            0.81701
+          ]
+        }
+      }
+    ]
+  },
+  "farmanimal__Cow": {
+    "approved": false,
+    "motion": false,
+    "levels": [
+      {
+        "level": 0,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 159449,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 4442,
+          "gap_edges": 5292,
+          "mean": [
+            48.40441,
+            0.72381,
+            1.16231
+          ]
+        },
+        "alternative": {
+          "observed_edges": 4442,
+          "gap_edges": 1445,
+          "mean": [
+            43.34133,
+            0.72714,
+            1.27312
+          ]
+        }
+      },
+      {
+        "level": 1,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 163255,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 4935,
+          "gap_edges": 6372,
+          "mean": [
+            48.32111,
+            0.72154,
+            1.17153
+          ]
+        },
+        "alternative": {
+          "observed_edges": 4935,
+          "gap_edges": 2097,
+          "mean": [
+            43.31553,
+            0.72403,
+            1.27991
+          ]
+        }
+      },
+      {
+        "level": 2,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 155488,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 5231,
+          "gap_edges": 7091,
+          "mean": [
+            48.36694,
+            0.71463,
+            1.17627
+          ]
+        },
+        "alternative": {
+          "observed_edges": 5231,
+          "gap_edges": 2199,
+          "mean": [
+            43.52916,
+            0.7221,
+            1.28
+          ]
+        }
+      }
+    ]
+  },
+  "farmanimal__Horse": {
+    "approved": false,
+    "motion": false,
+    "levels": [
+      {
+        "level": 0,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 145624,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 1033,
+          "gap_edges": 5762,
+          "mean": [
+            11.4304,
+            0.71498,
+            1.90502
+          ]
+        },
+        "alternative": {
+          "observed_edges": 1033,
+          "gap_edges": 215,
+          "mean": [
+            9.81883,
+            0.73582,
+            1.59116
+          ]
+        }
+      },
+      {
+        "level": 1,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 143728,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 1221,
+          "gap_edges": 6453,
+          "mean": [
+            11.40608,
+            0.7349,
+            1.8968
+          ]
+        },
+        "alternative": {
+          "observed_edges": 1221,
+          "gap_edges": 360,
+          "mean": [
+            9.83455,
+            0.74663,
+            1.59729
+          ]
+        }
+      },
+      {
+        "level": 2,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 135450,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 1431,
+          "gap_edges": 6585,
+          "mean": [
+            11.53326,
+            0.7516,
+            1.87179
+          ]
+        },
+        "alternative": {
+          "observed_edges": 1431,
+          "gap_edges": 406,
+          "mean": [
+            9.90108,
+            0.75772,
+            1.57964
+          ]
+        }
+      }
+    ]
+  },
+  "furniture__Bed": {
+    "approved": false,
+    "motion": false,
+    "levels": [
+      {
+        "level": 0,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 311841,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 22,
+          "gap_edges": 6547,
+          "mean": [
+            14.32584,
+            0.79794,
+            1.71474
+          ]
+        },
+        "alternative": {
+          "observed_edges": 22,
+          "gap_edges": 116,
+          "mean": [
+            10.76095,
+            0.73255,
+            0.931
+          ]
+        }
+      },
+      {
+        "level": 1,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 300876,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 23,
+          "gap_edges": 7026,
+          "mean": [
+            14.2658,
+            0.78911,
+            1.65529
+          ]
+        },
+        "alternative": {
+          "observed_edges": 23,
+          "gap_edges": 149,
+          "mean": [
+            10.71162,
+            0.71175,
+            0.91457
+          ]
+        }
+      },
+      {
+        "level": 2,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 300021,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 16,
+          "gap_edges": 7513,
+          "mean": [
+            14.2704,
+            0.78713,
+            1.61569
+          ]
+        },
+        "alternative": {
+          "observed_edges": 16,
+          "gap_edges": 150,
+          "mean": [
+            10.74295,
+            0.73933,
+            0.90593
+          ]
+        }
+      }
+    ]
+  },
+  "furniture__BookCaseBooks": {
+    "approved": false,
+    "motion": false,
+    "levels": [
+      {
+        "level": 0,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 129616,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 21,
+          "gap_edges": 6703,
+          "mean": [
+            10.68584,
+            0.6003,
+            1.10707
+          ]
+        },
+        "alternative": {
+          "observed_edges": 21,
+          "gap_edges": 70,
+          "mean": [
+            10.22858,
+            0.57778,
+            0.76752
+          ]
+        }
+      },
+      {
+        "level": 1,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 125631,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 28,
+          "gap_edges": 6549,
+          "mean": [
+            10.62344,
+            0.61351,
+            1.06512
+          ]
+        },
+        "alternative": {
+          "observed_edges": 28,
+          "gap_edges": 58,
+          "mean": [
+            10.23622,
+            0.53295,
+            0.7598
+          ]
+        }
+      },
+      {
+        "level": 2,
+        "variant": "anchored",
+        "approved": false,
+        "gaps": 125670,
+        "remaining": 0,
+        "original": {
+          "observed_edges": 44,
+          "gap_edges": 7136,
+          "mean": [
+            10.6073,
+            0.63209,
+            1.05309
+          ]
+        },
+        "alternative": {
+          "observed_edges": 44,
+          "gap_edges": 77,
+          "mean": [
+            10.26223,
+            0.53894,
+            0.77439
+          ]
+        }
+      }
+    ]
+  }
+}

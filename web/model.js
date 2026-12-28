@@ -15,6 +15,7 @@ const sheetCheck=new ReferenceSheetCheck($('sheet-preflight'),refresh);
 function refresh(){$('generate').disabled=!asset||!!jobId||!sheetCheck.ready;}
 function rememberJob(id){
   const url=new URL(location.href);
+  if(url.searchParams.get('model')!==id)url.searchParams.delete('paint');
   url.searchParams.set('model',id);
   history.replaceState(null,'',url);
   try{localStorage.setItem('forma-last-job',id);}catch{}
@@ -152,8 +153,33 @@ async function inspectExport(job){
   collisionButton.hidden=!collision.value;
   collisionButton.onclick=()=>preview(collisionUrl,'Malha de colisão');
 }
+async function paintResult(job){
+  const choice=$('paint-choice');
+  if(choice)choice.hidden=true;
+  if(choice && job.paint_available){
+    const link=new URL(location.href);
+    const alternate=link.searchParams.get('model')===job.id && link.searchParams.get('paint')==='filled';
+    link.searchParams.set('model',job.id);
+    if(alternate){
+      const url=job.url+'/paint';
+      const metadata=await api(url+'/metadata.json');
+      job={...job,url,metadata};
+      link.searchParams.delete('paint');
+    }else link.searchParams.set('paint','filled');
+    const report=job.metadata.paint_variant;
+    $('paint-label').textContent=alternate?'Pintura com lacunas preenchidas':'Pintura original';
+    $('paint-note').textContent=alternate
+      ? (report?.approved?'A pintura passou nas verificações automáticas. Confira os detalhes antes de usar.':'Versão experimental. Algumas vistas ficaram fora dos limites de qualidade. Confira contornos e estampas antes de baixar.')
+      : 'Há uma segunda pintura para comparar. A malha e os movimentos são os mesmos.';
+    $('paint-link').href=link.href;
+    $('paint-link').textContent=alternate?'Voltar à original':'Ver pintura alternativa';
+    choice.hidden=false;
+  }
+  return job;
+}
 async function showResult(job){
   await engineReady;
+  job=await paintResult(job);
   comparison??=new ComparisonView({toggle:$('compare-toggle'),root:$('comparison'),angles:$('compare-angles'),models:$('compare-models'),image:$('compare-image'),imageError:$('compare-image-error'),viewport:$('compare-viewport'),status:$('compare-status'),close:$('compare-close'),floor:$('compare-panes')},container=>new ModelViewer(container,{fixed:true}));
   comparison.setJob(job.url,job.metadata);
   processView.update(job);if(!processView.hasPinnedModel)$('process-model-label').hidden=true;const meta=job.metadata;rememberJob(job.id);
