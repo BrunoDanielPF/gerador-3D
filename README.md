@@ -40,7 +40,7 @@ O [estudo de articulação do pescoço](docs/MONTAGEM-E-GESTOS.md#articulação-
 |---|---|---|
 | ![Capivara](docs/images/cargo/capivara.gif) | ![Gato](docs/images/cargo/gato.gif) | ![Pescador](docs/images/cargo/pescador.gif) |
 
-Quando a projeção regional e o ajuste de geometria por partes estão ativos, a exportação verifica a pintura em oito vistas após cada alteração de forma. Se o ajuste exceder os limites de cor, contornos ou contraste, o nível preserva a geometria anterior. A nitidez adaptativa acrescenta a avaliação das regiões faciais detectadas. [Critérios e resultados nos quatro controles](docs/PLANO-BETA.md#evidência-do-controle-conjunto-de-forma-e-pintura).
+Quando a projeção regional e o ajuste de geometria por partes estão ativos, a exportação verifica a pintura em oito vistas. Se o ajuste ultrapassar os limites de cor, contornos ou contraste, o sistema testa até cinco alternativas nas peças envolvidas. A geometria anterior permanece quando nenhuma alternativa passa. A nitidez adaptativa acrescenta a avaliação das regiões faciais detectadas. [Critérios e resultados nos quatro controles](docs/PLANO-BETA.md#evidência-do-controle-conjunto-de-forma-e-pintura).
 
 ## Resultados no Godot
 

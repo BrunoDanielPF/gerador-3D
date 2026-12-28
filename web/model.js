@@ -181,6 +181,8 @@ async function showResult(job){
     $('appearance-summary').textContent+=' Geometria por partes ajustada em '+levels+' de '+meta.lods.length+' níveis.';
     const checks=meta.lods.map(l=>l.part_geometry?.paint_guard).filter(Boolean);
     const rejected=checks.filter(c=>!c.accepted).length;
+    const recovered=meta.lods.filter(l=>l.part_geometry?.initial_veto && l.part_geometry.applied).length;
+    if(recovered)$('appearance-summary').textContent+=' Ajustes recuperados após nova avaliação por peça em '+recovered+' níveis.';
     if(checks.length)$('appearance-summary').textContent+=' Conferência da pintura após o ajuste em '+checks.length+' níveis. Ajustes descartados para preservar a pintura: '+rejected+'.';
   }
   if(meta.settings?.regional_projection){

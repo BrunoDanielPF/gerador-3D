@@ -6,7 +6,8 @@ A meta cobre as fases 1 a 3. O serviço continua local. A abertura para usuário
 
 - [x] Conferir a pintura nas oito vistas após ajustar a geometria por partes quando a projeção regional estiver ativa. Restaurar os vértices anteriores ao ajuste se a pintura ultrapassar os limites.
 - [ ] Integrar a reconstrução e articulação por componentes ao fluxo da interface, com validação do GLB em repouso e movimento.
-- [ ] Regenerar seletivamente regiões com falhas, limitando tentativas e preservando o controle se nenhuma alternativa passar.
+- [x] Recalcular apenas as regiões com ajuste geométrico rejeitado pela pintura, com limite de tentativas e restauração do controle.
+- [ ] Expandir a recuperação para falhas de cor e emendas fora da região facial.
 - [ ] Comparar a qualidade do mestre, dos níveis exportados e da pintura no pacote final. Cobrir os casos com e sem rosto e testar regressões no Godot.
 
 ### Evidência do controle conjunto de forma e pintura
@@ -15,10 +16,25 @@ O comando `.venv\Scripts\python.exe scripts/check_paint_guard.py` usa as referê
 
 | Controle | Principal | LOD 1 | LOD 2 |
 |---|---|---|---|
-| Gato | Revertido | Aceito | Aceito |
-| Capivara | Aceito | Aceito | Revertido |
-| Pescador | Revertido | Revertido | Revertido |
+| Gato | Recuperado | Aceito | Aceito |
+| Capivara | Aceito | Aceito | Recuperado |
+| Pescador | Revertido | Recuperado | Recuperado |
 | Baú | Sem proposta | Sem proposta | Sem proposta |
+
+A recuperação recomeça sempre com os vértices originais. Quando há mais de uma peça, testa a de maior ganho isoladamente e depois o restante do conjunto. Outras três alternativas reduzem o deslocamento a 1/2, 1/4 e 1/8. A primeira proposta que melhora a silhueta nas vistas principais e diagonais nas duas resoluções e respeita os limites da pintura encerra a busca. O histórico de decisões fica em `part_geometry.retries`. A ausência de evidência suficiente mantém a peça inalterada.
+
+| Ajuste recuperado | Tentativas adicionais | Redução do erro de silhueta nas oito vistas a 640 px |
+|---|---:|---:|
+| Gato principal · bigode | 1 | 54 pixels |
+| Capivara LOD 2 · focinho | 1 | 168 pixels |
+| Pescador LOD 1 · orelha | 2 | 5 pixels |
+| Pescador LOD 2 · chapéu | 3 | 59 pixels |
+
+As medidas representam a soma das diferenças entre máscaras antes e depois do ajuste. Ganhos pequenos podem ser imperceptíveis. Os 12 GLBs estáticos foram reabertos para verificar faces, vértices, UVs e textura. O Godot 4.7.1 confirmou a presença de malha, coordenadas UV e textura nos 12 arquivos. Para repetir a importação após o teste Python, executar no PowerShell com o projeto local de validação disponível.
+
+```powershell
+godot_console --headless --path data/experiments/parts-finish-v1 --script (Resolve-Path scripts/check_paint_guard.gd).Path -- (Resolve-Path data/experiments/paint-guard).Path
+```
 
 O controle mede o aumento do erro absoluto de cor, da fração de contornos desalinhados e do desvio do contraste relativo ao ideal 1. Os limites experimentais por vista são 0,05, 0,006 e 0,01. Na média das oito vistas são 0,01, 0,001 e 0,002. Com nitidez adaptativa, o aumento de erro de cor e gradiente em regiões faciais válidas fica limitado a 0,25 e 0,35. O relatório fica em `lods[].part_geometry.paint_guard` nos metadados. Esses controles são de desenvolvimento e ficam fora da amostra inédita.
 

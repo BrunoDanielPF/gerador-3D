@@ -45,3 +45,41 @@ def test_combined_fit(monkeypatch, mode):
     report = guard.guarded_fit(mesh, {}, ({}, {}))
     assert report["applied"] == (mode == "better")
     assert np.all(mesh.vertices == int(mode == "better"))
+
+
+@pytest.mark.parametrize("success", [True, False])
+def test_bounded_retries_always_start_from_original(monkeypatch, success):
+    mesh = SimpleNamespace(
+        vertices=np.zeros((3, 3)),
+        visual=SimpleNamespace(material=SimpleNamespace(baseColorTexture=object())),
+    )
+    parts = {
+        "ear": dict(applied=True, gain=[3], axis=0, scale=0.006),
+        "hat": dict(applied=True, gain=[9], axis=1, scale=0.012),
+        "unsupported": dict(applied=False),
+    }
+    attempts = []
+
+    def fit(obj, plan, size=512, steps=None):
+        assert not obj.vertices.any()
+        attempts.append(steps)
+        obj.vertices += len(attempts)
+        return dict(applied=True, parts=parts, resolution=size)
+
+    def assess(obj, refs, variants, obs, face):
+        index = obj.vertices[0, 0]
+        bad = index != 0 and not (success and index == 4)
+        face["selected"] = [[10 + int(bad), 2]]
+        return {"selected": np.tile([40, 0.2, 1], (8, 1))}
+
+    monkeypatch.setattr(guard, "fit", fit)
+    monkeypatch.setattr(guard, "assess", assess)
+    monkeypatch.setattr(guard, "known_cameras", lambda obj: range(8))
+    result = guard.guarded_fit(mesh, {}, ({}, {}))
+    assert result["applied"] is success
+    assert len(result["retries"]) == (3 if success else 5)
+    assert attempts[1] == {"hat": (1, 0.012)}
+    assert attempts[2] == {"ear": (0, 0.006)}
+    assert attempts[3] == {"ear": (0, 0.003), "hat": (1, 0.006)}
+    assert np.all(mesh.vertices == (4 if success else 0))
+    assert result["paint_guard"]["accepted"] is success

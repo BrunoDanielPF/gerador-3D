@@ -85,23 +85,23 @@ def candidate(vertices, faces, normals, weight, direction, step):
     return trial
 
 
-def fit(mesh, plan, size=512):
+def fit(mesh, plan, size=512, *, steps=None):
     if not plan:
         return dict(applied=False, reason="missing evidence")
     renderer = SurfaceRenderer(mesh, clay=True)
     try:
         try:
-            report = optimize(mesh, plan, renderer, size)
+            report = optimize(mesh, plan, renderer, size, steps=steps)
         except ValueError as exc:
             return dict(applied=False, reason=str(exc))
     finally:
         renderer.close()
-    if size == 512 and report.get("reason") == "validation":
+    if steps is None and size == 512 and report.get("reason") == "validation":
         return fit(mesh, plan, 384)
     return dict(report, resolution=size)
 
 
-def optimize(mesh, plan, renderer, size):
+def optimize(mesh, plan, renderer, size, *, steps=None):
     import cv2
 
     cameras = known_cameras(mesh)
@@ -140,12 +140,19 @@ def optimize(mesh, plan, renderer, size):
     normals = cross_products(vertices, mesh.faces)
     parts = {}
     for name, weight, directions in fields(mesh, plan):
+        if steps is not None and name not in steps:
+            continue
         info = parts[name] = dict(applied=False, support=int((weight > 0.05).sum()))
         if info["support"] < 3:
             continue
         proposals = []
         for axis, direction in enumerate(directions):
-            for scale in (-0.012, -0.006, -0.003, 0.003, 0.006, 0.012):
+            scales = (-0.012, -0.006, -0.003, 0.003, 0.006, 0.012)
+            if steps is not None:
+                if axis != steps[name][0]:
+                    continue
+                scales = (steps[name][1],)
+            for scale in scales:
                 trial = candidate(
                     vertices,
                     mesh.faces,
