@@ -76,7 +76,7 @@ def pairs(k):
         )
 
 
-def portrait(k):
+def portrait(k, size=384):
     _, _, cams, _, _ = baseline(k)
     path = run / k / "result.glb"
     doc = gl.GLTF2.load(str(path))
@@ -99,12 +99,40 @@ def portrait(k):
                 frame_to=node.name,
                 matrix=mat,
             )
-        poses.append(buffers(scene.to_geometry(), {r: cams[r]}, 384)[0][r])
+        poses.append(buffers(scene.to_geometry(), {r: cams[r]}, size)[0][r])
     assert not np.array_equal(poses[0], poses[1])
     return ("Coelho" if k == "rabbit" else "Urso", poses)
 
 
+def mobile_previews():
+    docs.mkdir(parents=True, exist_ok=True)
+    for key in ("rabbit", "bear"):
+        name, poses = portrait(key, size=768)
+        images = [Image.fromarray(np.uint8(p.clip(0, 1) * 255)) for p in poses]
+        del poses
+        # One crop for the whole clip keeps the camera still during the gesture.
+        boxes = [im.getchannel("A").getbbox() for im in images]
+        x, y, right, bottom = zip(*boxes)
+        box = min(x), min(y), max(right), max(bottom)
+        frames = []
+        for im in images:
+            crop = im.crop(box)
+            crop.thumbnail((600, 720), Image.Resampling.LANCZOS)
+            frame = Image.new("RGB", (640, 760), "#142435")
+            frame.paste(crop, ((640 - crop.width) // 2, (760 - crop.height) // 2), crop)
+            frames.append(frame)
+        frames[0].save(
+            docs / f"{name.lower()}.gif",
+            save_all=True,
+            append_images=frames[1:],
+            duration=60,
+            loop=0,
+            disposal=2,
+        )
+
+
 if __name__ == "__main__":
+    mobile_previews()
     assembled("tricycle")
     preview("tricycle", run, docs)
     board(

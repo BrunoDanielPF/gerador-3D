@@ -32,6 +32,8 @@ O [estudo de montagem e articulação](docs/MONTAGEM-E-GESTOS.md) exporta o tric
 
 ![Movimento de cabeça e orelhas nos controles sintéticos](docs/images/cargo/gestos.gif)
 
+Animações individuais para celular · [Coelho](docs/images/cargo/coelho.gif) · [Urso](docs/images/cargo/urso.gif) · [Triciclo](docs/images/cargo/giro.gif)
+
 ## Resultados no Godot
 
 ![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/projection/godot.jpg)
