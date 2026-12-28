@@ -42,3 +42,26 @@ def test_refuse_retry(tmp_path, monkeypatch):
     monkeypatch.setattr(beta_run, "sheet", lambda _: tmp_path / "missing.png")
     with pytest.raises(FileExistsError):
         beta_run.attempt(catalog()[0], tmp_path, None, None)
+
+
+def test_visual_review_requires_every_field_and_correct_model():
+    from scripts.beta_review import verdict, decisions
+
+    row = catalog()[0]
+    result = dict(
+        id=row["id"], technical=True, godot=True, motion=True, model_sha256="abc"
+    )
+    review = dict(model_sha256="abc", views=decisions(True))
+    assert verdict(row, None, review) == "pending"
+    assert verdict(row, result, review) == "pending"
+    for values in review["views"].values():
+        for field in values:
+            values[field] = True
+    assert verdict(row, result, review) == "passed"
+    assert verdict(row, dict(result, motion=False), review) == "failed"
+    assert verdict(row, dict(result, technical=False), review) == "failed"
+    assert verdict(row, dict(result, model_sha256="def"), review) == "pending"
+    review["views"]["back"]["paint"] = False
+    assert verdict(row, result, review) == "failed"
+    del review["views"]["left"]["motion"]
+    assert verdict(row, result, review) == "pending"

@@ -1,0 +1,156 @@
+from fastapi.testclient import TestClient
+from PIL import Image
+import io
+import pytest
+from private_studio.server import build, COOKIE
+from private_studio.store import Store
+
+origin = "http://127.0.0.1:8766"
+
+
+@pytest.fixture
+def studio(tmp_path):
+    app = build(tmp_path, run_queue=False)
+    with TestClient(app, base_url=origin, headers={"origin": origin}) as c:
+        yield c, app.state.store
+
+
+def enter(c, store, name):
+    key = store.invite(name)
+    assert c.post("/login", data={"key": key}).status_code == 200
+    return c.cookies[COOKIE]
+
+
+def upload(c):
+    b = io.BytesIO()
+    Image.new("RGB", (64, 64), "blue").save(b, "PNG")
+    return c.post(
+        "/api/assets", files={"file": ("example.png", b.getvalue(), "image/png")}
+    ).json()["id"]
+
+
+def create(c, p):
+    return c.post("/api/models", json={"asset_id": p, "name": "<b>nome</b>"})
+
+
+def test_access(studio):
+    c, s = studio
+    assert c.get("/api/projects").status_code == 401
+    assert c.get("/api/models/engine").status_code == 401
+    assert c.get("/studio.js").status_code == 401
+    assert c.post("/login", data={"key": "x"}).status_code == 401
+    assert (
+        c.post(
+            "/login", data={"key": "x"}, headers={"origin": "http://outside"}
+        ).status_code
+        == 403
+    )
+    assert c.get("/", headers={"host": "outside"}).status_code == 400
+    token = enter(c, s, "a")
+    assert "/static/viewer.js" in c.get("/studio.js").text
+    p = upload(c)
+    r = create(c, p)
+    assert r.status_code == 202
+    k = r.json()["id"]
+    assert "&lt;b&gt;" in c.get("/projects").text
+    assert c.get("/api/projects").json()[0]["model"] == k
+    folder = s.home / "models" / k
+    (folder / "process").mkdir()
+    (folder / "process" / "details.json").write_text("{}")
+    (folder / "model.zip").write_bytes(b"archive")
+    routes = [
+        f"/assets/{p}.png",
+        f"/api/models/{k}",
+        f"/models/{k}/request.json",
+        f"/models/{k}/process/details.json",
+        f"/models/{k}/model.zip",
+    ]
+    for path in routes:
+        assert c.get(path).status_code == 200
+        assert "no-store" in c.get(path).headers["cache-control"]
+    assert c.get(f"/models/{k}/%2e%2e%2frequest.json").status_code == 404
+    c.post("/logout")
+    assert not s.user(token)
+    for path in routes:
+        assert c.get(path).status_code == 401
+    enter(c, s, "b")
+    for path in routes:
+        assert c.get(path).status_code == 404
+    assert c.get("/api/projects").json() == []
+    assert create(c, p).status_code == 404
+    assert c.post(f"/api/models/{k}/cancel").status_code == 404
+    with s.db() as db:
+        db.execute("UPDATE sessions SET expires=0")
+    assert c.get("/api/projects").status_code == 401
+
+
+def test_fifo_restart_cancel(studio):
+    c, s = studio
+    enter(c, s, "user")
+    p = upload(c)
+    a, b = [create(c, p).json()["id"] for _ in range(2)]
+    assert create(c, p).status_code == 429
+    assert s.next() == a
+    reopened = Store(s.home)
+    reopened.recover()
+    assert c.get("/api/models/" + a).json()["reason"] == "restart"
+    assert reopened.next() == b
+    assert c.post("/api/models/" + b + "/cancel").json()["cancel_requested"]
+    s.finish(b, "completed")
+    assert c.get("/api/models/" + b).json()["status"] == "cancelled"
+    k = create(c, p).json()["id"]
+    assert c.post("/api/models/" + k + "/cancel").json()["status"] == "cancelled"
+    assert s.next() is None
+
+
+def test_retention_and_metrics(studio):
+    c, s = studio
+    token = enter(c, s, "owner")
+    p = upload(c)
+    job = create(c, p).json()["id"]
+    route = f"/projects/{p}/delete"
+    assert c.post(route).status_code == 409
+    assert s.next() == job
+    s.finish(job, "failed", "export")
+    metrics = c.get("/api/metrics").json()
+    assert metrics[0]["total"] == 1 and metrics[0]["reason"] == "export"
+    assert p not in str(metrics) and job not in str(metrics)
+    enter(c, s, "other")
+    assert c.get("/api/metrics").json() == []
+    assert c.post(route).status_code == 404
+    c.cookies.clear()
+    c.cookies.set(COOKIE, token)
+    assert c.post(route).status_code == 200
+    assert not (s.home / "models" / job).exists()
+    assert not (s.home / "assets" / (p + ".png")).exists()
+    assert c.get("/api/projects").json() == []
+
+
+def test_cancel_real_worker_before_gpu(tmp_path, monkeypatch):
+    import time
+    from private_studio import queue
+
+    # Redirect the worker to a short-lived process in this test, without loading weights.
+    original = queue.subprocess.Popen
+    started = queue.threading.Event()
+    children = []
+
+    def spawn(command, **kwargs):
+        child = original([command[0], "-c", "import time;time.sleep(20)"], **kwargs)
+        children.append(child)
+        started.set()
+        return child
+
+    monkeypatch.setattr(queue.subprocess, "Popen", spawn)
+    app = build(tmp_path)
+    with TestClient(app, base_url=origin, headers={"origin": origin}) as c:
+        enter(c, app.state.store, "a")
+        key = create(c, upload(c)).json()["id"]
+        assert started.wait(4)
+        c.post("/api/models/" + key + "/cancel")
+        for i in range(40):
+            if c.get("/api/models/" + key).json()["status"] == "cancelled":
+                break
+            time.sleep(0.1)
+        assert children[0].poll() is not None
+        assert c.get("/api/models/" + key).json()["status"] == "cancelled"

@@ -53,7 +53,11 @@ func render_set():
             var mesh=obj.mesh
             for surface in range(mesh.get_surface_count()):
                 var material = obj.get_active_material(surface)
-                if material is BaseMaterial3D and not material.albedo_texture:
+                if item.get("unlit", false) and material is BaseMaterial3D:
+                    var raw = material.duplicate()
+                    raw.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+                    obj.set_surface_override_material(surface,raw)
+                elif material is BaseMaterial3D and not material.albedo_texture:
                     var matte = material.duplicate()
                     matte.metallic=0.0
                     matte.roughness=0.85
@@ -72,19 +76,32 @@ func render_set():
         var factor=2.5/bounds.size.length()
         pivot.scale=Vector3.ONE*factor
         pivot.position=-bounds.get_center()*factor
-        var atlas=Image.create(768*4,768*2,false,Image.FORMAT_RGBA8)
-        for i in range(8):
-            var angle=deg_to_rad(i*45.0+item.get("yaw",0))
-            light.rotation_degrees=Vector3(-48,rad_to_deg(angle)-32,0)
-            camera.position=Vector3(sin(angle),0.14,cos(angle))*5
-            camera.look_at(Vector3.ZERO)
-            await RenderingServer.frame_post_draw
-            var im=port.get_texture().get_image()
-            im.convert(Image.FORMAT_RGBA8)
-            atlas.blit_rect(im,Rect2i(0,0,768,768),Vector2i(i%4,i/4)*768)
-        if atlas.save_png(target.path_join(key+".png"))!=OK:
-            quit(3)
-            return
+        var motion = item.get("motion", false)
+        var width = 384 if motion else 768
+        port.size = Vector2i(width,width)
+        var player
+        if motion:
+            player = scene.find_children("*","AnimationPlayer",true,false)[0]
+            player.play("Motion")
+            player.pause()
+        for frame in range(24 if motion else 1):
+            if motion:
+                player.seek(frame*player.current_animation_length/24.0,true)
+                await process_frame
+            var atlas=Image.create(width*4,width*2,false,Image.FORMAT_RGBA8)
+            for i in range(8):
+                var angle=deg_to_rad(i*45.0+item.get("yaw",0))
+                light.rotation_degrees=Vector3(-48,rad_to_deg(angle)-32,0)
+                camera.position=Vector3(sin(angle),0.14,cos(angle))*5
+                camera.look_at(Vector3.ZERO)
+                await RenderingServer.frame_post_draw
+                var im=port.get_texture().get_image()
+                im.convert(Image.FORMAT_RGBA8)
+                atlas.blit_rect(im,Rect2i(0,0,width,width),Vector2i(i%4,i/4)*width)
+            var suffix = ("-%02d" % frame) if motion else ""
+            if atlas.save_png(target.path_join(key+suffix+".png"))!=OK:
+                quit(3)
+                return
         print(key)
         pivot.free()
     quit()

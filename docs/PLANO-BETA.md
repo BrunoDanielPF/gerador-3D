@@ -43,8 +43,8 @@ O controle mede o aumento do erro absoluto de cor, da fração de contornos desa
 
 ## 2. Validação independente
 
-- [ ] Fixar antes da execução um conjunto de 100 pranchas inéditas autorizadas. Reservar 20 para cada categoria de humanos, animais, veículos, objetos e criaturas. Registrar origem, licença, identificador e assinatura de cada arquivo. Excluir variações do mesmo desenho e materiais usados no desenvolvimento.
-- [ ] Congelar versão e parâmetros. Registrar falhas de geração no denominador e separar resultados por categoria. Impedir a escolha manual da melhor tentativa.
+- [x] [Conjunto v1](VALIDACAO-BETA.md). Fixar antes da execução um conjunto de 100 pranchas inéditas autorizadas. Reservar 20 para cada categoria de humanos, animais, veículos, objetos e criaturas. Registrar origem, licença, identificador e assinatura de cada arquivo. Excluir variações do mesmo desenho e materiais usados no desenvolvimento.
+- [x] Congelar versão e parâmetros. Registrar falhas de geração no denominador e separar resultados por categoria. Impedir a escolha manual da melhor tentativa.
 - [ ] Avaliar cada saída nas oito vistas, registrando aprovação ou reprovação para cada critério abaixo. Conservar as evidências e verificar a abertura do GLB no Godot.
 - [ ] Alcançar pelo menos 85 aprovações em 100. Após ajustes orientados pelos resultados, classificar o conjunto como controle de desenvolvimento e usar outra amostra inédita para confirmar generalização.
 
@@ -60,8 +60,10 @@ Cada caso precisa passar em todos os critérios aplicáveis. Uma avaliação inc
 
 ## 3. Preparação da plataforma
 
-- [ ] Autenticação e isolamento de projetos, histórico, originais, diagnósticos e downloads. Testar com duas contas e acesso anônimo.
-- [ ] Fila com limites por usuário, exclusão mútua da GPU, cancelamento e recuperação após reinício.
-- [ ] Monitoramento de falhas, duração e recursos sem registrar imagens ou credenciais.
+[Modo de testes privado, dados e limites](ESTUDIO-PRIVADO.md)
+
+- [x] Autenticação e isolamento de projetos, histórico, originais, diagnósticos e downloads. Testar com duas contas e acesso anônimo.
+- [x] Fila com limites por usuário, exclusão mútua da GPU, cancelamento e recuperação após reinício.
+- [x] Monitoramento de falhas, duração e recursos sem registrar imagens ou credenciais.
 - [ ] Inventário de licenças de código e pesos, política de privacidade, retenção e exclusão de dados. Registrar pendências antes de distribuir.
 - [ ] Instalação simplificada, diagnóstico de requisitos e teste em ambiente limpo.

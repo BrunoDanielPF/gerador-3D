@@ -66,6 +66,7 @@ func run():
         "fisher":["BoneHead","BoneArmR","BoneElbowR","BoneThighR","BoneKneeR","BoneArmL","BoneElbowL","BoneThighL","BoneKneeL"]
     }
     expected.capy=expected.cat
+    expected.car=expected.cat
     for i in range(1,args.size()):
         var key = args[i]
         var path = args[0].path_join(key+".txt")

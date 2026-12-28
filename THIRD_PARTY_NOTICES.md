@@ -23,3 +23,5 @@ Nenhuma licença deste aplicativo substitui os termos dos componentes externos.
 Este inventário cobre os principais componentes e não é um inventário completo
 das dependências transitivas. O manifesto npm existente declara ISC para o
 projeto; ainda não há um arquivo LICENSE próprio na raiz.
+
+[Inventário dos pacotes Python consultados](docs/INVENTARIO-PYTHON.md). As fontes das referências CC0 e suas revisões estão no [protocolo de validação](docs/VALIDACAO-BETA.md).
