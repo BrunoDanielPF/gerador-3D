@@ -16,6 +16,8 @@ A análise usa oito referências. A reconstrução inicial e a projeção princi
 
 O [estudo de segmentação volumétrica](docs/VOLUMES.md) exporta máscaras frontais e GLBs com volumes fechados para inspeção. O protótipo é executado por script e preserva os modelos de jogo existentes.
 
+O [acabamento de peças independentes](docs/ACABAMENTO-PECAS.md) gera máscaras nas oito vistas, estima o acabamento interno e exporta GLBs com textura e movimento local. O estudo por script abrange gato, capivara e pescador, com um baú como controle estático. A geração padrão do navegador permanece inalterada.
+
 ## Resultados no Godot
 
 ![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/projection/godot.jpg)

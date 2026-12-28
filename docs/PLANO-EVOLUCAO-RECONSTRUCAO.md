@@ -420,6 +420,8 @@ A [seleção por raios](OITO-REFERENCIAS.md#seleção-inicial-por-raios) confirm
 
 ## Projeção regional e validação de pintura
 
+O [acabamento por peças](ACABAMENTO-PECAS.md) implementa segmentação multivista, acabamento interno, geração seletiva de relevo, pintura regional e animação local. Para adoção na plataforma, falta validar pranchas inéditas, comparar erros por componente durante o movimento, eliminar fragmentos desconectados e combinar as trilhas locais com os esqueletos completos dos jogos.
+
 O [estudo volumétrico](VOLUMES.md) separou regiões fechadas a partir da superfície existente. As próximas medições devem verificar a correspondência das máscaras laterais, a continuidade das superfícies internas, as ilhas desconectadas e a transferência da pintura. A reconstrução de geometria ausente requer validação independente do teste de remontagem.
 
 O [ensaio geométrico por partes](GEOMETRIA-POR-PARTES.md) distingue deslocamentos da malha de alterações de textura. A próxima avaliação deve medir profundidade e contornos internos com máscaras locais, verificar as transições de nível em movimento e testar pranchas inéditas antes de ativar o recurso por padrão.
