@@ -2,6 +2,8 @@
 
 ## Prioridade atual
 
+A [validação de volumes independentes](VOLUMES-INDEPENDENTES.md) cobre associação de máscaras a componentes existentes nas oito vistas, reconstrução de regiões ausentes e pintura exclusiva das novas peças. A próxima validação deve identificar peças de malhas sem rótulos, medir a fidelidade da pintura nas partes originais e reduzir o custo das adições em triângulos. Preservar as comparações por vista e as verificações de movimento no Godot.
+
 O [estudo de profundidade por componente](PROFUNDIDADE-COMPONENTES.md) cobre três metas de pesquisa.
 
 1. Ajustar a geometria de cada peça com uma rede local e proteger os pontos de união.

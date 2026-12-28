@@ -22,6 +22,8 @@ O [estudo de refinamento neural local](docs/DETALHE-LOCAL.md) usa a GPU para seg
 
 O [estudo de profundidade em oito vistas](docs/PROFUNDIDADE-COMPONENTES.md) disponibiliza um refinador experimental por componente, executado separadamente da interface. Inclui dois personagens sintéticos reproduzíveis e mapas de profundidade dos modelos exportados.
 
+O [refinamento volumétrico por peça](docs/VOLUMES-INDEPENDENTES.md) cria superfícies fechadas para regiões ausentes, atribui cor por vértice e exporta componentes separados no GLB. A avaliação experimental inclui 11 modelos importados no Godot. A execução é independente do navegador.
+
 ## Resultados no Godot
 
 ![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/projection/godot.jpg)
