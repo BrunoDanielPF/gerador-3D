@@ -57,6 +57,32 @@ A geometria retorna ao repouso nos três modelos. Após a renderização e conve
 
 A comparação em repouso usa oito vistas de 384 × 384 por modelo, antes da conversão para GIF. Conta pixels com diferença superior a 1/255 em algum canal RGBA. As faces e coordenadas UV da malha texturizada são iguais. Os vértices retornam à posição original com tolerância absoluta de 0,000001 m. A variação das arestas mede a deformação da malha texturizada na escala de 2 m. A avaliação não garante ausência de interseções durante o movimento ou fidelidade da pintura nas regiões ocultas.
 
+## Passageiro e rodas
+
+No modo de jogos multivista, a opção **Animar a cabeça do passageiro** depende de **Preparar peças animadas**. O reconhecimento de quatro rodas habilita a busca do passageiro. A posição do pescoço usa as caixas superiores detectadas nas vistas frontal, lateral esquerda e lateral direita. A altura da base e a profundidade estimada precisam ser compatíveis. O peso da articulação varia com a distância ao eixo e a altura. O osso `BonePassenger` gira até 5° para cada lado. A parte inferior permanece fixa em relação à carroceria. A cabeça continua ligada à malha por deformação suave.
+
+O procedimento exige suporte geométrico e limita a variação do comprimento das arestas nos extremos do gesto. Se algum nível falhar, o pacote mantém apenas o movimento das rodas nos três níveis. A opção começa desativada. O baú e o pescador seguem os respectivos planos de articulação.
+
+| Controle | Níveis | Corpos de colisão por cena | Movimento conferido |
+|---|---:|---:|---|
+| [Gato](images/cargo/gato-rodas.gif) | 3 | 6 | Cabeça e quatro rodas |
+| [Capivara](images/cargo/capivara-rodas.gif) | 3 | 6 | Cabeça e quatro rodas |
+| Pescador | 3 | 10 | Cabeça e membros |
+| Baú | 3 | 2 | Tampa |
+
+O teste reutilizou as malhas estáticas e observações do estudo de emendas. As coordenadas dos vértices, os atributos UV e as curvas de rotação anteriores foram comparados com os GLBs animados de controle. O Godot 4.7.1 verificou 33 poses por clipe nos 12 arquivos extraídos dos pacotes. A rotação das rodas foi conferida com tolerância de 0,001° e a da cabeça com 0,1° devido à reamostragem da curva na importação. Uma segunda importação das cenas verificou os colisores no repouso e em 0,5 s. Os GIFs usam as transformações lidas do Godot e a textura do nível principal.
+
+As irregularidades da geometria original dos pneus continuam visíveis durante o giro. Os testes não medem a aderência ao solo ou a dinâmica de suspensão.
+
+Para reproduzir a validação após a [reexportação das quatro referências](QUALIDADE-PACOTE.md), executar no ambiente local com Godot disponível.
+
+```powershell
+.venv\Scripts\python.exe scripts/check_passenger.py
+godot_console --headless --path data/experiments/parts-finish-v1 --script (Resolve-Path scripts/check_package_motion.gd).Path -- (Resolve-Path data/experiments/passenger-v1).Path cat capy chest fisher
+.venv\Scripts\python.exe scripts/report_passenger.py
+.venv\Scripts\python.exe scripts/import_passenger.py
+```
+
 ## Reprodução
 
 A rotina usa o ambiente 3D, os resultados locais das etapas anteriores e o Godot. A execução ocorre fora do navegador.

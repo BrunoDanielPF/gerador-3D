@@ -94,6 +94,20 @@ def deliver(folder, metadata, plan):
             report = prepare(folder/lod['file'],directory,plan=plan)
             if not report['accepted']:
                 return dict(accepted=False,reason=report['reason'],level=index)
+            results.append(report)
+        passenger = None
+        if metadata.get('settings',{}).get('passenger_motion') and plan['kind']=='wheels':
+            from .passenger import locate, validate
+            import trimesh
+            try:
+                rig=locate(folder,trimesh.load(folder/metadata['lods'][0]['file'],force='mesh',process=False))
+                checks=[validate(Path(stage)/str(i)/'parts.glb',rig) for i in range(len(results))]
+                plan=dict(plan,rig=rig)
+                passenger=dict(applied=True,rig=rig,checks=checks)
+            except (ValueError, OSError, KeyError) as exc:
+                passenger=dict(applied=False,reason=str(exc))
+        for index,report in enumerate(results):
+            directory=Path(stage)/str(index)
             name = f'motion-{index}.glb'
             animate(directory/'parts.glb',Path(stage)/name,report['parts'],plan.get('rig'))
             proxies = build_proxies(directory/'parts.glb',plan)
@@ -102,12 +116,14 @@ def deliver(folder, metadata, plan):
             report['colliders'] = list(proxies['shapes'])
             report['file'] = name
             report['motion_sha256'] = digest(Path(stage)/name)
-            results.append(report)
         for row in results:
             for key in ('file','scene'):
                 (Path(stage)/row[key]).replace(folder/row[key])
         (Path(stage)/'motion_body.gd').replace(folder/'motion_body.gd')
-    return dict(accepted=True,levels=results,observations=plan.get('features',{}))
+    response=dict(accepted=True,levels=results,observations=plan.get('features',{}))
+    if passenger is not None:
+        response['passenger']=passenger
+    return response
 
 
 def begin_generation(references,folder,head_details=False):

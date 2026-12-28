@@ -15,6 +15,10 @@ def poses(k, original):
     frames = json.loads(
         (run / (k + ("-original" if original else "") + ".json")).read_text()
     )
+    yield from skin_poses(path, frames)
+
+
+def skin_poses(path, frames):
     doc = gl.GLTF2.load(str(path))
     scene = trimesh.load(path, force="scene", process=False)
     (skin,) = doc.skins

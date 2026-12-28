@@ -58,6 +58,7 @@ class Reconstruction(BaseModel):
     frontal_owner: bool=False
     full_lod_texture: bool=False
     animated_parts: bool=False
+    passenger_motion: bool=False
     preserve_topology: bool=False
     precise_visibility: bool=False
     local_paint_completion: bool=False
@@ -65,6 +66,8 @@ class Reconstruction(BaseModel):
 
     @model_validator(mode='after')
     def validate_detail_options(self):
+        if self.passenger_motion and not self.animated_parts:
+            raise ValueError('O movimento do passageiro exige peças animadas.')
         if self.head_quality_cycle and (self.engine!='hunyuan-mv' or not self.coherent_parts or not self.segmented_head or self.appearance!='texture'):
             raise ValueError('Avaliar cabeça exige prancha multivista, textura UV e refinamento regional do rosto.')
         if self.local_paint_completion and (self.engine!='hunyuan-mv' or not self.precise_visibility):

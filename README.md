@@ -46,6 +46,12 @@ Quando a projeção regional e o ajuste de geometria por partes estão ativos, a
 
 **Conferir diagonais e ajustar a pintura** testa câmeras em perspectiva e ortográficas, com a projeção regional ativa. A opção experimental sinaliza possíveis trocas de lado, preserva a ordem da prancha e verifica as alternativas de cor nas câmeras originais e ajustadas. [Comparação das vistas diagonais](docs/QUALIDADE-PACOTE.md#orientação-e-enquadramento).
 
+**Animar a cabeça do passageiro** complementa a opção **Preparar peças animadas** em veículos de quatro rodas com personagem no teto. O sistema procura a cabeça na vista frontal e nos dois perfis. Quando a posição e a deformação são validadas nos três níveis, o clipe de rotação das rodas também movimenta a cabeça. [Validação dos movimentos e colisores no Godot](docs/MONTAGEM-E-GESTOS.md#passageiro-e-rodas).
+
+| [Gato e rodas](docs/images/cargo/gato-rodas.gif) | [Capivara e rodas](docs/images/cargo/capivara-rodas.gif) |
+|---|---|
+| ![Gato no veículo em movimento](docs/images/cargo/gato-rodas.gif) | ![Capivara no veículo em movimento](docs/images/cargo/capivara-rodas.gif) |
+
 ## Resultados no Godot
 
 ![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/projection/godot.jpg)
@@ -56,7 +62,7 @@ Capturas do Godot 4.7.1 no desktop, com o nível de maior detalhe do pacote otim
 | --- | --- | ---: |
 | Pescador | Cabeça, braços e pernas com esqueleto | 10 |
 | Baú | Tampa articulada e interior aberto | 2 |
-| Gato e capivara | Quatro rodas com pivôs individuais | 5 |
+| Gato e capivara | Quatro rodas com pivôs individuais e cabeça opcional | 5 ou 6 |
 
 A cabeça da capivara apresenta erro médio de largura de **1,59%** na vista frontal e **2,27%** no perfil esquerdo, em relação à largura total da silhueta em cada vista. A medida descreve o contorno em 27 alturas. Olhos, focinho e pintura exigem inspeção visual.
 

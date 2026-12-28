@@ -42,6 +42,9 @@ def biped(mesh, neck, features):
 
 
 def weights(vertices, rig, names):
+    if rig.get("kind")=="passenger":
+        from .passenger import weights as passenger_weights
+        return passenger_weights(vertices,rig,names)
     x,y,_=vertices.T
     offset=x-rig['center']
     h=(y-rig['low'])/rig['height']
