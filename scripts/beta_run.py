@@ -106,6 +106,9 @@ def batch(limit):
     jobs.mkdir(exist_ok=True)
     pending = [r for r in ordered(rows) if not (jobs / r["id"]).exists()]
     for row in pending[:limit]:
+        if (m.HOME / "PAUSE").exists():
+            print("Paused between cases", flush=True)
+            break
         if (
             m.version() != data["generator"]
             or shutil.disk_usage(jobs).free < 5 * 1024**3

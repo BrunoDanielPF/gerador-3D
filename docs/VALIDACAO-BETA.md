@@ -37,6 +37,8 @@ python scripts/beta_run.py --limit 5
 python scripts/beta_review.py
 ```
 
+Para pausar entre gerações, criar o arquivo vazio `data/experiments/beta-v1/PAUSE`. Para retomar, retirar esse arquivo e executar o lote novamente. Os casos com pasta existente ficam preservados.
+
 As comparações ficam em `jobs/<id>/comparison.png`. O resultado só confirma a meta após a conclusão dos 100 casos e a revisão visual. Ajustes baseados nessa amostra exigem um novo conjunto independente para confirmação.
 
 ## Primeira leitura do lote
