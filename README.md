@@ -20,6 +20,8 @@ O [acabamento de peças independentes](docs/ACABAMENTO-PECAS.md) gera máscaras 
 
 O [estudo de refinamento neural local](docs/DETALHE-LOCAL.md) usa a GPU para segmentar componentes e ajustar proporções. Inclui dois controles sintéticos com forma conhecida e comparações de pintura em movimento. O experimento preservou a geometria dos quatro modelos anteriores e permanece separado do navegador.
 
+O [estudo de profundidade em oito vistas](docs/PROFUNDIDADE-COMPONENTES.md) disponibiliza um refinador experimental por componente, executado separadamente da interface. Inclui dois personagens sintéticos reproduzíveis e mapas de profundidade dos modelos exportados.
+
 ## Resultados no Godot
 
 ![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/projection/godot.jpg)

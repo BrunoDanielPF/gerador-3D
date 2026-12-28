@@ -2,6 +2,14 @@
 
 ## Prioridade atual
 
+O [estudo de profundidade por componente](PROFUNDIDADE-COMPONENTES.md) cobre três metas de pesquisa.
+
+1. Ajustar a geometria de cada peça com uma rede local e proteger os pontos de união.
+2. Cruzar as oito silhuetas para estimar limites de profundidade e conferir o resultado no GLB exportado.
+3. Validar em personagens inéditos e pranchas ilustradas com preservação dos controles.
+
+Para promover o método à plataforma, a próxima validação deve substituir os quadrantes por máscaras correspondentes de peças nas oito vistas e demonstrar ganho em ilustrações externas, incluindo ângulos reservados para avaliação.
+
 A [avaliação regional](RECONSTRUCAO-REGIONAL.md) registra o ajuste de proporções da cabeça, a continuidade nas rodas e a influência dos acessórios no movimento. O README apresenta funcionalidades e resultados vigentes. Comparações, critérios de aceitação e recusas ficam nos relatórios de pesquisa.
 
 1. A [avaliação por região facial](REGIOES-FACIAIS.md) mede boca, olhos e bigodes. Priorizar a preservação simultânea da largura e do contorno do perfil, ancorar os olhos em relação às orelhas e verificar os vazamentos da textura UV sob a boca. O [estudo de visibilidade e retratos](VISIBILIDADE-RETRATOS.md) inclui o pescador sem veículo. Ampliar o conjunto com outros personagens de olhos abertos e dados anotados, verificando relevo, continuidade da barba e encaixe entre orelhas e chapéu. Medir também o custo da passagem de profundidade para malhas densas.

@@ -34,7 +34,7 @@ def metrics(frames, refs):
     return np.array(out, dtype=float)
 
 
-def patch(key, parts, vertices, path):
+def patch(key, parts, vertices, path, source_path=None):
     if key in novel:
         scene = trimesh.Scene()
         start = 0
@@ -44,7 +44,7 @@ def patch(key, parts, vertices, path):
             scene.add_geometry(p, node_name=name, geom_name=name)
         scene.export(path)
         return
-    src = previous / (key + "0") / ("static.glb" if key == "chest" else "motion.glb")
+    src = source_path or previous / (key + "0") / ("static.glb" if key == "chest" else "motion.glb")
     if key == "chest":
         shutil.copyfile(src, path)
         return
