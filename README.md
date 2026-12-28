@@ -10,6 +10,8 @@ O [modo privado 3D](docs/ESTUDIO-PRIVADO.md) reúne contas por chave de acesso, 
 
 Quando a animação solicitada falha em um humano de braços abertos, o estúdio privado procura o pescoço nas vistas e na malha. Uma segunda tentativa pode adicionar um giro de cabeça nos três níveis de detalhe. [Exemplos de movimento e condições de uso](docs/ESTUDIO-PRIVADO.md#movimento-de-cabeça-em-pose-t).
 
+O estúdio privado verifica a regularidade dos pneus em veículos com quatro rodas animadas. A correção atua no trecho externo da roda e conserva a textura, a carroceria e os pivôs. [Giro em câmera fixa e medidas por nível](docs/PNEUS.md).
+
 ## Perfis e inspeção de cor
 
 No motor **Prancha 4 × 2**, os perfis **Personagem ou objeto** e **Veículo com personagem** preparam a próxima geração com 12 mil triângulos no nível principal, textura de 1024 px nos três níveis, escala de 2 m e solicitação de animações. O perfil de veículo ativa também a pintura lateral das rodas. A validação das peças determina se o pacote terá animação.

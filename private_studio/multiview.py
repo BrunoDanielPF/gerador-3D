@@ -1,4 +1,4 @@
-"""Retry missing articulation after production export, inside the same GPU lock."""
+"""Validate motion refinements in a staged copy, inside the same GPU lock."""
 
 import sys
 import json
@@ -11,21 +11,18 @@ from app.model_job_state import read_verified_export
 
 def recover(folder):
     meta = read_verified_export(folder)
-    if meta.get("motion", {}).get("accepted") or not meta.get("settings", {}).get(
-        "animated_parts"
-    ):
+    if not meta.get("settings", {}).get("animated_parts"):
         return False
+    if meta.get("motion", {}).get("accepted"):
+        return refine_tires(folder, meta)
     from .neck import detect
     from app.semantic_generation import deliver
-    from app.mesh import package_asset
 
     plan = detect(folder)
     if plan is None:
         return False
     with tempfile.TemporaryDirectory(dir=folder.parent) as temporary:
         stage = Path(temporary) / "stage"
-        backup = Path(temporary) / "backup"
-        backup.mkdir()
         shutil.copytree(folder, stage)
         motion = deliver(stage, meta, plan)
         if not motion.get("accepted"):
@@ -36,42 +33,92 @@ def recover(folder):
         meta["limitations"] = [
             v for v in meta.get("limitations", []) if v != "No rig or animation"
         ]
-        (stage / "metadata.json").write_text(
-            json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf8"
-        )
         with (stage / "GODOT.md").open("a", encoding="utf8") as doc:
             doc.write(
                 "\nAbra motion-0.tscn para o movimento de cabeça. Mantenha motion_body.gd junto das cenas.\n"
             )
-        package_asset(stage)
-        read_verified_export(stage)
-        files = [
-            "motion_body.gd",
-            *[
-                f"motion-{i}.{ext}"
-                for i in range(len(meta["lods"]))
-                for ext in ("glb", "tscn")
-            ],
-            "GODOT.md",
-            "metadata.json",
-            "godot-asset.zip",
-        ]
-        replaced = []
-        try:
-            for name in files:
-                if (folder / name).exists():
-                    shutil.copyfile(folder / name, backup / name)
-                (stage / name).replace(folder / name)
-                replaced.append(name)
-            read_verified_export(folder)
-        except Exception:
-            for name in reversed(replaced):
-                if (backup / name).exists():
-                    (backup / name).replace(folder / name)
-                else:
-                    (folder / name).unlink(missing_ok=True)
-            raise
+        return publish(folder, stage, meta)
+
+
+def publish(folder, stage, meta):
+    from app.mesh import package_asset
+
+    backup = stage.parent / "backup"
+    backup.mkdir()
+    (stage / "metadata.json").write_text(
+        json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf8"
+    )
+    package_asset(stage)
+    read_verified_export(stage)
+    files = [
+        "motion_body.gd",
+        *[
+            f"motion-{i}.{ext}"
+            for i in range(len(meta["lods"]))
+            for ext in ("glb", "tscn")
+        ],
+        "GODOT.md",
+        "metadata.json",
+        "godot-asset.zip",
+    ]
+    replaced = []
+    try:
+        for name in files:
+            if (folder / name).exists():
+                shutil.copyfile(folder / name, backup / name)
+            (stage / name).replace(folder / name)
+            replaced.append(name)
+        read_verified_export(folder)
+    except Exception:
+        for name in reversed(replaced):
+            if (backup / name).exists():
+                (backup / name).replace(folder / name)
+            else:
+                (folder / name).unlink(missing_ok=True)
+        raise
     return True
+
+
+def refine_tires(folder, meta):
+    motion = meta["motion"]
+    levels = motion.get("levels", [])
+    if (
+        motion.get("tires")
+        or len(levels) != 3
+        or any(row.get("proposal", {}).get("kind") != "wheels" for row in levels)
+    ):
+        return False
+    from .tire import repair, audit
+    from app.rigid_parts import digest
+
+    reports = []
+    with tempfile.TemporaryDirectory(dir=folder.parent) as temporary:
+        stage = Path(temporary) / "stage"
+        shutil.copytree(folder, stage)
+        for index, row in enumerate(levels):
+            name = f"motion-{index}.glb"
+            report = repair(folder / name, stage / name)
+            checks = audit(
+                folder / name,
+                stage / name,
+                folder / meta["lods"][index]["file"],
+                report,
+            )
+            if not checks["accepted"]:
+                return False
+            reports.append(report)
+            row["views"] = checks["views"]
+            row["relative_volume_error"] = checks["relative_volume_error"]
+            row["motion_sha256"] = digest(stage / name)
+            for key, part in row["parts"].items():
+                part.update(
+                    overlap=checks["overlap"][key],
+                    sampled_degrees=list(range(0, 360, 15)),
+                )
+        if not any(wheel["amount"] for rep in reports for wheel in rep.values()):
+            return False
+        motion["tires"] = reports
+        return publish(folder, stage, meta)
 
 
 def generate():

@@ -1,0 +1,358 @@
+{
+  "animatedmen__Male_LongSleeve": {
+    "result": {
+      "id": "animatedmen__Male_LongSleeve",
+      "stage": "missing-motion",
+      "technical": false,
+      "seconds": 207.7,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "97727627f036e0804b6aec20677c9cf668e09f509b1005efeecb6a9aac5081b7",
+      "godot": true,
+      "motion": false,
+      "elapsed": 217.7
+    },
+    "review": {
+      "model_sha256": "97727627f036e0804b6aec20677c9cf668e09f509b1005efeecb6a9aac5081b7",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        }
+      },
+      "notes": "Faixas nos ombros e pernas. Sem movimento."
+    }
+  },
+  "farmanimal__Horse": {
+    "result": {
+      "id": "farmanimal__Horse",
+      "stage": "review",
+      "technical": true,
+      "seconds": 215.9,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "5d5181baf14e031cfcdb9a0e5039128f6284819c8eca28d0bd287a4be914fb6b",
+      "godot": true,
+      "motion": false,
+      "elapsed": 226.0
+    },
+    "review": {
+      "model_sha256": "5d5181baf14e031cfcdb9a0e5039128f6284819c8eca28d0bd287a4be914fb6b",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Manchas no dorso e nas pernas, focinho deslocado de frente."
+    }
+  },
+  "cars__NormalCar1": {
+    "result": {
+      "id": "cars__NormalCar1",
+      "stage": "missing-motion",
+      "technical": false,
+      "seconds": 218.9,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "1fd7d09945b91839b3e5d72db84659e1e3d8ebbcbe37d7384289a2ecd1249dee",
+      "godot": true,
+      "motion": false,
+      "elapsed": 228.5
+    },
+    "review": {
+      "model_sha256": "1fd7d09945b91839b3e5d72db84659e1e3d8ebbcbe37d7384289a2ecd1249dee",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        }
+      },
+      "notes": "Vidros e pintura das rodas e teto com falhas. Sem movimento."
+    }
+  },
+  "furniture__BookCaseBooks": {
+    "result": {
+      "id": "furniture__BookCaseBooks",
+      "stage": "review",
+      "technical": true,
+      "seconds": 205.6,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "c769ccdd6226a9fcaecb06e8f87e70d2ad801b432487470060782b1f3a832e7c",
+      "godot": true,
+      "motion": false,
+      "elapsed": 213.0
+    },
+    "review": {
+      "model_sha256": "c769ccdd6226a9fcaecb06e8f87e70d2ad801b432487470060782b1f3a832e7c",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Topo marrom e livros sem profundidade nas diagonais."
+    }
+  },
+  "cutemonsters__Bat": {
+    "result": {
+      "id": "cutemonsters__Bat",
+      "stage": "review",
+      "technical": true,
+      "seconds": 198.5,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "12b0ae1bb5bc6982a8693f44eb60519b2766bf91ee4b0ad2b3c98bd5a644378f",
+      "godot": true,
+      "motion": false,
+      "elapsed": 206.9
+    },
+    "review": {
+      "model_sha256": "12b0ae1bb5bc6982a8693f44eb60519b2766bf91ee4b0ad2b3c98bd5a644378f",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Olhos duplicados nas diagonais e manchas nas asas."
+    }
+  }
+}
