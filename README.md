@@ -24,6 +24,8 @@ O [estudo de profundidade em oito vistas](docs/PROFUNDIDADE-COMPONENTES.md) disp
 
 O [refinamento volumétrico por peça](docs/VOLUMES-INDEPENDENTES.md) cria superfícies fechadas para regiões ausentes, atribui cor por vértice e exporta componentes separados no GLB. A avaliação experimental inclui 11 modelos importados no Godot. A execução é independente do navegador.
 
+O [estudo de peças completas](docs/PECAS-COMPLETAS.md) usa Grounding DINO e SAM locais para associar máscaras em oito vistas. A avaliação inclui 30 volumes candidatos exportados separadamente e uma correção de textura no pescador. A geração de peças permanece experimental, sem substituição automática na interface.
+
 ## Resultados no Godot
 
 ![Pescador, baú aberto, gato e capivara em cenas do Godot](docs/images/projection/godot.jpg)

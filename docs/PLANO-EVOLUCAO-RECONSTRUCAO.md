@@ -2,6 +2,8 @@
 
 ## Prioridade atual
 
+O [estudo de peças completas](PECAS-COMPLETAS.md) avaliou reconhecimento automático, reconstrução de volumes inteiros e repintura de superfícies existentes. A próxima etapa é validar o recorte da peça antiga na malha unificada, fechar a cavidade e conferir pivô, encaixe e oclusão em vistas intermediárias antes de permitir a troca no gerador. O triciclo serve como primeiro teste de três rodas com dois eixos. Robô, rádio e baú permanecem controles contra falsas detecções.
+
 A [validação de volumes independentes](VOLUMES-INDEPENDENTES.md) cobre associação de máscaras a componentes existentes nas oito vistas, reconstrução de regiões ausentes e pintura exclusiva das novas peças. A próxima validação deve identificar peças de malhas sem rótulos, medir a fidelidade da pintura nas partes originais e reduzir o custo das adições em triângulos. Preservar as comparações por vista e as verificações de movimento no Godot.
 
 O [estudo de profundidade por componente](PROFUNDIDADE-COMPONENTES.md) cobre três metas de pesquisa.
