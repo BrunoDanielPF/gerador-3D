@@ -616,3 +616,48 @@ Reprodução após os controles de repintura e relevo com `python scripts/beta_o
 ## Revisão das referências 63 e 64
 
 O [veleiro e o galão](experimentos/beta-63-64.json) apresentaram lacunas nas velas, na alça e na tampa. O veleiro também perdeu bandeiras e trechos finos da estrutura. O lote original acumula 64 reprovações e 36 casos pendentes.
+
+## Revisão das referências 65 e 66
+
+O [dragão amarelo e o mago](experimentos/beta-65-66.json) apresentaram lacunas nas extremidades. No dragão, as manchas apareceram sob as asas e junto aos chifres. O mago ficou sem a animação solicitada.
+
+O [levantamento das primeiras 68 avaliações](experimentos/review-counts.json) contabiliza cada critério uma vez por modelo, mesmo quando falha em várias vistas. Houve 68 reprovações de pintura, 67 de detalhes, 32 de forma e uma de orientação ou escala. Dos 22 modelos com movimento solicitado, 18 ficaram sem clipe e outros dois reprovaram na avaliação do movimento. A luminária foi o único caso com reprovação exclusiva de pintura. O comando `python scripts/beta_breakdown.py` verifica a correspondência dos identificadores, assinaturas e critérios nas revisões versionadas antes de totalizar os resultados.
+
+## Reflexos e emendas internas nos olhos
+
+A [verificação de continuidade](experimentos/eye-integrity.json) compara quatro recortes por nível, dois frontais e dois diagonais, em cinco modelos e três níveis de detalhe. A análise normaliza o tamanho dos olhos, conta brilhos principais cercados por uma região escura e identifica bordas contínuas no interior da íris sem correspondência na referência. Reflexos secundários pequenos ficam fora da contagem. Uma marca principal ausente, uma extra, uma borda suspeita com extensão de pelo menos 30 pixels no recorte normalizado ou uma região central sem cobertura impedem a seleção.
+
+A versão que combina cores de duas vistas passou na triagem anterior do fantasma nos três níveis. A nova verificação bloqueou os três. A diagonal do morcego apresentou dois brilhos principais onde a referência contém um. Na mesma vista do fantasma, a linha interna chegou a 52 pixels. Os dois casos foram identificados e corrigidos no recorte do nível principal ao usar uma única fonte de cor com reposicionamento parcial pelas coordenadas frontais. A técnica ainda apresenta falhas em outras vistas.
+
+| Alternativa | Recortes sem alerta entre 60 | Níveis aprovados após todas as verificações entre 15 |
+|---|---:|---:|
+| Original | 15 | Controle |
+| Diagonal ampliada | 39 | 0 |
+| Combinação de cores | 36 | 0 |
+| Coordenadas ajustadas | 42 | 2 |
+| Fonte única com ajuste parcial | 42 | 0 |
+| Fonte única com proteção traseira | 14 | 0 |
+
+A proteção traseira estima a visibilidade das amostras de superfície nas três câmeras posteriores. A restrição manteve parte da pintura defeituosa dentro dos olhos. Nenhuma variante passou nos três níveis do mesmo personagem. A verificação é experimental e pode confundir um deslocamento do olho com uma emenda. A identificação dos problemas conhecidos faz parte do desenvolvimento. Ainda falta validar essa detecção em outros personagens.
+
+Reprodução após o ensaio de pranchas com `python scripts/beta_eye_single.py`, `python scripts/beta_eye_single.py --bounded` e `python scripts/beta_eye_integrity.py`. O comparativo do nível principal fica em `data/experiments/recess/sheet/single/phone.png`.
+
+## Recuperação por paleta de um material
+
+O [ensaio das primeiras 66 referências](experimentos/palette-line.json) usa as oito vistas para detectar uma família de tons neutros ou frios. O método verifica se a cor marrom de preenchimento está ausente na referência e considera somente pontos que se aproximam da mistura entre essa cor e a mediana do material. A máscara exige uma lacuna registrada e exclui pintura observada ou protegida. Dez modelos atenderam às condições. Os outros 56 ficaram fora da intervenção.
+
+O erro RGB diminuiu nas 240 comparações com o GLB original, incluindo três níveis e oito vistas por modelo. Nenhum modelo passou nos limites de contorno e cor em todos os níveis. A versão com máscara protegida reproduziu as mesmas 30 texturas desse grupo. No teste adicional com o golfinho, a máscara evitou alterações em um ponto observado de cada nível menor.
+
+A [comparação com a alternativa do estúdio](experimentos/palette-control.json) usa a variante ancorada selecionada pelo fluxo privado para as nove malhas. As médias cobrem 24 vistas por modelo. A comparação avalia os GLBs estáticos. A coluna de contornos mede a fração de desalinhamento.
+
+| Modelo | RGB estúdio | RGB paleta | Contornos estúdio | Contornos paleta |
+|---|---:|---:|---:|---:|
+| Luminária | 37,71 | 37,37 | 28,00% | 31,42% |
+| Mago | 29,30 | 29,40 | 40,64% | 41,13% |
+| Golfinho | 26,05 | 26,06 | 61,08% | 61,70% |
+
+O preenchimento ancorado preservou melhor os contornos nos três casos. A mediana uniforme reduz variações de tom que ajudam a distinguir as faces. A alternativa do estúdio permanece inalterada. Executar `python scripts/beta_palette_line.py` e `python scripts/beta_palette_control.py`. A comparação fica em `data/experiments/palette-line/controls/phone.png`.
+
+## Revisão das referências 67 e 68
+
+O [golfinho e o barco viking](experimentos/beta-67-68.json) apresentaram falhas nas nadadeiras e na vela, respectivamente. O barco também apresentou remos sobrepostos e perda de detalhes esculpidos. O lote original acumula 68 reprovações e 32 casos pendentes. Os resultados de repintura posteriores ficam fora dessa contagem.

@@ -1,0 +1,63 @@
+{
+  "all": {
+    "details": 67,
+    "failed": 68,
+    "missing_motion": 18,
+    "motion": 20,
+    "motion_requested": 22,
+    "only_paint": 1,
+    "orientation_scale": 1,
+    "paint": 68,
+    "reviewed": 68,
+    "shape": 32
+  },
+  "animais": {
+    "details": 14,
+    "failed": 14,
+    "missing_motion": 0,
+    "motion_requested": 0,
+    "paint": 14,
+    "reviewed": 14,
+    "shape": 6
+  },
+  "criaturas": {
+    "details": 13,
+    "failed": 13,
+    "missing_motion": 0,
+    "motion_requested": 0,
+    "paint": 13,
+    "reviewed": 13,
+    "shape": 7
+  },
+  "humanos": {
+    "details": 14,
+    "failed": 14,
+    "missing_motion": 14,
+    "motion": 14,
+    "motion_requested": 14,
+    "paint": 14,
+    "reviewed": 14,
+    "shape": 3
+  },
+  "objetos": {
+    "details": 12,
+    "failed": 13,
+    "missing_motion": 0,
+    "motion_requested": 0,
+    "only_paint": 1,
+    "paint": 13,
+    "reviewed": 13,
+    "shape": 9
+  },
+  "veiculos": {
+    "details": 14,
+    "failed": 14,
+    "missing_motion": 4,
+    "motion": 6,
+    "motion_requested": 8,
+    "orientation_scale": 1,
+    "paint": 14,
+    "reviewed": 14,
+    "shape": 7
+  }
+}

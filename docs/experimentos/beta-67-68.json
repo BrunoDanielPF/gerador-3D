@@ -1,0 +1,138 @@
+{
+  "animatedfish__Dolphin": {
+    "result": {
+      "id": "animatedfish__Dolphin",
+      "stage": "review",
+      "technical": true,
+      "seconds": 213.7,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "e3cf10c910db17f74e2731932e540f4cc1c4cd8669ae8c0835d18972ecc4a7a3",
+      "godot": true,
+      "motion": false,
+      "elapsed": 223.7
+    },
+    "review": {
+      "model_sha256": "e3cf10c910db17f74e2731932e540f4cc1c4cd8669ae8c0835d18972ecc4a7a3",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        }
+      },
+      "notes": "Manchas marrons nas nadadeiras, na cauda e na parte inferior. Focinho achatado e cauda pouco definida."
+    }
+  },
+  "ships__Viking-boat": {
+    "result": {
+      "id": "ships__Viking-boat",
+      "stage": "review",
+      "technical": true,
+      "seconds": 211.0,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "aefc69cf99aacbdcdccd8df325f27acffb2fed332bb7cda8e9dafa2eddcb43da",
+      "godot": true,
+      "motion": false,
+      "elapsed": 221.0
+    },
+    "review": {
+      "model_sha256": "aefc69cf99aacbdcdccd8df325f27acffb2fed332bb7cda8e9dafa2eddcb43da",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Remos sobrepostos e duplicados no casco. Pequenas falhas na vela listrada e perda do relevo esculpido nas extremidades."
+    }
+  }
+}

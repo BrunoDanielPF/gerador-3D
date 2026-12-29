@@ -63,6 +63,22 @@ def registered(mesh, folder):
     return frames
 
 
+def rear_weight(xyz):
+    """Protect the nearest visible surfaces in the three rear camera views."""
+    from scipy.spatial import cKDTree
+
+    exposed = np.zeros(len(xyz), bool)
+    for view in (3, 4, 5):
+        uv, direction = project(xyz, view)
+        x, y = np.floor((uv + 0.5) / 2).astype(int).clip(0, 383).T
+        z = xyz @ direction
+        front = np.full((384, 384), -np.inf)
+        np.maximum.at(front, (y, x), z)
+        exposed |= z >= front[y, x] - 3.0
+    distance = cKDTree(xyz[exposed]).query(xyz, workers=2, distance_upper_bound=14.0)[0]
+    return np.clip((distance - 4) / 10, 0, 1)
+
+
 def repair(mesh, texture, frames, eyes, mode):
     size = texture.width
     pos, norm = rasterize_uv(
@@ -75,6 +91,9 @@ def repair(mesh, texture, frames, eyes, mode):
     tex = np.array(texture.convert("RGB"))[::-1]
     rgb = tex[surface]
     result = rgb.copy()
+    rear = rear_weight(xyz) if mode == "bounded" else None
+    if rear is not None:
+        mode = "single"
     for view, center, wh, c, w in eyes:
         sign = np.sign(c[0] - 384)
         uv, ray = project(xyz, view)
@@ -85,7 +104,7 @@ def repair(mesh, texture, frames, eyes, mode):
         radius = np.linalg.norm(local / [w[0], w[1], w[0]], axis=1)
         dist = np.linalg.norm((uv - center) / wh, axis=1)
         a = np.clip((1.18 - radius) / 0.32, 0, 1) * np.clip((1.02 - dist) / 0.28, 0, 1)
-        if mode in ("wide", "blend", "mapped"):
+        if mode in ("wide", "blend", "mapped", "single"):
             a = np.clip((1.57 - radius) / 0.35, 0, 1) * np.clip(
                 (1.32 - dist) / 0.29, 0, 1
             )
@@ -100,7 +119,7 @@ def repair(mesh, texture, frames, eyes, mode):
         if mode == "front":
             uv, _ = project(xyz, 0)
             view = 0
-        if mode in ("blend", "mapped"):
+        if mode in ("blend", "mapped", "single"):
             frontal, direction = project(xyz, 0)
             a *= np.clip((c[1] + 0.7 * w[1] - frontal[:, 1]) / (0.16 * w[1]), 0, 1)
         if mode == "mapped":
@@ -110,6 +129,17 @@ def repair(mesh, texture, frames, eyes, mode):
             strength *= np.clip((xyz[:, 2] - z) / w[0] + 0.65, 0, 1)
             delta = center + relative * wh - uv
             uv = uv + strength[:, None] * np.clip(delta, -0.36 * wh, 0.36 * wh)
+        if mode == "single":
+            # Keep a single source for the iris and catchlights. Near the nose
+            # compensate for foreshortening without stretching the outer rim.
+            relative = (frontal - c) / w
+            weight = np.clip(0.35 - 0.85 * relative[:, 0] * sign, 0, 1)
+            weight *= np.clip((xyz[:, 2] - z) / w[0] + 0.72, 0, 1)
+            offset = np.clip(center + relative * wh - uv, -0.28 * wh, 0.28 * wh)
+            uv = uv + 0.65 * weight[:, None] * offset
+            a *= np.clip((center[1] + 0.68 * wh[1] - uv[:, 1]) / (0.14 * wh[1]), 0, 1)
+        if rear is not None:
+            a *= rear
         ids = np.flatnonzero(a > 0)
         sample = np.empty((len(ids), 4), np.uint8)
         for start in range(0, len(ids), 16000):
