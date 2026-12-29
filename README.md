@@ -20,7 +20,7 @@ O estúdio privado verifica a regularidade dos pneus em veículos com quatro rod
 
 Antes da geração com o perfil de veículo, a plataforma compara as proporções dos recortes em fundo claro. Quando frente e traseira parecem mais largas que os dois perfis, surge um aviso para conferir os rótulos das oito vistas. A ordem pode ser corrigida diretamente na prancha. O aviso é opcional e não altera as imagens.
 
-Em novas gerações com oito vistas, o estúdio privado compara as silhuetas da malha com as referências. Quando as duas laterais e pelo menos três diagonais indicam possível inversão entre frente e traseira, um aviso orienta a conferência antes da exportação. O arquivo mantém a orientação original.
+Em novas gerações com oito vistas, o estúdio privado compara as silhuetas da malha com as referências. O aviso de possível inversão entre frente e traseira considera as duas laterais e pelo menos três diagonais da malha final. Uma segunda verificação usa o volume sem pintura e procura concordância entre os dois pares de diagonais opostas e os perfis laterais ou evidência de inversão em pelo menos seis vistas. O arquivo mantém a orientação original.
 
 ## Perfis e inspeção de cor
 

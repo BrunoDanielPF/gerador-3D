@@ -20,7 +20,7 @@ from private_studio.heading import inspect
 OUT = HOME.parent / "master-heading-replay"
 
 
-def replay(src):
+def replay(src, *, paired=False):
     if (
         sha(src / "model.glb")
         != json.loads((src / "result.json").read_text())["model_sha256"]
@@ -36,7 +36,13 @@ def replay(src):
         if len(mesh.faces) > 16000
         else mesh
     )
-    check = inspect(proxy, src)
+    if paired:
+        from private_studio.orientation import inspect as paired_check
+
+        check = paired_check(proxy, src)
+        check["suspect"] = check["suggested_degrees"] == 180
+    else:
+        check = inspect(proxy, src)
     print(src.name, check, flush=True)
     if not check["suspect"]:
         return None

@@ -128,7 +128,19 @@ def heading_check(folder):
     if not (folder / "references").is_dir():
         return {"state": "unavailable"}
     report = inspect(load_paint_mesh(folder / "model.glb"), folder)
-    return {"state": "review" if report["suspect"] else "clear", "diagnostic": report}
+    suspect = report["suspect"]
+    volume = folder / "process" / "volume.glb"
+    if not suspect and volume.is_file():
+        import trimesh
+        from .orientation import inspect as inspect_volume
+
+        try:
+            check = inspect_volume(trimesh.load(volume, force="mesh"), folder)
+            report["volume"] = check
+            suspect = check["suggested_degrees"] == 180
+        except (ValueError, OSError, RuntimeError):
+            report["volume"] = {"state": "unavailable"}
+    return {"state": "review" if suspect else "clear", "diagnostic": report}
 
 
 def generate():

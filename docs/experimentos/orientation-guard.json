@@ -1,0 +1,2436 @@
+{
+  "animatedmen__Male_LongSleeve": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.69344,
+      0.79638,
+      0.81511,
+      0.7891,
+      0.7043,
+      0.78437,
+      0.81417,
+      0.77968
+    ],
+    "opposite": [
+      0.73406,
+      0.7673,
+      0.73362,
+      0.74824,
+      0.66617,
+      0.74256,
+      0.73327,
+      0.75572
+    ],
+    "orientation_scale_failed": false
+  },
+  "farmanimal__Horse": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.88222,
+      0.75475,
+      0.82156,
+      0.79414,
+      0.81608,
+      0.79568,
+      0.83012,
+      0.74833
+    ],
+    "opposite": [
+      0.70218,
+      0.33751,
+      0.31944,
+      0.40143,
+      0.54755,
+      0.40295,
+      0.32259,
+      0.3372
+    ],
+    "orientation_scale_failed": false
+  },
+  "cars__NormalCar1": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.83244,
+      0.91359,
+      0.86699,
+      0.91337,
+      0.8438,
+      0.90782,
+      0.87201,
+      0.91199
+    ],
+    "opposite": [
+      0.73995,
+      0.80982,
+      0.78758,
+      0.81563,
+      0.87543,
+      0.81285,
+      0.79236,
+      0.81111
+    ],
+    "orientation_scale_failed": false
+  },
+  "furniture__BookCaseBooks": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.95169,
+      0.93409,
+      0.88981,
+      0.9318,
+      0.94992,
+      0.93256,
+      0.89274,
+      0.93231
+    ],
+    "opposite": [
+      0.95183,
+      0.92768,
+      0.84828,
+      0.92389,
+      0.94978,
+      0.92407,
+      0.85057,
+      0.92742
+    ],
+    "orientation_scale_failed": false
+  },
+  "cutemonsters__Bat": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.87482,
+      0.84675,
+      0.72976,
+      0.85447,
+      0.87998,
+      0.85796,
+      0.73056,
+      0.83996
+    ],
+    "opposite": [
+      0.87779,
+      0.83932,
+      0.7241,
+      0.85239,
+      0.87704,
+      0.85022,
+      0.72474,
+      0.8356
+    ],
+    "orientation_scale_failed": false
+  },
+  "animatedmen__Male_Shirt": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.74588,
+      0.85877,
+      0.83292,
+      0.85593,
+      0.71577,
+      0.85792,
+      0.83811,
+      0.85526
+    ],
+    "opposite": [
+      0.76507,
+      0.6829,
+      0.61881,
+      0.71207,
+      0.697,
+      0.67437,
+      0.61762,
+      0.71815
+    ],
+    "orientation_scale_failed": false
+  },
+  "farmanimal__Llama": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.90913,
+      0.8463,
+      0.81697,
+      0.87477,
+      0.90909,
+      0.87143,
+      0.82976,
+      0.85376
+    ],
+    "opposite": [
+      0.74658,
+      0.37295,
+      0.32423,
+      0.3595,
+      0.67013,
+      0.35833,
+      0.32159,
+      0.37372
+    ],
+    "orientation_scale_failed": false
+  },
+  "cars__SUV": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.8388,
+      0.9255,
+      0.88729,
+      0.91538,
+      0.86208,
+      0.91324,
+      0.88491,
+      0.92716
+    ],
+    "opposite": [
+      0.70384,
+      0.72644,
+      0.71683,
+      0.71663,
+      0.8388,
+      0.7163,
+      0.71492,
+      0.733
+    ],
+    "orientation_scale_failed": false
+  },
+  "furniture__Chair": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.94134,
+      0.66408,
+      0.62641,
+      0.62702,
+      0.87164,
+      0.63012,
+      0.5902,
+      0.66434
+    ],
+    "opposite": [
+      0.94126,
+      0.66417,
+      0.6267,
+      0.62739,
+      0.87173,
+      0.63025,
+      0.58993,
+      0.66501
+    ],
+    "orientation_scale_failed": false
+  },
+  "cutemonsters__Bee": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.8403,
+      0.74084,
+      0.8436,
+      0.73827,
+      0.82456,
+      0.73404,
+      0.83935,
+      0.7971
+    ],
+    "opposite": [
+      0.73812,
+      0.61413,
+      0.71328,
+      0.65593,
+      0.86587,
+      0.64994,
+      0.71189,
+      0.6406
+    ],
+    "orientation_scale_failed": false
+  },
+  "animatedmen__Male_Suit": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.71903,
+      0.81337,
+      0.83836,
+      0.80692,
+      0.69258,
+      0.80423,
+      0.84185,
+      0.80906
+    ],
+    "opposite": [
+      0.74914,
+      0.76183,
+      0.71619,
+      0.75775,
+      0.66426,
+      0.75783,
+      0.7192,
+      0.75459
+    ],
+    "orientation_scale_failed": false
+  },
+  "farmanimal__Pig": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.85959,
+      0.82445,
+      0.84385,
+      0.83005,
+      0.80941,
+      0.82554,
+      0.84231,
+      0.83119
+    ],
+    "opposite": [
+      0.81048,
+      0.63366,
+      0.65893,
+      0.62925,
+      0.82235,
+      0.63003,
+      0.65688,
+      0.63405
+    ],
+    "orientation_scale_failed": false
+  },
+  "cars__SportsCar": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.8731,
+      0.9233,
+      0.86611,
+      0.90178,
+      0.88283,
+      0.90287,
+      0.87944,
+      0.92579
+    ],
+    "opposite": [
+      0.76027,
+      0.80899,
+      0.76944,
+      0.79856,
+      0.88178,
+      0.80425,
+      0.77945,
+      0.80892
+    ],
+    "orientation_scale_failed": false
+  },
+  "furniture__Closet": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.9555,
+      0.94441,
+      0.83176,
+      0.92995,
+      0.95444,
+      0.93808,
+      0.84507,
+      0.94207
+    ],
+    "opposite": [
+      0.95588,
+      0.9464,
+      0.82575,
+      0.92923,
+      0.95377,
+      0.94021,
+      0.83865,
+      0.94531
+    ],
+    "orientation_scale_failed": false
+  },
+  "cutemonsters__Cactus": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.91554,
+      0.92162,
+      0.86404,
+      0.92501,
+      0.91641,
+      0.92111,
+      0.85859,
+      0.91885
+    ],
+    "opposite": [
+      0.91776,
+      0.88162,
+      0.85863,
+      0.86932,
+      0.90937,
+      0.86571,
+      0.85535,
+      0.88166
+    ],
+    "orientation_scale_failed": false
+  },
+  "animatedwomen__Female_Alternative": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.71436,
+      0.8589,
+      0.82493,
+      0.85967,
+      0.69236,
+      0.85709,
+      0.85917,
+      0.83325
+    ],
+    "opposite": [
+      0.75639,
+      0.69899,
+      0.58996,
+      0.69002,
+      0.65707,
+      0.68782,
+      0.6084,
+      0.68013
+    ],
+    "orientation_scale_failed": false
+  },
+  "farmanimal__Pug": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.95597,
+      0.89831,
+      0.90767,
+      0.89198,
+      0.95354,
+      0.89259,
+      0.90953,
+      0.89722
+    ],
+    "opposite": [
+      0.81686,
+      0.52181,
+      0.53559,
+      0.51647,
+      0.83271,
+      0.51691,
+      0.53468,
+      0.52288
+    ],
+    "orientation_scale_failed": false
+  },
+  "cars__Taxi": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.81263,
+      0.90124,
+      0.87135,
+      0.89872,
+      0.86151,
+      0.90531,
+      0.87319,
+      0.89835
+    ],
+    "opposite": [
+      0.75611,
+      0.82658,
+      0.79125,
+      0.83925,
+      0.89334,
+      0.84365,
+      0.79208,
+      0.82194
+    ],
+    "orientation_scale_failed": false
+  },
+  "furniture__CoffeeTable": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.68543,
+      0.68742,
+      0.76236,
+      0.68331,
+      0.68373,
+      0.68686,
+      0.76206,
+      0.68194
+    ],
+    "opposite": [
+      0.68526,
+      0.68731,
+      0.76228,
+      0.68296,
+      0.6839,
+      0.68697,
+      0.76214,
+      0.6823
+    ],
+    "orientation_scale_failed": false
+  },
+  "cutemonsters__Crab": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.92357,
+      0.8488,
+      0.81833,
+      0.85337,
+      0.91508,
+      0.8518,
+      0.81897,
+      0.8565
+    ],
+    "opposite": [
+      0.89273,
+      0.811,
+      0.817,
+      0.81775,
+      0.89306,
+      0.81457,
+      0.81634,
+      0.81413
+    ],
+    "orientation_scale_failed": false
+  },
+  "animatedwomen__Female_Casual": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.707,
+      0.83725,
+      0.88586,
+      0.85979,
+      0.70168,
+      0.82957,
+      0.89387,
+      0.84286
+    ],
+    "opposite": [
+      0.76836,
+      0.71595,
+      0.65152,
+      0.69645,
+      0.65238,
+      0.68155,
+      0.63557,
+      0.71585
+    ],
+    "orientation_scale_failed": false
+  },
+  "farmanimal__Sheep": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.91711,
+      0.80454,
+      0.78762,
+      0.8131,
+      0.876,
+      0.80638,
+      0.76567,
+      0.79994
+    ],
+    "opposite": [
+      0.7521,
+      0.5427,
+      0.62805,
+      0.52275,
+      0.70466,
+      0.52369,
+      0.52702,
+      0.54302
+    ],
+    "orientation_scale_failed": false
+  },
+  "publictransport__Ambulance": {
+    "suggested_degrees": 180,
+    "paired": true,
+    "consensus": true,
+    "original": [
+      0.94715,
+      0.75066,
+      0.66902,
+      0.69778,
+      0.83901,
+      0.70096,
+      0.67002,
+      0.75326
+    ],
+    "opposite": [
+      0.90456,
+      0.86514,
+      0.84797,
+      0.8569,
+      0.88951,
+      0.85277,
+      0.84845,
+      0.86239
+    ],
+    "orientation_scale_failed": true,
+    "godot": [
+      [
+        [
+          0.925672,
+          65.078209,
+          0.90633
+        ],
+        [
+          0.925672,
+          35.761955,
+          0.797784
+        ],
+        [
+          0.895311,
+          36.601292,
+          0.768902
+        ]
+      ],
+      [
+        [
+          0.744403,
+          38.644691,
+          0.819917
+        ],
+        [
+          0.744398,
+          22.680613,
+          0.749944
+        ],
+        [
+          0.868244,
+          22.056248,
+          0.707562
+        ]
+      ],
+      [
+        [
+          0.679932,
+          40.663609,
+          0.744498
+        ],
+        [
+          0.679921,
+          35.592064,
+          0.549784
+        ],
+        [
+          0.85272,
+          35.629379,
+          0.613393
+        ]
+      ],
+      [
+        [
+          0.722889,
+          44.821613,
+          0.809354
+        ],
+        [
+          0.722896,
+          32.943962,
+          0.705266
+        ],
+        [
+          0.864176,
+          30.425316,
+          0.711623
+        ]
+      ],
+      [
+        [
+          0.847121,
+          60.453083,
+          0.884021
+        ],
+        [
+          0.847121,
+          37.794102,
+          0.861655
+        ],
+        [
+          0.89154,
+          36.565933,
+          0.834941
+        ]
+      ],
+      [
+        [
+          0.722923,
+          33.167534,
+          0.808009
+        ],
+        [
+          0.72293,
+          20.085836,
+          0.728814
+        ],
+        [
+          0.864241,
+          21.205105,
+          0.74608
+        ]
+      ],
+      [
+        [
+          0.679763,
+          40.672169,
+          0.716143
+        ],
+        [
+          0.679795,
+          35.364353,
+          0.585578
+        ],
+        [
+          0.852643,
+          35.49028,
+          0.612567
+        ]
+      ],
+      [
+        [
+          0.744029,
+          44.783955,
+          0.805226
+        ],
+        [
+          0.744024,
+          31.471676,
+          0.741505
+        ],
+        [
+          0.868195,
+          30.743649,
+          0.705863
+        ]
+      ]
+    ]
+  },
+  "furniture__Lamp": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.93446,
+      0.93617,
+      0.93603,
+      0.93437,
+      0.93278,
+      0.93426,
+      0.93484,
+      0.93347
+    ],
+    "opposite": [
+      0.93611,
+      0.93699,
+      0.93798,
+      0.93236,
+      0.93113,
+      0.9374,
+      0.9376,
+      0.93548
+    ],
+    "orientation_scale_failed": false
+  },
+  "cutemonsters__Cthulhu": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.86857,
+      0.81586,
+      0.82874,
+      0.80208,
+      0.85683,
+      0.80139,
+      0.82993,
+      0.81165
+    ],
+    "opposite": [
+      0.82318,
+      0.79591,
+      0.79938,
+      0.81635,
+      0.8871,
+      0.81998,
+      0.8094,
+      0.79326
+    ],
+    "orientation_scale_failed": false
+  },
+  "animatedwomen__Female_Dress": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.73226,
+      0.83394,
+      0.85991,
+      0.80006,
+      0.68607,
+      0.81919,
+      0.86057,
+      0.82207
+    ],
+    "opposite": [
+      0.75412,
+      0.70303,
+      0.63027,
+      0.69948,
+      0.66022,
+      0.68689,
+      0.63298,
+      0.71996
+    ],
+    "orientation_scale_failed": false
+  },
+  "farmanimal__Zebra": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.80573,
+      0.808,
+      0.77685,
+      0.79956,
+      0.79182,
+      0.79982,
+      0.75826,
+      0.80781
+    ],
+    "opposite": [
+      0.69228,
+      0.33833,
+      0.3032,
+      0.3921,
+      0.4867,
+      0.39129,
+      0.30861,
+      0.33965
+    ],
+    "orientation_scale_failed": false
+  },
+  "publictransport__Bicycle": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.70235,
+      0.45358,
+      0.28537,
+      0.46051,
+      0.73151,
+      0.46989,
+      0.29393,
+      0.47193
+    ],
+    "opposite": [
+      0.73213,
+      0.34535,
+      0.23939,
+      0.38076,
+      0.59424,
+      0.39275,
+      0.251,
+      0.34808
+    ],
+    "orientation_scale_failed": false
+  },
+  "furniture__Plant": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.84942,
+      0.80078,
+      0.70509,
+      0.77806,
+      0.84095,
+      0.78318,
+      0.70751,
+      0.80031
+    ],
+    "opposite": [
+      0.83152,
+      0.34398,
+      0.24596,
+      0.33546,
+      0.75131,
+      0.33922,
+      0.24481,
+      0.34096
+    ],
+    "orientation_scale_failed": false
+  },
+  "cutemonsters__Cyclops": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.97346,
+      0.90739,
+      0.94315,
+      0.90618,
+      0.95902,
+      0.90463,
+      0.94187,
+      0.91049
+    ],
+    "opposite": [
+      0.95285,
+      0.89351,
+      0.87452,
+      0.83218,
+      0.91551,
+      0.83444,
+      0.87513,
+      0.89229
+    ],
+    "orientation_scale_failed": false
+  },
+  "animatedwomen__Female_TankTop": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.75916,
+      0.86587,
+      0.88743,
+      0.8698,
+      0.72545,
+      0.88168,
+      0.89011,
+      0.8631
+    ],
+    "opposite": [
+      0.83213,
+      0.6874,
+      0.60201,
+      0.71029,
+      0.66752,
+      0.69203,
+      0.60365,
+      0.71231
+    ],
+    "orientation_scale_failed": false
+  },
+  "animateddinosaurs__Apatosaurus": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.65772,
+      0.48858,
+      0.52642,
+      0.4926,
+      0.50859,
+      0.48165,
+      0.51237,
+      0.48676
+    ],
+    "opposite": [
+      0.68881,
+      0.34609,
+      0.29679,
+      0.30149,
+      0.31259,
+      0.29968,
+      0.29562,
+      0.34389
+    ],
+    "orientation_scale_failed": false
+  },
+  "publictransport__Bus": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.9101,
+      0.86527,
+      0.84344,
+      0.86604,
+      0.91021,
+      0.87353,
+      0.84759,
+      0.87584
+    ],
+    "opposite": [
+      0.89111,
+      0.83788,
+      0.83149,
+      0.83979,
+      0.89147,
+      0.85852,
+      0.85973,
+      0.86084
+    ],
+    "orientation_scale_failed": false
+  },
+  "furniture__Sofa": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.8212,
+      0.8745,
+      0.89582,
+      0.88761,
+      0.82955,
+      0.87675,
+      0.89692,
+      0.87183
+    ],
+    "opposite": [
+      0.89674,
+      0.70596,
+      0.68156,
+      0.64242,
+      0.75967,
+      0.6324,
+      0.68096,
+      0.70684
+    ],
+    "orientation_scale_failed": false
+  },
+  "cutemonsters__Demon": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.92139,
+      0.87836,
+      0.88616,
+      0.88241,
+      0.92827,
+      0.88423,
+      0.89019,
+      0.86927
+    ],
+    "opposite": [
+      0.8585,
+      0.82468,
+      0.85404,
+      0.83925,
+      0.9531,
+      0.83792,
+      0.85461,
+      0.81779
+    ],
+    "orientation_scale_failed": false
+  },
+  "rpgcharacters__Cleric": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.73816,
+      0.7549,
+      0.77713,
+      0.86129,
+      0.74755,
+      0.77073,
+      0.762,
+      0.85969
+    ],
+    "opposite": [
+      0.73784,
+      0.26385,
+      0.36527,
+      0.14671,
+      0.70123,
+      0.25624,
+      0.36036,
+      0.14768
+    ],
+    "orientation_scale_failed": false
+  },
+  "animateddinosaurs__Parasaurolophus": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.64258,
+      0.55001,
+      0.62183,
+      0.57143,
+      0.57827,
+      0.57826,
+      0.6039,
+      0.55404
+    ],
+    "opposite": [
+      0.73796,
+      0.15611,
+      0.17393,
+      0.09387,
+      0.4692,
+      0.08957,
+      0.17155,
+      0.15677
+    ],
+    "orientation_scale_failed": false
+  },
+  "publictransport__SchoolBus": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.93254,
+      0.89478,
+      0.87523,
+      0.88491,
+      0.92799,
+      0.88485,
+      0.86792,
+      0.89547
+    ],
+    "opposite": [
+      0.90584,
+      0.80838,
+      0.75267,
+      0.79004,
+      0.93838,
+      0.78591,
+      0.75317,
+      0.80155
+    ],
+    "orientation_scale_failed": false
+  },
+  "furniture__Stool": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.71524,
+      0.85183,
+      0.83295,
+      0.85796,
+      0.71646,
+      0.85198,
+      0.83339,
+      0.85637
+    ],
+    "opposite": [
+      0.71437,
+      0.85037,
+      0.83326,
+      0.85803,
+      0.71745,
+      0.85345,
+      0.83308,
+      0.8563
+    ],
+    "orientation_scale_failed": false
+  },
+  "cutemonsters__Ghost": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.97174,
+      0.86022,
+      0.95648,
+      0.8585,
+      0.97576,
+      0.85923,
+      0.95606,
+      0.85362
+    ],
+    "opposite": [
+      0.97345,
+      0.86049,
+      0.96416,
+      0.85604,
+      0.97382,
+      0.85607,
+      0.96488,
+      0.85459
+    ],
+    "orientation_scale_failed": false
+  },
+  "rpgcharacters__Monk": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.83139,
+      0.83362,
+      0.90633,
+      0.86011,
+      0.83,
+      0.85619,
+      0.89613,
+      0.84579
+    ],
+    "opposite": [
+      0.8788,
+      0.78915,
+      0.68989,
+      0.75805,
+      0.78538,
+      0.76226,
+      0.69123,
+      0.79013
+    ],
+    "orientation_scale_failed": false
+  },
+  "animateddinosaurs__Stegosaurus": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.61419,
+      0.67238,
+      0.72861,
+      0.6749,
+      0.6133,
+      0.67662,
+      0.72671,
+      0.67042
+    ],
+    "opposite": [
+      0.61298,
+      0.33418,
+      0.32112,
+      0.33816,
+      0.50757,
+      0.34067,
+      0.32274,
+      0.33077
+    ],
+    "orientation_scale_failed": false
+  },
+  "publictransport__Train": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.85047,
+      0.88736,
+      0.82536,
+      0.88845,
+      0.85091,
+      0.88952,
+      0.83564,
+      0.88592
+    ],
+    "opposite": [
+      0.85029,
+      0.8871,
+      0.82354,
+      0.88723,
+      0.85109,
+      0.88895,
+      0.8327,
+      0.8877
+    ],
+    "orientation_scale_failed": false
+  },
+  "furniture__Vase": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.98265,
+      0.96999,
+      0.97207,
+      0.9692,
+      0.98192,
+      0.96939,
+      0.97232,
+      0.96927
+    ],
+    "opposite": [
+      0.98283,
+      0.96976,
+      0.97195,
+      0.96927,
+      0.98198,
+      0.96962,
+      0.97232,
+      0.96921
+    ],
+    "orientation_scale_failed": false
+  },
+  "cutemonsters__Mushroom": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.90756,
+      0.93664,
+      0.91029,
+      0.90757,
+      0.92482,
+      0.90076,
+      0.89572,
+      0.93889
+    ],
+    "opposite": [
+      0.90902,
+      0.91633,
+      0.88435,
+      0.88734,
+      0.90916,
+      0.87756,
+      0.88269,
+      0.9153
+    ],
+    "orientation_scale_failed": false
+  },
+  "rpgcharacters__Ranger": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.815,
+      0.6625,
+      0.87284,
+      0.65727,
+      0.81407,
+      0.65292,
+      0.88523,
+      0.62764
+    ],
+    "opposite": [
+      0.64157,
+      0.36965,
+      0.67773,
+      0.31176,
+      0.58764,
+      0.33237,
+      0.66898,
+      0.29418
+    ],
+    "orientation_scale_failed": false
+  },
+  "animateddinosaurs__Trex": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.69969,
+      0.58561,
+      0.65415,
+      0.60927,
+      0.68139,
+      0.61848,
+      0.66072,
+      0.58721
+    ],
+    "opposite": [
+      0.7861,
+      0.34492,
+      0.31462,
+      0.38691,
+      0.45719,
+      0.39093,
+      0.31231,
+      0.34685
+    ],
+    "orientation_scale_failed": false
+  },
+  "ships__CruiseShip": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.7948,
+      0.83891,
+      0.82574,
+      0.83484,
+      0.76023,
+      0.84321,
+      0.8255,
+      0.843
+    ],
+    "opposite": [
+      0.86957,
+      0.74744,
+      0.72549,
+      0.805,
+      0.66237,
+      0.80631,
+      0.72334,
+      0.74539
+    ],
+    "orientation_scale_failed": false
+  },
+  "survival__Backpack": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.91422,
+      0.92433,
+      0.88942,
+      0.92503,
+      0.91102,
+      0.92453,
+      0.89012,
+      0.92793
+    ],
+    "opposite": [
+      0.91171,
+      0.90193,
+      0.62108,
+      0.90642,
+      0.91309,
+      0.90674,
+      0.62002,
+      0.89906
+    ],
+    "orientation_scale_failed": false
+  },
+  "cutemonsters__Skull": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.94156,
+      0.93176,
+      0.94009,
+      0.94343,
+      0.95334,
+      0.94152,
+      0.94108,
+      0.92576
+    ],
+    "opposite": [
+      0.86537,
+      0.75476,
+      0.76335,
+      0.7625,
+      0.93152,
+      0.765,
+      0.7659,
+      0.75137
+    ],
+    "orientation_scale_failed": false
+  },
+  "rpgcharacters__Rogue": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.87322,
+      0.88818,
+      0.75503,
+      0.84638,
+      0.85577,
+      0.85735,
+      0.7464,
+      0.82618
+    ],
+    "opposite": [
+      0.8718,
+      0.8055,
+      0.09022,
+      0.17425,
+      0.82014,
+      0.79124,
+      0.08421,
+      0.15484
+    ],
+    "orientation_scale_failed": false
+  },
+  "animateddinosaurs__Triceratops": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.8205,
+      0.78768,
+      0.80076,
+      0.77116,
+      0.68751,
+      0.77328,
+      0.8,
+      0.77553
+    ],
+    "opposite": [
+      0.78386,
+      0.52522,
+      0.42118,
+      0.51002,
+      0.62706,
+      0.5196,
+      0.42017,
+      0.51086
+    ],
+    "orientation_scale_failed": false
+  },
+  "ships__Lifeboat": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.79914,
+      0.79213,
+      0.66152,
+      0.70795,
+      0.65754,
+      0.67229,
+      0.57203,
+      0.73754
+    ],
+    "opposite": [
+      0.8376,
+      0.69493,
+      0.56993,
+      0.62743,
+      0.61807,
+      0.73418,
+      0.65673,
+      0.77471
+    ],
+    "orientation_scale_failed": false
+  },
+  "survival__Compass_Open": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.781,
+      0.80971,
+      0.83422,
+      0.86203,
+      0.77871,
+      0.79979,
+      0.88075,
+      0.8974
+    ],
+    "opposite": [
+      0.64714,
+      0.77384,
+      0.62898,
+      0.79206,
+      0.64425,
+      0.77882,
+      0.66947,
+      0.85772
+    ],
+    "orientation_scale_failed": false
+  },
+  "cutemonsters__Tree": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.78679,
+      0.7784,
+      0.77328,
+      0.78118,
+      0.8085,
+      0.78955,
+      0.78003,
+      0.77713
+    ],
+    "opposite": [
+      0.80225,
+      0.67866,
+      0.69434,
+      0.69213,
+      0.77941,
+      0.68631,
+      0.69383,
+      0.6919
+    ],
+    "orientation_scale_failed": false
+  },
+  "rpgcharacters__Warrior": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.89972,
+      0.74958,
+      0.67693,
+      0.84468,
+      0.86748,
+      0.75571,
+      0.65063,
+      0.8543
+    ],
+    "opposite": [
+      0.86718,
+      0.06991,
+      0.01714,
+      0.72054,
+      0.83509,
+      0.06224,
+      0.01596,
+      0.73202
+    ],
+    "orientation_scale_failed": false
+  },
+  "animateddinosaurs__Velociraptor": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.54274,
+      0.60626,
+      0.65948,
+      0.6064,
+      0.6018,
+      0.61103,
+      0.6648,
+      0.59431
+    ],
+    "opposite": [
+      0.68287,
+      0.16287,
+      0.15816,
+      0.13994,
+      0.4031,
+      0.13908,
+      0.16009,
+      0.16968
+    ],
+    "orientation_scale_failed": false
+  },
+  "ships__Sail-ship": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.80293,
+      0.69403,
+      0.54517,
+      0.6652,
+      0.75177,
+      0.65475,
+      0.5414,
+      0.67213
+    ],
+    "opposite": [
+      0.72814,
+      0.60277,
+      0.3314,
+      0.59391,
+      0.78484,
+      0.59184,
+      0.32808,
+      0.58572
+    ],
+    "orientation_scale_failed": false
+  },
+  "survival__GasCan": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.92757,
+      0.96305,
+      0.98441,
+      0.95883,
+      0.93776,
+      0.9663,
+      0.98922,
+      0.96849
+    ],
+    "opposite": [
+      0.88035,
+      0.92794,
+      0.96646,
+      0.92397,
+      0.88022,
+      0.91712,
+      0.97767,
+      0.91971
+    ],
+    "orientation_scale_failed": false
+  },
+  "cutemonsters__YellowDragon": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.86186,
+      0.82318,
+      0.7991,
+      0.81102,
+      0.86788,
+      0.81546,
+      0.80126,
+      0.82345
+    ],
+    "opposite": [
+      0.79647,
+      0.7776,
+      0.78651,
+      0.81011,
+      0.87408,
+      0.80763,
+      0.78773,
+      0.77031
+    ],
+    "orientation_scale_failed": false
+  },
+  "rpgcharacters__Wizard": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.9103,
+      0.79074,
+      0.67236,
+      0.37133,
+      0.90289,
+      0.79013,
+      0.63651,
+      0.39059
+    ],
+    "opposite": [
+      0.86727,
+      0.36311,
+      0.15172,
+      0.42011,
+      0.87201,
+      0.35502,
+      0.13968,
+      0.43734
+    ],
+    "orientation_scale_failed": false
+  },
+  "animatedfish__Dolphin": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.61427,
+      0.74549,
+      0.77065,
+      0.75019,
+      0.63015,
+      0.74597,
+      0.77487,
+      0.74966
+    ],
+    "opposite": [
+      0.48,
+      0.31797,
+      0.44829,
+      0.32737,
+      0.67156,
+      0.33337,
+      0.44778,
+      0.32737
+    ],
+    "orientation_scale_failed": false
+  },
+  "ships__Viking-boat": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.84908,
+      0.68114,
+      0.45837,
+      0.67492,
+      0.83606,
+      0.66858,
+      0.4603,
+      0.68572
+    ],
+    "opposite": [
+      0.86055,
+      0.62277,
+      0.412,
+      0.61726,
+      0.82232,
+      0.61405,
+      0.4129,
+      0.62278
+    ],
+    "orientation_scale_failed": false
+  },
+  "survival__Pan": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.86279,
+      0.83929,
+      0.82753,
+      0.88084,
+      0.87207,
+      0.88552,
+      0.8203,
+      0.83313
+    ],
+    "opposite": [
+      0.6034,
+      0.55766,
+      0.40481,
+      0.58221,
+      0.6537,
+      0.58256,
+      0.40576,
+      0.55933
+    ],
+    "orientation_scale_failed": false
+  },
+  "cutemonsters__Yeti": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.94669,
+      0.93509,
+      0.94058,
+      0.93891,
+      0.93594,
+      0.93763,
+      0.93811,
+      0.93561
+    ],
+    "opposite": [
+      0.92269,
+      0.90799,
+      0.87814,
+      0.88244,
+      0.92987,
+      0.88785,
+      0.87399,
+      0.90418
+    ],
+    "orientation_scale_failed": false
+  },
+  "knightcharacter__KnightCharacter": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.77173,
+      0.83388,
+      0.88177,
+      0.82606,
+      0.76737,
+      0.84013,
+      0.88136,
+      0.82248
+    ],
+    "opposite": [
+      0.79578,
+      0.81221,
+      0.79398,
+      0.78643,
+      0.74223,
+      0.79206,
+      0.79488,
+      0.80652
+    ],
+    "orientation_scale_failed": false
+  },
+  "animatedfish__Manta-ray": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.86057,
+      0.80844,
+      0.77226,
+      0.74114,
+      0.88445,
+      0.74198,
+      0.75468,
+      0.80691
+    ],
+    "opposite": [
+      0.32793,
+      0.37057,
+      0.25997,
+      0.363,
+      0.30866,
+      0.36077,
+      0.24921,
+      0.35384
+    ],
+    "orientation_scale_failed": false
+  },
+  "spaceships__Spaceship": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.64584,
+      0.71071,
+      0.64307,
+      0.71657,
+      0.69932,
+      0.71786,
+      0.63629,
+      0.71417
+    ],
+    "opposite": [
+      0.47605,
+      0.44802,
+      0.3008,
+      0.45921,
+      0.84325,
+      0.46109,
+      0.29863,
+      0.44704
+    ],
+    "orientation_scale_failed": false
+  },
+  "survival__PropaneTank": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.95192,
+      0.9299,
+      0.92705,
+      0.93169,
+      0.95117,
+      0.9318,
+      0.93153,
+      0.93891
+    ],
+    "opposite": [
+      0.94808,
+      0.92831,
+      0.92633,
+      0.92509,
+      0.93911,
+      0.92541,
+      0.93302,
+      0.9347
+    ],
+    "orientation_scale_failed": false
+  },
+  "animatedmonster__Skeleton": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.67038,
+      0.7081,
+      0.86194,
+      0.71382,
+      0.65284,
+      0.70152,
+      0.86061,
+      0.69841
+    ],
+    "opposite": [
+      0.6613,
+      0.68203,
+      0.7701,
+      0.67089,
+      0.66307,
+      0.66946,
+      0.76764,
+      0.66524
+    ],
+    "orientation_scale_failed": false
+  },
+  "cyberpunkgamekit__Character": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.83646,
+      0.66614,
+      0.31523,
+      0.5908,
+      0.77126,
+      0.60299,
+      0.40596,
+      0.57672
+    ],
+    "opposite": [
+      0.78569,
+      0.08873,
+      0.02574,
+      0.48405,
+      0.81351,
+      0.0711,
+      0.02551,
+      0.4412
+    ],
+    "orientation_scale_failed": false
+  },
+  "animatedfish__Shark": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.56997,
+      0.73433,
+      0.75572,
+      0.73743,
+      0.67505,
+      0.7285,
+      0.76166,
+      0.73238
+    ],
+    "opposite": [
+      0.44902,
+      0.55517,
+      0.53592,
+      0.5175,
+      0.50911,
+      0.52103,
+      0.53372,
+      0.55431
+    ],
+    "orientation_scale_failed": false
+  },
+  "spaceships__Spaceship2": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.76918,
+      0.66089,
+      0.86248,
+      0.71365,
+      0.72253,
+      0.72669,
+      0.86374,
+      0.65824
+    ],
+    "opposite": [
+      0.83996,
+      0.6112,
+      0.45765,
+      0.55531,
+      0.70596,
+      0.55837,
+      0.45651,
+      0.60533
+    ],
+    "orientation_scale_failed": false
+  },
+  "survival__Radio": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.90306,
+      0.89956,
+      0.78626,
+      0.86134,
+      0.87906,
+      0.88804,
+      0.8054,
+      0.8962
+    ],
+    "opposite": [
+      0.89984,
+      0.81967,
+      0.66268,
+      0.78657,
+      0.84232,
+      0.84493,
+      0.70067,
+      0.75371
+    ],
+    "orientation_scale_failed": false
+  },
+  "animatedmonster__Slime": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.94218,
+      0.93417,
+      0.93629,
+      0.92924,
+      0.94485,
+      0.92988,
+      0.93138,
+      0.92692
+    ],
+    "opposite": [
+      0.94224,
+      0.92051,
+      0.92841,
+      0.91639,
+      0.94545,
+      0.92173,
+      0.92146,
+      0.91831
+    ],
+    "orientation_scale_failed": false
+  },
+  "kaykit__Barbarian": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.84407,
+      0.78863,
+      0.82193,
+      0.84685,
+      0.85322,
+      0.78559,
+      0.7808,
+      0.85586
+    ],
+    "opposite": [
+      0.73432,
+      0.23269,
+      0.27451,
+      0.31938,
+      0.75802,
+      0.22809,
+      0.24975,
+      0.32283
+    ],
+    "orientation_scale_failed": false
+  },
+  "animatedfish__Whale": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.68906,
+      0.61086,
+      0.63848,
+      0.56937,
+      0.67767,
+      0.56691,
+      0.63579,
+      0.61119
+    ],
+    "opposite": [
+      0.48905,
+      0.39361,
+      0.47443,
+      0.39493,
+      0.6615,
+      0.39308,
+      0.47362,
+      0.39748
+    ],
+    "orientation_scale_failed": false
+  },
+  "spaceships__Spaceship3": {
+    "suggested_degrees": 180,
+    "paired": true,
+    "consensus": true,
+    "original": [
+      0.65477,
+      0.57653,
+      0.50898,
+      0.56684,
+      0.47003,
+      0.57341,
+      0.51178,
+      0.58172
+    ],
+    "opposite": [
+      0.70684,
+      0.56983,
+      0.83081,
+      0.64275,
+      0.56702,
+      0.65085,
+      0.8196,
+      0.57637
+    ],
+    "orientation_scale_failed": true,
+    "godot": [
+      [
+        [
+          0.431103,
+          84.977303,
+          0.461602
+        ],
+        [
+          0.431159,
+          42.620464,
+          0.325313
+        ],
+        [
+          0.697239,
+          44.245678,
+          0.213488
+        ]
+      ],
+      [
+        [
+          0.476981,
+          68.652473,
+          0.569057
+        ],
+        [
+          0.476981,
+          29.33375,
+          0.44139
+        ],
+        [
+          0.707816,
+          26.272663,
+          0.458974
+        ]
+      ],
+      [
+        [
+          0.49326,
+          68.948021,
+          0.521419
+        ],
+        [
+          0.493239,
+          39.267769,
+          0.564734
+        ],
+        [
+          0.778574,
+          39.639393,
+          0.516509
+        ]
+      ],
+      [
+        [
+          0.435755,
+          71.261368,
+          0.628325
+        ],
+        [
+          0.435798,
+          45.256496,
+          0.625885
+        ],
+        [
+          0.640369,
+          39.754162,
+          0.544919
+        ]
+      ],
+      [
+        [
+          0.284929,
+          67.908089,
+          0.431621
+        ],
+        [
+          0.284949,
+          41.378277,
+          0.4
+        ],
+        [
+          0.492296,
+          42.700031,
+          0.327442
+        ]
+      ],
+      [
+        [
+          0.436389,
+          50.168198,
+          0.446759
+        ],
+        [
+          0.436386,
+          29.65041,
+          0.501404
+        ],
+        [
+          0.641268,
+          26.696617,
+          0.45436
+        ]
+      ],
+      [
+        [
+          0.493021,
+          62.809902,
+          0.5762
+        ],
+        [
+          0.493011,
+          38.857849,
+          0.510056
+        ],
+        [
+          0.778245,
+          39.474087,
+          0.53877
+        ]
+      ],
+      [
+        [
+          0.476555,
+          82.209846,
+          0.562083
+        ],
+        [
+          0.476555,
+          44.569309,
+          0.500683
+        ],
+        [
+          0.70758,
+          43.672424,
+          0.4796
+        ]
+      ]
+    ]
+  },
+  "animatedmen__Male_Casual": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.7111,
+      0.85853,
+      0.82516,
+      0.85093,
+      0.70163,
+      0.82742,
+      0.81053,
+      0.84417
+    ],
+    "opposite": [
+      0.74559,
+      0.72544,
+      0.61817,
+      0.70045,
+      0.67031,
+      0.68759,
+      0.60481,
+      0.70935
+    ],
+    "orientation_scale_failed": false
+  },
+  "cars__Cop": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.84286,
+      0.91198,
+      0.86702,
+      0.91585,
+      0.8583,
+      0.91232,
+      0.86567,
+      0.89353
+    ],
+    "opposite": [
+      0.73928,
+      0.7601,
+      0.73455,
+      0.77053,
+      0.89829,
+      0.76915,
+      0.72975,
+      0.74395
+    ],
+    "orientation_scale_failed": false
+  },
+  "cutemonsters__Alien": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.91051,
+      0.90107,
+      0.87055,
+      0.89989,
+      0.91678,
+      0.89524,
+      0.87239,
+      0.90122
+    ],
+    "opposite": [
+      0.9204,
+      0.89756,
+      0.87219,
+      0.90164,
+      0.90791,
+      0.89942,
+      0.87488,
+      0.89483
+    ],
+    "orientation_scale_failed": false
+  },
+  "farmanimal__Cow": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.86444,
+      0.81341,
+      0.82774,
+      0.79784,
+      0.7832,
+      0.78387,
+      0.8286,
+      0.81315
+    ],
+    "opposite": [
+      0.84633,
+      0.52981,
+      0.56176,
+      0.53098,
+      0.63061,
+      0.52062,
+      0.5593,
+      0.53184
+    ],
+    "orientation_scale_failed": false
+  },
+  "furniture__Bed": {
+    "suggested_degrees": 0,
+    "paired": false,
+    "consensus": false,
+    "original": [
+      0.76186,
+      0.73156,
+      0.76138,
+      0.66756,
+      0.67401,
+      0.66485,
+      0.76215,
+      0.73595
+    ],
+    "opposite": [
+      0.73198,
+      0.65275,
+      0.76856,
+      0.60255,
+      0.63887,
+      0.60267,
+      0.76842,
+      0.65625
+    ],
+    "orientation_scale_failed": false
+  }
+}

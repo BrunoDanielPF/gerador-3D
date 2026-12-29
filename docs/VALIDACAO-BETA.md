@@ -803,3 +803,36 @@ Médias das oito câmeras do Godot. Cada célula apresenta o erro absoluto RGB e
 Os dois métodos preencheram todas as lacunas de marrom exato identificadas na superfície desses seis controles. Persistem falhas em contornos, rostos e áreas já projetadas. O transporte segue experimental, desligado no estúdio. A medição cobre apenas o nível principal. Reprodução com python scripts/beta_surface_owner.py e [medições por vista](experimentos/surface-owner.json). Painel local em data/experiments/surface-owner/phone.png.
 
 Na rodada original, a [nave 3](experimentos/beta-83-83.json) apresentou orientação invertida e grandes áreas marrons. O extremo estreito da fuselagem ocupa 0,14 de largura próximo de −Z e aparece à direita no perfil esquerdo. A câmera frontal está em +Z. Até a avaliação 83, todos os modelos reprovaram em pintura, 81 em detalhes, 39 em forma e dois em orientação ou escala.
+
+### Orientação do volume sem pintura
+
+O estúdio conserva o aviso da malha final e acrescenta uma segunda leitura da prévia cinza para novas gerações com oito vistas. A prévia representa o volume anterior à pintura. A leitura ocorre depois da exportação e preserva o GLB original. Cada máscara é centralizada e redimensionada sem alterar sua proporção. A sobreposição compara a ordem da prancha com a hipótese de giro de 180° em torno da vertical.
+
+A regra por pares requer melhora nos dois perfis e na soma de cada par de diagonais opostas. A regra complementar exige melhora de mais de 0,5 ponto em pelo menos seis vistas, ganho médio superior a três pontos e ganho médio superior a um ponto nos perfis, nas vistas principais e nas diagonais, calculado por grupo. Ambas vetam perdas de cinco pontos ou mais em qualquer vista.
+
+Nos [83 volumes de desenvolvimento](experimentos/orientation-guard.json), a nova leitura sinalizou a ambulância e a nave 3. O aviso anterior da malha final identificava a ambulância e deixava passar a nave. No teste de [inversão simulada](experimentos/reverse-sensitivity.json), a troca das colunas de sobreposição dos 81 controles com orientação aprovada produziu 19 alertas por pares e 51 com as duas regras combinadas. Não ocorreram alertas novos nos 81 controles em sua ordem original. A simulação reutiliza as mesmas projeções. A geometria simétrica pode tornar a direção indistinguível. Os limites foram ajustados com o lote de desenvolvimento.
+
+| Comparação no Godot | Original | Repintura | Giro e repintura |
+|---|---|---|---|
+| Nave 3 · sobreposição | 44,10% | 44,10% | 68,04% |
+| Nave 3 · erro RGB | 69,62 | 38,87 | 37,81 |
+| Ambulância · sobreposição | 75,83% | 75,83% | 86,96% |
+| Ambulância · erro RGB | 46,04 | 31,46 | 31,09 |
+
+O giro do GLB principal melhorou a silhueta em oito vistas da nave e sete da ambulância. A frente da ambulância perdeu 3,04 pontos. As áreas usadas na comparação de cor variam com a interseção das silhuetas. A maior parte do ganho de cor veio da repintura. O ensaio preserva os arquivos originais. Reprodução com os scripts beta_orientation_guard.py e beta_reverse_sensitivity.py.
+
+A [barraca](experimentos/beta-84-84.json) perdeu parte da base e apresentou manchas nas cordas. O [robô](experimentos/beta-85-85.json) preservou a proporção geral e apresentou falhas nas antenas e nos pés. São 85 avaliações na rodada original, 17 por categoria. Os critérios registraram 85 falhas de pintura, 83 de detalhes, 40 de forma e duas de orientação ou escala.
+
+### Reexportação da nave com o mestre girado
+
+O teste com scripts/beta_paired_export.py gira uma cópia do mestre antes de reconstruir a pintura, os níveis de detalhe e a colisão. O Godot compara a referência com as duas exportações, usando a interseção comum das três silhuetas para medir cor e contornos. Essa área difere da utilizada na comparação anterior. [Resultados das 24 comparações](experimentos/paired-export.json).
+
+| Triângulos | Sobreposição original e após giro | Erro RGB original e após giro | Desacordo de contornos original e após giro |
+|---|---|---|---|
+| 12.000 | 44,10% → 68,03% | 69,65 → 49,64 | 53,41% → 43,52% |
+| 6.000 | 44,11% → 68,05% | 68,91 → 49,53 | 53,59% → 43,31% |
+| 3.000 | 44,11% → 68,10% | 67,99 → 49,49 | 53,77% → 42,01% |
+
+O giro melhorou a sobreposição e os contornos em todas as comparações. O erro RGB aumentou em uma delas, em 1,28. O teto e a traseira ainda apresentam manchas marrons. A intervenção permanece experimental.
+
+O [cavaleiro](experimentos/beta-86-86.json) apresentou repetição dos olhos, manchas no elmo e ausência do clipe solicitado. Na rodada original há 86 reprovações de pintura, 84 de detalhes, 40 de forma e duas de orientação ou escala. As 86 configurações usam quatro vistas na projeção inicial da textura. As diagonais participam das verificações e dos ajustes regionais. A avaliação compara as oito câmeras.

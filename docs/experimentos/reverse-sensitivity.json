@@ -1,0 +1,112 @@
+{
+  "humanos": {
+    "count": 17,
+    "detected": [
+      "animatedmen__Male_LongSleeve",
+      "animatedmen__Male_Shirt",
+      "animatedmen__Male_Suit",
+      "animatedwomen__Female_Alternative",
+      "animatedwomen__Female_Dress",
+      "rpgcharacters__Cleric",
+      "rpgcharacters__Monk",
+      "rpgcharacters__Ranger",
+      "rpgcharacters__Rogue",
+      "rpgcharacters__Warrior",
+      "rpgcharacters__Wizard",
+      "knightcharacter__KnightCharacter",
+      "cyberpunkgamekit__Character",
+      "kaykit__Barbarian",
+      "animatedmen__Male_Casual"
+    ],
+    "paired": [
+      "animatedmen__Male_Shirt",
+      "animatedwomen__Female_Alternative",
+      "animatedwomen__Female_Dress",
+      "rpgcharacters__Monk",
+      "rpgcharacters__Ranger",
+      "animatedmen__Male_Casual"
+    ],
+    "false_alarms": []
+  },
+  "animais": {
+    "count": 17,
+    "detected": [
+      "farmanimal__Horse",
+      "farmanimal__Llama",
+      "farmanimal__Pig",
+      "farmanimal__Pug",
+      "farmanimal__Sheep",
+      "farmanimal__Zebra",
+      "animateddinosaurs__Apatosaurus",
+      "animateddinosaurs__Stegosaurus",
+      "animateddinosaurs__Triceratops",
+      "animatedfish__Dolphin",
+      "animatedfish__Manta-ray",
+      "animatedfish__Shark",
+      "animatedfish__Whale",
+      "farmanimal__Cow"
+    ],
+    "paired": [
+      "farmanimal__Horse",
+      "farmanimal__Llama",
+      "farmanimal__Pig",
+      "farmanimal__Pug",
+      "farmanimal__Cow"
+    ],
+    "false_alarms": []
+  },
+  "veiculos": {
+    "count": 15,
+    "detected": [
+      "cars__NormalCar1",
+      "cars__SUV",
+      "cars__SportsCar",
+      "cars__Taxi",
+      "publictransport__Bicycle",
+      "publictransport__SchoolBus",
+      "ships__Sail-ship",
+      "ships__Viking-boat",
+      "cars__Cop"
+    ],
+    "paired": [
+      "cars__SUV",
+      "publictransport__SchoolBus",
+      "cars__Cop"
+    ],
+    "false_alarms": []
+  },
+  "objetos": {
+    "count": 16,
+    "detected": [
+      "furniture__Plant",
+      "survival__Backpack",
+      "survival__Compass_Open",
+      "survival__GasCan",
+      "survival__Pan",
+      "survival__Radio"
+    ],
+    "paired": [
+      "survival__Backpack",
+      "survival__Compass_Open",
+      "survival__Pan"
+    ],
+    "false_alarms": []
+  },
+  "criaturas": {
+    "count": 16,
+    "detected": [
+      "cutemonsters__Bee",
+      "cutemonsters__Cyclops",
+      "cutemonsters__Demon",
+      "cutemonsters__Skull",
+      "cutemonsters__Tree",
+      "cutemonsters__Yeti",
+      "animatedmonster__Skeleton"
+    ],
+    "paired": [
+      "cutemonsters__Bee",
+      "cutemonsters__Skull"
+    ],
+    "false_alarms": []
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "animatedmech__George": {
+    "result": {
+      "id": "animatedmech__George",
+      "stage": "review",
+      "technical": true,
+      "seconds": 202.8,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "df985659ab5a6a2e5b0fa807c0271d6944d7de3f09539b293b9b911f53aa8fc2",
+      "godot": true,
+      "motion": false,
+      "elapsed": 212.1
+    },
+    "review": {
+      "model_sha256": "df985659ab5a6a2e5b0fa807c0271d6944d7de3f09539b293b9b911f53aa8fc2",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Antenas e pernas parcialmente marrons, partes do tórax repetidas nas laterais. Dedos e pés fundidos em vistas oblíquas, com proporções gerais reconhecíveis."
+    }
+  }
+}

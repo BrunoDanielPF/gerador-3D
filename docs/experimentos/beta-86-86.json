@@ -1,0 +1,78 @@
+{
+  "kaykit__Knight": {
+    "result": {
+      "id": "kaykit__Knight",
+      "stage": "missing-motion",
+      "technical": false,
+      "seconds": 223.2,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "39fc2ea55cc19790947c89251b2970686ac9620442fe8c18418ac2ea34d4079e",
+      "godot": true,
+      "motion": false,
+      "elapsed": 232.5
+    },
+    "review": {
+      "model_sha256": "39fc2ea55cc19790947c89251b2970686ac9620442fe8c18418ac2ea34d4079e",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        }
+      },
+      "notes": "Olhos repetidos e faixas marrons no elmo, nas armas e nos braços. Capa reconhecível. Divergência de espessura da capa no perfil esquerdo. Não houve clipe de animação."
+    }
+  }
+}
