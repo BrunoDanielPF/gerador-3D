@@ -36,7 +36,7 @@ async function page(initial, {cancelRequested=false, sheet={ready:true,roles:[]}
   let url=new URL(initial);
   const elements=new Map(), requests=[];
   const el=id=>{
-    if(!elements.has(id))elements.set(id,{value:'',hidden:false,checked:false,classList:{toggle(){}},parentElement:{},setAttribute(){}});
+    if(!elements.has(id))elements.set(id,{value:'',hidden:false,checked:false,classList:{toggle(){}},parentElement:{},setAttribute(){},removeAttribute(key){delete this[key];}});
     return elements.get(id);
   };
   el('engine').value='triposr';
@@ -413,4 +413,21 @@ test('aspect comparison requires an available export for this project',async()=>
   assert.equal(selected.el('paint-link').href,'http://localhost:8766/?model=A');
   assert.equal((await run(selected,false)).url,'/models/A');
   assert.equal((await run(await page('http://localhost:8766/?model=B&paint=aspect'))).url,'/models/A');
+});
+
+test('eye inspection follows only the original model with a report',async()=>{
+  const p=await page('http://localhost:8766/?model=A');
+  const run=job=>vm.runInContext(`eyeReview(${JSON.stringify(job)})`,p.context);
+  const job={id:'A',url:'/models/A',eye_review:true};
+  run(job);
+  assert.equal(p.el('eye-review').hidden,false);
+  assert.equal(p.el('eye-crops').src,'/models/A/eye-review.png');
+  assert.equal(p.el('eye-enlarge').href,p.el('eye-crops').src);
+  for(const other of [{...job,url:'/models/A/aspect'},{id:'B',url:'/models/B'}]){
+    run(job);
+    run(other);
+    assert.equal(p.el('eye-review').hidden,true);
+    assert.equal(p.el('eye-crops').src,undefined);
+    assert.equal(p.el('eye-enlarge').href,undefined);
+  }
 });

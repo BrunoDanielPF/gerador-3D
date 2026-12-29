@@ -272,9 +272,21 @@ async function paintResult(job){
   }
   return job;
 }
+function eyeReview(job){
+  const panel=$('eye-review');
+  panel.hidden=!(job.eye_review&&job.url==='/models/'+job.id);
+  panel.open=false;
+  if(panel.hidden){
+    $('eye-crops').removeAttribute('src');
+    $('eye-enlarge').removeAttribute('href');
+    return;
+  }
+  $('eye-enlarge').href=$('eye-crops').src=job.url+'/eye-review.png';
+}
 async function showResult(job){
   await engineReady;
   job=await paintResult(job);
+  eyeReview(job);
   comparison??=new ComparisonView({toggle:$('compare-toggle'),root:$('comparison'),angles:$('compare-angles'),models:$('compare-models'),image:$('compare-image'),imageError:$('compare-image-error'),viewport:$('compare-viewport'),status:$('compare-status'),close:$('compare-close'),floor:$('compare-panes')},container=>new ModelViewer(container,{fixed:true}));
   comparison.setJob(job.url,job.metadata);
   processView.update(job);if(!processView.hasPinnedModel)$('process-model-label').hidden=true;const meta=job.metadata;rememberJob(job.id);

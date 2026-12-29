@@ -403,6 +403,10 @@ def build(home=HOME, *, run_queue=True):
                 ),
                 message="Modelo pronto.",
             )
+            if (folder / "eye-review.png").is_file() and (
+                folder / "eye-review.json"
+            ).is_file():
+                job["eye_review"] = True
             if (folder / "paint" / "godot-asset.zip").is_file():
                 job["paint_available"] = True
                 if (folder / "selective" / "godot-asset.zip").is_file():

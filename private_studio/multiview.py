@@ -242,6 +242,15 @@ def generate():
             read_verified_export(folder)
             atomic_job_json(marker, dict(state="aspect_unavailable"))
     try:
+        from .drawn_eyes import review
+
+        evidence = review(folder, folder / "eye-review.png")
+        if evidence:
+            atomic_job_json(folder / "eye-review.json", evidence)
+    except Exception:
+        # A failed optional crop must never invalidate the verified asset.
+        read_verified_export(folder)
+    try:
         heading = heading_check(folder)
     except Exception:
         # An advisory cannot invalidate a verified export.

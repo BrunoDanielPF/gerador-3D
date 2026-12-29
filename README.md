@@ -108,6 +108,8 @@ A cabeça da capivara apresenta erro médio de largura de **1,59%** na vista fro
 
 ### Recursos experimentais para pranchas
 
+**Inspeção dos olhos** apresenta recortes ampliados da referência e da textura do modelo original em cinco ângulos no estúdio privado. O painel aparece em novas gerações quando há um par frontal de arcos escuros ou pontos verticais com sobrancelhas e marcas compatíveis nas diagonais e nos perfis. A comparação usa câmeras aproximadas. O painel fica fora do pacote do Godot e preserva a pintura original. [Cobertura e limites](docs/VALIDACAO-BETA.md#inspeção-de-olhos-desenhados).
+
 No estúdio privado, **Comparar proporções e pintura** cria uma segunda versão no perfil de jogos para pranchas de oito vistas. O ajuste recalcula a forma, a textura e a colisão nos três níveis de detalhe. Aceita modelos estáticos ou com quatro rodas articuladas, sem mapas de normais ou ciclo facial. O resultado original permanece disponível.
 
 A alternativa aparece quando passa pelos controles de silhueta, cor e contornos em todas as vistas e pela verificação interna das rodas quando aplicável. O comparador permite alternar entre o modelo principal e os dois níveis reduzidos no mesmo ângulo. Ele destaca as vistas com sobreposição de marcas abaixo de 65% e abre a de menor pontuação quando há alerta. Uma vista sem marca mensurável continua sem classificação. A [avaliação dos pacotes](docs/VALIDACAO-BETA.md#comparação-de-proporções-no-estúdio) inclui resultados no Godot e limites da comparação.

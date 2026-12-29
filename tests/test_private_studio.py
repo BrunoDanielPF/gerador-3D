@@ -303,11 +303,19 @@ def test_projection_comparison_is_private_and_optional(studio, variant):
     endpoint = "/api/models/" + key
     assert "2 de 3" in c.get(endpoint).json()["message"]
     assert f"{variant}_available" not in c.get(endpoint).json()
+    (folder / "eye-review.png").write_bytes(b"eyes")
+    assert "eye_review" not in c.get(endpoint).json()
     s.finish(key, "completed")
+    assert "eye_review" not in c.get(endpoint).json()
+    (folder / "eye-review.json").write_text("{}")
+    assert c.get(endpoint).json()["eye_review"]
+    preview = f"/models/{key}/eye-review.png"
+    assert c.get(preview).content == b"eyes"
     assert c.get(endpoint).json()[f"{variant}_available"]
     download = f"/models/{key}/{variant}/godot-asset.zip"
     assert c.get(download).content == b"zip"
     enter(c, s, "other")
+    assert c.get(preview).status_code == 404
     assert c.get(download).status_code == 404
 
 

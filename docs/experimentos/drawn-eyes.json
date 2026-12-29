@@ -1,0 +1,591 @@
+{
+  "scanned": 100,
+  "hits": [],
+  "models": {
+    "capy": {
+      "source": "75e59f6a1aa22f1c5f03b64ffca81675d2e78819dc8b17e3a082afdde56b0d2d",
+      "features": {
+        "front": [
+          {
+            "kind": "arc",
+            "center": [
+              226.82857142857142,
+              126.65714285714286
+            ],
+            "box": [
+              222,
+              125,
+              11,
+              5
+            ]
+          },
+          {
+            "kind": "arc",
+            "center": [
+              288.7142857142857,
+              126.85714285714286
+            ],
+            "box": [
+              284,
+              125,
+              11,
+              5
+            ]
+          }
+        ],
+        "front_left": [
+          {
+            "kind": "arc",
+            "center": [
+              246.75555555555556,
+              121.88888888888889
+            ],
+            "box": [
+              240,
+              120,
+              15,
+              5
+            ]
+          }
+        ],
+        "left": [
+          {
+            "kind": "arc",
+            "center": [
+              221.3469387755102,
+              128.40816326530611
+            ],
+            "box": [
+              214,
+              126,
+              15,
+              6
+            ]
+          }
+        ],
+        "right": [
+          {
+            "kind": "arc",
+            "center": [
+              287.4166666666667,
+              127.64583333333333
+            ],
+            "box": [
+              280,
+              125,
+              16,
+              6
+            ]
+          }
+        ],
+        "front_right": [
+          {
+            "kind": "arc",
+            "center": [
+              261.1333333333333,
+              123.71111111111111
+            ],
+            "box": [
+              254,
+              122,
+              15,
+              5
+            ]
+          }
+        ]
+      },
+      "scores": {
+        "original": {
+          "front": {
+            "overlap": 0.0,
+            "missing": 68,
+            "extra": 4
+          },
+          "front_left": {
+            "overlap": 0.0,
+            "missing": 42,
+            "extra": 6
+          },
+          "left": {
+            "overlap": 0.0,
+            "missing": 45,
+            "extra": 36
+          },
+          "right": {
+            "overlap": 0.0,
+            "missing": 45,
+            "extra": 75
+          },
+          "front_right": {
+            "overlap": 0.0,
+            "missing": 42,
+            "extra": 15
+          }
+        },
+        "parallel": {
+          "front": {
+            "overlap": 0.0,
+            "missing": 68,
+            "extra": 60
+          },
+          "front_left": {
+            "overlap": 0.2586,
+            "missing": 27,
+            "extra": 16
+          },
+          "left": {
+            "overlap": 0.88,
+            "missing": 1,
+            "extra": 5
+          },
+          "right": {
+            "overlap": 0.8571,
+            "missing": 3,
+            "extra": 4
+          },
+          "front_right": {
+            "overlap": 0.0,
+            "missing": 42,
+            "extra": 26
+          }
+        },
+        "front_only": {
+          "front": {
+            "overlap": 0.0,
+            "missing": 68,
+            "extra": 47
+          },
+          "front_left": {
+            "overlap": 0.0,
+            "missing": 42,
+            "extra": 0
+          },
+          "left": {
+            "overlap": 0.0,
+            "missing": 45,
+            "extra": 0
+          },
+          "right": {
+            "overlap": 0.0,
+            "missing": 45,
+            "extra": 0
+          },
+          "front_right": {
+            "overlap": 0.0,
+            "missing": 42,
+            "extra": 0
+          }
+        }
+      }
+    },
+    "cat": {
+      "source": "df55f4c4fa1b3881a4f51694a6c901db9ed0a43670a19d49432e53adbd172e93",
+      "features": {
+        "front": [
+          {
+            "kind": "arc",
+            "center": [
+              230.1315789473684,
+              158.1578947368421
+            ],
+            "box": [
+              220,
+              155,
+              21,
+              8
+            ]
+          },
+          {
+            "kind": "arc",
+            "center": [
+              280.2857142857143,
+              158.05714285714285
+            ],
+            "box": [
+              271,
+              155,
+              20,
+              8
+            ]
+          }
+        ],
+        "front_left": [
+          {
+            "kind": "arc",
+            "center": [
+              215.41666666666666,
+              157.77083333333334
+            ],
+            "box": [
+              208,
+              155,
+              15,
+              7
+            ]
+          },
+          {
+            "kind": "arc",
+            "center": [
+              258.5,
+              157.2972972972973
+            ],
+            "box": [
+              249,
+              154,
+              20,
+              8
+            ]
+          }
+        ],
+        "left": [
+          {
+            "kind": "arc",
+            "center": [
+              227.75471698113208,
+              158.8490566037736
+            ],
+            "box": [
+              219,
+              156,
+              18,
+              8
+            ]
+          }
+        ],
+        "right": [
+          {
+            "kind": "arc",
+            "center": [
+              294.7241379310345,
+              156.05172413793105
+            ],
+            "box": [
+              286,
+              153,
+              18,
+              8
+            ]
+          }
+        ],
+        "front_right": [
+          {
+            "kind": "arc",
+            "center": [
+              256.6984126984127,
+              156.38095238095238
+            ],
+            "box": [
+              247,
+              154,
+              20,
+              7
+            ]
+          },
+          {
+            "kind": "arc",
+            "center": [
+              295.2307692307692,
+              156.15384615384616
+            ],
+            "box": [
+              290,
+              154,
+              12,
+              6
+            ]
+          }
+        ]
+      },
+      "scores": {
+        "original": {
+          "front": {
+            "overlap": 0.0112,
+            "missing": 292,
+            "extra": 150
+          },
+          "front_left": {
+            "overlap": 0.0591,
+            "missing": 268,
+            "extra": 114
+          },
+          "left": {
+            "overlap": 0.2009,
+            "missing": 94,
+            "extra": 81
+          },
+          "right": {
+            "overlap": 0.0,
+            "missing": 135,
+            "extra": 66
+          },
+          "front_right": {
+            "overlap": 0.0222,
+            "missing": 236,
+            "extra": 72
+          }
+        },
+        "parallel": {
+          "front": {
+            "overlap": 0.3724,
+            "missing": 154,
+            "extra": 87
+          },
+          "front_left": {
+            "overlap": 0.1816,
+            "missing": 213,
+            "extra": 143
+          },
+          "left": {
+            "overlap": 0.6213,
+            "missing": 33,
+            "extra": 31
+          },
+          "right": {
+            "overlap": 0.4811,
+            "missing": 46,
+            "extra": 50
+          },
+          "front_right": {
+            "overlap": 0.1818,
+            "missing": 175,
+            "extra": 131
+          }
+        },
+        "front_only": {
+          "front": {
+            "overlap": 0.4583,
+            "missing": 154,
+            "extra": 15
+          },
+          "front_left": {
+            "overlap": 0.0672,
+            "missing": 266,
+            "extra": 95
+          },
+          "left": {
+            "overlap": 0.305,
+            "missing": 95,
+            "extra": 3
+          },
+          "right": {
+            "overlap": 0.2886,
+            "missing": 92,
+            "extra": 14
+          },
+          "front_right": {
+            "overlap": 0.0287,
+            "missing": 233,
+            "extra": 105
+          }
+        }
+      }
+    },
+    "fisher": {
+      "source": "aa373ce8f26bb3ed2d0937c5f1768e219eb71a98fb6d93eac7015e5c8256c81b",
+      "features": {
+        "front": [
+          {
+            "kind": "dot",
+            "center": [
+              246.0,
+              142.1860465116279
+            ],
+            "box": [
+              244,
+              138,
+              5,
+              9
+            ]
+          },
+          {
+            "kind": "dot",
+            "center": [
+              272.14285714285717,
+              141.92857142857142
+            ],
+            "box": [
+              270,
+              138,
+              5,
+              9
+            ]
+          }
+        ],
+        "front_left": [
+          {
+            "kind": "dot",
+            "center": [
+              239.7391304347826,
+              140.52173913043478
+            ],
+            "box": [
+              238,
+              137,
+              4,
+              9
+            ]
+          },
+          {
+            "kind": "dot",
+            "center": [
+              259.46153846153845,
+              140.64102564102564
+            ],
+            "box": [
+              257,
+              136,
+              6,
+              10
+            ]
+          }
+        ],
+        "left": [
+          {
+            "kind": "dot",
+            "center": [
+              237.95,
+              141.95
+            ],
+            "box": [
+              237,
+              138,
+              3,
+              9
+            ]
+          }
+        ],
+        "right": [
+          {
+            "kind": "dot",
+            "center": [
+              275.4166666666667,
+              140.25
+            ],
+            "box": [
+              275,
+              136,
+              2,
+              9
+            ]
+          }
+        ],
+        "front_right": [
+          {
+            "kind": "dot",
+            "center": [
+              269.780487804878,
+              138.8048780487805
+            ],
+            "box": [
+              268,
+              134,
+              5,
+              10
+            ]
+          },
+          {
+            "kind": "dot",
+            "center": [
+              291.15384615384613,
+              138.84615384615384
+            ],
+            "box": [
+              290,
+              135,
+              4,
+              9
+            ]
+          }
+        ]
+      },
+      "scores": {
+        "original": {
+          "front": {
+            "overlap": 0.3071,
+            "missing": 70,
+            "extra": 194
+          },
+          "front_left": {
+            "overlap": 0.0394,
+            "missing": 212,
+            "extra": 178
+          },
+          "left": {
+            "overlap": 0.0,
+            "missing": 62,
+            "extra": 7
+          },
+          "right": {
+            "overlap": 0.0,
+            "missing": 47,
+            "extra": 22
+          },
+          "front_right": {
+            "overlap": 0.079,
+            "missing": 171,
+            "extra": 202
+          }
+        },
+        "parallel": {
+          "front": {
+            "overlap": 0.7711,
+            "missing": 32,
+            "extra": 14
+          },
+          "front_left": {
+            "overlap": 0.2263,
+            "missing": 154,
+            "extra": 99
+          },
+          "left": {
+            "overlap": 0.4538,
+            "missing": 8,
+            "extra": 57
+          },
+          "right": {
+            "overlap": 0.1711,
+            "missing": 21,
+            "extra": 105
+          },
+          "front_right": {
+            "overlap": 0.1667,
+            "missing": 150,
+            "extra": 115
+          }
+        },
+        "front_only": {
+          "front": {
+            "overlap": 0.8115,
+            "missing": 32,
+            "extra": 4
+          },
+          "front_left": {
+            "overlap": 0.1835,
+            "missing": 168,
+            "extra": 99
+          },
+          "left": {
+            "overlap": 0.2627,
+            "missing": 31,
+            "extra": 56
+          },
+          "right": {
+            "overlap": 0.1711,
+            "missing": 21,
+            "extra": 105
+          },
+          "front_right": {
+            "overlap": 0.1667,
+            "missing": 150,
+            "extra": 115
+          }
+        }
+      }
+    },
+    "chest": {
+      "source": "ea79db67300f8a4beaabe1107bdf6d48bc359a26b5c07928f0f75f1887dbd6f7",
+      "features": null,
+      "scores": {}
+    }
+  }
+}

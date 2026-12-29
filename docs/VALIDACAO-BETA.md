@@ -1138,3 +1138,19 @@ A faixa ocular reduz a duplicação frontal no bárbaro e no cavaleiro, mas algu
 A curvatura fixa perdeu sobreposição de marcas em 10 das 60 observações e reduziu a sobreposição da silhueta em 35 das 96 vistas completas. A adaptativa perdeu sobreposição de marcas em 20 observações e de silhueta em 41 vistas. Mesmo com ganho médio, as variantes ficam fora da geração padrão. Os perfis ainda exibem assimetria e interferência da aba do chapéu do mago.
 
 Após os testes do corpo e da cabeça, executar com Python, em ordem, `scripts/beta_profile_coverage.py`, `scripts/beta_eye_band.py`, `scripts/beta_eye_angles.py` e `scripts/beta_profile_eyes.py`. Os painéis locais ficam em `data/experiments/eye-band/eyes-*.png` e `data/experiments/eye-depth/comparison-*.png`. As vistas 0, 1, 7, 2 e 6 correspondem à frente, diagonais esquerda e direita e perfis esquerdo e direito.
+
+## Inspeção de olhos desenhados
+
+O detector busca dois arcos ou pontos verticais com sobrancelhas na frente e exige marcas compatíveis em quatro outras vistas. O painel do modelo original foi obtido para a capivara, o gato e o pescador. O método se absteve no baú e nas 100 pranchas do conjunto v1. Esse resultado limita a cobertura. A ausência do painel não indica ausência de erros.
+
+O [ensaio de pintura](experimentos/drawn-eyes.json) compara três texturas na mesma geometria. A última variante preenche os traços detectados nos perfis e nas diagonais com as cores vizinhas antes da projeção das oito vistas. A frente permanece intacta nas referências. Cada GLB alternativo é reaberto para conferir a textura e a preservação dos dados originais da malha.
+
+| Modelo | Original | Oito vistas paralelas | Olhos apenas da frente |
+|---|---:|---:|---:|
+| Capivara | 0,0000 | 0,3991 | 0,0000 |
+| Gato | 0,0587 | 0,3676 | 0,2296 |
+| Pescador | 0,0851 | 0,3578 | 0,3191 |
+
+Os números representam a média da interseção sobre união dos pixels escuros nos recortes de cinco vistas, sem iluminação, em câmeras aproximadas. A medida inclui marcas vizinhas e depende do alinhamento. A projeção paralela melhora a média nos três controles, mas mantém cópias nas diagonais. A variante frontal melhora o recorte de frente do gato e do pescador e apaga olhos de perfil. Nenhuma variante foi promovida a padrão. A avaliação visual da fase 2 permanece inalterada.
+
+Com os pacotes locais dos quatro controles e as referências v1, executar `python scripts/beta_drawn_eyes.py`. O painel `data/experiments/drawn-eyes/comparison.png` apresenta frente, diagonal esquerda e perfil esquerdo. Os painéis individuais incluem também o lado direito.
