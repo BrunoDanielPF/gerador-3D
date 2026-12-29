@@ -185,6 +185,21 @@ def generate():
         read_verified_export(folder)
         atomic_job_json(marker, dict(state="unavailable"))
 
+    if (folder / "parallel-request.json").is_file():
+        try:
+
+            def parallel_progress(level):
+                atomic_job_json(marker, dict(state="parallel", level=level))
+
+            available = build_variant(folder, parallel_progress, parallel=True)
+            atomic_job_json(
+                marker,
+                dict(state="parallel_ready" if available else "parallel_skipped"),
+            )
+        except Exception:
+            read_verified_export(folder)
+            atomic_job_json(marker, dict(state="parallel_unavailable"))
+
     if (folder / "detail-request.json").is_file():
         try:
 

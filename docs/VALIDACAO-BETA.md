@@ -905,3 +905,11 @@ As [48 medições](experimentos/input-color.json) indicam que parte do erro de c
 ### Interrupção na referência 92
 
 A [primeira execução da cobra](experimentos/interrupted-snake.json) foi interrompida durante a preparação do primeiro nível. O arquivo final e o registro de conclusão estavam ausentes. A pasta parcial foi preservada localmente em data/experiments/interrupted-snake-92. As assinaturas do pedido e da prancha coincidem com as da repetição diagnóstica. A interrupção conta como falha técnica no denominador de 100. A repetição fica excluída da aprovação e das contagens visuais. Até aqui são 91 avaliações visuais e uma falha técnica.
+
+### Pintura paralela no estúdio privado
+
+A opção explícita de comparação está disponível para novas pranchas com perfil de jogos, sem ciclo facial ou mapas normais. O cálculo ocorre dentro da fila privada após a geração original. Cada nível exige cobertura conectada, queda média superior a um ponto de erro RGB e ausência de piora de cor e contornos nas oito projeções internas. Os recortes detectados exigem ausência de piora média em cor e gradientes. Quando o contraste permite estimar a forma da marca, exige-se sobreposição mínima de 65%. Esse valor foi escolhido no desenvolvimento após observar o sapo. Marcas não detectadas ou sem contraste suficiente ficam sem essa verificação de forma.
+
+A [validação dos pacotes](experimentos/parallel-package.json) reproduzida com scripts/beta_parallel_packages.py utilizou cópias dos projetos de controle. O rádio e o tubarão receberam a alternativa e seus seis GLBs coincidiram byte a byte com os arquivos avaliados no Godot. O tubarão não teve marcas compactas detectadas. O sapo foi bloqueado pelo teste de forma das marcas nas diagonais e o mago pelas métricas globais. A proposta permanece experimental. Os testes da interface e da API verificam a seleção por projeto, o retorno ao original e o isolamento do pacote entre usuários. A geração com animações requer validação adicional.
+
+O [tanque](experimentos/beta-93-93.json) manteve a orientação da prancha e apresentou falhas nas esteiras e na torre. A rodada soma 92 avaliações visuais, uma interrupção e sete casos pendentes.

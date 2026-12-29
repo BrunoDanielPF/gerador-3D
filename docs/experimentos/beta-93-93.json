@@ -1,0 +1,70 @@
+{
+  "animatedtanks__Tank": {
+    "result": {
+      "id": "animatedtanks__Tank",
+      "stage": "review",
+      "technical": true,
+      "seconds": 197.0,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "4a142cf477cb8f784fbc0a9a0075e3d95d27baf4036cffa284dc0b5b2a3516ca",
+      "godot": true,
+      "motion": false,
+      "elapsed": 205.4
+    },
+    "review": {
+      "model_sha256": "4a142cf477cb8f784fbc0a9a0075e3d95d27baf4036cffa284dc0b5b2a3516ca",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Orientação compatível com a prancha, cuja primeira vista mostra o perfil. Manchas marrons na torre e nas esteiras. A antena ficou exagerada nas laterais e parte dos sulcos desapareceu."
+    }
+  }
+}

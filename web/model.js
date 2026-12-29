@@ -9,8 +9,8 @@ function toast(message){$('toast').textContent=message;$('toast').hidden=false;c
 async function api(path,options){const r=await fetch(path,options);const data=await r.json();if(!r.ok)throw new Error(typeof data.detail==='string'?data.detail:'Verifique as configurações do modelo.');return data;}
 try{viewer=new ModelViewer($('viewport'));}catch(e){toast('Prévia 3D indisponível. Você ainda pode gerar e baixar o modelo.');}
 api('/api/hardware').then(h=>{$('hardware').textContent=h.cuda?`● ${h.name.replace('NVIDIA GeForce ','')} · ${h.vram_gb} GB`:'○ CUDA indisponível';$('hardware').classList.toggle('warn',!h.cuda);}).catch(()=>{$('hardware').textContent='Servidor indisponível';});
-let detailAvailable=false;
-const engineReady=api('/api/models/engine').then(e=>{detailAvailable=!!e.detail_trial_available;supportsHeadCycle=!!e.head_quality_cycle_available;supportsPartRefinement=!!e.part_refinement_available;supportsRegionRefinement=!!e.region_refinement_available;supportsNormalMaps=!!e.normal_maps_available;supportsWheelPaint=!!e.wheel_paint_available;supportsTopology=!!e.topology_available;supportsThinParts=!!e.thin_parts_available;supportsPreciseVisibility=!!e.precise_visibility_available;supportsLocalPaint=!!e.local_paint_completion_available;updateEngineMode();}).catch(()=>{});
+let parallelAvailable=false,detailAvailable=false;
+const engineReady=api('/api/models/engine').then(e=>{parallelAvailable=!!e.parallel_trial_available;detailAvailable=!!e.detail_trial_available;supportsHeadCycle=!!e.head_quality_cycle_available;supportsPartRefinement=!!e.part_refinement_available;supportsRegionRefinement=!!e.region_refinement_available;supportsNormalMaps=!!e.normal_maps_available;supportsWheelPaint=!!e.wheel_paint_available;supportsTopology=!!e.topology_available;supportsThinParts=!!e.thin_parts_available;supportsPreciseVisibility=!!e.precise_visibility_available;supportsLocalPaint=!!e.local_paint_completion_available;updateEngineMode();}).catch(()=>{});
 const processView=new ProcessView($('process-inspector'),(url,artifact)=>{$('process-model-label').hidden=false;$('process-model-label').textContent=artifact.label+' · '+artifact.description;return loadModel(url,false);},$('pipeline-overview'));
 const sheetCheck=new ReferenceSheetCheck($('sheet-preflight'),refresh);
 function refresh(){$('generate').disabled=!asset||!!jobId||!sheetCheck.ready;}
@@ -77,6 +77,8 @@ function updateEngineMode(reset=false){
   for(const id of ['head-details','regional-head','wheel-atlas','frontal-owner','full-lod-texture'])if($(id).disabled)$(id).checked=false;
   $('animated-parts').disabled=!game||!mv||!supportsPartRefinement||$('regular-wheels').checked||$('flat').checked||$('normal-maps').checked;
   if($('animated-parts').disabled)$('animated-parts').checked=false;
+  $('parallel-controls').hidden=!(parallelAvailable&&mv&&game&&!$('head-quality-cycle').checked&&!$('normal-maps').checked);
+  if($('parallel-controls').hidden)$('parallel-trial').checked=false;
   const offerDetail=detailAvailable&&mv&&game&&$('wheel-atlas').checked&&$('animated-parts').checked&&!$('head-quality-cycle').checked&&!$('normal-maps').checked;
   $('detail-controls').hidden=!offerDetail;
   if(!offerDetail)$('detail-trial').checked=false;
@@ -129,7 +131,10 @@ $('head-quality-cycle').onchange=()=>updateEngineMode();
 $('normal-maps').onchange=()=>updateEngineMode();
 $('flat').onchange=()=>updateEngineMode();$('regular-wheels').onchange=()=>updateEngineMode();$('preserve-thin-parts').onchange=()=>updateEngineMode();
 $('engine').onchange=()=>updateEngineMode(true);$('coherent-parts').onchange=()=>updateEngineMode();
-$('generate').onclick=async()=>{try{if(!asset||jobId)return;if(!sheetCheck.ready)return toast('Confira e confirme as oito vistas antes de gerar.');const payload={export_mode:$('export-mode').value==='game'?'game':'faithful',head_quality_cycle:!$('head-quality-cycle').disabled&&$('head-quality-cycle').checked,local_paint_completion:!$('local-paint-completion').disabled&&$('local-paint-completion').checked,precise_visibility:!$('precise-visibility').disabled&&$('precise-visibility').checked,full_lod_texture:!$('full-lod-texture').disabled&&$('full-lod-texture').checked,part_geometry:!$('part-geometry').disabled&&$('part-geometry').checked,diagonal_views:!$('diagonal-views').disabled&&$('diagonal-views').checked,body_seams:!$('body-seams').disabled&&$('body-seams').checked,adaptive_paint:!$('adaptive-paint').disabled&&$('adaptive-paint').checked,regional_projection:!$('regional-projection').disabled&&$('regional-projection').checked,head_details:!$('head-details').disabled&&$('head-details').checked,regional_head:!$('regional-head').disabled&&$('regional-head').checked,wheel_atlas:!$('wheel-atlas').disabled&&$('wheel-atlas').checked,frontal_owner:!$('frontal-owner').disabled&&$('frontal-owner').checked,passenger_motion:!$('passenger-motion').disabled&&$('passenger-motion').checked,animated_parts:!$('animated-parts').disabled&&$('animated-parts').checked,preserve_topology:!$('preserve-topology').disabled&&$('preserve-topology').checked,preserve_thin_parts:!$('preserve-thin-parts').disabled&&$('preserve-thin-parts').checked,normal_maps:!$('normal-maps').disabled&&$('normal-maps').checked,wheel_paint:!$('wheel-paint').disabled&&$('wheel-paint').checked,engine:$('engine').value,asset_id:asset.id,name:$('name').value.trim(),triangles:+$('triangles').value,resolution:+$('resolution').value,size_m:+$('size-m').value,flat:!$('flat').disabled&&$('flat').checked,remove_bg:$('remove-bg').checked,appearance:$('appearance').value,texture_resolution:+$('texture-resolution').value,projection_strength:+$('projection-strength').value,coherent_parts:supportsPartRefinement&&$('coherent-parts').checked,regular_wheels:!$('regular-wheels').disabled&&$('regular-wheels').checked,segmented_head:supportsRegionRefinement&&$('coherent-parts').checked&&$('segmented-head').checked};if(payload.engine==='hunyuan-mv')payload.reference_roles=sheetCheck.roles;if(!payload.name)return toast('Dê um nome ao modelo.');$('generate').disabled=true;const job=await api($('detail-trial').checked&&!$('detail-controls').hidden?'/api/models?detail=true':'/api/models',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});followJob(job);}catch(e){toast(e.message);refresh();}};
+$('generate').onclick=async()=>{try{if(!asset||jobId)return;if(!sheetCheck.ready)return toast('Confira e confirme as oito vistas antes de gerar.');const payload={export_mode:$('export-mode').value==='game'?'game':'faithful',head_quality_cycle:!$('head-quality-cycle').disabled&&$('head-quality-cycle').checked,local_paint_completion:!$('local-paint-completion').disabled&&$('local-paint-completion').checked,precise_visibility:!$('precise-visibility').disabled&&$('precise-visibility').checked,full_lod_texture:!$('full-lod-texture').disabled&&$('full-lod-texture').checked,part_geometry:!$('part-geometry').disabled&&$('part-geometry').checked,diagonal_views:!$('diagonal-views').disabled&&$('diagonal-views').checked,body_seams:!$('body-seams').disabled&&$('body-seams').checked,adaptive_paint:!$('adaptive-paint').disabled&&$('adaptive-paint').checked,regional_projection:!$('regional-projection').disabled&&$('regional-projection').checked,head_details:!$('head-details').disabled&&$('head-details').checked,regional_head:!$('regional-head').disabled&&$('regional-head').checked,wheel_atlas:!$('wheel-atlas').disabled&&$('wheel-atlas').checked,frontal_owner:!$('frontal-owner').disabled&&$('frontal-owner').checked,passenger_motion:!$('passenger-motion').disabled&&$('passenger-motion').checked,animated_parts:!$('animated-parts').disabled&&$('animated-parts').checked,preserve_topology:!$('preserve-topology').disabled&&$('preserve-topology').checked,preserve_thin_parts:!$('preserve-thin-parts').disabled&&$('preserve-thin-parts').checked,normal_maps:!$('normal-maps').disabled&&$('normal-maps').checked,wheel_paint:!$('wheel-paint').disabled&&$('wheel-paint').checked,engine:$('engine').value,asset_id:asset.id,name:$('name').value.trim(),triangles:+$('triangles').value,resolution:+$('resolution').value,size_m:+$('size-m').value,flat:!$('flat').disabled&&$('flat').checked,remove_bg:$('remove-bg').checked,appearance:$('appearance').value,texture_resolution:+$('texture-resolution').value,projection_strength:+$('projection-strength').value,coherent_parts:supportsPartRefinement&&$('coherent-parts').checked,regular_wheels:!$('regular-wheels').disabled&&$('regular-wheels').checked,segmented_head:supportsRegionRefinement&&$('coherent-parts').checked&&$('segmented-head').checked};if(payload.engine==='hunyuan-mv')payload.reference_roles=sheetCheck.roles;if(!payload.name)return toast('Dê um nome ao modelo.');$('generate').disabled=true;const options=[];
+  if($('detail-trial').checked&&!$('detail-controls').hidden)options.push('detail=true');
+  if($('parallel-trial').checked&&!$('parallel-controls').hidden)options.push('parallel=true');
+  const job=await api('/api/models'+(options.length?'?'+options.join('&'):''),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});followJob(job);}catch(e){toast(e.message);refresh();}};
 async function loadModel(url,applyReference=!referenceVariants||$('reference-view-select').value!=='all'){if(!viewer)return;$('viewer-loading').hidden=false;try{await viewer.load(url);
   $('pause-motion').hidden=!viewer.mixer;
   $('pause-motion').textContent='Pausar movimento';
@@ -162,16 +167,17 @@ async function inspectExport(job){
 async function paintResult(job){
   const choice=$('paint-choice');
   if(choice)choice.hidden=true;
-  if(choice && (job.paint_available || job.detail_available)){
+  if(choice && (job.paint_available || job.detail_available || job.parallel_available)){
     const link=new URL(location.href);
     const requested=link.searchParams.get('model')===job.id ? link.searchParams.get('paint') : null;
+    const parallel=job.parallel_available && requested==='parallel';
     const selective=job.paint_available && job.selective_available && requested==='selective';
     const openings=job.openings_available && requested==='openings';
     const detail=job.detail_available && requested==='detail';
-    const alternate=(job.paint_available && requested==='filled') || openings || detail || selective;
+    const alternate=(job.paint_available && requested==='filled') || openings || detail || selective || parallel;
     link.searchParams.set('model',job.id);
     if(alternate){
-      const url=job.url+(selective?'/selective':detail?'/detail':openings?'/openings':'/paint');
+      const url=job.url+(parallel?'/parallel':selective?'/selective':detail?'/detail':openings?'/openings':'/paint');
       const metadata=await api(url+'/metadata.json');
       job={...job,url,metadata};
       link.searchParams.delete('paint');
@@ -184,6 +190,14 @@ async function paintResult(job){
     $('paint-link').hidden=!job.paint_available&&!alternate;
     $('paint-link').href=link.href;
     $('paint-link').textContent=alternate?'Voltar à original':'Ver pintura alternativa';
+    const orthographic=$('parallel-link');
+    orthographic.hidden=!job.parallel_available || parallel;
+    link.searchParams.set('paint','parallel');
+    orthographic.href=link.href;
+    if(parallel){
+      $('paint-label').textContent='Pintura paralela · experimental';
+      $('paint-note').textContent='As oito vistas passaram pelas verificações internas. Confira olhos, estampas e bordas antes de usar.';
+    }
     const partial=$('selective-link');
     partial.hidden=!job.selective_available;
     if(job.selective_available){
@@ -236,6 +250,7 @@ async function showResult(job){
   $('reference-view-select').hidden=!referenceVariants;$('reference-view-select').value='all';if(referenceVariants)$('reference-view').disabled=true;
   const saved=meta.settings||{};
   $('audit-summary').textContent=referenceVariants?[
+    job.parallel_requested&&!job.parallel_available?'A comparação paralela ficou indisponível. A pintura original foi preservada.':'',
     job.detail_requested&&!job.detail_available?'A comparação com traços protegidos não ficou disponível. A versão original foi preservada.':'',
     job.heading_review?'Possível inversão da frente e da traseira. Confira as duas laterais na comparação antes de exportar.':'',
     meta.reused_master?'Reexportação de mestre salvo. Tempo sem inferência.':'Resultado salvo.',

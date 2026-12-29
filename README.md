@@ -24,6 +24,8 @@ Em novas gerações com oito vistas, o estúdio privado compara as silhuetas da 
 
 ## Perfis e inspeção de cor
 
+**Comparar pintura paralela** usa as oito vistas de uma prancha no perfil de jogos para gerar uma textura alternativa. A opção fica no estúdio privado e exige mapas normais e ciclo facial desativados. O processamento adicional verifica cor, contornos e marcas de contraste detectadas nos três níveis. Se a comparação passar, o resultado permite alternar entre as pinturas e baixar o pacote correspondente. A original permanece selecionada ao abrir. A detecção pode deixar passar falhas em olhos e estampas. [Critérios e resultados](docs/VALIDACAO-BETA.md#pintura-paralela-no-estúdio-privado).
+
 No estúdio privado, **Comparar pintura seletiva** oferece uma alternativa quando o preenchimento compromete contornos ou nitidez. A tela identifica as vistas com áreas preservadas. A opção aparece em novas gerações compatíveis com os três níveis de detalhe. A prévia e o pacote para Godot acompanham a seleção. A abertura padrão mantém a pintura original. A opção é experimental e pode deixar manchas em áreas sem cobertura. [Critérios e resultados](docs/VALIDACAO-BETA.md#pintura-seletiva-por-vista).
 
 Em novas gerações multivista para jogos, o estúdio privado pode oferecer **Testar pintura dos vãos**. Essa opção experimental procura aberturas entre peças finas para evitar que o fundo branco contamine a textura. A prévia e o pacote para Godot acompanham a versão selecionada. A original permanece disponível. [Critérios e limitações da comparação](docs/PINTURA-LACUNAS.md#pintura-dos-vãos).

@@ -267,3 +267,41 @@ def test_detail_trial_private_and_optional(studio):
     enter(c, s, "other")
     assert c.get(download).status_code == 404
     assert c.get(endpoint).status_code == 404
+
+
+def test_parallel_comparison_is_private_and_optional(studio):
+    c, s = studio
+    enter(c, s, "owner")
+    image = upload(c)
+    url = "/api/models?parallel=true"
+    assert c.get("/api/models/engine").json()["parallel_trial_available"]
+    assert c.post(url, json={"asset_id": image}).status_code == 422
+    result = c.post(
+        url,
+        json=dict(
+            asset_id=image,
+            name="test",
+            engine="hunyuan-mv",
+            export_mode="game",
+            appearance="texture",
+            flat=False,
+        ),
+    )
+    assert result.status_code == 202, result.text
+    key = result.json()["id"]
+    assert s.next() == key
+    folder = s.home / "models" / key
+    assert (folder / "parallel-request.json").is_file()
+    (folder / "metadata.json").write_text("{}")
+    (folder / "parallel").mkdir()
+    (folder / "parallel/godot-asset.zip").write_bytes(b"zip")
+    (folder / "paint-progress.json").write_text('{"state":"parallel","level":1}')
+    endpoint = "/api/models/" + key
+    assert "2 de 3" in c.get(endpoint).json()["message"]
+    assert "parallel_available" not in c.get(endpoint).json()
+    s.finish(key, "completed")
+    assert c.get(endpoint).json()["parallel_available"]
+    download = f"/models/{key}/parallel/godot-asset.zip"
+    assert c.get(download).content == b"zip"
+    enter(c, s, "other")
+    assert c.get(download).status_code == 404

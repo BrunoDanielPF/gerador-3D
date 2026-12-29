@@ -214,7 +214,11 @@ def build(home=HOME, *, run_queue=True):
 
     @app.get("/api/models/engine")
     def engine(owner=Depends(current)):
-        return {**models3d.engine(), "detail_trial_available": True}
+        return {
+            **models3d.engine(),
+            "detail_trial_available": True,
+            "parallel_trial_available": True,
+        }
 
     @app.post("/api/assets")
     def upload(file: UploadFile = File(...), owner=Depends(current)):
@@ -263,8 +267,21 @@ def build(home=HOME, *, run_queue=True):
 
     @app.post("/api/models", status_code=202)
     def create(
-        request: models3d.Reconstruction, owner=Depends(current), detail: bool = False
+        request: models3d.Reconstruction,
+        owner=Depends(current),
+        detail: bool = False,
+        parallel: bool = False,
     ):
+        if parallel and not (
+            request.engine == "hunyuan-mv"
+            and request.export_mode == "game"
+            and not request.normal_maps
+            and not request.head_quality_cycle
+        ):
+            raise HTTPException(
+                422,
+                "A pintura paralela exige prancha no perfil de jogos sem mapas normais ou ciclo facial.",
+            )
         if detail and not (
             request.engine == "hunyuan-mv"
             and request.export_mode == "game"
@@ -292,6 +309,8 @@ def build(home=HOME, *, run_queue=True):
             (folder / "request.json").write_text(
                 request.model_dump_json(), encoding="utf8"
             )
+            if parallel:
+                (folder / "parallel-request.json").write_text("true", encoding="utf8")
             if detail:
                 (folder / "detail-request.json").write_text("true", encoding="utf8")
 
@@ -338,6 +357,12 @@ def build(home=HOME, *, run_queue=True):
             try:
                 paint_status = json.loads(marker.read_text(encoding="utf8"))
                 level = paint_status.get("level")
+                if paint_status.get("state") == "parallel" and level in (0, 1, 2):
+                    job.update(
+                        progress=99,
+                        message=f"Conferindo pintura paralela e detalhes no nível {level + 1} de 3…",
+                    )
+                    level = None
                 if paint_status.get("state") == "selective" and level in (0, 1, 2):
                     job.update(
                         progress=99,
@@ -374,6 +399,11 @@ def build(home=HOME, *, run_queue=True):
                     job["selective_available"] = True
                 if (folder / "openings" / "godot-asset.zip").is_file():
                     job["openings_available"] = True
+            if (folder / "parallel-request.json").exists():
+                job["parallel_requested"] = True
+                job["parallel_available"] = (
+                    folder / "parallel" / "godot-asset.zip"
+                ).is_file()
             if (folder / "detail-request.json").exists():
                 job["detail_requested"] = True
                 job["detail_available"] = (

@@ -65,13 +65,21 @@ def opening_trial(stats, baseline):
 
 
 def build_variant(
-    folder, notify=None, *, openings=False, detail=False, selective=False
+    folder,
+    notify=None,
+    *,
+    openings=False,
+    detail=False,
+    selective=False,
+    parallel=False,
 ):
     folder = Path(folder)
-    if sum([openings, detail, selective]) > 1:
+    if sum([openings, detail, selective, parallel]) > 1:
         raise ValueError("Choose a single comparison")
     method = (
-        "selective"
+        "parallel"
+        if parallel
+        else "selective"
         if selective
         else "detail"
         if detail
@@ -82,6 +90,8 @@ def build_variant(
     destination = folder / method
     if destination.exists():
         return False
+    if parallel:
+        from .parallel_guard import level as parallel_level
     if selective:
         from .paint_veto import level as veto_level
 
@@ -128,6 +138,7 @@ def build_variant(
             stage,
             ignore=shutil.ignore_patterns(
                 "paint",
+                "parallel",
                 "selective",
                 "openings",
                 "detail",
@@ -147,7 +158,9 @@ def build_variant(
             if notify:
                 notify(index)
             stats, variants = (
-                veto_level(folder, stem, previous[index])
+                parallel_level(folder, stem)
+                if parallel
+                else veto_level(folder, stem, previous[index])
                 if selective
                 else evaluator.level(folder, stem)
                 if detail
@@ -160,7 +173,11 @@ def build_variant(
             if not stats:
                 return False
             chosen = (
-                stats["selected"] if selective else "detail" if detail else "anchored"
+                stats["selected"]
+                if selective or parallel
+                else "detail"
+                if detail
+                else "anchored"
             )
             if detail:
                 if not trial(stats["orthographic"]):
@@ -176,7 +193,10 @@ def build_variant(
                 chosen = "openings"
             stats["exported"] = chosen
             stats["approved"] = (
-                not detail and stats["selected"] == chosen and chosen != "original"
+                not detail
+                and not parallel
+                and stats["selected"] == chosen
+                and chosen != "original"
             )
             review.append(stats)
             if chosen == "original":

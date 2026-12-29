@@ -1,0 +1,50 @@
+{
+  "survival__Radio": {
+    "available": true,
+    "checked": [
+      0,
+      1,
+      2
+    ],
+    "marks": [
+      1,
+      1,
+      1
+    ],
+    "same_as_godot": [
+      true,
+      true,
+      true
+    ]
+  },
+  "animatedfish__Shark": {
+    "available": true,
+    "checked": [
+      0,
+      1,
+      2
+    ],
+    "marks": [
+      0,
+      0,
+      0
+    ],
+    "same_as_godot": [
+      true,
+      true,
+      true
+    ]
+  },
+  "easyenemy__Frog": {
+    "available": false,
+    "checked": [
+      0
+    ]
+  },
+  "kaykit__Mage": {
+    "available": false,
+    "checked": [
+      0
+    ]
+  }
+}
