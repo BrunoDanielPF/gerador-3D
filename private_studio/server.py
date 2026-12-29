@@ -338,6 +338,12 @@ def build(home=HOME, *, run_queue=True):
             try:
                 paint_status = json.loads(marker.read_text(encoding="utf8"))
                 level = paint_status.get("level")
+                if paint_status.get("state") == "selective" and level in (0, 1, 2):
+                    job.update(
+                        progress=99,
+                        message=f"Preservando áreas sensíveis da pintura no nível {level + 1} de 3…",
+                    )
+                    level = None
                 if paint_status.get("state") == "detail" and level in (0, 1, 2):
                     job.update(
                         progress=99,
@@ -364,6 +370,8 @@ def build(home=HOME, *, run_queue=True):
             )
             if (folder / "paint" / "godot-asset.zip").is_file():
                 job["paint_available"] = True
+                if (folder / "selective" / "godot-asset.zip").is_file():
+                    job["selective_available"] = True
                 if (folder / "openings" / "godot-asset.zip").is_file():
                     job["openings_available"] = True
             if (folder / "detail-request.json").exists():

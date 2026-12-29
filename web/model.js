@@ -165,12 +165,13 @@ async function paintResult(job){
   if(choice && (job.paint_available || job.detail_available)){
     const link=new URL(location.href);
     const requested=link.searchParams.get('model')===job.id ? link.searchParams.get('paint') : null;
+    const selective=job.paint_available && job.selective_available && requested==='selective';
     const openings=job.openings_available && requested==='openings';
     const detail=job.detail_available && requested==='detail';
-    const alternate=(job.paint_available && requested==='filled') || openings || detail;
+    const alternate=(job.paint_available && requested==='filled') || openings || detail || selective;
     link.searchParams.set('model',job.id);
     if(alternate){
-      const url=job.url+(detail?'/detail':openings?'/openings':'/paint');
+      const url=job.url+(selective?'/selective':detail?'/detail':openings?'/openings':'/paint');
       const metadata=await api(url+'/metadata.json');
       job={...job,url,metadata};
       link.searchParams.delete('paint');
@@ -183,6 +184,20 @@ async function paintResult(job){
     $('paint-link').hidden=!job.paint_available&&!alternate;
     $('paint-link').href=link.href;
     $('paint-link').textContent=alternate?'Voltar à original':'Ver pintura alternativa';
+    const partial=$('selective-link');
+    partial.hidden=!job.selective_available;
+    if(job.selective_available){
+      link.searchParams.set('paint',selective?'filled':'selective');
+      partial.href=link.href;
+      partial.textContent=selective?'Ver preenchimento completo':'Comparar pintura seletiva';
+      if(selective){
+        const names={front:'frente',front_left:'frente esquerda',left:'esquerda',back_left:'traseira esquerda',back:'traseira',back_right:'traseira direita',right:'direita',front_right:'frente direita'};
+        const protectedViews=[...new Set((report?.levels||[]).flatMap(level=>level.withheld_views||[]))].map(key=>names[key]).filter(Boolean);
+        const reason=protectedViews.length?' Vistas com áreas preservadas — '+protectedViews.join(', ')+'.':'';
+        $('paint-label').textContent='Pintura seletiva · experimental';
+        $('paint-note').textContent='O preenchimento foi limitado para preservar contornos e nitidez.'+reason+' Ainda podem aparecer manchas. Confira os três níveis antes de usar.';
+      }
+    }
     const trial=$('openings-link');
     trial.hidden=!job.openings_available;
     if(job.openings_available){

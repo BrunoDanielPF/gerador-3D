@@ -151,6 +151,16 @@ def generate():
         from .paint_package import build_variant
 
         if build_variant(folder, notify):
+            try:
+                build_variant(
+                    folder,
+                    lambda level: atomic_job_json(
+                        marker, dict(state="selective", level=level)
+                    ),
+                    selective=True,
+                )
+            except Exception:
+                read_verified_export(folder / "paint")
             atomic_job_json(marker, dict(state="ready"))
             try:
                 build_variant(folder, notify, openings=True)

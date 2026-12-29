@@ -24,6 +24,8 @@ Em novas gerações com oito vistas, o estúdio privado compara as silhuetas da 
 
 ## Perfis e inspeção de cor
 
+No estúdio privado, **Comparar pintura seletiva** oferece uma alternativa quando o preenchimento compromete contornos ou nitidez. A tela identifica as vistas com áreas preservadas. A opção aparece em novas gerações compatíveis com os três níveis de detalhe. A prévia e o pacote para Godot acompanham a seleção. A abertura padrão mantém a pintura original. A opção é experimental e pode deixar manchas em áreas sem cobertura. [Critérios e resultados](docs/VALIDACAO-BETA.md#pintura-seletiva-por-vista).
+
 Em novas gerações multivista para jogos, o estúdio privado pode oferecer **Testar pintura dos vãos**. Essa opção experimental procura aberturas entre peças finas para evitar que o fundo branco contamine a textura. A prévia e o pacote para Godot acompanham a versão selecionada. A original permanece disponível. [Critérios e limitações da comparação](docs/PINTURA-LACUNAS.md#pintura-dos-vãos).
 
 No motor **Prancha 4 × 2**, os perfis **Personagem ou objeto** e **Veículo com personagem** preparam a próxima geração com 12 mil triângulos no nível principal, textura de 1024 px nos três níveis, escala de 2 m e solicitação de animações. O perfil de veículo ativa também a pintura lateral das rodas. A validação das peças determina se o pacote terá animação.

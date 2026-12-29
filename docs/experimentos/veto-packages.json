@@ -1,0 +1,66 @@
+{
+  "animatedmen__Male_LongSleeve": {
+    "available": true,
+    "protected": [
+      [
+        "left",
+        "right",
+        "front_right"
+      ],
+      [
+        "right"
+      ],
+      [
+        "left",
+        "right",
+        "front_right"
+      ]
+    ]
+  },
+  "cars__Cop": {
+    "available": false
+  },
+  "cars__NormalCar1": {
+    "available": false
+  },
+  "cutemonsters__Alien": {
+    "available": false
+  },
+  "cutemonsters__Bat": {
+    "available": false
+  },
+  "farmanimal__Cow": {
+    "available": false
+  },
+  "farmanimal__Horse": {
+    "available": false
+  },
+  "furniture__Bed": {
+    "available": false
+  },
+  "furniture__BookCaseBooks": {
+    "available": true,
+    "protected": [
+      [
+        "front_left",
+        "back_left",
+        "back",
+        "back_right",
+        "front_right"
+      ],
+      [
+        "front_left",
+        "back_left",
+        "back_right",
+        "front_right"
+      ],
+      [
+        "front_left",
+        "back_left",
+        "back",
+        "back_right",
+        "front_right"
+      ]
+    ]
+  }
+}

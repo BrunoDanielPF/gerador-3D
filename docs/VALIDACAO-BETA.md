@@ -762,3 +762,23 @@ A seleção rejeita qualquer aumento do erro global ou inferior em um quadro de 
 Reprodução após a comparação de proporções com `python scripts/beta_tire_surface.py` e `python scripts/beta_tire_audit.py`. Repetir ambos com `--fixed` e executar `python scripts/beta_tire_phone.py`. O GIF fica em `data/experiments/tire-surface/comparison.gif`. Medições da [banda móvel](experimentos/tire-surface.json), do [tratamento combinado](experimentos/tire-fixed.json) e da [decisão](experimentos/tire-decision.json).
 
 Na rodada original, a [segunda nave e o rádio](experimentos/beta-78-79.json) apresentaram pintura marrom na fuselagem e na antena, respectivamente. A revisão soma 79 reprovações em pintura e 21 casos pendentes.
+
+## Pintura seletiva por vista
+
+O estúdio privado avalia uma alternativa quando o preenchimento por difusão com apoio das referências fica fora dos limites em algum nível. A análise identifica câmeras com aumento do erro de cor, piora de contornos superior a 0,001 ou piora da razão de nitidez superior a 0,002. As regiões visíveis nessas câmeras são projetadas nas coordenadas da textura. A proteção inclui os quatro pontos de interpolação e margens de 2, 6 ou 14 pixels. As áreas protegidas conservam a pintura original. A escolha usa os limites de qualidade já aplicados pelo estúdio e a comparação permanece opcional.
+
+Entre nove controles, um já passou pelo preenchimento anterior e três alternativas seletivas passaram nos três níveis pelo avaliador interno. A inspeção da vaca mostrou manchas nas pernas com menos da metade das alterações preservadas. A entrega exige ao menos 50% dos pontos de textura modificados pelo preenchimento em cada nível. Esse limite foi escolhido após a inspeção e precisa de validação independente. Apenas o personagem de manga comprida e a estante receberam a opção. A criação de cópias temporárias confirmou que os seis GLBs dos pacotes seletivos eram idênticos aos renderizados e que os pacotes originais e preenchidos permaneceram intactos.
+
+O Godot usa uma segunda medição de contornos nas imagens renderizadas, diferente da análise interna. As médias cobrem oito vistas e três níveis. Valores menores indicam menor erro.
+
+| Modelo | Erro de cor original / preenchido / seletivo | Contornos desalinhados original / preenchido / seletivo |
+|---|---|---|
+| Manga comprida | 20,96 / 18,88 / 19,71 | 49,25% / 50,58% / 49,74% |
+| Estante | 33,99 / 29,81 / 31,45 | 51,79% / 55,33% / 47,97% |
+| Vaca | 52,30 / 48,87 / 52,28 | 65,57% / 63,18% / 65,48% |
+
+Na estante a versão seletiva reduziu o erro de cor e o desalinhamento médios em relação à original. No personagem o desalinhamento médio ainda excede o original. A análise não certifica todos os ângulos. O estúdio conserva a abertura na pintura original e informa as vistas com proteção em pelo menos um nível.
+
+Reprodução com os controles de `paint-packs` e os scripts `scripts/beta_paint_veto.py` e `scripts/beta_veto_packages.py`, nesta ordem. [Medições por nível](experimentos/paint-veto.json) e [disponibilidade dos pacotes](experimentos/veto-packages.json). Painel local em `data/experiments/paint-veto/phone.png`. O alienígena no painel repete o preenchimento já aprovado como controle.
+
+Na rodada original, a [criatura verde e o bárbaro](experimentos/beta-80-81.json) apresentaram contornos oculares fragmentados e manchas na cabeça. O bárbaro ficou sem animação. Foram avaliadas 81 referências, com 81 reprovações em pintura.

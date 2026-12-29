@@ -134,13 +134,17 @@ def test_heading_advisory_only_for_owner_of_completed_job(studio):
     (folder / "metadata.json").write_text("{}")
     marker = folder / "heading-check.json"
     marker.write_text('{"state":"review"}')
-    for name in ("paint", "openings"):
+    for name in ("paint", "openings", "selective"):
         (folder / name).mkdir()
         (folder / name / "godot-asset.zip").write_bytes(b"variant")
     assert "heading_review" not in c.get(endpoint).json()
+    assert "selective_available" not in c.get(endpoint).json()
     assert "openings_available" not in c.get(endpoint).json()
     s.finish(key, "completed")
     assert c.get(endpoint).json()["heading_review"]
+    assert c.get(endpoint).json()["selective_available"]
+    selective = f"/models/{key}/selective/godot-asset.zip"
+    assert c.get(selective).content == b"variant"
     assert c.get(endpoint).json()["openings_available"]
     download = f"/models/{key}/openings/godot-asset.zip"
     assert c.get(download).content == b"variant"
@@ -148,6 +152,7 @@ def test_heading_advisory_only_for_owner_of_completed_job(studio):
     assert "heading_review" not in c.get(endpoint).json()
     enter(c, s, "other")
     assert c.get(endpoint).status_code == 404
+    assert c.get(selective).status_code == 404
     assert c.get(download).status_code == 404
 
 

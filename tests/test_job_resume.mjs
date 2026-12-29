@@ -363,3 +363,16 @@ test('vehicle profile alone never requests extra projection',async()=>{
   assert.equal(p.el('detail-controls').hidden,true);
   assert.equal(p.el('detail-trial').checked,false);
 });
+
+test('selective fill is optional, scoped to the project and links back to both versions',async()=>{
+  const run=(p,available=true)=>vm.runInContext(`paintResult({id:'A',url:'/models/A',paint_available:true,selective_available:${available},metadata:{}})`,p.context);
+  const first=await page('http://localhost:8766/?model=A');
+  assert.equal((await run(first)).url,'/models/A');
+  const selected=await page(first.el('selective-link').href);
+  assert.equal((await run(selected)).url,'/models/A/selective');
+  assert.match(selected.el('paint-label').textContent,/seletiva/);
+  assert.equal(selected.el('paint-link').href,'http://localhost:8766/?model=A');
+  assert.equal((await run(await page(selected.el('selective-link').href))).url,'/models/A/paint');
+  assert.equal((await run(selected,false)).url,'/models/A');
+  assert.equal((await run(await page('http://localhost:8766/?model=B&paint=selective'))).url,'/models/A');
+});

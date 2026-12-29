@@ -64,13 +64,35 @@ def opening_trial(stats, baseline):
     )
 
 
-def build_variant(folder, notify=None, *, openings=False, detail=False):
+def build_variant(
+    folder, notify=None, *, openings=False, detail=False, selective=False
+):
     folder = Path(folder)
-    if openings and detail:
+    if sum([openings, detail, selective]) > 1:
         raise ValueError("Choose a single comparison")
-    destination = folder / ("detail" if detail else "openings" if openings else "paint")
+    method = (
+        "selective"
+        if selective
+        else "detail"
+        if detail
+        else "openings"
+        if openings
+        else "paint"
+    )
+    destination = folder / method
     if destination.exists():
         return False
+    if selective:
+        from .paint_veto import level as veto_level
+
+        prior = read_verified_export(folder / "paint")["paint_variant"]
+        previous = prior["levels"]
+        if (
+            prior.get("approved")
+            or len(previous) != 3
+            or any(row.get("exported") != "anchored" for row in previous)
+        ):
+            return False
     if openings:
         previous = read_verified_export(folder / "paint")["paint_variant"]["levels"]
         if len(previous) != 3 or previous[0].get("near_prior", 0) < 1000:
@@ -106,6 +128,7 @@ def build_variant(folder, notify=None, *, openings=False, detail=False):
             stage,
             ignore=shutil.ignore_patterns(
                 "paint",
+                "selective",
                 "openings",
                 "detail",
                 "*.log",
@@ -124,7 +147,9 @@ def build_variant(folder, notify=None, *, openings=False, detail=False):
             if notify:
                 notify(index)
             stats, variants = (
-                evaluator.level(folder, stem)
+                veto_level(folder, stem, previous[index])
+                if selective
+                else evaluator.level(folder, stem)
                 if detail
                 else (
                     proposals(folder, stem, palette=True)
@@ -134,7 +159,9 @@ def build_variant(folder, notify=None, *, openings=False, detail=False):
             )
             if not stats:
                 return False
-            chosen = "detail" if detail else "anchored"
+            chosen = (
+                stats["selected"] if selective else "detail" if detail else "anchored"
+            )
             if detail:
                 if not trial(stats["orthographic"]):
                     return False
@@ -170,8 +197,8 @@ def build_variant(folder, notify=None, *, openings=False, detail=False):
         if review[0]["exported"] == "original":
             return False
         report = dict(
-            method="detail" if detail else "openings" if openings else "fill",
-            approved=all(r["approved"] for r in review),
+            method=method if method != "paint" else "fill",
+            approved=not selective and all(r["approved"] for r in review),
             levels=review,
             base_metrics="Before fill. Geometry, projections and motion diagnostics describe the original export.",
         )

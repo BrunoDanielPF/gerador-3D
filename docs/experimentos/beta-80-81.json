@@ -1,0 +1,146 @@
+{
+  "animatedmonster__Slime": {
+    "result": {
+      "id": "animatedmonster__Slime",
+      "stage": "review",
+      "technical": true,
+      "seconds": 238.9,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "16e3ef482a74a5844646f5eeb25cb1932b42297ff98a2412fdcbe30eb45c33c8",
+      "godot": true,
+      "motion": false,
+      "elapsed": 248.2
+    },
+    "review": {
+      "model_sha256": "16e3ef482a74a5844646f5eeb25cb1932b42297ff98a2412fdcbe30eb45c33c8",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Topo marrom e olhos fragmentados, com projeções duplicadas no dorso. Corpo achatado nas vistas frontal e traseira."
+    }
+  },
+  "kaykit__Barbarian": {
+    "result": {
+      "id": "kaykit__Barbarian",
+      "stage": "missing-motion",
+      "technical": false,
+      "seconds": 219.7,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "479f215cea97a123a51d965221426d8b699b3f2a40db157317df448b1460139f",
+      "godot": true,
+      "motion": false,
+      "elapsed": 229.2
+    },
+    "review": {
+      "model_sha256": "479f215cea97a123a51d965221426d8b699b3f2a40db157317df448b1460139f",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        }
+      },
+      "notes": "Fendas e repetições nos olhos sob o capuz. Marrom nas armas e no topo. A capa tem comprimento irregular. O clipe solicitado ficou ausente."
+    }
+  }
+}
