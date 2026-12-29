@@ -1,0 +1,138 @@
+{
+  "survival__Compass_Open": {
+    "result": {
+      "id": "survival__Compass_Open",
+      "stage": "review",
+      "technical": true,
+      "seconds": 226.0,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "9ce905ac346306788c5c2d90eb19a7c19d2520c034448bf057a5808b9a5d971e",
+      "godot": true,
+      "motion": false,
+      "elapsed": 235.3
+    },
+    "review": {
+      "model_sha256": "9ce905ac346306788c5c2d90eb19a7c19d2520c034448bf057a5808b9a5d971e",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": true
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        }
+      },
+      "notes": "Anel e base com manchas marrons. A tampa ficou estreita na frente e houve perda de definição no fecho. A agulha permanece legível."
+    }
+  },
+  "cutemonsters__Tree": {
+    "result": {
+      "id": "cutemonsters__Tree",
+      "stage": "review",
+      "technical": true,
+      "seconds": 196.8,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "3965209878f6915f607015f482f3dc42e70114a07b9880a0d88dfdaac88763db",
+      "godot": true,
+      "motion": false,
+      "elapsed": 206.0
+    },
+    "review": {
+      "model_sha256": "3965209878f6915f607015f482f3dc42e70114a07b9880a0d88dfdaac88763db",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": true
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Manchas nos galhos e no rosto, com traços repetidos na boca. Base achatada e pontas de galhos unidas."
+    }
+  }
+}

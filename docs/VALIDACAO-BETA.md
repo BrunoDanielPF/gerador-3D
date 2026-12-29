@@ -556,3 +556,25 @@ A inclusão das diagonais reduziu o erro de cor em seis modelos e o desalinhamen
 Na caveira, a malha cinza mostrou uma cavidade por lado. A textura acrescentou uma segunda marca na diagonal. A [medição das faixas escuras](experimentos/skull-band.json) usa as linhas 315 a 399 de cada vista de 768 px. Conta sequências de pelo menos 12 pixels com média RGB inferior a 55 e alfa superior a 180 após fechamento horizontal de sete pixels. A mediana frontal passou de quatro faixas no original para três com o filtro. A referência contém duas. Nas diagonais, faixas adjacentes foram contadas como uma, embora a duplicação ainda seja visível. O filtro também removeu partes da pintura legítima. As variantes seguem fora da plataforma.
 
 Reprodução com `python scripts/beta_camera_vote.py` após a revisão dos controles. As medições regionais seguem a ordem referência, original, quatro vistas, oito vistas, votação e filtro. Os vetores globais registram erro RGB, desalinhamento, total de bordas, excedentes e ausentes. Comparações locais em `data/experiments/camera-vote/detail.png` e `data/experiments/camera-vote/all.png`.
+
+## Revisão das referências 59 e 60
+
+A [bússola e a criatura em forma de árvore](experimentos/beta-59-60.json) apresentaram lacunas de pintura. Na bússola, o anel e a base perderam cor, embora a agulha permaneça legível. A árvore apresentou manchas nos galhos e traços repetidos na boca. O lote congelado acumula 12 reprovações por categoria e 40 avaliações pendentes.
+
+## Pintura limitada pelo relevo das órbitas
+
+O ensaio procura duas marcas escuras simétricas na frente e mede a distância entre a superfície e a envoltória convexa da malha. A região conectada ao centro do rebaixo recebe a cor da órbita. Amostras vizinhas da superfície externa substituem traços escuros que ficaram fora dessa região. A intervenção exige suporte dos dois lados. A variante suave gradua a transição pela profundidade. O método foi desenvolvido a partir da caveira e permanece experimental.
+
+Na [comparação de oito modelos](experimentos/recess.json), aplicar a delimitação rígida depois de repintar com oito vistas aumentou o erro de cor da caveira de 16,29 para 17,04. A seleção confundiu inicialmente os cascos da zebra com olhos. O limite vertical e a verificação do relevo passaram a excluir esse caso. Os ensaios de três níveis usam como base a textura original de cada arquivo.
+
+| Nível da caveira | Erro RGB original | Limite rígido | Limite suave | Desalinhamento original → suave |
+|---|---:|---:|---:|---:|
+| Principal | 18,61 | 17,34 | 17,36 | 78,01% → 82,05% |
+| Intermediário | 18,62 | 17,33 | 17,34 | 76,48% → 80,77% |
+| Leve | 18,65 | 17,35 | 17,36 | 76,36% → 81,21% |
+
+Os relatórios de [limite rígido](experimentos/recess-lod.json) e [limite suave](experimentos/recess-feather.json) cobrem os mesmos 59 modelos em três níveis. Cada variante modificou somente os três arquivos da caveira. Nos demais 174, as texturas permaneceram idênticas em memória. A comparação no Godot abrangeu os arquivos modificados, com oito vistas por nível e silhuetas idênticas às originais. A média de erro de cor diminuiu em 21 vistas e permaneceu igual nas três traseiras.
+
+A mediana das faixas escuras na frente caiu de quatro para duas nos três níveis. Nas duas diagonais frontais, o limite suave reduziu a mediana de duas para uma. Os dois perfis mantiveram uma. A contagem coincide com a referência nas 15 leituras, mas a órbita ainda aparece estreita no perfil. Persistem emendas nas têmporas, lacunas na nuca e nos dentes e aumento do desalinhamento de contornos. Um único exemplo positivo não comprova generalização. A pintura padrão e os resultados do lote independente permanecem inalterados.
+
+Após os testes de cobertura das câmeras, executar `python scripts/beta_recess.py`, `python scripts/beta_recess_lod.py` e `python scripts/beta_recess_lod.py --feather`. Os vetores de faixas seguem a ordem referência, original e correção nas vistas 0, 1, 2, 6 e 7. O comparativo para celular fica em `data/experiments/recess/feather/cutemonsters__Skull.png`.

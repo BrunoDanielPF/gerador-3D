@@ -1,0 +1,530 @@
+{
+  "cutemonsters__Skull": {
+    "original": {
+      "reason": "applied",
+      "regions": [
+        {
+          "peak": 0.07860923026663282,
+          "stray": 13879,
+          "eye": 12687
+        },
+        {
+          "peak": 0.0769443162727922,
+          "stray": 12576,
+          "eye": 11906
+        }
+      ],
+      "changed": 62682,
+      "views": [
+        {
+          "area": 116946,
+          "reference": 2117,
+          "original": [
+            19.40298,
+            0.690289,
+            4572,
+            3539,
+            1284
+          ],
+          "anchored": [
+            17.09685,
+            0.707426,
+            3570,
+            2707,
+            1390
+          ]
+        },
+        {
+          "area": 119509,
+          "reference": 1584,
+          "original": [
+            19.29833,
+            0.699585,
+            3643,
+            2887,
+            961
+          ],
+          "anchored": [
+            17.54475,
+            0.707991,
+            2630,
+            1979,
+            1051
+          ]
+        },
+        {
+          "area": 114289,
+          "reference": 1007,
+          "original": [
+            18.67595,
+            0.769378,
+            2458,
+            2120,
+            681
+          ],
+          "anchored": [
+            17.56841,
+            0.778552,
+            1620,
+            1361,
+            722
+          ]
+        },
+        {
+          "area": 116461,
+          "reference": 147,
+          "original": [
+            17.61901,
+            0.859932,
+            1266,
+            1230,
+            110
+          ],
+          "anchored": [
+            17.04735,
+            0.916973,
+            1098,
+            1080,
+            125
+          ]
+        },
+        {
+          "area": 111333,
+          "reference": 57,
+          "original": [
+            17.25872,
+            0.990453,
+            1291,
+            1289,
+            56
+          ],
+          "anchored": [
+            17.25872,
+            0.990453,
+            1291,
+            1289,
+            56
+          ]
+        },
+        {
+          "area": 116342,
+          "reference": 262,
+          "original": [
+            17.75652,
+            0.894882,
+            1394,
+            1351,
+            215
+          ],
+          "anchored": [
+            16.85353,
+            0.905641,
+            1148,
+            1111,
+            221
+          ]
+        },
+        {
+          "area": 114233,
+          "reference": 904,
+          "original": [
+            19.15056,
+            0.651004,
+            2386,
+            1874,
+            467
+          ],
+          "anchored": [
+            17.72165,
+            0.775179,
+            1639,
+            1397,
+            631
+          ]
+        },
+        {
+          "area": 119833,
+          "reference": 1535,
+          "original": [
+            19.75492,
+            0.685596,
+            3562,
+            2805,
+            896
+          ],
+          "anchored": [
+            17.63743,
+            0.698657,
+            2616,
+            1975,
+            986
+          ]
+        }
+      ],
+      "bands": [
+        [
+          {
+            "median_runs": 2.0,
+            "dark_pixels": 9442
+          },
+          {
+            "median_runs": 4.0,
+            "dark_pixels": 12120
+          },
+          {
+            "median_runs": 2.0,
+            "dark_pixels": 11373
+          }
+        ],
+        [
+          {
+            "median_runs": 1.0,
+            "dark_pixels": 8763
+          },
+          {
+            "median_runs": 2.0,
+            "dark_pixels": 7747
+          },
+          {
+            "median_runs": 2.0,
+            "dark_pixels": 7494
+          }
+        ],
+        [
+          {
+            "median_runs": 1.0,
+            "dark_pixels": 5829
+          },
+          {
+            "median_runs": 1.0,
+            "dark_pixels": 4695
+          },
+          {
+            "median_runs": 1.0,
+            "dark_pixels": 3875
+          }
+        ],
+        [
+          {
+            "median_runs": 1.0,
+            "dark_pixels": 5318
+          },
+          {
+            "median_runs": 1.0,
+            "dark_pixels": 5249
+          },
+          {
+            "median_runs": 1.0,
+            "dark_pixels": 3840
+          }
+        ],
+        [
+          {
+            "median_runs": 1.0,
+            "dark_pixels": 7605
+          },
+          {
+            "median_runs": 2.0,
+            "dark_pixels": 7979
+          },
+          {
+            "median_runs": 2.0,
+            "dark_pixels": 7279
+          }
+        ]
+      ]
+    },
+    "nearest": {
+      "reason": "applied",
+      "regions": [
+        {
+          "peak": 0.07860923026663282,
+          "stray": 10624,
+          "eye": 13593
+        },
+        {
+          "peak": 0.0769443162727922,
+          "stray": 9964,
+          "eye": 12570
+        }
+      ],
+      "changed": 56815,
+      "views": [
+        {
+          "area": 116946,
+          "reference": 2117,
+          "original": [
+            16.79093,
+            0.533127,
+            2879,
+            1703,
+            1005
+          ],
+          "anchored": [
+            17.00084,
+            0.654118,
+            2420,
+            1633,
+            1341
+          ]
+        },
+        {
+          "area": 119509,
+          "reference": 1584,
+          "original": [
+            16.15327,
+            0.568348,
+            2327,
+            1486,
+            789
+          ],
+          "anchored": [
+            17.46174,
+            0.674558,
+            1936,
+            1353,
+            1030
+          ]
+        },
+        {
+          "area": 114289,
+          "reference": 1007,
+          "original": [
+            15.79229,
+            0.456999,
+            1339,
+            680,
+            409
+          ],
+          "anchored": [
+            17.26783,
+            0.611836,
+            1027,
+            604,
+            640
+          ]
+        },
+        {
+          "area": 116461,
+          "reference": 147,
+          "original": [
+            16.50134,
+            0.583418,
+            181,
+            109,
+            83
+          ],
+          "anchored": [
+            16.44939,
+            0.516752,
+            120,
+            53,
+            87
+          ]
+        },
+        {
+          "area": 111333,
+          "reference": 57,
+          "original": [
+            16.41649,
+            0.759288,
+            34,
+            23,
+            48
+          ],
+          "anchored": [
+            16.41649,
+            0.759288,
+            34,
+            23,
+            48
+          ]
+        },
+        {
+          "area": 116342,
+          "reference": 262,
+          "original": [
+            16.62352,
+            0.583969,
+            174,
+            87,
+            175
+          ],
+          "anchored": [
+            16.58236,
+            0.434887,
+            109,
+            22,
+            175
+          ]
+        },
+        {
+          "area": 114233,
+          "reference": 904,
+          "original": [
+            15.9397,
+            0.524922,
+            1306,
+            799,
+            396
+          ],
+          "anchored": [
+            17.65525,
+            0.61599,
+            1210,
+            792,
+            522
+          ]
+        },
+        {
+          "area": 119833,
+          "reference": 1535,
+          "original": [
+            16.07572,
+            0.576751,
+            2266,
+            1455,
+            785
+          ],
+          "anchored": [
+            17.5044,
+            0.624725,
+            1967,
+            1289,
+            912
+          ]
+        }
+      ],
+      "bands": [
+        [
+          {
+            "median_runs": 2.0,
+            "dark_pixels": 9442
+          },
+          {
+            "median_runs": 4.0,
+            "dark_pixels": 13814
+          },
+          {
+            "median_runs": 2.0,
+            "dark_pixels": 11237
+          }
+        ],
+        [
+          {
+            "median_runs": 1.0,
+            "dark_pixels": 8763
+          },
+          {
+            "median_runs": 1.0,
+            "dark_pixels": 10155
+          },
+          {
+            "median_runs": 2.0,
+            "dark_pixels": 7387
+          }
+        ],
+        [
+          {
+            "median_runs": 1.0,
+            "dark_pixels": 5829
+          },
+          {
+            "median_runs": 1.0,
+            "dark_pixels": 6227
+          },
+          {
+            "median_runs": 1.0,
+            "dark_pixels": 3845
+          }
+        ],
+        [
+          {
+            "median_runs": 1.0,
+            "dark_pixels": 5318
+          },
+          {
+            "median_runs": 1.0,
+            "dark_pixels": 5809
+          },
+          {
+            "median_runs": 1.0,
+            "dark_pixels": 3810
+          }
+        ],
+        [
+          {
+            "median_runs": 1.0,
+            "dark_pixels": 7605
+          },
+          {
+            "median_runs": 1.0,
+            "dark_pixels": 9423
+          },
+          {
+            "median_runs": 2.0,
+            "dark_pixels": 6952
+          }
+        ]
+      ]
+    }
+  },
+  "cutemonsters__Ghost": {
+    "original": {
+      "reason": "relief",
+      "peak": 0.025794168619059237
+    },
+    "nearest": {
+      "reason": "relief",
+      "peak": 0.025794168619059237
+    }
+  },
+  "cutemonsters__Cyclops": {
+    "original": {
+      "reason": "pair"
+    },
+    "nearest": {
+      "reason": "pair"
+    }
+  },
+  "animatedmen__Male_Casual": {
+    "original": {
+      "reason": "pair"
+    },
+    "nearest": {
+      "reason": "pair"
+    }
+  },
+  "farmanimal__Zebra": {
+    "original": {
+      "reason": "pair"
+    },
+    "nearest": {
+      "reason": "pair"
+    }
+  },
+  "cars__Taxi": {
+    "original": {
+      "reason": "pair"
+    },
+    "nearest": {
+      "reason": "pair"
+    }
+  },
+  "survival__Backpack": {
+    "original": {
+      "reason": "pair"
+    },
+    "nearest": {
+      "reason": "pair"
+    }
+  },
+  "ships__CruiseShip": {
+    "original": {
+      "reason": "pair"
+    },
+    "nearest": {
+      "reason": "pair"
+    }
+  }
+}
