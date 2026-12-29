@@ -7,7 +7,7 @@ import json
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts.beta_manifest import ROOT, MANIFEST
-from scripts.beta_review import decisions, verdict
+from scripts.beta_review import decisions, verdict, first_attempt, interruptions
 
 
 def summarize(cases, reviews):
@@ -56,7 +56,14 @@ def main():
         c["id"]: c
         for c in json.loads(MANIFEST.read_text(encoding="utf-8-sig"))["cases"]
     }
-    stats = summarize(cases, records)
+    history = interruptions()
+    failed = {key for key, case in cases.items() if first_attempt(case, None, history)}
+    stats = summarize(
+        cases, {key: record for key, record in records.items() if key not in failed}
+    )
+    for key in failed:
+        for group in ("all", cases[key]["category"]):
+            stats.setdefault(group, Counter()).update(["failed", "interrupted"])
     print(stats)
     (folder / "review-counts.json").write_text(
         json.dumps(stats, indent=2, sort_keys=True) + "\n"

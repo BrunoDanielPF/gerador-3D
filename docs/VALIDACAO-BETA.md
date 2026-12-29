@@ -885,3 +885,23 @@ A proteção renderiza a textura antes da proposta sobre olhos pequenos e verifi
 O [barril](experimentos/beta-89-89.json) preservou os dois aros e perdeu divisões da abertura superior. A [criatura mecânica](experimentos/beta-90-90.json) preservou o sensor frontal e apresentou junções indevidas nos pés. A série original chegou a 90 avaliações, 18 por categoria. Houve 90 reprovações em pintura, 88 em detalhes, 40 em forma e duas em orientação ou escala.
 
 O [mago](experimentos/beta-91-91.json) apresentou perda de volume do livro, transferência de cores para a aba do chapéu e ausência de animação. A avaliação 91 eleva os totais para 91 falhas de pintura, 89 de detalhes e 41 de forma.
+
+### Limites por profundidade e comparação com a prancha de entrada
+
+O teste com scripts/beta_depth_edges.py localiza descontinuidades de profundidade no volume e procura transições de cor próximas no mesmo eixo. Compara a projeção paralela antes e depois do deslocamento local em seis GLBs principais e oito vistas por GLB. O [desacordo médio de contornos](experimentos/depth-edges.json) aumentou em todos os modelos. Apenas a nave reduziu o erro médio de cor em relação à projeção paralela. A variante permanece fora do estúdio.
+
+Na diagonal traseira do mago, a projeção paralela já reduz a transferência da capa para o chapéu. O livro continua estreito e o cabo ainda tem cores incorretas. O sensor do robô e o olho do sapo apresentam fragmentação. O painel local está em data/experiments/depth-edges/phone.png.
+
+A prancha sintética reduz o brilho para 85% e redimensiona cada vista antes da composição em branco. O controle auxiliar com scripts/beta_input_color.py verifica a igualdade da prancha com a entrada arquivada e recoloca cada recorte da entrada nas coordenadas da câmera do Godot. A medição restringe a comparação à interseção opaca das quatro imagens, com margem interna de quatro pixels. A diferença inclui brilho, reamostragem e composição. O controle não altera os critérios congelados da rodada original.
+
+| Método | Erro RGB contra o atlas do Godot | Erro RGB contra a prancha entregue |
+|---|---|---|
+| Exportação original | 41,01 | 28,49 |
+| Projeção paralela e difusão | 32,51 | 17,36 |
+| Paralela com ajuste por profundidade | 32,56 | 17,45 |
+
+As [48 medições](experimentos/input-color.json) indicam que parte do erro de cor decorre da preparação da entrada. No mago, o erro contra a prancha passa de 39,37 para 38,84 com a projeção paralela. O ganho médio dos seis modelos é maior que o ganho desse personagem.
+
+### Interrupção na referência 92
+
+A [primeira execução da cobra](experimentos/interrupted-snake.json) foi interrompida durante a preparação do primeiro nível. O arquivo final e o registro de conclusão estavam ausentes. A pasta parcial foi preservada localmente em data/experiments/interrupted-snake-92. As assinaturas do pedido e da prancha coincidem com as da repetição diagnóstica. A interrupção conta como falha técnica no denominador de 100. A repetição fica excluída da aprovação e das contagens visuais. Até aqui são 91 avaliações visuais e uma falha técnica.

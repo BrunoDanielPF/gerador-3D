@@ -1,7 +1,8 @@
 {
   "all": {
     "details": 89,
-    "failed": 91,
+    "failed": 92,
+    "interrupted": 1,
     "missing_motion": 23,
     "motion": 25,
     "motion_requested": 27,
@@ -13,7 +14,8 @@
   },
   "animais": {
     "details": 17,
-    "failed": 18,
+    "failed": 19,
+    "interrupted": 1,
     "missing_motion": 0,
     "motion_requested": 0,
     "paint": 18,

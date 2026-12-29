@@ -1,0 +1,13 @@
+{
+  "request.json": "57c841d3185075644e4bbe6586c0efed9c2d05f77cb44734acbdc9a529080aab",
+  "source.png": "cd8a69ae73ca5a251bc5fd61dbc4008f88f71ef1ecbe459e2790f4c0ca5ff8a9",
+  "id": "easyenemy__Snake",
+  "stage": "interrupted",
+  "last_line": "81 Preparando geometria e textura do nível 0…",
+  "log_sha256": "8bd7c7858e0c1d0e82c37df5b20dc9ee5e22becf27b2c3ea95dc05a0f03a14cd",
+  "missing": [
+    "result.json",
+    "model.glb"
+  ],
+  "retry": "diagnostic_only"
+}

@@ -19,6 +19,19 @@ def decisions(animated):
     return {role: dict.fromkeys(fields) for role in m.REFERENCE_ROLES}
 
 
+def first_attempt(row, result, records):
+    for record in records:
+        if record["id"] == row["id"] and record["source.png"] == row["sheet_sha256"]:
+            if record["stage"] != "interrupted" or record["retry"] != "diagnostic_only":
+                raise ValueError("Invalid interruption record")
+            return dict(id=row["id"], technical=False, stage="interrupted")
+    return result
+
+
+def interruptions():
+    return [read(p) for p in (m.ROOT / "docs/experimentos").glob("interrupted-*.json")]
+
+
 def verdict(row, result, review):
     if result is None:
         return "pending"
@@ -137,13 +150,16 @@ def read(path):
 
 
 def main():
+    records = interruptions()
     totals = {group: Counter() for group in m.GROUPS}
     for row in read(m.MANIFEST)["cases"]:
         job = m.HOME / "jobs" / row["id"]
         result = read(job / "result.json")
         if result and result.get("godot") and not (job / "comparison.png").exists():
             compare(row, job, result)
-        status = verdict(row, result, read(job / "review.json"))
+        status = verdict(
+            row, first_attempt(row, result, records), read(job / "review.json")
+        )
         totals[row["category"]][status] += 1
     print(totals)
     print(sum(totals.values(), Counter()))
