@@ -720,3 +720,26 @@ A pintura preservou o canal alfa nas 768 comparações. Na capivara reduziu o er
 Executar `python scripts/beta_clearance.py`, `python scripts/beta_clearance.py --paint` e `python scripts/beta_floor_compare.py` após o ensaio da banda de rodagem. O GIF local fica em `data/experiments/clearance/compare.gif`. Medições do [recorte](experimentos/clearance.json), da [pintura](experimentos/clearance-paint.json) e da [cor na base](experimentos/floor-compare.json).
 
 A [nave e o botijão](experimentos/beta-73-74.json) apresentaram áreas marrons. A abertura frontal da nave ficou fechada e a alça do botijão perdeu definição. A rodada original acumula 74 avaliações, todas reprovadas em pintura.
+
+## Proporções da carroceria com rodas articuladas
+
+A análise das oito silhuetas apontou excesso de largura na frente e de altura nos perfis do táxi e da viatura. O ajuste estima a escala transversal e a altura da parte acima das rodas. A largura também afeta a espessura dos pneus. O círculo de rotação, a altura do eixo e a distância longitudinal entre os eixos permanecem intactos. As matrizes de repouso e os pivôs acompanham as novas posições. As texturas são as mesmas do controle com banda separada.
+
+A [primeira aplicação](experimentos/chassis-fit.json) aumentou o erro médio global de cor do gato de 52,44 para 55,79 e da capivara de 48,56 para 52,08 apesar da melhora média das silhuetas. O filtro da etapa seguinte descartou ambos por piora da razão entre largura e altura em pelo menos uma vista. A [comparação dos três níveis](experimentos/chassis-levels.json) revelou perdas mesmo ao reduzir os dois ajustes pela metade.
+
+A [busca de intensidades](experimentos/chassis-search.json) combinou 50%, 75% e 100% de cada ajuste. O nível principal em repouso definiu a seleção pela menor diferença global de cor entre as opções sem piora de silhueta, cor geral ou cor na base nas oito vistas. O táxi usou 100% da correção de largura e 75% da correção de altura. A viatura usou 100% e 50%. Em repouso a viatura passou nos dois níveis restantes. A base do táxi piorou de frente no nível mais leve.
+
+### Comparação durante a rotação
+
+O Godot conferiu 33 poses por nível, com as mesmas rotações e os pivôs transformados. O [teste de movimento](experimentos/chassis-motion.json) compara 24 instantes, oito vistas e três níveis por veículo. O enquadramento de cada modelo é normalizado em repouso pela maior dimensão da silhueta e mantido durante o ciclo. O erro absoluto RGB usa pixels opacos comuns à referência estática e às duas versões, inclusive no recorte dos 20% inferiores da referência. A sobreposição usa interseção sobre união. O novo enquadramento e a região de análise diferem do ensaio de folga do chassi.
+
+| Modelo | Sobreposição | Erro global | Erro na base | Sem perda nas três medidas |
+|---|---:|---:|---:|---:|
+| Táxi | 87,88% → 91,36% | 31,28 → 28,10 | 37,79 → 30,72 | 559/576 |
+| Viatura | 88,81% → 91,65% | 31,08 → 28,01 | 35,84 → 28,81 | 549/576 |
+
+A silhueta e o erro global melhoraram em todas as comparações. A base apresentou perdas em 44 delas, com máximo de 1,56 ponto RGB. Persistem falhas de material nos pneus dianteiros e de legibilidade do letreiro. Os quatro controles já participaram de outros estudos. A seleção continua experimental e os resultados não substituem a avaliação independente.
+
+A reprodução parte dos pacotes do ensaio de banda separada. Executar em sequência os scripts Python `scripts/beta_chassis_fit.py`, `scripts/beta_chassis_review.py`, `scripts/beta_chassis_levels.py`, `scripts/beta_chassis_search.py` e `scripts/beta_chassis_motion.py`. O GIF local fica em `data/experiments/chassis-fit/search/motion/phone.gif`.
+
+Na rodada original, o [esqueleto e o personagem mecânico](experimentos/beta-75-76.json) apresentam falhas nos membros e manchas na cabeça. O personagem mecânico ficou sem o clipe solicitado. O [tubarão](experimentos/beta-77-77.json) perdeu altura e apresenta manchas nas nadadeiras. Foram avaliadas 77 saídas, todas reprovadas em pintura.
