@@ -29,6 +29,7 @@ A meta cobre as fases 1 a 3. O serviço continua local. A abertura para usuário
 - [x] [Alertar sobre possível lateral na posição frontal](VALIDACAO-BETA.md#orientação-dos-recortes-de-veículos) antes da reconstrução e da escolha de eixos. O lote original permanece como controle.
 - [x] [Testar a pintura independente da banda de rodagem](VALIDACAO-BETA.md#banda-de-rodagem-e-malha-fixa) com proteção do cubo e das estampas, inclusive nos pneus dianteiros do táxi com oscilação elevada.
 - [x] [Verificar a pintura paralela nos pacotes animados](VALIDACAO-BETA.md#pintura-paralela-em-movimento) e apresentar o motivo da rejeição no estúdio.
+- [x] [Isolar o efeito da largura, das faces internas e dos fragmentos fixos](VALIDACAO-BETA.md#largura-e-pintura-interna-dos-pneus) nos quatro veículos de controle.
 - [ ] Corrigir a parte fixa que aparece sob o veículo atrás dos pneus. Comparar a profundidade do corte com a largura observada nas vistas frontal e traseira e verificar a folga no giro antes de integrar a nova pintura.
 - [x] Comparar a qualidade do mestre, dos níveis exportados e da pintura no pacote final. Cobrir os casos com e sem rosto e testar regressões no Godot. [Resultados e reprodução](QUALIDADE-PACOTE.md).
 - [x] Conferir a orientação e o enquadramento das vistas oblíquas antes de ajustar a forma do mestre. [Comparação com a geometria fixa](QUALIDADE-PACOTE.md#orientação-e-enquadramento).

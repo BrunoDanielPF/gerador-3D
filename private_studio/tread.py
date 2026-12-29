@@ -84,7 +84,17 @@ def palette(folder, proposal):
     return np.rint(np.median(colors, axis=0)).astype("uint8")
 
 
-def regions(path, size):
+def inner_wall(x, outer, thickness):
+    if (
+        not np.isfinite([outer, thickness]).all()
+        or outer <= thickness
+        or thickness <= 0
+    ):
+        raise ValueError("Invalid sidewall")
+    return x < outer - thickness * 0.55
+
+
+def regions(path, size, *, thickness=None):
     doc = gl.GLTF2.load(str(path))
     blob = doc.binary_blob()
     nodes = {node.name: node for node in doc.nodes}
@@ -109,6 +119,11 @@ def regions(path, size):
         outer = (pos[occupied, 0] - pivot[0]) * np.sign(pivot[0])
         # Protect the rim and the visible face of the hub, including stamped designs.
         safe = (radial > 0.82) | ((radial > 0.72) & (outer < 0))
+        if thickness is not None:
+            side = np.sign(pivot[0])
+            safe |= inner_wall(
+                pos[occupied, 0] * side, (xyz[:, 0] * side).max(), thickness
+            )
         hub[occupied] |= ~safe
         band[occupied] |= safe
     protected = cv2.dilate(hub.astype("uint8"), np.ones((3, 3), "uint8")) > 0
@@ -141,14 +156,14 @@ def restore_hub(repaint, original, protected):
     return restored, int(use.sum())
 
 
-def separate(source, dest, color, *, hub_source=None):
+def separate(source, dest, color, *, hub_source=None, thickness=None):
     source, dest = Path(source), Path(dest)
     if source.resolve() == dest.resolve():
         raise ValueError("Use a copy")
     img, binary, _ = image_and_buffer(source)
     if img.shape[0] != img.shape[1]:
         raise ValueError("Expected square atlas")
-    band, protected = regions(source, len(img))
+    band, protected = regions(source, len(img), thickness=thickness)
     new, changed = recolor(img, band, color)
     if not changed.any() or (protected & changed).any():
         return None

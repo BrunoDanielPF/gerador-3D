@@ -51,13 +51,21 @@ def comparison(key):
     report(base, frames(base, ["before", "after"]))
 
 
-def run(key):
+def run(key, *, inner=False):
     job = HOME / "jobs" / key
     levels = read_verified_export(job)["motion"]["levels"]
     colors = [palette(job, lod["proposal"]) for lod in levels]
     if any(c is None for c in colors):
         return dict(accepted=False, reason="palette")
-    base = OUT / key / "hubs"
+    thickness = None
+    if inner:
+        from private_studio.wheel_width import estimates
+        from app.asset_attributes import load_paint_mesh
+
+        thickness = max(estimates(job)) * float(
+            np.ptp(load_paint_mesh(OUT / key / "paint/model.glb").vertices[:, 0])
+        )
+    base = OUT / key / ("inner" if inner else "hubs")
     src = base / "source"
     pack = base / "car"
     paint = OUT / key / "paint"
@@ -71,6 +79,7 @@ def run(key):
                 paint / name,
                 pack / name,
                 color,
+                thickness=thickness,
                 hub_source=image_and_buffer(job / name)[0],
             )
             if not stats or wheels(paint / name) != wheels(pack / name):
@@ -85,7 +94,8 @@ def run(key):
         ).read_bytes():
             raise ValueError("Changed poses")
     shutil.copyfile(pack / "motion-0.glb", src / "after.glb")
-    shutil.copyfile(paint / "motion-0.glb", src / "before.glb")
+    previous = OUT / key / "hubs/car" if inner else paint
+    shutil.copyfile(previous / "motion-0.glb", src / "before.glb")
     probe(pack / "motion-0.glb", src / "probe.glb")
     (base / "sources.json").write_text(
         json.dumps(
@@ -116,12 +126,14 @@ def run(key):
 
 
 if __name__ == "__main__":
+    inner = "--inner" in sys.argv
     out = {}
     for k in CARS:
-        out[k] = run(k)
-        if out[k]["accepted"]:
+        out[k] = run(k, inner=inner)
+        if out[k]["accepted"] and not inner:
             comparison(k)
         print(k, out[k]["accepted"], flush=True)
-    (ROOT / "docs/experimentos/aspect-hubs.json").write_text(
+    result = "aspect-inner" if inner else "aspect-hubs"
+    (ROOT / f"docs/experimentos/{result}.json").write_text(
         json.dumps(out, indent=2) + "\n"
     )

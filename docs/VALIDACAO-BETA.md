@@ -1004,3 +1004,21 @@ Na [verificação das animações](experimentos/aspect-motion.json), o Godot rep
 A [pintura isolada das rodas](experimentos/aspect-hubs.json) usa um segundo material, recupera os centros da textura anterior exceto em áreas próximas da cor de reserva e estima a cor da banda nas laterais. A ambulância não forneceu uma amostra confiável. No táxi, carro de polícia e SUV, as 99 poses de cada veículo coincidiram após a troca de material. A prova com rodas de cor sólida detectou 577.887 alterações acima de dez unidades em algum canal nos 24 quadros de oito vistas por veículo do nível principal. Nenhuma apareceu fora das regiões atingidas pela prova. Persistem partes fixas sob a carroceria, sobretudo no táxi. O teste de isolamento não mede fidelidade dos desenhos no centro das rodas.
 
 Executar na ordem `python scripts/beta_aspect_levels.py`, `python scripts/beta_aspect_motion.py` e `python scripts/beta_aspect_hubs.py`. As comparações em GIF ficam em `data/experiments/aspect-levels/<modelo>/complete/comparison.gif` para os três veículos elegíveis. Os pacotes de teste e as imagens permanecem locais.
+
+### Largura e pintura interna dos pneus
+
+O teste parte das rodas com centro recuperado. A largura observada resulta da mediana das duas faixas de contato nos 5,5% inferiores da frente e da traseira. A maior das duas estimativas limita a extensão interna de cada roda. O procedimento mantém a metade externa dessa espessura sem deslocamento, conserva as coordenadas no plano de rotação e confere no Godot as 33 poses dos três níveis. O [teste geométrico](experimentos/wheel-width.json) separa essa redução da remoção de fragmentos fixos abaixo do chassi. O corte isolado piorou a sobreposição média do táxi e da viatura. O SUV e a ambulância foram excluídos desse corte por falha no fechamento ou na verificação de volume. A redução de largura isolada piorou a sobreposição média da ambulância.
+
+Na textura do táxi, a amostra usada no fechamento das peças passou de RGB (36, 35, 36) para (173, 157, 59). A mesma coordenada é usada por 1.232 triângulos da carroceria e 314 da roda dianteira esquerda no nível principal. Essas superfícies internas apontam para um único pixel, portanto o preenchimento pelo interior de triângulos no atlas não as identifica. O ensaio separa as faces que usam a coordenada de fechamento original, exige vértices exclusivos e usa um material de borracha estimado nos dois perfis. A separação adiciona uma superfície por peça e ainda exige medição de desempenho em jogos.
+
+A avaliação usa os 20% inferiores da altura da referência e inclui a região abaixo dela. O cálculo de erro RGB usa fundo branco na união das silhuetas. Cada veículo tem 24 quadros em oito ângulos no nível principal. A referência é estática e não acompanha o giro dos raios. Esses resultados não são comparáveis ao erro do modelo inteiro.
+
+| Veículo | Controle | Só face interna | Só material dos cortes | Largura e ambos os materiais | Quadros × ângulos com piora na combinação |
+|---|---:|---:|---:|---:|---:|
+| Táxi | 58,92 | 59,96 | 63,19 | 53,48 | 113 de 192 |
+| Viatura | 75,06 | 75,02 | 75,09 | 74,07 | 106 de 192 |
+| SUV | 80,82 | 80,79 | 79,85 | 73,45 | 80 de 192 |
+
+A [face interna](experimentos/wheel-inner.json), o [material dos cortes](experimentos/wheel-caps.json) e a [combinação](experimentos/wheel-combined.json) foram testados sem recortar o chassi. A ambulância ficou fora da repintura por falta de confirmação da paleta. A combinação reduziu a área amarela no táxi, porém restaram fragmentos fixos, perdas em ângulos específicos e risco de distorção na parte comprimida. Nenhuma dessas estratégias foi ativada no estúdio.
+
+Executar após os testes de proporções e rodas, na ordem `python scripts/beta_wheel_width.py`, `python scripts/beta_aspect_hubs.py --inner`, `python scripts/beta_wheel_width.py --inner`, `python scripts/beta_wheel_caps.py` e `python scripts/beta_wheel_caps.py --combined`. O [controle de isolamento](experimentos/aspect-inner.json) compara os pixels alterados com uma cópia de rodas de cor sólida. Os GIFs ficam em `data/experiments/aspect-levels/<modelo>/combined/comparison.gif`.

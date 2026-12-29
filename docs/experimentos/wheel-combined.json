@@ -1,0 +1,113 @@
+{
+  "cars__Taxi": {
+    "counts": [
+      {
+        "Body": 1232,
+        "WheelFrontLeft": 314,
+        "WheelFrontRight": 311,
+        "WheelRearLeft": 308,
+        "WheelRearRight": 299
+      },
+      {
+        "Body": 1107,
+        "WheelFrontLeft": 281,
+        "WheelFrontRight": 283,
+        "WheelRearLeft": 266,
+        "WheelRearRight": 277
+      },
+      {
+        "Body": 1010,
+        "WheelFrontLeft": 260,
+        "WheelFrontRight": 261,
+        "WheelRearLeft": 242,
+        "WheelRearRight": 247
+      }
+    ],
+    "iou": [
+      0.7183601539179022,
+      0.7301951181262649
+    ],
+    "rgb": [
+      58.917730470498405,
+      53.475434770186745
+    ],
+    "better": 79,
+    "worse": 113,
+    "maximum": 14.346115112304688
+  },
+  "cars__Cop": {
+    "counts": [
+      {
+        "Body": 1301,
+        "WheelFrontLeft": 314,
+        "WheelFrontRight": 320,
+        "WheelRearLeft": 316,
+        "WheelRearRight": 351
+      },
+      {
+        "Body": 1196,
+        "WheelFrontLeft": 286,
+        "WheelFrontRight": 292,
+        "WheelRearLeft": 288,
+        "WheelRearRight": 330
+      },
+      {
+        "Body": 1091,
+        "WheelFrontLeft": 262,
+        "WheelFrontRight": 269,
+        "WheelRearLeft": 268,
+        "WheelRearRight": 292
+      }
+    ],
+    "iou": [
+      0.7214851964432293,
+      0.7258238635013105
+    ],
+    "rgb": [
+      75.06467147668202,
+      74.07186434666316
+    ],
+    "better": 76,
+    "worse": 106,
+    "maximum": 18.405616760253906
+  },
+  "cars__SUV": {
+    "counts": [
+      {
+        "Body": 1063,
+        "WheelFrontLeft": 260,
+        "WheelFrontRight": 261,
+        "WheelRearLeft": 276,
+        "WheelRearRight": 266
+      },
+      {
+        "Body": 943,
+        "WheelFrontLeft": 231,
+        "WheelFrontRight": 226,
+        "WheelRearLeft": 248,
+        "WheelRearRight": 238
+      },
+      {
+        "Body": 857,
+        "WheelFrontLeft": 214,
+        "WheelFrontRight": 212,
+        "WheelRearLeft": 213,
+        "WheelRearRight": 218
+      }
+    ],
+    "iou": [
+      0.7185003722664539,
+      0.7454733917358792
+    ],
+    "rgb": [
+      80.81743828455608,
+      73.45113668839137
+    ],
+    "better": 109,
+    "worse": 80,
+    "maximum": 25.958343505859375
+  },
+  "publictransport__Ambulance": {
+    "blocked": "palette"
+  }
+}

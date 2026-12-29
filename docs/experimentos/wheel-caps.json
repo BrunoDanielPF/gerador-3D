@@ -1,0 +1,101 @@
+{
+  "cars__Taxi": {
+    "counts": [
+      {
+        "Body": 1232,
+        "WheelFrontLeft": 314,
+        "WheelFrontRight": 311,
+        "WheelRearLeft": 308,
+        "WheelRearRight": 299
+      },
+      {
+        "Body": 1107,
+        "WheelFrontLeft": 281,
+        "WheelFrontRight": 283,
+        "WheelRearLeft": 266,
+        "WheelRearRight": 277
+      },
+      {
+        "Body": 1010,
+        "WheelFrontLeft": 260,
+        "WheelFrontRight": 261,
+        "WheelRearLeft": 242,
+        "WheelRearRight": 247
+      }
+    ],
+    "rgb": [
+      58.917730470498405,
+      63.19287941853205
+    ],
+    "better": 38,
+    "worse": 145,
+    "maximum": 21.511852264404297
+  },
+  "cars__Cop": {
+    "counts": [
+      {
+        "Body": 1301,
+        "WheelFrontLeft": 314,
+        "WheelFrontRight": 320,
+        "WheelRearLeft": 316,
+        "WheelRearRight": 351
+      },
+      {
+        "Body": 1196,
+        "WheelFrontLeft": 286,
+        "WheelFrontRight": 292,
+        "WheelRearLeft": 288,
+        "WheelRearRight": 330
+      },
+      {
+        "Body": 1091,
+        "WheelFrontLeft": 262,
+        "WheelFrontRight": 269,
+        "WheelRearLeft": 268,
+        "WheelRearRight": 292
+      }
+    ],
+    "rgb": [
+      75.06467147668202,
+      75.08878064155579
+    ],
+    "better": 74,
+    "worse": 105,
+    "maximum": 0.30255889892578125
+  },
+  "cars__SUV": {
+    "counts": [
+      {
+        "Body": 1063,
+        "WheelFrontLeft": 260,
+        "WheelFrontRight": 261,
+        "WheelRearLeft": 276,
+        "WheelRearRight": 266
+      },
+      {
+        "Body": 943,
+        "WheelFrontLeft": 231,
+        "WheelFrontRight": 226,
+        "WheelRearLeft": 248,
+        "WheelRearRight": 238
+      },
+      {
+        "Body": 857,
+        "WheelFrontLeft": 214,
+        "WheelFrontRight": 212,
+        "WheelRearLeft": 213,
+        "WheelRearRight": 218
+      }
+    ],
+    "rgb": [
+      80.81743828455608,
+      79.85350215435028
+    ],
+    "better": 121,
+    "worse": 62,
+    "maximum": 4.204444885253906
+  },
+  "publictransport__Ambulance": {
+    "blocked": "palette"
+  }
+}

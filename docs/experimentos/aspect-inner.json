@@ -1,0 +1,135 @@
+{
+  "cars__Taxi": {
+    "accepted": true,
+    "levels": [
+      {
+        "color": [
+          3,
+          3,
+          3
+        ],
+        "band": 46838,
+        "changed": 29724,
+        "protected": 40212,
+        "restored": 36052,
+        "extra_bytes": 537288
+      },
+      {
+        "color": [
+          3,
+          3,
+          3
+        ],
+        "band": 49510,
+        "changed": 30991,
+        "protected": 41133,
+        "restored": 37747,
+        "extra_bytes": 504192
+      },
+      {
+        "color": [
+          3,
+          3,
+          3
+        ],
+        "band": 49237,
+        "changed": 30670,
+        "protected": 41312,
+        "restored": 37598,
+        "extra_bytes": 490260
+      }
+    ],
+    "changed": 12162,
+    "outside": 0
+  },
+  "cars__Cop": {
+    "accepted": true,
+    "levels": [
+      {
+        "color": [
+          3,
+          3,
+          3
+        ],
+        "band": 38985,
+        "changed": 677,
+        "protected": 42545,
+        "restored": 40939,
+        "extra_bytes": 360980
+      },
+      {
+        "color": [
+          3,
+          3,
+          3
+        ],
+        "band": 39590,
+        "changed": 557,
+        "protected": 43326,
+        "restored": 41831,
+        "extra_bytes": 362252
+      },
+      {
+        "color": [
+          3,
+          3,
+          3
+        ],
+        "band": 40879,
+        "changed": 408,
+        "protected": 39570,
+        "restored": 38195,
+        "extra_bytes": 348592
+      }
+    ],
+    "changed": 1604,
+    "outside": 0
+  },
+  "cars__SUV": {
+    "accepted": true,
+    "levels": [
+      {
+        "color": [
+          3,
+          3,
+          3
+        ],
+        "band": 61219,
+        "changed": 5552,
+        "protected": 46687,
+        "restored": 44695,
+        "extra_bytes": 495600
+      },
+      {
+        "color": [
+          3,
+          3,
+          3
+        ],
+        "band": 61751,
+        "changed": 7421,
+        "protected": 46548,
+        "restored": 44801,
+        "extra_bytes": 479196
+      },
+      {
+        "color": [
+          3,
+          3,
+          3
+        ],
+        "band": 61719,
+        "changed": 5504,
+        "protected": 45164,
+        "restored": 43423,
+        "extra_bytes": 463140
+      }
+    ],
+    "changed": 6411,
+    "outside": 0
+  },
+  "publictransport__Ambulance": {
+    "accepted": false,
+    "reason": "palette"
+  }
+}
