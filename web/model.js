@@ -273,7 +273,7 @@ async function paintResult(job){
   return job;
 }
 function eyeReview(job){
-  for(const name of ['eye','pose']){
+  for(const name of ['eye','pose','arc']){
     const panel=$(name+'-review');
     const img=$(name+'-crops'),link=$(name+'-enlarge');
     panel.hidden=!(job[name+'_review']&&job.url==='/models/'+job.id);

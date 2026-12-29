@@ -315,6 +315,12 @@ def test_projection_comparison_is_private_and_optional(studio, variant):
     assert c.get(pose).content == b"pose"
     (folder / "eye-review.json").write_text("{}")
     assert c.get(endpoint).json()["eye_review"]
+    (folder / "arc-review.png").write_bytes(b"arcs")
+    assert "arc_review" not in c.get(endpoint).json()
+    (folder / "arc-review.json").write_text("{}")
+    assert c.get(endpoint).json()["arc_review"]
+    arc = f"/models/{key}/arc-review.png"
+    assert c.get(arc).content == b"arcs"
     preview = f"/models/{key}/eye-review.png"
     assert c.get(preview).content == b"eyes"
     assert c.get(endpoint).json()[f"{variant}_available"]
@@ -322,6 +328,7 @@ def test_projection_comparison_is_private_and_optional(studio, variant):
     assert c.get(download).content == b"zip"
     enter(c, s, "other")
     assert c.get(preview).status_code == 404
+    assert c.get(arc).status_code == 404
     assert c.get(pose).status_code == 404
     assert c.get(download).status_code == 404
 

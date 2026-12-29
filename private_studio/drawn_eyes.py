@@ -137,7 +137,7 @@ def references(folder):
     return result
 
 
-def render(mesh, folder, group, *, fixed=None):
+def render(mesh, folder, group, *, fixed=None, texture=None):
     from app.texturing import SurfaceRenderer
     from .silhouette import align
 
@@ -146,7 +146,9 @@ def render(mesh, folder, group, *, fixed=None):
         cameras = align(mesh, folder, 512, transforms=transforms)
     else:
         cameras, transforms = fixed
-    tex = np.asarray(mesh.visual.material.baseColorTexture.convert("RGB"))[::-1]
+    if texture is None:
+        texture = mesh.visual.material.baseColorTexture
+    tex = np.asarray(texture.convert("RGB"))[::-1]
     renderer = SurfaceRenderer(mesh, uv_pass=True)
     try:
         for role in ROLES:

@@ -108,6 +108,8 @@ A cabeça da capivara apresenta erro médio de largura de **1,59%** na vista fro
 
 ### Recursos experimentais para pranchas
 
+**Comparar pares de olhos** aparece no estúdio privado quando a referência tem olhos em arco e a superfície contém dois pares semelhantes. O painel mostra a referência, o modelo original e duas prévias com apenas um par em cinco ângulos. A análise aceita texturas quadradas de até 2048 pixels por lado. A exportação preserva o original. [Comparações no Godot](docs/VALIDACAO-BETA.md#remoção-de-arcos-duplicados-na-textura-original).
+
 **Proteção de traços dos olhos** compara a pintura paralela com a original em cada nível de detalhe. Quando reconhece os olhos na prancha, o estúdio privado procura traços semelhantes nas duas pinturas e bloqueia a alternativa se detectar aumento de marcas ausentes ou extras em uma vista. A mensagem indica o nível afetado. O método pode perder traços deformados. [Cobertura e critérios](docs/VALIDACAO-BETA.md#aplicação-única-dos-olhos).
 
 **Comparação de silhuetas** mostra, em oito ângulos, a área comum entre a prancha e o modelo, as regiões exclusivas da referência e as regiões exclusivas do modelo. O estúdio privado compara o enquadramento inicial com uma câmera ajustada pelo contorno. A porcentagem informa a sobreposição das silhuetas. O ajuste é apenas visual e preserva o arquivo exportado. [Resultados e limites da calibração](docs/VALIDACAO-BETA.md#calibração-pela-silhueta).

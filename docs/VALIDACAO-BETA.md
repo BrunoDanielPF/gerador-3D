@@ -1228,3 +1228,22 @@ O gato admitiu 26,17% do deslocamento proposto para a faixa limitada. Os seis n�
 A [conferência no Godot](experimentos/cheek-godot.json) renderizou 12 GLBs estáticos sem iluminação em oito vistas cada. Cada par usa a referência alinhada ao original e a mesma área interna para cor e gradiente. A média de sobreposição de silhueta subiu 0,017 ponto percentual na capivara e 0,010 no gato. O erro de gradiente aumentou em 14 das 24 comparações da capivara e em 9 das 24 do gato. Os olhos duplicados permanecem visíveis. O ajuste segue experimental, sem alteração da geração padrão ou da contagem de aprovações.
 
 Executar em ordem os scripts Python `scripts/beta_cheek.py`, `scripts/beta_cheek_adaptive.py` e `scripts/beta_cheek_godot.py` com os quatro controles locais e o ambiente de avaliação Godot. Os painéis de volume e pintura ficam em `data/experiments/cheek/adaptive.png` e `data/experiments/cheek/godot.png`.
+
+## Remoção de arcos duplicados na textura original
+
+O [ensaio de limpeza](experimentos/arc-cleanup.json) agrupa amostras escuras por proximidade na superfície 3D, inclusive em ilhas distintas da textura. O detector mede a curvatura vertical de cada traço no seu eixo horizontal principal. A intervenção exige dois pares de arcos com dimensões, posições e profundidades compatíveis. A região apagada recebe a mediana das cores claras próximas na superfície. A identificação da malha principal orienta os níveis menores e requer confirmação dos traços em cada textura.
+
+A capivara e o gato apresentaram dois pares nos três níveis. O pescador tem olhos verticais e o baú ficou sem par reconhecido. O ensaio compara a preservação do par central ou lateral, uma posição intermediária e uma posição calculada pelas referências. Os 30 GLBs estáticos incluem seis originais e 24 variantes. O Godot renderizou 240 vistas sem iluminação e confirmou a mesma silhueta por par de imagens.
+
+| Modelo e par mantido | Vistas sem aumento de erro RGB | Vistas sem aumento de erro de gradiente |
+|---|---:|---:|
+| Capivara, central | 19 de 24 | 24 de 24 |
+| Capivara, lateral | 18 de 24 | 24 de 24 |
+| Gato, central | 18 de 24 | 24 de 24 |
+| Gato, lateral | 24 de 24 | 24 de 24 |
+
+A avaliação considera a área interna comum à referência e ao modelo. A preservação do par lateral do gato melhora as médias, mas deixa os olhos quase invisíveis de frente. O par central permanece próximo ao nariz no perfil. Na capivara, os arcos centrais ficam sobre o focinho. A remoção de um par elimina as cópias visíveis sem corrigir automaticamente a posição do outro. O painel privado permite inspecionar as duas remoções na malha principal, sem substituir o pacote.
+
+O campo `cleared` conta pixels opacos cuja intensidade passou de menos de 74 para mais de 110 após a remoção. No gato principal, retirar o par central clareia 246 pixels na frente e 37 no perfil esquerdo. Retirar o par lateral clareia 73 e 108, respectivamente. Essa diferença estima a exposição de cada par, sem identificar a posição correta. Nas duas diagonais traseiras dos seis modelos de origem só a remoção do par lateral clareou pixels. A traseira direta permaneceu idêntica.
+
+Com os quatro controles locais e o ambiente de avaliação do Godot, executar em ordem `python scripts/beta_arc_cleanup.py` e `python scripts/beta_arc_compare.py`. O painel local `data/experiments/arc-cleanup/comparison.png` apresenta frente, diagonal e perfil esquerdos do modelo principal. Esses controles de desenvolvimento não alteram a contagem de aprovações da fase 2.

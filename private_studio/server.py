@@ -411,6 +411,10 @@ def build(home=HOME, *, run_queue=True):
                 folder / "eye-review.json"
             ).is_file():
                 job["eye_review"] = True
+                if (folder / "arc-review.png").is_file() and (
+                    folder / "arc-review.json"
+                ).is_file():
+                    job["arc_review"] = True
             if (folder / "paint" / "godot-asset.zip").is_file():
                 job["paint_available"] = True
                 if (folder / "selective" / "godot-asset.zip").is_file():

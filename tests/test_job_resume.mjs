@@ -446,3 +446,15 @@ test('silhouette comparison is independent of drawn eye detection',async()=>{
   assert.equal(p.el('pose-crops').src,undefined);
   assert.equal(p.el('pose-enlarge').href,undefined);
 });
+
+test('arc alternatives do not follow the user to another model',async()=>{
+  const p=await page('http://localhost:8766/?model=B');
+  const run=job=>vm.runInContext(`eyeReview(${JSON.stringify(job)})`,p.context);
+  run({id:'B',url:'/models/B',eye_review:true,arc_review:true});
+  assert.equal(p.el('arc-review').hidden,false);
+  assert.equal(p.el('arc-crops').src,'/models/B/arc-review.png');
+  run({id:'C',url:'/models/C',eye_review:true});
+  assert.equal(p.el('arc-review').hidden,true);
+  assert.equal(p.el('arc-crops').src,undefined);
+  assert.equal(p.el('arc-enlarge').href,undefined);
+});

@@ -254,6 +254,13 @@ def generate():
         evidence = review(folder, folder / "eye-review.png")
         if evidence:
             atomic_job_json(folder / "eye-review.json", evidence)
+            from .arc_cleanup import review as arc_review
+
+            arcs = arc_review(
+                folder, evidence.get("features"), folder / "arc-review.png"
+            )
+            if arcs:
+                atomic_job_json(folder / "arc-review.json", arcs)
     except Exception:
         # A failed optional crop must never invalidate the verified asset.
         read_verified_export(folder)
