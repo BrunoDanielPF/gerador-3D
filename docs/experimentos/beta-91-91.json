@@ -1,0 +1,78 @@
+{
+  "kaykit__Mage": {
+    "result": {
+      "id": "kaykit__Mage",
+      "stage": "missing-motion",
+      "technical": false,
+      "seconds": 231.2,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "a1954c25e9d4df58a36dbef2221d0a514178ccff696fc0fbbc9064cff31bd520",
+      "godot": true,
+      "motion": false,
+      "elapsed": 239.7
+    },
+    "review": {
+      "model_sha256": "a1954c25e9d4df58a36dbef2221d0a514178ccff696fc0fbbc9064cff31bd520",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false,
+          "motion": false
+        }
+      },
+      "notes": "Livro muito estreito na vista frontal e traseira. A aba do chapéu recebe cores da capa e do cajado. Pintura irregular na túnica e ausência de animação."
+    }
+  }
+}

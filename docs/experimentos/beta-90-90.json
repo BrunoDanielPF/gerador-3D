@@ -1,0 +1,70 @@
+{
+  "animatedmech__Leela": {
+    "result": {
+      "id": "animatedmech__Leela",
+      "stage": "review",
+      "technical": true,
+      "seconds": 201.4,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "3e173b62346f6a42b6ae17cda92c5d079fc9af954d94a3afef795a0adbafadc5",
+      "godot": true,
+      "motion": false,
+      "elapsed": 209.8
+    },
+    "review": {
+      "model_sha256": "3e173b62346f6a42b6ae17cda92c5d079fc9af954d94a3afef795a0adbafadc5",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Manchas marrons na tampa, nos braços e nas pernas. O sensor frontal permanece reconhecível. Dedos dos pés e barras finas aparecem unidos nas diagonais."
+    }
+  }
+}

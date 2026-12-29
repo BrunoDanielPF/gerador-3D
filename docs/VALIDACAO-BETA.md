@@ -865,3 +865,23 @@ A [comparação nos três níveis](experimentos/parallel-levels.json) usa as mes
 O sapo foi acrescentado após o primeiro ensaio com seis controles. O perfil direito apresentou aumentos de erro RGB de 0,00493 e 0,09016 nos níveis reduzidos. A inspeção visual revelou fragmentação dos olhos vermelhos e da barriga mesmo no nível principal. Uma avaliação global ainda pode aprovar uma textura com perdas locais. A nova pintura permanece fora do fluxo padrão. Reprodução com python scripts/beta_parallel_levels.py.
 
 Na rodada original, o [sapo](experimentos/beta-87-87.json) apresenta manchas nas patas e pontos vermelhos nos ombros. A [nave 5](experimentos/beta-88-88.json) preserva a orientação e repete parte da cabine no nariz. São 88 avaliações, com 88 falhas de pintura, 86 de detalhes e 40 de forma. As propostas experimentais não substituem os resultados originais.
+
+### Correspondência de marcas e faixa frontal
+
+O detector experimental procura regiões compactas de contraste, compara cor, tamanho e posição na superfície visível e escolhe uma vista para cada detalhe confirmado. A alternativa por pares exige duas marcas compatíveis na mesma imagem e evidência adicional de pelo menos uma delas em outra câmera. A faixa frontal usa os pixels reais entre as duas marcas, inclusive os do nariz, com transição nas bordas. Esses sinais também aparecem em roupas e acessórios. A detecção não comprova a identidade semântica da região.
+
+O ensaio com scripts/beta_mark_owner.py comparou oito malhas principais sobre a pintura paralela. A [fonte única](experimentos/mark-owner.json) reduziu a fragmentação dos olhos do sapo, com piora média de 0,26 ponto percentual nos contornos do modelo. A [variante por pares](experimentos/mark-pairs.json) com --paired recuperou o segundo olho do cavaleiro, conservou uma mancha central e piorou a pintura da criatura verde. A [faixa frontal](experimentos/mark-bridge.json) com --bridge removeu a mancha central do cavaleiro. Baleia, tubarão, rádio e nave permaneceram inalterados nas três alternativas. Os painéis locais ficam nas pastas mark-owner, mark-pairs e mark-bridge de data/experiments.
+
+A comparação direta sobre as exportações originais dos 18 primeiros humanos usa scripts/beta_face_strip.py. O ensaio avalia os níveis menores somente quando o nível principal possui uma proposta.
+
+| Condição | Personagens com proposta no principal | Resultado |
+|---|---|---|
+| [Faixa frontal](experimentos/face-strip.json) | 1/18 | Cavaleiro com proposta nos três níveis |
+| [Marcas pequenas](experimentos/face-tiny.json) com --tiny | 4/18 | Três rostos com duplicação por deslocamento vertical entre a referência e a pintura existente |
+| [Proteção do par existente](experimentos/face-guard.json) com --guard | 1/18 | Três intervenções indevidas bloqueadas e faixa do cavaleiro preservada |
+
+A proteção renderiza a textura antes da proposta sobre olhos pequenos e verifica a presença de um par próximo com espaçamento semelhante. O cavaleiro apresentou redução média do erro RGB de 0,459, 0,421 e 0,422 nos três níveis. O pior aumento local do desacordo de contornos foi de 0,617 ponto percentual em uma câmera do primeiro nível reduzido. A cobertura limitada e as perdas pontuais impedem a ativação automática. O estudo não garante preservação de estampas ou de limites entre todos os materiais.
+
+O [barril](experimentos/beta-89-89.json) preservou os dois aros e perdeu divisões da abertura superior. A [criatura mecânica](experimentos/beta-90-90.json) preservou o sensor frontal e apresentou junções indevidas nos pés. A série original chegou a 90 avaliações, 18 por categoria. Houve 90 reprovações em pintura, 88 em detalhes, 40 em forma e duas em orientação ou escala.
+
+O [mago](experimentos/beta-91-91.json) apresentou perda de volume do livro, transferência de cores para a aba do chapéu e ausência de animação. A avaliação 91 eleva os totais para 91 falhas de pintura, 89 de detalhes e 41 de forma.
