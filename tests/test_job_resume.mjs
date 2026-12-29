@@ -388,3 +388,17 @@ test('parallel comparison requires an available export for this project',async()
   assert.equal((await run(selected,false)).url,'/models/A');
   assert.equal((await run(await page('http://localhost:8766/?model=B&paint=parallel'))).url,'/models/A');
 });
+
+test('interior warning takes priority over generic paint approval',async()=>{
+  const p=await page('http://localhost:8766/?model=A&paint=parallel');
+  const text=async levels=>{
+    p.context.fetch=async()=>({ok:true,json:async()=>({paint_variant:{approved:true,levels:levels.map(status=>({wheel_interior:{status}}))}})});
+    await vm.runInContext("paintResult({id:'A',url:'/models/A',parallel_available:true,metadata:{}})",p.context);
+    return p.el('paint-note').textContent;
+  };
+  const warning=await text(['changed','unverified','changed']);
+  assert.match(warning,/rodas mudou nos níveis 1, 3/);
+  assert.match(warning,/verificar o interior das rodas no nível 2/);
+  assert.doesNotMatch(warning,/passaram/);
+  assert.match(await text(['stable','stable','stable']),/oito vistas/);
+});

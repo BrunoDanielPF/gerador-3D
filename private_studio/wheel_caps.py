@@ -96,3 +96,48 @@ def isolate(source, dest, swatch, rgb):
     doc.set_binary_blob(bytes(raw))
     doc.save_binary(str(dest))
     return counts
+
+
+def inspect_paint(path, old, new):
+    """Check whether a repaint invalidated the fixed UV used by split interior faces."""
+    from types import SimpleNamespace
+    from PIL import Image
+    from app.rigid_parts import cap_uv
+
+    if (
+        old.shape != new.shape
+        or old.ndim != 3
+        or old.shape[2] != 3
+        or old.dtype != np.uint8
+        or new.dtype != np.uint8
+    ):
+        raise ValueError("Incompatible textures")
+    u, v = cap_uv(SimpleNamespace(baseColorTexture=Image.fromarray(old)), "wheels")
+    swatch = [u, 1 - v]
+    doc = gl.GLTF2.load(str(path))
+    blob = doc.binary_blob()
+    counts = {}
+    for node in doc.nodes:
+        if node.name not in NAMES | {"Body"} or node.mesh is None:
+            continue
+        (prim,) = doc.meshes[node.mesh].primitives
+        if (
+            prim.mode != 4
+            or doc.accessors[prim.indices].componentType != gl.UNSIGNED_INT
+        ):
+            raise ValueError("Unexpected topology")
+        uv = array(doc, blob, prim.attributes.TEXCOORD_0, "<f4", 2)
+        triangles = array(doc, blob, prim.indices, "<u4", 1).reshape(-1, 3)
+        _, inner = partition(uv, triangles, swatch)
+        counts[node.name] = len(inner)
+    if set(counts) != NAMES | {"Body"}:
+        raise ValueError("Unverified rig")
+    pixel = (int((1 - v) * old.shape[0]), int(u * old.shape[1]))
+    delta = int(np.abs(new[pixel].astype(np.int16) - old[pixel]).max())
+    return dict(
+        status="changed" if delta > 50 else "stable",
+        delta=delta,
+        faces=counts,
+        original=old[pixel].tolist(),
+        repaint=new[pixel].tolist(),
+    )

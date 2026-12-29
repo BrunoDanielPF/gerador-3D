@@ -234,6 +234,18 @@ async function paintResult(job){
       $('paint-label').textContent='Proteção de traços · experimental';
       $('paint-note').textContent='Confira as letras, as estampas e as rodas nos três níveis. As avaliações de câmera podem divergir.';
     }
+    if(alternate && Array.isArray(report?.levels)){
+      const affected=status=>report.levels.flatMap((level,i)=>level?.wheel_interior?.status===status?[i+1]:[]);
+      const changed=affected('changed'),unknown=affected('unverified');
+      if(changed.length||unknown.length){
+        const levels=items=>(items.length===1?'no nível ':'nos níveis ')+items.join(', ');
+        $('paint-note').textContent=[
+          changed.length?'A cor interna das rodas mudou '+levels(changed)+'.':'',
+          unknown.length?'Não foi possível verificar o interior das rodas '+levels(unknown)+'.':'',
+          'Confira o giro e compare com a pintura original antes de baixar.'
+        ].filter(Boolean).join(' ');
+      }
+    }
     choice.hidden=false;
   }
   return job;

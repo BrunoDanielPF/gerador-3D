@@ -1,0 +1,132 @@
+{
+  "publictransport__Ambulance": [
+    {
+      "status": "changed",
+      "delta": 172,
+      "faces": {
+        "Body": 1247,
+        "WheelFrontLeft": 368,
+        "WheelFrontRight": 363,
+        "WheelRearLeft": 255,
+        "WheelRearRight": 261
+      },
+      "original": [
+        0,
+        0,
+        0
+      ],
+      "repaint": [
+        128,
+        150,
+        172
+      ]
+    },
+    {
+      "status": "changed",
+      "delta": 161,
+      "faces": {
+        "Body": 1103,
+        "WheelFrontLeft": 322,
+        "WheelFrontRight": 318,
+        "WheelRearLeft": 234,
+        "WheelRearRight": 229
+      },
+      "original": [
+        0,
+        0,
+        0
+      ],
+      "repaint": [
+        151,
+        157,
+        161
+      ]
+    },
+    {
+      "status": "changed",
+      "delta": 215,
+      "faces": {
+        "Body": 992,
+        "WheelFrontLeft": 275,
+        "WheelFrontRight": 281,
+        "WheelRearLeft": 214,
+        "WheelRearRight": 222
+      },
+      "original": [
+        0,
+        0,
+        0
+      ],
+      "repaint": [
+        215,
+        215,
+        215
+      ]
+    }
+  ],
+  "cars__Cop": [
+    {
+      "status": "stable",
+      "delta": 27,
+      "faces": {
+        "Body": 1301,
+        "WheelFrontLeft": 314,
+        "WheelFrontRight": 320,
+        "WheelRearLeft": 316,
+        "WheelRearRight": 351
+      },
+      "original": [
+        37,
+        37,
+        37
+      ],
+      "repaint": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "status": "stable",
+      "delta": 19,
+      "faces": {
+        "Body": 1196,
+        "WheelFrontLeft": 286,
+        "WheelFrontRight": 292,
+        "WheelRearLeft": 288,
+        "WheelRearRight": 330
+      },
+      "original": [
+        35,
+        35,
+        35
+      ],
+      "repaint": [
+        54,
+        54,
+        54
+      ]
+    },
+    {
+      "status": "stable",
+      "delta": 33,
+      "faces": {
+        "Body": 1091,
+        "WheelFrontLeft": 262,
+        "WheelFrontRight": 269,
+        "WheelRearLeft": 268,
+        "WheelRearRight": 292
+      },
+      "original": [
+        36,
+        36,
+        36
+      ],
+      "repaint": [
+        3,
+        3,
+        3
+      ]
+    }
+  ]
+}

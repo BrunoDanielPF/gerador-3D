@@ -71,6 +71,10 @@ def run(k, *, combined=False):
         json.dumps([dict(id="after", motion=True, unlit=True)])
     )
     godot(base, "render_beta.gd", [], False)
+    return evaluate(k, base, folder / "hubs/renders", counts, combined)
+
+
+def evaluate(k, base, previous, counts, combined):
     refs = []
     for tile in views(read(HOME, k)):
         ref = np.asarray(
@@ -84,7 +88,7 @@ def run(k, *, combined=False):
     shape = []
     for i in range(24):
         shutil.copyfile(
-            folder / "hubs/renders" / f"after-{i:02d}.png",
+            previous / f"after-{i:02d}.png",
             base / "renders" / f"before-{i:02d}.png",
         )
         a, b = [

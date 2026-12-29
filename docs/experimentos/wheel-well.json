@@ -1,0 +1,176 @@
+{
+  "cars__Taxi": {
+    "swept": {
+      "counts": [
+        {
+          "volume_loss": 0.0007647450689534097,
+          "removed_fragments": 0,
+          "caps": 1523,
+          "overlap": 5.759612076297276e-20
+        },
+        {
+          "volume_loss": 0.0007642806707164329,
+          "removed_fragments": 2,
+          "caps": 1447,
+          "overlap": 3.049318610115481e-20
+        },
+        {
+          "volume_loss": 0.0007728306864477341,
+          "removed_fragments": 0,
+          "caps": 1369,
+          "overlap": 1.1728632679480593e-20
+        }
+      ],
+      "iou": [
+        0.7301951181262649,
+        0.729907966901587
+      ],
+      "rgb": [
+        53.475434770186745,
+        53.566740572452545
+      ],
+      "better": 52,
+      "worse": 140,
+      "maximum": 1.2274360656738281
+    },
+    "arch": {
+      "counts": [
+        {
+          "volume_loss": 0.0013782033952777217,
+          "removed_fragments": 0,
+          "caps": 1441,
+          "overlap": 4.0234064994579266e-20
+        },
+        {
+          "volume_loss": 0.001371081989240408,
+          "removed_fragments": 2,
+          "caps": 1342,
+          "overlap": 6.3527471044072525e-21
+        },
+        {
+          "volume_loss": 0.0013732147417470086,
+          "removed_fragments": 0,
+          "caps": 1292,
+          "overlap": 1.0994096295533504e-20
+        }
+      ],
+      "iou": [
+        0.7301951181262649,
+        0.7223972744472098
+      ],
+      "rgb": [
+        53.475434770186745,
+        54.38136372963587
+      ],
+      "better": 53,
+      "worse": 139,
+      "maximum": 23.582439422607422
+    }
+  },
+  "cars__Cop": {
+    "swept": {
+      "counts": [
+        {
+          "volume_loss": 0.0008421916499891102,
+          "removed_fragments": 4,
+          "caps": 1524,
+          "overlap": 3.598401100728181e-20
+        },
+        {
+          "volume_loss": 0.0008367513184796005,
+          "removed_fragments": 6,
+          "caps": 1447,
+          "overlap": 4.9604366973579964e-20
+        },
+        {
+          "volume_loss": 0.0008327996275264704,
+          "removed_fragments": 4,
+          "caps": 1359,
+          "overlap": 3.014907896633275e-20
+        }
+      ],
+      "iou": [
+        0.7258238635013105,
+        0.7249784910959035
+      ],
+      "rgb": [
+        74.07186434666316,
+        74.20779744784038
+      ],
+      "better": 81,
+      "worse": 111,
+      "maximum": 1.9473037719726562
+    },
+    "arch": {
+      "counts": [
+        {
+          "volume_loss": 0.0017175527963407822,
+          "removed_fragments": 4,
+          "caps": 1272,
+          "overlap": 3.665899038712508e-20
+        },
+        {
+          "volume_loss": 0.0017005874541878852,
+          "removed_fragments": 6,
+          "caps": 1213,
+          "overlap": 4.658681209898652e-20
+        },
+        {
+          "volume_loss": 0.0016899947835856688,
+          "removed_fragments": 4,
+          "caps": 1147,
+          "overlap": 1.6940658945086007e-20
+        }
+      ],
+      "iou": [
+        0.7258238635013105,
+        0.7192377523666513
+      ],
+      "rgb": [
+        74.07186434666316,
+        75.44931944211324
+      ],
+      "better": 68,
+      "worse": 124,
+      "maximum": 18.046417236328125
+    }
+  },
+  "cars__SUV": {
+    "swept": {
+      "blocked": "Split component",
+      "level": 1,
+      "previous": [
+        {
+          "volume_loss": 0.0007825016006061114,
+          "removed_fragments": 2,
+          "caps": 1162,
+          "overlap": 7.279189390466644e-20
+        }
+      ]
+    },
+    "arch": {
+      "blocked": "Split component",
+      "level": 1,
+      "previous": [
+        {
+          "volume_loss": 0.0007832051760549019,
+          "removed_fragments": 2,
+          "caps": 1157,
+          "overlap": 7.279189390466644e-20
+        }
+      ]
+    }
+  },
+  "publictransport__Ambulance": {
+    "swept": {
+      "blocked": "Split component",
+      "level": 0,
+      "previous": []
+    },
+    "arch": {
+      "blocked": "Significant part removed",
+      "level": 0,
+      "previous": []
+    }
+  }
+}

@@ -131,6 +131,18 @@ def shade(points, faces, height, params, swatch):
 
 
 def trim(source, target, folder, params, swatch, height=None, *, paint_only=False):
+    def edit(xyz, faces, doc, nodes, raw):
+        limit = plane(folder, params, xyz)
+        selected = limit if height is None else height
+        if selected > limit + 1e-6:
+            raise ValueError("Floor too high")
+        operation = shade if paint_only else cut
+        return operation(xyz, faces, selected, params, swatch)
+
+    return edit_body(source, target, edit)
+
+
+def edit_body(source, target, edit):
     if source.resolve() == target.resolve():
         raise ValueError("Use a copy")
     doc = gl.GLTF2.load(str(source))
@@ -158,13 +170,7 @@ def trim(source, target, folder, params, swatch, height=None, *, paint_only=Fals
     if doc.accessors[prim.indices].componentType != gl.UNSIGNED_INT:
         raise ValueError("Expected 32-bit indices")
     faces = array(doc, raw, prim.indices, "<u4", 1).reshape(-1, 3).copy()
-    limit = plane(folder, params, xyz)
-    if height is None:
-        height = limit
-    if height > limit + 1e-6:
-        raise ValueError("Floor too high")
-    operation = shade if paint_only else cut
-    pts, f, report = operation(xyz, faces, height, params, swatch)
+    pts, f, report = edit(xyz, faces, doc, nodes, raw)
 
     def add(data, dtype, kind):
         value = np.asarray(data, dtype=dtype)

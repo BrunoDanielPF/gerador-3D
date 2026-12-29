@@ -212,6 +212,16 @@ def build_variant(
                 motion = meta["motion"]["levels"][index]
                 clip = f"motion-{index}.glb"
                 update(folder, stage, clip, old, new)
+                if motion.get("proposal", {}).get("kind") == "wheels":
+                    from .wheel_caps import inspect_paint
+
+                    try:
+                        check = inspect_paint(stage / clip, old, np.asarray(new))
+                    except (ValueError, IndexError, TypeError):
+                        check = dict(status="unverified")
+                    stats["wheel_interior"] = check
+                    if check["status"] != "stable":
+                        stats["approved"] = False
                 motion.update(
                     motion_sha256=digest(stage / clip), source=digest(stage / name)
                 )

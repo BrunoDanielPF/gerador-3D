@@ -1022,3 +1022,20 @@ A avaliação usa os 20% inferiores da altura da referência e inclui a região 
 A [face interna](experimentos/wheel-inner.json), o [material dos cortes](experimentos/wheel-caps.json) e a [combinação](experimentos/wheel-combined.json) foram testados sem recortar o chassi. A ambulância ficou fora da repintura por falta de confirmação da paleta. A combinação reduziu a área amarela no táxi, porém restaram fragmentos fixos, perdas em ângulos específicos e risco de distorção na parte comprimida. Nenhuma dessas estratégias foi ativada no estúdio.
 
 Executar após os testes de proporções e rodas, na ordem `python scripts/beta_wheel_width.py`, `python scripts/beta_aspect_hubs.py --inner`, `python scripts/beta_wheel_width.py --inner`, `python scripts/beta_wheel_caps.py` e `python scripts/beta_wheel_caps.py --combined`. O [controle de isolamento](experimentos/aspect-inner.json) compara os pixels alterados com uma cópia de rodas de cor sólida. Os GIFs ficam em `data/experiments/aspect-levels/<modelo>/combined/comparison.gif`.
+
+### Cavidade para o giro
+
+O [ensaio no Godot](experimentos/wheel-well.json) usa como controle a combinação de largura e pintura interna. O volume de corte circunscreve a rotação completa de cada roda com 1,5% de margem radial. A segunda proposta estende o corte até abaixo do piso. O teste recusa a divisão de componentes, a perda de mais de 3,5% do volume ou a remoção de qualquer peça individual maior que 0,001% do corpo. Fragmentos menores já desconectados podem desaparecer. O teste de interseção é feito antes da gravação em precisão simples.
+
+| Erro RGB na faixa inferior | Controle | Corte radial | Abertura inferior |
+|---|---:|---:|---:|
+| Táxi | 53,48 | 53,57 | 54,38 |
+| Viatura | 74,07 | 74,21 | 75,45 |
+
+Os dois modelos conservaram as 33 poses em cada um dos três níveis para ambos os cortes. A avaliação visual mede o nível principal em 24 quadros e oito ângulos. A sobreposição média também caiu nos dois veículos. As propostas dividiram um componente do SUV no nível intermediário. A ambulância teve divisão de componente no corte radial e perda de parte significativa na abertura inferior. Os cortes continuam fora da plataforma. Reprodução com `python scripts/beta_wheel_well.py` após o ensaio combinado.
+
+### Inspeção das superfícies internas
+
+Em novas alternativas de pintura de modelos com rodas articuladas, o estúdio verifica se as faces internas da carroceria e das quatro rodas usam a coordenada de fechamento calculada no atlas original. Os vértices devem ser exclusivos dessas faces. Uma diferença superior a 50 unidades em qualquer canal RGB na amostra gera um aviso de mudança. O limite é um critério experimental para triagem. O aviso também identifica níveis sem confirmação da amostra. O relatório guarda a avaliação em `paint_variant.levels[].wheel_interior`. Um alerta impede a indicação de aprovação automática da alternativa. O acesso ao pacote e ao original é preservado.
+
+O [controle de pacotes](experimentos/interior-audit.json) refaz as alternativas de pintura paralela da ambulância e da viatura e confere os resultados no relatório de qualidade e nos metadados com as texturas dos clipes. A ambulância gerou alerta nos três níveis. A viatura ficou abaixo do limite nos três. Esse teste de cor não mede colisões, iluminação, filtragem a distância ou qualidade geral da pintura. Reprodução com `python scripts/beta_interior_audit.py`.
