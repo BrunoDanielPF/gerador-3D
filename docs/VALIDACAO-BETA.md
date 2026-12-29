@@ -782,3 +782,5 @@ Na estante a versão seletiva reduziu o erro de cor e o desalinhamento médios e
 Reprodução com os controles de `paint-packs` e os scripts `scripts/beta_paint_veto.py` e `scripts/beta_veto_packages.py`, nesta ordem. [Medições por nível](experimentos/paint-veto.json) e [disponibilidade dos pacotes](experimentos/veto-packages.json). Painel local em `data/experiments/paint-veto/phone.png`. O alienígena no painel repete o preenchimento já aprovado como controle.
 
 Na rodada original, a [criatura verde e o bárbaro](experimentos/beta-80-81.json) apresentaram contornos oculares fragmentados e manchas na cabeça. O bárbaro ficou sem animação. Foram avaliadas 81 referências, com 81 reprovações em pintura.
+
+A [baleia](experimentos/beta-82-82.json) preservou a cauda e a barbatana dorsal. Faixas marrons no dorso e nas nadadeiras e alterações de forma nas diagonais traseiras impediram a aprovação. Na geração original, 82 de 100 referências avaliadas, com 82 falhas de pintura, 80 de detalhes e 39 de forma. Os critérios podem falhar simultaneamente.

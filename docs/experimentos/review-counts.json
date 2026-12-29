@@ -1,24 +1,24 @@
 {
   "all": {
     "details": 80,
-    "failed": 81,
+    "failed": 82,
     "missing_motion": 21,
     "motion": 23,
     "motion_requested": 25,
     "only_paint": 1,
     "orientation_scale": 1,
-    "paint": 81,
-    "reviewed": 81,
-    "shape": 38
+    "paint": 82,
+    "reviewed": 82,
+    "shape": 39
   },
   "animais": {
     "details": 16,
-    "failed": 16,
+    "failed": 17,
     "missing_motion": 0,
     "motion_requested": 0,
-    "paint": 16,
-    "reviewed": 16,
-    "shape": 7
+    "paint": 17,
+    "reviewed": 17,
+    "shape": 8
   },
   "criaturas": {
     "details": 16,

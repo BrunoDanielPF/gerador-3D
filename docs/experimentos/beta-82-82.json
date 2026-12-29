@@ -1,0 +1,70 @@
+{
+  "animatedfish__Whale": {
+    "result": {
+      "id": "animatedfish__Whale",
+      "stage": "review",
+      "technical": true,
+      "seconds": 229.7,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "7f443ea559fb130a836607b135ba726470c21f53bcc8564890b899112fb064d6",
+      "godot": true,
+      "motion": false,
+      "elapsed": 245.7
+    },
+    "review": {
+      "model_sha256": "7f443ea559fb130a836607b135ba726470c21f53bcc8564890b899112fb064d6",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": true
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": true
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        }
+      },
+      "notes": "Faixas marrons no dorso e nas nadadeiras, com recortes angulosos nas nadadeiras das vistas posteriores oblíquas. A cauda e a barbatana dorsal permanecem reconhecíveis."
+    }
+  }
+}
