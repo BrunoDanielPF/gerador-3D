@@ -93,6 +93,37 @@ def transform(points, plan, curve):
         depth = delta @ ray
         vertical = delta[:, :, 1] * ray[2] - delta[:, :, 2] * ray[1]
         lateral = delta[:, :, 0]
+        if curve in ("bridge", "taper", "rim"):
+            # Fade continuously before the lower central facial region. Keep
+            # the deformation along the frontal ray to preserve its outline.
+            x = lateral.mean(1)
+            y = vertical.mean(1)
+            z = depth.mean(1)
+
+            def ease(u):
+                u = np.clip(u, 0, 1)
+                return u * u * (3 - 2 * u)
+
+            central = ease((np.abs(x) - 0.36) / 0.58)
+            upper = ease((y + 0.20) / 0.80)
+            mask = central + (1 - central) * upper
+            if curve == "bridge":
+                mask = ease((y + 0.20) / 1.0)
+            if curve == "rim":
+                # Bound displacement to the orbital band, excluding its
+                # midline, lower cheeks, far sides and the rear of the head.
+                mask = ease((np.abs(x) - 0.41) / 0.62) * ease((1.8 - np.abs(x)) / 0.75)
+                mask *= (
+                    ease((y + 0.54) / 0.71)
+                    * ease((1.04 - y) / 0.92)
+                    * ease((1.42 - np.abs(z)) / 1.22)
+                )
+                gain = plan.get("rim_gain", 1.0)
+                if not 0 < gain <= 1:
+                    raise ValueError("Unsafe orbital gain")
+                return size * offset * 0.34 * gain * mask
+            weight = np.exp(-((x / 1.65) ** 4 + (y / 1.22) ** 2 + (z / 1.3) ** 2))
+            return size * offset * weight * mask
         if curve == "joined":
             # Smooth the pair together to avoid separate depressions under the brows.
             distance = (

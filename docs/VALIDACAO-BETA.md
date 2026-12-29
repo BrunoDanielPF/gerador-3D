@@ -1209,3 +1209,22 @@ A aplicação única elimina cópias visíveis na diagonal esquerda da capivara 
 A [verificação de traços](experimentos/eye-matches.json) mede separadamente as marcas reconhecíveis. Cada recorte busca o traço da referência em três larguras e compara os candidatos por sobreposição normalizada. O pareamento usa uma atribuição única por marca. A própria referência precisa passar na contagem antes de habilitar a verificação. As 22 marcas das 15 vistas passaram nesse controle interno. A comparação direta entre os GLBs original e paralelo sinalizou perda de correspondências na frente e nas duas diagonais do gato. Marcas deformadas podem deixar de ser reconhecidas mesmo quando ainda estão visíveis. A regra bloqueia apenas aumentos detectados de ausências ou excessos, em conjunto com os demais critérios do estúdio. A primeira rodada v1 permanece inalterada.
 
 Após os ensaios de olhos desenhados e posição tridimensional, executar em ordem os scripts Python `scripts/beta_eye_clean.py`, `scripts/beta_eye_placement.py`, `scripts/beta_eye_combined.py` e `scripts/beta_eye_matches.py`. Os painéis locais ficam em `data/experiments/eye-placement/comparison.png` e `data/experiments/eye-placement/combined.png`.
+
+## Controle de profundidade do focinho
+
+O [ensaio geométrico](experimentos/cheek.json) compara a faixa contínua, a redução abaixo dos olhos, a proteção do centro e uma faixa limitada às órbitas. A projeção frontal permanece fixa. A distância entre os olhos define as regiões aproximadas do focinho e das bochechas. A medida de profundidade usa a escala de pixels de uma câmera de 512 × 512. A depressão local corresponde à distância para dentro em relação ao segmento entre dois pontos vizinhos, nas direções horizontal e vertical.
+
+O controle exige melhora dos dois erros de posição, perda máxima de 0,2 ponto percentual de sobreposição por vista, média de silhueta preservada, deslocamento máximo de um pixel equivalente no centro inferior e aumento de depressão de até um pixel no percentil 95. Esse recorte representa parte do focinho e não delimita a anatomia completa.
+
+A faixa limitada passou nos três níveis da capivara. No gato, inverteu faces nos dois primeiros níveis. O [ajuste adaptativo](experimentos/cheek-adaptive.json) calcula um limite por nível e aplica o menor aos três. O cálculo preserva pelo menos 10% da área projetada de cada face no plano original e reduz o deslocamento se houver risco no centro ou nas bochechas. Após a exportação, a leitura dos arquivos confere orientação das faces, índices, coordenadas UV e textura. As câmeras de avaliação permanecem fixas.
+
+| Modelo principal | Deslocamento central máximo com faixa contínua | Com limite adaptativo | Erros dos olhos antes | Erros dos olhos depois |
+|---|---:|---:|---:|---:|
+| Capivara | 24,99 | 0,03 | 1,53 / 1,20 | 1,22 / 0,98 |
+| Gato | 28,59 | 0,01 | 1,92 / 2,23 | 1,88 / 2,10 |
+
+O gato admitiu 26,17% do deslocamento proposto para a faixa limitada. Os seis níveis das duas ilustrações passaram nos controles geométricos. A comparação de marcas perdeu sobreposição em pelo menos uma vista do gato no modelo principal e no nível intermediário. O pescador ficou fora do ajuste por divergência das vistas e o baú por ausência de par ocular.
+
+A [conferência no Godot](experimentos/cheek-godot.json) renderizou 12 GLBs estáticos sem iluminação em oito vistas cada. Cada par usa a referência alinhada ao original e a mesma área interna para cor e gradiente. A média de sobreposição de silhueta subiu 0,017 ponto percentual na capivara e 0,010 no gato. O erro de gradiente aumentou em 14 das 24 comparações da capivara e em 9 das 24 do gato. Os olhos duplicados permanecem visíveis. O ajuste segue experimental, sem alteração da geração padrão ou da contagem de aprovações.
+
+Executar em ordem os scripts Python `scripts/beta_cheek.py`, `scripts/beta_cheek_adaptive.py` e `scripts/beta_cheek_godot.py` com os quatro controles locais e o ambiente de avaliação Godot. Os painéis de volume e pintura ficam em `data/experiments/cheek/adaptive.png` e `data/experiments/cheek/godot.png`.

@@ -1,0 +1,600 @@
+{
+  "capy": {
+    "model.glb": {
+      "original": {
+        "iou": {
+          "front": 0.894675,
+          "front_left": 0.849623,
+          "left": 0.925333,
+          "back_left": 0.846072,
+          "back": 0.898321,
+          "back_right": 0.855314,
+          "right": 0.912915,
+          "front_right": 0.872705
+        },
+        "errors": [
+          1.5349714525444933,
+          1.2021491097771169
+        ]
+      },
+      "joined": {
+        "iou": {
+          "front": 0.894675,
+          "front_left": 0.850073,
+          "left": 0.927641,
+          "back_left": 0.838643,
+          "back": 0.897456,
+          "back_right": 0.857857,
+          "right": 0.918963,
+          "front_right": 0.87928
+        },
+        "errors": [
+          0.6921521632409426,
+          0.6720575036136233
+        ],
+        "muzzle_max": 24.99090152163724,
+        "inward_p95": 0.627808457046739,
+        "rejected": [
+          "muzzle",
+          "outline"
+        ]
+      },
+      "bridge": {
+        "iou": {
+          "front": 0.894675,
+          "front_left": 0.848117,
+          "left": 0.923066,
+          "back_left": 0.843764,
+          "back": 0.897649,
+          "back_right": 0.85339,
+          "right": 0.912729,
+          "front_right": 0.873576
+        },
+        "errors": [
+          1.3770092803507077,
+          1.1554718983841905
+        ],
+        "muzzle_max": 0.12781584331844442,
+        "inward_p95": 0.0,
+        "rejected": [
+          "outline",
+          "mean"
+        ]
+      },
+      "taper": {
+        "iou": {
+          "front": 0.894675,
+          "front_left": 0.849642,
+          "left": 0.922609,
+          "back_left": 0.844326,
+          "back": 0.898147,
+          "back_right": 0.856253,
+          "right": 0.912387,
+          "front_right": 0.874866
+        },
+        "errors": [
+          0.8371422113466984,
+          0.6844850027509451
+        ],
+        "muzzle_max": 2.0280010299264575,
+        "inward_p95": 3.73129142510482,
+        "rejected": [
+          "muzzle",
+          "cheeks",
+          "outline",
+          "mean"
+        ]
+      },
+      "rim": {
+        "iou": {
+          "front": 0.894675,
+          "front_left": 0.849455,
+          "left": 0.925332,
+          "back_left": 0.846112,
+          "back": 0.89835,
+          "back_right": 0.855364,
+          "right": 0.912915,
+          "front_right": 0.873359
+        },
+        "errors": [
+          1.219038102991922,
+          0.9755169830096996
+        ],
+        "muzzle_max": 0.032931652874765405,
+        "inward_p95": 0.0,
+        "rejected": []
+      }
+    },
+    "model-lod1.glb": {
+      "original": {
+        "iou": {
+          "front": 0.893365,
+          "front_left": 0.850418,
+          "left": 0.925824,
+          "back_left": 0.846926,
+          "back": 0.898629,
+          "back_right": 0.855636,
+          "right": 0.911452,
+          "front_right": 0.873628
+        },
+        "errors": [
+          1.4790019334568014,
+          1.2028011552513445
+        ]
+      },
+      "joined": {
+        "iou": {
+          "front": 0.893365,
+          "front_left": 0.850724,
+          "left": 0.927701,
+          "back_left": 0.839473,
+          "back": 0.897783,
+          "back_right": 0.858164,
+          "right": 0.91775,
+          "front_right": 0.880259
+        },
+        "errors": [
+          0.6940194430483163,
+          0.6373178838763741
+        ],
+        "muzzle_max": 24.95251466326343,
+        "inward_p95": 0.5237840986051044,
+        "rejected": [
+          "muzzle",
+          "outline"
+        ]
+      },
+      "bridge": {
+        "iou": {
+          "front": 0.893365,
+          "front_left": 0.848932,
+          "left": 0.923618,
+          "back_left": 0.844525,
+          "back": 0.897897,
+          "back_right": 0.854052,
+          "right": 0.911549,
+          "front_right": 0.874496
+        },
+        "errors": [
+          1.3054810182121974,
+          1.1558578340271028
+        ],
+        "muzzle_max": 0.11643835938025404,
+        "inward_p95": 0.0,
+        "rejected": [
+          "outline",
+          "mean"
+        ]
+      },
+      "taper": {
+        "iou": {
+          "front": 0.893365,
+          "front_left": 0.849952,
+          "left": 0.92334,
+          "back_left": 0.845495,
+          "back": 0.898303,
+          "back_right": 0.856799,
+          "right": 0.911366,
+          "front_right": 0.876064
+        },
+        "errors": [
+          0.8533758102728366,
+          0.6720927449873572
+        ],
+        "muzzle_max": 4.510401238056943,
+        "inward_p95": 1.6759056743047822,
+        "rejected": [
+          "muzzle",
+          "cheeks",
+          "outline",
+          "mean"
+        ]
+      },
+      "rim": {
+        "iou": {
+          "front": 0.893365,
+          "front_left": 0.850173,
+          "left": 0.92588,
+          "back_left": 0.846965,
+          "back": 0.898673,
+          "back_right": 0.855895,
+          "right": 0.911452,
+          "front_right": 0.874275
+        },
+        "errors": [
+          1.2189240375685726,
+          0.9978712192426078
+        ],
+        "muzzle_max": 0.19989603612955875,
+        "inward_p95": 0.0,
+        "rejected": []
+      }
+    },
+    "model-lod2.glb": {
+      "original": {
+        "iou": {
+          "front": 0.888648,
+          "front_left": 0.851641,
+          "left": 0.923614,
+          "back_left": 0.848548,
+          "back": 0.89652,
+          "back_right": 0.857395,
+          "right": 0.9112,
+          "front_right": 0.87493
+        },
+        "errors": [
+          1.528452961558628,
+          1.2023181097351296
+        ]
+      },
+      "joined": {
+        "iou": {
+          "front": 0.888648,
+          "front_left": 0.852299,
+          "left": 0.926526,
+          "back_left": 0.840449,
+          "back": 0.894233,
+          "back_right": 0.859599,
+          "right": 0.916752,
+          "front_right": 0.881749
+        },
+        "errors": [
+          0.6652689214064709,
+          0.6384764432465968
+        ],
+        "muzzle_max": 24.68453048867802,
+        "inward_p95": 0.0,
+        "rejected": [
+          "muzzle",
+          "outline"
+        ]
+      },
+      "bridge": {
+        "iou": {
+          "front": 0.888648,
+          "front_left": 0.850246,
+          "left": 0.921144,
+          "back_left": 0.84613,
+          "back": 0.895088,
+          "back_right": 0.855384,
+          "right": 0.910713,
+          "front_right": 0.875675
+        },
+        "errors": [
+          1.3039065518642314,
+          1.155790938515666
+        ],
+        "muzzle_max": 0.32304179517555554,
+        "inward_p95": 0.0,
+        "rejected": [
+          "outline",
+          "mean"
+        ]
+      },
+      "taper": {
+        "iou": {
+          "front": 0.888648,
+          "front_left": 0.851606,
+          "left": 0.920471,
+          "back_left": 0.84744,
+          "back": 0.895379,
+          "back_right": 0.857533,
+          "right": 0.911061,
+          "front_right": 0.878254
+        },
+        "errors": [
+          0.8538563896682815,
+          0.802848064929763
+        ],
+        "muzzle_max": 5.619904621570953,
+        "inward_p95": 0.41568659451607376,
+        "rejected": [
+          "muzzle",
+          "outline",
+          "mean"
+        ]
+      },
+      "rim": {
+        "iou": {
+          "front": 0.888648,
+          "front_left": 0.851456,
+          "left": 0.923836,
+          "back_left": 0.848634,
+          "back": 0.896564,
+          "back_right": 0.857599,
+          "right": 0.911475,
+          "front_right": 0.875234
+        },
+        "errors": [
+          1.1938484154609703,
+          1.040248796251248
+        ],
+        "muzzle_max": 0.7887240535329738,
+        "inward_p95": 0.886839235017483,
+        "rejected": []
+      }
+    }
+  },
+  "cat": {
+    "model.glb": {
+      "original": {
+        "iou": {
+          "front": 0.900535,
+          "front_left": 0.888889,
+          "left": 0.890862,
+          "back_left": 0.853254,
+          "back": 0.885935,
+          "back_right": 0.883029,
+          "right": 0.920898,
+          "front_right": 0.891009
+        },
+        "errors": [
+          1.9176978518240357,
+          2.2258026589624436
+        ]
+      },
+      "joined": {
+        "iou": {
+          "front": 0.900535,
+          "front_left": 0.889456,
+          "left": 0.907545,
+          "back_left": 0.850702,
+          "back": 0.885185,
+          "back_right": 0.870747,
+          "right": 0.897802,
+          "front_right": 0.891902
+        },
+        "errors": [
+          0.955952556956626,
+          0.44266905628355463
+        ],
+        "muzzle_max": 28.586393505095444,
+        "inward_p95": 0.7139737141056975,
+        "rejected": [
+          "muzzle",
+          "outline",
+          "mean"
+        ]
+      },
+      "bridge": {
+        "iou": {
+          "front": 0.900535,
+          "front_left": 0.886969,
+          "left": 0.897685,
+          "back_left": 0.850652,
+          "back": 0.885669,
+          "back_right": 0.878605,
+          "right": 0.913933,
+          "front_right": 0.888759
+        },
+        "errors": [
+          1.734430703815048,
+          1.8861298721191464
+        ],
+        "muzzle_max": 0.5799203236585981,
+        "inward_p95": 0.0,
+        "rejected": [
+          "outline",
+          "mean"
+        ]
+      },
+      "taper": {
+        "iou": {
+          "front": 0.900535,
+          "front_left": 0.88955,
+          "left": 0.89827,
+          "back_left": 0.853234,
+          "back": 0.885681,
+          "back_right": 0.876196,
+          "right": 0.912884,
+          "front_right": 0.891608
+        },
+        "errors": [
+          1.3694114510944992,
+          0.7636046870388935
+        ],
+        "muzzle_max": 1.3284960126861307,
+        "inward_p95": 5.42909185694569,
+        "rejected": [
+          "muzzle",
+          "cheeks",
+          "outline",
+          "mean"
+        ]
+      },
+      "rim": {
+        "rejected": [
+          "Face reversal"
+        ]
+      }
+    },
+    "model-lod1.glb": {
+      "original": {
+        "iou": {
+          "front": 0.902649,
+          "front_left": 0.889481,
+          "left": 0.890141,
+          "back_left": 0.854043,
+          "back": 0.884889,
+          "back_right": 0.883689,
+          "right": 0.920617,
+          "front_right": 0.892021
+        },
+        "errors": [
+          1.9175558933053702,
+          2.2262514061146415
+        ]
+      },
+      "joined": {
+        "iou": {
+          "front": 0.902649,
+          "front_left": 0.890091,
+          "left": 0.906725,
+          "back_left": 0.8514,
+          "back": 0.884156,
+          "back_right": 0.871547,
+          "right": 0.89761,
+          "front_right": 0.892298
+        },
+        "errors": [
+          0.9617532224936254,
+          0.4426635427782441
+        ],
+        "muzzle_max": 28.581794923844384,
+        "inward_p95": 0.7612635957213767,
+        "rejected": [
+          "muzzle",
+          "outline",
+          "mean"
+        ]
+      },
+      "bridge": {
+        "iou": {
+          "front": 0.902649,
+          "front_left": 0.887545,
+          "left": 0.896957,
+          "back_left": 0.851608,
+          "back": 0.884588,
+          "back_right": 0.879162,
+          "right": 0.914228,
+          "front_right": 0.889597
+        },
+        "errors": [
+          1.6911259809746173,
+          1.8134591140145582
+        ],
+        "muzzle_max": 1.1832972550083838,
+        "inward_p95": 0.5253021520196726,
+        "rejected": [
+          "muzzle",
+          "outline",
+          "mean"
+        ]
+      },
+      "taper": {
+        "rejected": [
+          "Face reversal"
+        ]
+      },
+      "rim": {
+        "rejected": [
+          "Face reversal"
+        ]
+      }
+    },
+    "model-lod2.glb": {
+      "original": {
+        "iou": {
+          "front": 0.901289,
+          "front_left": 0.888163,
+          "left": 0.888158,
+          "back_left": 0.857798,
+          "back": 0.884734,
+          "back_right": 0.882412,
+          "right": 0.919921,
+          "front_right": 0.895855
+        },
+        "errors": [
+          1.8967959727331363,
+          2.1502499480665143
+        ]
+      },
+      "joined": {
+        "iou": {
+          "front": 0.901289,
+          "front_left": 0.889762,
+          "left": 0.903823,
+          "back_left": 0.856952,
+          "back": 0.883471,
+          "back_right": 0.872851,
+          "right": 0.896787,
+          "front_right": 0.897496
+        },
+        "errors": [
+          1.0738977386662165,
+          0.5697078110164033
+        ],
+        "muzzle_max": 26.086227504634053,
+        "inward_p95": 0.3720629132421157,
+        "rejected": [
+          "muzzle",
+          "outline",
+          "mean"
+        ]
+      },
+      "bridge": {
+        "iou": {
+          "front": 0.901289,
+          "front_left": 0.887661,
+          "left": 0.894486,
+          "back_left": 0.856342,
+          "back": 0.884083,
+          "back_right": 0.880157,
+          "right": 0.913224,
+          "front_right": 0.893714
+        },
+        "errors": [
+          1.650547455633008,
+          1.808643297915427
+        ],
+        "muzzle_max": 3.014724345903389,
+        "inward_p95": 0.04780017639027157,
+        "rejected": [
+          "muzzle",
+          "outline",
+          "mean"
+        ]
+      },
+      "taper": {
+        "iou": {
+          "front": 0.901289,
+          "front_left": 0.889672,
+          "left": 0.897124,
+          "back_left": 0.858432,
+          "back": 0.884111,
+          "back_right": 0.876897,
+          "right": 0.91267,
+          "front_right": 0.897615
+        },
+        "errors": [
+          1.0606794780159032,
+          1.2125210416170007
+        ],
+        "muzzle_max": 8.756673792423612,
+        "inward_p95": 0.4977569530001836,
+        "rejected": [
+          "muzzle",
+          "outline",
+          "mean"
+        ]
+      },
+      "rim": {
+        "iou": {
+          "front": 0.901289,
+          "front_left": 0.888431,
+          "left": 0.889984,
+          "back_left": 0.858299,
+          "back": 0.884734,
+          "back_right": 0.881984,
+          "right": 0.919921,
+          "front_right": 0.896497
+        },
+        "errors": [
+          1.5333723662362868,
+          1.9607578818771103
+        ],
+        "muzzle_max": 3.630683166273087,
+        "inward_p95": 0.292511336294213,
+        "rejected": [
+          "muzzle"
+        ]
+      }
+    }
+  },
+  "fisher": {
+    "skip": "unconfirmed"
+  },
+  "chest": {
+    "skip": "unrecognized"
+  }
+}
