@@ -359,3 +359,24 @@ A cor melhorou nos nove recortes. A máscara de silhueta permaneceu idêntica na
 O [relatório](experimentos/eye-patch.json) apresenta erro de cor e fração de contornos desalinhados na ordem original, frontal, ajuste 3D e seletiva. A [contagem por nível](experimentos/eye-lod.json) mede pixels RGB diferentes na textura inteira, incluindo as margens das ilhas. Os três níveis de cada personagem receberam propostas distintas. A consistência visual entre níveis ainda requer verificação.
 
 Reprodução local com os arquivos congelados da rodada e Godot disponível pelo comando `python scripts/beta_eye_patch.py`. As comparações por câmera ficam em `data/experiments/eye-patch/`.
+
+## Ruído e perda de contornos na pintura
+
+O diagnóstico separa dois efeitos de uma mudança na textura. Uma borda falsa é um pixel de contorno no modelo a mais de três pixels de qualquer contorno da referência. Uma ausência é o caso inverso. A comparação considera somente o interior comum das silhuetas, com erosão de três pixels, em 80 vistas de dez modelos no Godot. O detector Canny usa limiares de 35 e 75. O erro de cor e o desalinhamento são médias por vista. As duas contagens são somas de pixels. A avaliação interna de exportação usa outras câmeras e outro detector e mantém os limites anteriores.
+
+| Pintura | Erro de cor | Desalinhamento | Bordas falsas | Ausências |
+|---|---:|---:|---:|---:|
+| Original | 38,6848 | 53,30% | 120.886 | 86.856 |
+| Preenchimento combinado | 34,4342 | 50,14% | 127.634 | 81.235 |
+| Filtro na superfície | 34,4184 | 50,91% | 122.976 | 83.098 |
+| Filtro com proteção em oito vistas | 34,4340 | 50,27% | 127.292 | 81.378 |
+
+O filtro atua apenas nas regiões já preenchidas e restringe os vizinhos por peça identificada, distância, direção da superfície e cor. A variante protegida exige uniformidade em pelo menos duas projeções visíveis e veta qualquer observação visível com contraste ou transparência. Os dois filtros preservaram as silhuetas renderizadas. Em relação ao preenchimento, a variante protegida reduziu as bordas falsas em 342 pixels e aumentou as ausências em 143. Na cama ocorreram 138 ausências adicionais. No morcego houve redução de 75 bordas falsas e 21 ausências. Nenhum dos filtros passa a ser padrão.
+
+O próximo teste deve distinguir uma marca original de uma borda espúria pela correspondência local entre câmeras antes de preencher a lacuna. A proteção posterior ao preenchimento já recebe detalhes perdidos.
+
+Para reproduzir, executar `python scripts/beta_material_strips.py`, `python scripts/beta_edge_audit.py`, `python scripts/beta_surface_filter.py` e `python scripts/beta_surface_filter.py --protect`. Os dados do [controle](experimentos/edge-audit.json), do [filtro](experimentos/surface-filter.json) e da [proteção](experimentos/surface-protected.json) registram erro de cor, desalinhamento, total de pixels de contorno, falsas bordas e ausências, nessa ordem.
+
+## Revisão das referências 41 e 42
+
+O [clérigo e o parassaurolofo](experimentos/beta-41-42.json) apresentaram falhas de pintura nos oito ângulos. No clérigo, a haste e as mãos perderam definição e faltou a animação. No dinossauro, a falha atingiu a crista, o dorso, a cauda e os membros. A revisão interna acumula 42 reprovações e 58 referências pendentes.
