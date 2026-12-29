@@ -1,0 +1,138 @@
+{
+  "furniture__Vase": {
+    "result": {
+      "id": "furniture__Vase",
+      "stage": "review",
+      "technical": true,
+      "seconds": 215.8,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "a497b7114e33544b98f84a93cb1f731c0b01cc680d53b0fbf5e84b15ab2afb07",
+      "godot": true,
+      "motion": false,
+      "elapsed": 225.2
+    },
+    "review": {
+      "model_sha256": "a497b7114e33544b98f84a93cb1f731c0b01cc680d53b0fbf5e84b15ab2afb07",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "A boca parece fechada por uma superfície marrom e há emendas verticais no corpo. A base também recebeu manchas marrons."
+    }
+  },
+  "cutemonsters__Mushroom": {
+    "result": {
+      "id": "cutemonsters__Mushroom",
+      "stage": "review",
+      "technical": true,
+      "seconds": 247.0,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "f80ae9af4586ce2190f9d1c20685ad225161560f09208c403b2c1359025f0049",
+      "godot": true,
+      "motion": false,
+      "elapsed": 257.4
+    },
+    "review": {
+      "model_sha256": "f80ae9af4586ce2190f9d1c20685ad225161560f09208c403b2c1359025f0049",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "A base ficou larga e o chapéu achatado. Marrom no topo e na base. As pintas se partem nas emendas e os olhos perdem definição."
+    }
+  }
+}

@@ -453,3 +453,27 @@ Reprodução com `python scripts/beta_support_fit.py` e `python scripts/beta_sup
 ## Revisão das referências 46 a 48
 
 O [monge, o estegossauro e o trem](experimentos/beta-46-48.json) apresentaram manchas de cor nas extremidades. O monge ficou sem o clipe solicitado. As placas dorsais do estegossauro perderam separação. O trem perdeu as divisões dos painéis. A revisão inicial acumula 48 reprovações e 52 avaliações pendentes.
+
+## Continuidade entre níveis e movimento após repintura
+
+O ensaio de sete modelos estáticos reaproveita a variante do nível principal com melhor sobreposição média, priorizando as que passaram no controle por vista. A mesma transformação global é aplicada aos níveis menores. Os deslocamentos locais são interpolados sobre a malha original, com busca entre os 16 triângulos de centros mais próximos. Um limite de área e de orientação das faces reduz o deslocamento quando há risco de dobra. A textura é transferida pelo ponto de superfície mais próximo com penalidade por diferença de normal. A transferência preserva os triângulos e as coordenadas de textura de cada nível. A proximidade ainda pode misturar materiais em peças adjacentes.
+
+| Modelo | Variante | Principal | Intermediário | Leve |
+|---|---|---|---|---|
+| Lhama | Local | Reprovada | Reprovada | Reprovada |
+| Porco | Local | Passou | Passou | Passou |
+| Pug | Global | Passou | Passou | Passou |
+| Mesa | Local | Passou | Passou | Reprovada |
+| Ovelha | Local | Reprovada | Reprovada | Reprovada |
+| Zebra | Local | Passou | Passou | Passou |
+| Vaca | Global | Passou | Passou | Passou |
+
+Cada coluna compara a variante com o original do mesmo nível nas oito vistas do Godot. O controle exige ganho médio de sobreposição e nenhuma regressão em sobreposição, cor, contornos e excesso por ângulo. Os três níveis passaram em quatro dos sete modelos. A zebra leve exigiu redução do deslocamento local para 75%. Nas 14 transições medidas entre o nível principal e um dos níveis menores, 13 reduziram a diferença média de cor. A zebra intermediária passou de 2,04 para 2,38. A sobreposição entre principal e leve da zebra caiu cerca de 0,98 ponto percentual. Essas variações impedem afirmar continuidade perfeita durante a troca de nível.
+
+O ensaio de movimento usa outros quatro modelos, com clipes existentes de rodas. Táxi, viatura, SUV e ambulância receberam uma nova textura sem alteração das posições dos vértices. Em 12 pares de clipes (três níveis por veículo), o Godot reproduziu as mesmas transformações de ossos em 33 amostras, incluindo retorno ao repouso. As silhuetas do nível principal permaneceram idênticas em 24 quadros de oito ângulos para cada veículo. O letreiro do táxi perdeu nitidez. A validação de movimento cobre a troca de pintura e não avalia deformação geométrica de modelos animados. As variantes continuam experimentais.
+
+Os [dados de níveis](experimentos/support-lod.json) incluem comparações com a referência e com o nível principal. Os [registros de movimento](experimentos/motion-repaint.json) incluem cobertura direta da pintura e identificadores das capturas de poses verificadas. Reprodução local com `python scripts/beta_support_lod.py` após os ensaios de apoios e `python scripts/beta_motion_repaint.py` para os clipes. A imagem comparativa fica em `data/experiments/support-lod/phone.png` e os GIFs em `data/experiments/motion-repaint/<modelo>/comparison.gif`.
+
+## Revisão das referências 49 e 50
+
+O [vaso e o cogumelo](experimentos/beta-49-50.json) apresentam manchas marrons nas extremidades. O vaso tem uma superfície sobre a abertura e emendas verticais no corpo. As pintas do cogumelo se partem nas emendas e os olhos perdem definição. A revisão do lote original acumula 50 reprovações e 50 avaliações pendentes, com dez avaliações feitas por categoria.

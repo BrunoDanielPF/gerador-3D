@@ -1,0 +1,34 @@
+{
+  "cars__Taxi": {
+    "coverage": 0.6660154477141935,
+    "distance1": 0.0025916742228604267,
+    "distance2": 0.0033590190566143924,
+    "poses-0.json": "cc0500b12bd3179b176d74eb796184f005473a1e14c2673cce7f49ece0cdd421",
+    "poses-1.json": "cc0500b12bd3179b176d74eb796184f005473a1e14c2673cce7f49ece0cdd421",
+    "poses-2.json": "cc0500b12bd3179b176d74eb796184f005473a1e14c2673cce7f49ece0cdd421"
+  },
+  "cars__Cop": {
+    "coverage": 0.6764594908105485,
+    "distance1": 0.002854824632340015,
+    "distance2": 0.003651473396349205,
+    "poses-0.json": "34fce57b9709dcf7eff18ca8416e443805dede63088d1df23c77b456a7c2db84",
+    "poses-1.json": "34fce57b9709dcf7eff18ca8416e443805dede63088d1df23c77b456a7c2db84",
+    "poses-2.json": "34fce57b9709dcf7eff18ca8416e443805dede63088d1df23c77b456a7c2db84"
+  },
+  "cars__SUV": {
+    "coverage": 0.6860832305154839,
+    "distance1": 0.003003283386828759,
+    "distance2": 0.0037948323817180844,
+    "poses-0.json": "72a2b343434bdc9044b43d309f5d97a2162f9628d79d75bd81122b45e63a95d5",
+    "poses-1.json": "72a2b343434bdc9044b43d309f5d97a2162f9628d79d75bd81122b45e63a95d5",
+    "poses-2.json": "72a2b343434bdc9044b43d309f5d97a2162f9628d79d75bd81122b45e63a95d5"
+  },
+  "publictransport__Ambulance": {
+    "coverage": 0.6646668234322038,
+    "distance1": 0.0018905643913420679,
+    "distance2": 0.002471418156209644,
+    "poses-0.json": "3a4d2b6563ea4e58d72893bbcd40afb2611e715987b27fa868ffbb766f81db6a",
+    "poses-1.json": "3a4d2b6563ea4e58d72893bbcd40afb2611e715987b27fa868ffbb766f81db6a",
+    "poses-2.json": "3a4d2b6563ea4e58d72893bbcd40afb2611e715987b27fa868ffbb766f81db6a"
+  }
+}
