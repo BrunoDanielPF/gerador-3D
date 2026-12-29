@@ -337,3 +337,25 @@ O ganho de cor veio acompanhado de piora dos contornos. As áreas brancas da zeb
 O estúdio oferece a versão de aberturas apenas para comparação explícita em projetos elegíveis. Na bicicleta, a avaliação interna do gerador, com câmeras diferentes das do Godot, mediu redução do erro de cor de 45,24 para 31,97 no nível principal, de 44,80 para 41,02 no intermediário e de 45,48 para 42,36 no menor. O [pacote](experimentos/openings-package.json) passou na leitura dos três níveis no Godot e na comparação dos GLBs com o ZIP. A pintura não passou na aprovação automática.
 
 Para reproduzir com os modelos locais da rodada, executar `python scripts/beta_material_strips.py` e depois `python scripts/beta_palette.py`. As pranchas ficam em `data/experiments/material-strips/comparison.png` e `data/experiments/openings-v1/publictransport__Bicycle/comparison.png`.
+
+## Revisão das referências 38 a 40
+
+O [ônibus, o sofá e a criatura com chifres](experimentos/beta-38-40.json) apresentam áreas marrons ausentes nas entradas. O ônibus também perdeu as divisões das janelas e ficou sem o movimento solicitado. A vista rotulada como frontal mostra a lateral do ônibus. A avaliação de orientação considerou a correspondência com a imagem fornecida. Essa inconsistência limita o diagnóstico dos eixos. No sofá, os braços se fundem na frente. Na criatura, os chifres ficaram curtos.
+
+A revisão interna acumula 40 reprovações em 40 saídas avaliadas, oito de cada categoria. Com 60 restantes, o lote original já não pode atingir 85 aprovações. As referências usadas para ajustar o método passam a ser controles de desenvolvimento. A confirmação do índice exige outro conjunto inédito.
+
+## Marcas duplicadas nas têmporas
+
+O ensaio comparou 12 casos do lote. Sete permitiram associar olhos na frente e nas duas diagonais. Nos cinco restantes, o método se absteve. A projeção frontal e o ajuste por profundidade aumentaram o erro médio de cor nos três humanos abaixo. A alternativa seletiva isolou marcas escuras na superfície 3D e usou cor da vizinhança somente quando encontrou uma marca extra de cada lado. Quatro casos com correspondência ficaram inalterados nessa alternativa.
+
+| Referência | Erro de cor original → seletiva | Contornos desalinhados original → seletiva | Pixels alterados nas caixas dos olhos |
+|---|---:|---:|---:|
+| Vestido | 29,79 → 29,38 | 22,06% → 22,48% | 2 de 342 |
+| Casual masculino | 37,44 → 36,76 | 17,11% → 17,84% | 15 de 389 |
+| Terno | 26,65 → 26,34 | 14,45% → 14,63% | 9 de 400 |
+
+A cor melhorou nos nove recortes. A máscara de silhueta permaneceu idêntica nas 168 comparações do Godot (sete casos, três variantes, oito câmeras). A verificação de RGB cobre as caixas completas dos olhos da referência projetadas sobre as imagens renderizadas. Ela inclui pele e não permite atribuir as diferenças especificamente às pupilas. A seleção exige zero alteração nessas caixas, nenhuma piora média e aumentos locais de até 0,25 no erro de cor e 0,006 na fração de contornos desalinhados. Nenhuma edição seletiva passou. O estúdio conserva o original.
+
+O [relatório](experimentos/eye-patch.json) apresenta erro de cor e fração de contornos desalinhados na ordem original, frontal, ajuste 3D e seletiva. A [contagem por nível](experimentos/eye-lod.json) mede pixels RGB diferentes na textura inteira, incluindo as margens das ilhas. Os três níveis de cada personagem receberam propostas distintas. A consistência visual entre níveis ainda requer verificação.
+
+Reprodução local com os arquivos congelados da rodada e Godot disponível pelo comando `python scripts/beta_eye_patch.py`. As comparações por câmera ficam em `data/experiments/eye-patch/`.

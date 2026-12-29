@@ -1,0 +1,17 @@
+{
+  "animatedwomen__Female_Dress": {
+    "model": 238,
+    "model-lod1": 408,
+    "model-lod2": 481
+  },
+  "animatedmen__Male_Casual": {
+    "model": 137,
+    "model-lod1": 230,
+    "model-lod2": 175
+  },
+  "animatedmen__Male_Suit": {
+    "model": 236,
+    "model-lod1": 427,
+    "model-lod2": 263
+  }
+}
