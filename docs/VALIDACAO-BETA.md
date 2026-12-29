@@ -836,3 +836,32 @@ O teste com scripts/beta_paired_export.py gira uma cópia do mestre antes de rec
 O giro melhorou a sobreposição e os contornos em todas as comparações. O erro RGB aumentou em uma delas, em 1,28. O teto e a traseira ainda apresentam manchas marrons. A intervenção permanece experimental.
 
 O [cavaleiro](experimentos/beta-86-86.json) apresentou repetição dos olhos, manchas no elmo e ausência do clipe solicitado. Na rodada original há 86 reprovações de pintura, 84 de detalhes, 40 de forma e duas de orientação ou escala. As 86 configurações usam quatro vistas na projeção inicial da textura. As diagonais participam das verificações e dos ajustes regionais. A avaliação compara as oito câmeras.
+
+### Quatro e oito câmeras de pintura
+
+O ensaio mantém os vértices, índices, coordenadas UV e dimensões da textura de seis GLBs principais. A primeira comparação isola a projeção inicial com o amostrador da plataforma. As quatro câmeras em perspectiva são recuperadas dos parâmetros da geração e as diagonais são ajustadas na malha simplificada. A segunda comparação usa câmeras paralelas com elevação fixa e alinhamento pela silhueta. Esse ângulo é conhecido para as pranchas sintéticas e pode divergir em desenhos livres. O teste avalia texturas sobre malhas exportadas, sem repetir a reconstrução neural ou as etapas posteriores de refinamento facial.
+
+| Estratégia | Erro RGB médio | Desacordo de contornos | Vistas com melhora de cor e de contornos, contadas separadamente |
+|---|---|---|---|
+| Perspectiva com 4 → 8 vistas | 31,90 → 30,64 | 56,81% → 55,78% | 31 e 32 de 48 |
+| Paralela com 4 → 8 vistas | 26,88 → 25,53 | 50,02% → 49,28% | 36 e 30 de 48 |
+| Exportação → preenchimento limitado às lacunas pelas diagonais | 31,66 → 30,55 | 56,50% → 56,32% | 45 e 21 de 48 |
+| Exportação → paralela com 8 vistas e difusão | 31,66 → 25,32 | 56,50% → 49,29% | 47 e 35 de 48 |
+
+As oito vistas em perspectiva reduziram as lacunas de 1.023.571 para 796.768 amostras de superfície. A troca de câmeras também fragmentou as guelras do tubarão. Na projeção paralela com difusão houve perda média de contornos na baleia e na criatura verde. A difusão estima cores dentro de faces conectadas com o mesmo identificador de peça, sem garantia de continuidade entre materiais. O método segue em teste.
+
+Reprodução com python scripts/beta_eight_projection.py para [perspectiva e lacunas](experimentos/eight-projection.json) e com a opção --parallel para [projeção paralela e difusão](experimentos/parallel-projection.json). As contagens de lacunas correspondem à amostragem no GLB já exportado. As imagens de comparação permanecem locais.
+
+### Validação nos níveis de jogo
+
+A [comparação nos três níveis](experimentos/parallel-levels.json) usa as mesmas oito vistas de avaliação por nível. A aprovação numérica exige ausência de aumento em cor e contornos em cada vista e redução média de erro RGB superior a um ponto. O avaliador interno usa a projeção alinhada e o Godot renderiza os GLBs efetivos. O painel do sapo está em data/experiments/parallel-levels/frog.png.
+
+| Modelo | Erro RGB do nível principal | Desacordo de contornos do nível principal | Níveis aprovados internamente | Níveis aprovados no Godot |
+|---|---|---|---|---|
+| Rádio | 19,97 → 11,34 | 67,76% → 46,84% | 3/3 | 3/3 |
+| Tubarão | 31,01 → 26,96 | 56,15% → 43,06% | 3/3 | 3/3 |
+| Sapo | 29,91 → 26,80 | 35,24% → 24,08% | 3/3 | 1/3 |
+
+O sapo foi acrescentado após o primeiro ensaio com seis controles. O perfil direito apresentou aumentos de erro RGB de 0,00493 e 0,09016 nos níveis reduzidos. A inspeção visual revelou fragmentação dos olhos vermelhos e da barriga mesmo no nível principal. Uma avaliação global ainda pode aprovar uma textura com perdas locais. A nova pintura permanece fora do fluxo padrão. Reprodução com python scripts/beta_parallel_levels.py.
+
+Na rodada original, o [sapo](experimentos/beta-87-87.json) apresenta manchas nas patas e pontos vermelhos nos ombros. A [nave 5](experimentos/beta-88-88.json) preserva a orientação e repete parte da cabine no nariz. São 88 avaliações, com 88 falhas de pintura, 86 de detalhes e 40 de forma. As propostas experimentais não substituem os resultados originais.

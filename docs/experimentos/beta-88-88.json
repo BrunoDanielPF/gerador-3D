@@ -1,0 +1,70 @@
+{
+  "spaceships__Spaceship5": {
+    "result": {
+      "id": "spaceships__Spaceship5",
+      "stage": "review",
+      "technical": true,
+      "seconds": 192.0,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "fdfd9bcc7e5861f80a0157464698bac956f33e85f16838ec6bf9644faefd90c4",
+      "godot": true,
+      "motion": false,
+      "elapsed": 200.2
+    },
+    "review": {
+      "model_sha256": "fdfd9bcc7e5861f80a0157464698bac956f33e85f16838ec6bf9644faefd90c4",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Silhueta e orientação preservadas. A faixa preta da cabine aparece repetida no nariz nas laterais e diagonais dianteiras. Marrom sobre a fuselagem, o teto e as asas."
+    }
+  }
+}
