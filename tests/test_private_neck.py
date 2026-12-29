@@ -1,8 +1,10 @@
 import numpy as np
+import pytest
 import trimesh
 from PIL import Image
 from private_studio.neck import neck
 from private_studio import multiview
+from private_studio.trailing import rejoin
 
 
 def fixture():
@@ -50,3 +52,31 @@ def test_no_recovery_for_static_or_accepted(monkeypatch, tmp_path):
         )
         monkeypatch.setattr(multiview, "read_verified_export", lambda folder: data)
         assert not multiview.recover(tmp_path)
+
+
+def with_tip(z):
+    torso, views, image = fixture()
+    tip = trimesh.creation.box([0.035, 0.15, 0.034]).apply_translation([0, 0.875, z])
+    tie = trimesh.creation.box([0.04, 0.03, abs(z)]).apply_translation([0, 0.93, z / 2])
+    mesh = trimesh.boolean.union([*torso.split(), tip, tie], engine="manifold")
+    mesh.visual = trimesh.visual.TextureVisuals(uv=np.zeros((len(mesh.vertices), 2)))
+    return mesh, views, image
+
+
+def test_hanging_tip_stays_with_head():
+    mesh, views, image = with_tip(-0.12)
+    assert neck(mesh, views, image) is None
+    plan = neck(mesh, views, image, trailing=True)
+    body, parts, _ = rejoin(mesh, plan)
+    head, pivot, *_ = parts["Head"]
+    assert len(head.decompose()) == len(body.decompose()) == 1
+    assert head.bounding_box()[1] < pivot[1]
+    assert np.isclose(body.volume() + head.volume(), mesh.volume)
+    assert abs(pivot[2]) < 1e-5
+
+
+def test_front_accessory_is_not_a_rear_strand():
+    mesh, views, image = with_tip(0.12)
+    assert neck(mesh, views, image, trailing=True) is None
+    with pytest.raises(ValueError, match="Unexpected neck fragment"):
+        rejoin(mesh, dict(kind="head", level=0.84, center_x=0.0, neck_z=0.0))

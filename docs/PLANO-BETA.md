@@ -13,7 +13,10 @@ A meta cobre as fases 1 a 3. O serviço continua local. A abertura para usuário
 - [ ] Distinguir estampas de projeções incorretas quando os dois lados da borda têm observações. Incluir fronteiras entre triângulos e medir contornos por região.
 - [x] [Comparar a recuperação de lacunas por visibilidade](VALIDACAO-BETA.md#recuperação-de-cor-pela-superfície-visível) com a pintura anterior e o original em cinco categorias.
 - [x] Avisar sobre [possível inversão do modelo](VALIDACAO-BETA.md#orientação-da-frente-e-da-traseira) no estúdio privado.
-- [ ] Reavaliar a orientação antes da pintura do mestre e da criação dos eixos. Exigir ganho nas vistas laterais e preservar a frente e a traseira. Verificar movimento após nova segmentação.
+- [x] [Reavaliar a orientação antes da pintura do mestre e da criação dos eixos](VALIDACAO-BETA.md#orientação-do-mestre-e-eixos). Conferir o movimento após nova segmentação. O ensaio da ambulância reprovou em silhueta frontal e pintura traseira.
+- [ ] Recuperar os detalhes frontais e traseiros após corrigir a orientação, com controle por câmera. Separar a roda inteira do para-lama e verificar o colisor em contato com o piso.
+- [x] [Testar a articulação de uma mecha traseira junto à cabeça](VALIDACAO-BETA.md#cabelo-e-movimento-da-cabeça). Medir o contato com o tronco e a fidelidade em repouso nos três níveis.
+- [ ] Validar em mais personagens com cabelo longo e acessórios antes de incorporar o recorte ao fluxo principal. Evitar transferência de cor entre roupa, pele e cabelo.
 - [x] [Avaliar excedentes de volume por silhuetas opostas e diagonais](VALIDACAO-BETA.md#correção-experimental-de-volumes-e-projeção-ortográfica) e conferir a projeção ortográfica no Godot.
 - [ ] Separar aberturas reais de áreas brancas, preservar limites de material nas partes ocultas e exigir correspondência por região antes de escolher uma câmera para olhos e boca.
 - [x] [Medir correspondências faciais em duas diagonais e conferir o GLB exportado](VALIDACAO-BETA.md#correspondências-faciais-e-profundidade). A verificação do experimento rejeita perdas locais mesmo com melhora média.

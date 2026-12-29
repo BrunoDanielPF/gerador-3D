@@ -7,7 +7,7 @@ from PIL import Image
 from app.rigid_parts import evidence, partition
 
 
-def neck(mesh, views, front):
+def neck(mesh, views, front, *, trailing=False):
     heads = evidence(views, "head")
     if (
         "front" not in heads
@@ -57,16 +57,35 @@ def neck(mesh, views, front):
         cross = mesh.section([0, 1, 0], [0, level, 0])
         if cross is None or not 0.025 * h < cross.extents[0] < 0.19 * h:
             continue
-        if len(cross.discrete) != 1:
+        if len(cross.discrete) != (2 if trailing else 1):
             continue
         upper = mesh.vertices[mesh.vertices[:, 1] > level]
         if len(upper) < 10 or np.ptp(upper[:, 0]) > 0.36 * h:
             continue
         if np.ptp(upper[:, 0]) < cross.extents[0] * 1.15:
             continue
-        options.append((cross.length, level, cross.bounds.mean(0)[0]))
+        if trailing:
+            rear, core = sorted(cross.discrete, key=lambda loop: loop[:, 2].mean())
+            if rear[:, 2].max() >= core[:, 2].min() - 0.005 * h or np.ptp(
+                rear[:, 0]
+            ) >= np.ptp(core[:, 0]):
+                continue
+            center = (core.min(0) + core.max(0)) / 2
+            options.append(
+                (
+                    np.linalg.norm(np.diff(core, axis=0), axis=1).sum(),
+                    level,
+                    center[0],
+                    center[2],
+                )
+            )
+        else:
+            options.append((cross.length, level, cross.bounds.mean(0)[0]))
     if not options:
         return
+    if trailing:
+        _, level, x, z = min(options)
+        return dict(kind="head", level=float(level), center_x=float(x), neck_z=float(z))
     _, level, center = min(options)
     return dict(kind="head", level=float(level), center_x=float(center))
 

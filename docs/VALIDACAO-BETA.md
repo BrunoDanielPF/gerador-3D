@@ -259,3 +259,49 @@ A ambulância foi o único caso sinalizado entre os 29 primeiros. O experimento 
 | Rotação de 180° e nova pintura | 86,96% | 31,09 | 71,26% |
 
 A rotação recuperou o sentido do capô nas laterais. A vista frontal perdeu 3,04 pontos de sobreposição em relação ao original. As rodas permanecem incompletas. A variante estática não valida o movimento. O comando `python scripts/beta_heading.py` produz a comparação em `data/experiments/heading/publictransport__Ambulance/comparison.png`. [Resultados por vista](experimentos/heading.json). Os trios do campo `godot` representam sobreposição, erro de cor e fração de contornos desalinhados, nas três versões da tabela.
+
+## Inspeção dos casos 31 a 34
+
+A [personagem de vestido e a zebra](experimentos/beta-31-34.json) preservaram orientação, escala e forma geral. A personagem apresenta manchas no cabelo e nos braços, duplicação parcial dos olhos e ausência do clipe solicitado. A zebra tem regiões marrons nas pernas e no dorso, com interrupção das listras. Na bicicleta, a cor de preenchimento cobre quase todo o quadro e as rodas. A planta perdeu as proporções do vaso e apresenta faixas marrons nas folhas. Os quatro casos reprovaram em pintura. As experiências abaixo usam cópias e preservam as avaliações originais.
+
+## Orientação do mestre e eixos
+
+A inversão de 180° foi testada no mestre da ambulância antes do ajuste regional, da pintura e do recorte das rodas. O ensaio reutiliza as oito imagens e as observações verificadas. A versão anterior de diagnóstico aplicava uma pintura ortográfica após a exportação. Esta comparação executa a pintura do gerador e produz os três níveis e seus clipes.
+
+| Ambulância no Godot | Original | Mestre girado |
+|---|---:|---:|
+| Sobreposição média | 75,83% | 86,97% |
+| Erro médio de cor | 45,94 | 47,54 |
+| Contornos afastados mais de 3 px | 80,88% | 77,15% |
+| Maior oscilação da roda no nível principal | 32,69 mm | 39,10 mm |
+
+A [medição em oito vistas](experimentos/master-heading.json) usa a área comum entre referência e as duas versões para cor e bordas. As laterais recuperaram o sentido do capô. A frente perdeu cerca de três pontos de sobreposição e o erro de cor da traseira aumentou cerca de 51 unidades. A troca automática continua bloqueada.
+
+### Ajuste dos centros das rodas
+
+Nove cortes horizontais próximos ao piso procuram quatro regiões isoladas. A estimativa exige ao menos quatro cortes válidos, alinhamento entre rodas opostas e estabilidade das posições em profundidade. O raio é estimado pela largura da corda em cada altura. A seleção aceita somente candidatos com carroceria contínua e menor variação do raio de apoio em todas as rodas e níveis. A folga máxima em relação ao piso pode aumentar até 1 mm. O recorte da roda pode ultrapassar o raio de apoio estimado para separar a borracha do corpo.
+
+| Maior oscilação entre 12 rodas medidas por veículo, em mm | Antes | Após ajuste |
+|---|---:|---:|
+| Ambulância com mestre girado | 39,10 | 16,94 |
+| Táxi | 19,88 | 7,61 |
+
+A viatura não forneceu cortes consistentes e o SUV ficou sem candidato elegível. Os dois pares exportados mantiveram os arquivos estáticos idênticos. O Godot conferiu 33 posições por clipe nos 12 clipes, incluindo os controles. Ainda aparecem áreas fixas atrás dos pneus e manchas na banda durante a rotação. O ensaio não comprova o contato físico dos colisores com o chão. [Medições por roda e nível](experimentos/axles.json).
+
+## Cabelo e movimento da cabeça
+
+O corte horizontal do pescoço da personagem de vestido atravessa duas regiões. O ensaio identifica a menor atrás da nuca e reúne a ponta do cabelo à cabeça quando a junção produz uma única peça com volume preservado. O giro usa o centro da seção do pescoço. Nos primeiros 31 modelos, seis atenderam ao detector simples de pescoço, um exigiu o novo recorte e 24 ficaram sem indicação de giro por este método.
+
+O Godot verificou 33 poses em cada um dos três níveis. A sobreposição mínima em repouso foi de 99,993% nas oito vistas. A verificação de interseção nos ângulos de −8°, −4°, 4° e 8° não detectou contato volumétrico com o tronco. A pintura alternativa manteve as poses e a transparência nas 192 comparações de quadros do nível principal. Preencheu as 132.751 lacunas marcadas nesse nível, porém transferiu vermelho do vestido para o braço e preservou um olho duplicado. A pintura reprovou no controle automático. [Relatório do ensaio](experimentos/trailing.json).
+
+### Reprodução dos testes de movimento
+
+Os comandos dependem dos arquivos locais da rodada e das comparações originais no Godot. O teste de cabelo altera o método de corte apenas no processo isolado do ensaio. Os GIFs ficam em `data/experiments/trailing/celular.gif` e `data/experiments/axles/celular.gif`.
+
+```powershell
+python scripts/beta_master_heading.py
+python scripts/check_master_heading.py
+python scripts/beta_axles.py
+python scripts/beta_trailing.py
+python scripts/beta_motion_phone.py
+```
