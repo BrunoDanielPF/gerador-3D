@@ -1,0 +1,648 @@
+{
+  "capy": {
+    "reference": {
+      "front": {
+        "expected": 2,
+        "detected": 2,
+        "missing": 0,
+        "extra": 0
+      },
+      "front_left": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "left": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "right": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "front_right": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    "original": {
+      "front": {
+        "expected": 2,
+        "detected": 2,
+        "missing": 2,
+        "extra": 2
+      },
+      "front_left": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 1,
+        "extra": 1
+      },
+      "left": {
+        "expected": 1,
+        "detected": 0,
+        "missing": 1,
+        "extra": 0
+      },
+      "right": {
+        "expected": 1,
+        "detected": 0,
+        "missing": 1,
+        "extra": 0
+      },
+      "front_right": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 1,
+        "extra": 1
+      }
+    },
+    "parallel": {
+      "front": {
+        "expected": 2,
+        "detected": 0,
+        "missing": 2,
+        "extra": 0
+      },
+      "front_left": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "left": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "right": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "front_right": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    "single": {
+      "front": {
+        "expected": 2,
+        "detected": 0,
+        "missing": 2,
+        "extra": 0
+      },
+      "front_left": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "left": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "right": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "front_right": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    "recalibrated": {
+      "front": {
+        "expected": 2,
+        "detected": 0,
+        "missing": 2,
+        "extra": 0
+      },
+      "front_left": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "left": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "right": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "front_right": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    "robust": {
+      "front": {
+        "expected": 2,
+        "detected": 0,
+        "missing": 2,
+        "extra": 0
+      },
+      "front_left": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "left": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "right": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "front_right": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    "combined": {
+      "front": {
+        "expected": 2,
+        "detected": 1,
+        "missing": 1,
+        "extra": 0
+      },
+      "front_left": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "left": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "right": {
+        "expected": 1,
+        "detected": 0,
+        "missing": 1,
+        "extra": 0
+      },
+      "front_right": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      }
+    }
+  },
+  "cat": {
+    "reference": {
+      "front": {
+        "expected": 2,
+        "detected": 2,
+        "missing": 0,
+        "extra": 0
+      },
+      "front_left": {
+        "expected": 2,
+        "detected": 2,
+        "missing": 0,
+        "extra": 0
+      },
+      "left": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "right": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "front_right": {
+        "expected": 2,
+        "detected": 2,
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    "original": {
+      "front": {
+        "expected": 2,
+        "detected": 2,
+        "missing": 0,
+        "extra": 0
+      },
+      "front_left": {
+        "expected": 2,
+        "detected": 3,
+        "missing": 0,
+        "extra": 1
+      },
+      "left": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "right": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "front_right": {
+        "expected": 2,
+        "detected": 3,
+        "missing": 1,
+        "extra": 2
+      }
+    },
+    "parallel": {
+      "front": {
+        "expected": 2,
+        "detected": 0,
+        "missing": 2,
+        "extra": 0
+      },
+      "front_left": {
+        "expected": 2,
+        "detected": 1,
+        "missing": 1,
+        "extra": 0
+      },
+      "left": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "right": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "front_right": {
+        "expected": 2,
+        "detected": 0,
+        "missing": 2,
+        "extra": 0
+      }
+    },
+    "single": {
+      "front": {
+        "expected": 2,
+        "detected": 1,
+        "missing": 1,
+        "extra": 0
+      },
+      "front_left": {
+        "expected": 2,
+        "detected": 1,
+        "missing": 1,
+        "extra": 0
+      },
+      "left": {
+        "expected": 1,
+        "detected": 0,
+        "missing": 1,
+        "extra": 0
+      },
+      "right": {
+        "expected": 1,
+        "detected": 0,
+        "missing": 1,
+        "extra": 0
+      },
+      "front_right": {
+        "expected": 2,
+        "detected": 1,
+        "missing": 1,
+        "extra": 0
+      }
+    },
+    "recalibrated": {
+      "front": {
+        "expected": 2,
+        "detected": 1,
+        "missing": 1,
+        "extra": 0
+      },
+      "front_left": {
+        "expected": 2,
+        "detected": 1,
+        "missing": 1,
+        "extra": 0
+      },
+      "left": {
+        "expected": 1,
+        "detected": 0,
+        "missing": 1,
+        "extra": 0
+      },
+      "right": {
+        "expected": 1,
+        "detected": 0,
+        "missing": 1,
+        "extra": 0
+      },
+      "front_right": {
+        "expected": 2,
+        "detected": 1,
+        "missing": 1,
+        "extra": 0
+      }
+    },
+    "robust": {
+      "front": {
+        "expected": 2,
+        "detected": 1,
+        "missing": 1,
+        "extra": 0
+      },
+      "front_left": {
+        "expected": 2,
+        "detected": 1,
+        "missing": 1,
+        "extra": 0
+      },
+      "left": {
+        "expected": 1,
+        "detected": 0,
+        "missing": 1,
+        "extra": 0
+      },
+      "right": {
+        "expected": 1,
+        "detected": 0,
+        "missing": 1,
+        "extra": 0
+      },
+      "front_right": {
+        "expected": 2,
+        "detected": 1,
+        "missing": 1,
+        "extra": 0
+      }
+    },
+    "combined": {
+      "front": {
+        "expected": 2,
+        "detected": 1,
+        "missing": 1,
+        "extra": 0
+      },
+      "front_left": {
+        "expected": 2,
+        "detected": 1,
+        "missing": 1,
+        "extra": 0
+      },
+      "left": {
+        "expected": 1,
+        "detected": 0,
+        "missing": 1,
+        "extra": 0
+      },
+      "right": {
+        "expected": 1,
+        "detected": 0,
+        "missing": 1,
+        "extra": 0
+      },
+      "front_right": {
+        "expected": 2,
+        "detected": 1,
+        "missing": 1,
+        "extra": 0
+      }
+    }
+  },
+  "fisher": {
+    "reference": {
+      "front": {
+        "expected": 2,
+        "detected": 2,
+        "missing": 0,
+        "extra": 0
+      },
+      "front_left": {
+        "expected": 2,
+        "detected": 2,
+        "missing": 0,
+        "extra": 0
+      },
+      "left": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "right": {
+        "expected": 1,
+        "detected": 1,
+        "missing": 0,
+        "extra": 0
+      },
+      "front_right": {
+        "expected": 2,
+        "detected": 2,
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    "original": {
+      "front": {
+        "expected": 2,
+        "detected": 2,
+        "missing": 0,
+        "extra": 0
+      },
+      "front_left": {
+        "expected": 2,
+        "detected": 2,
+        "missing": 0,
+        "extra": 0
+      },
+      "left": {
+        "expected": 1,
+        "detected": 0,
+        "missing": 1,
+        "extra": 0
+      },
+      "right": {
+        "expected": 1,
+        "detected": 0,
+        "missing": 1,
+        "extra": 0
+      },
+      "front_right": {
+        "expected": 2,
+        "detected": 2,
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    "parallel": {
+      "front": {
+        "expected": 2,
+        "detected": 2,
+        "missing": 0,
+        "extra": 0
+      },
+      "front_left": {
+        "expected": 2,
+        "detected": 2,
+        "missing": 0,
+        "extra": 0
+      },
+      "left": {
+        "expected": 1,
+        "detected": 0,
+        "missing": 1,
+        "extra": 0
+      },
+      "right": {
+        "expected": 1,
+        "detected": 0,
+        "missing": 1,
+        "extra": 0
+      },
+      "front_right": {
+        "expected": 2,
+        "detected": 2,
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    "single": {
+      "front": {
+        "expected": 2,
+        "detected": 0,
+        "missing": 2,
+        "extra": 0
+      },
+      "front_left": {
+        "expected": 2,
+        "detected": 0,
+        "missing": 2,
+        "extra": 0
+      },
+      "left": {
+        "expected": 1,
+        "detected": 0,
+        "missing": 1,
+        "extra": 0
+      },
+      "right": {
+        "expected": 1,
+        "detected": 0,
+        "missing": 1,
+        "extra": 0
+      },
+      "front_right": {
+        "expected": 2,
+        "detected": 0,
+        "missing": 2,
+        "extra": 0
+      }
+    },
+    "recalibrated": {
+      "front": {
+        "expected": 2,
+        "detected": 1,
+        "missing": 1,
+        "extra": 0
+      },
+      "front_left": {
+        "expected": 2,
+        "detected": 1,
+        "missing": 1,
+        "extra": 0
+      },
+      "left": {
+        "expected": 1,
+        "detected": 0,
+        "missing": 1,
+        "extra": 0
+      },
+      "right": {
+        "expected": 1,
+        "detected": 0,
+        "missing": 1,
+        "extra": 0
+      },
+      "front_right": {
+        "expected": 2,
+        "detected": 0,
+        "missing": 2,
+        "extra": 0
+      }
+    },
+    "robust": {
+      "front": {
+        "expected": 2,
+        "detected": 2,
+        "missing": 0,
+        "extra": 0
+      },
+      "front_left": {
+        "expected": 2,
+        "detected": 2,
+        "missing": 0,
+        "extra": 0
+      },
+      "left": {
+        "expected": 1,
+        "detected": 0,
+        "missing": 1,
+        "extra": 0
+      },
+      "right": {
+        "expected": 1,
+        "detected": 0,
+        "missing": 1,
+        "extra": 0
+      },
+      "front_right": {
+        "expected": 2,
+        "detected": 2,
+        "missing": 0,
+        "extra": 0
+      }
+    }
+  }
+}

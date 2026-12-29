@@ -360,6 +360,10 @@ def test_projection_review_reports_only_known_reasons(studio, variant):
     job = c.get(endpoint).json()
     assert not job[f"{variant}_available"]
     assert "2 de 3" in job[f"{variant}_note"]
+    if variant == "parallel":
+        report.write_text(json.dumps(dict(reason="eyes", level=2)))
+        note = c.get(endpoint).json()["parallel_note"]
+        assert "olhos" in note and "3 de 3" in note
     for invalid in (
         '{"reason":"private","level":0}',
         '{"reason":"views","level":true}',

@@ -33,6 +33,7 @@ A meta cobre as fases 1 a 3. O serviço continua local. A abertura para usuário
 - [x] [Inspeção de olhos desenhados](VALIDACAO-BETA.md#inspeção-de-olhos-desenhados) em cinco vistas sem exigir ombros visíveis. Comparação privada dos recortes do original com a referência.
 - [x] [Separar divergência entre as vistas e falta de encaixe na malha](VALIDACAO-BETA.md#posição-tridimensional-dos-olhos). Medir três estratégias de profundidade nos três níveis de detalhe.
 - [x] [Recalibrar as câmeras pela silhueta](VALIDACAO-BETA.md#calibração-pela-silhueta) sem usar os olhos e comparar o efeito da repintura nas câmeras iniciais, intermediárias e ajustadas.
+- [x] [Comparar aplicação única de cada olho](VALIDACAO-BETA.md#aplicação-única-dos-olhos) com e sem ajuste de profundidade. Bloquear regressões detectáveis de traços na pintura paralela.
 - [ ] Preservar a convexidade das bochechas e o contorno de cada vista ao alinhar a superfície. Separar o alinhamento global da posição local das marcas antes de repintar.
 - [ ] Distinguir têmporas, sobrancelhas e acessórios antes de ajustar a profundidade. Confirmar um ponto de superfície por olho nas vistas em que ele é visível antes de eliminar marcas. Verificar resíduos nas armas e roupas à altura dos ombros.
 - [ ] Preservar contornos e olhos durante a remoção das marcas. Conferir a convexidade de perfil, a consistência visual entre níveis de detalhe e focinhos sem par frontal confirmado.

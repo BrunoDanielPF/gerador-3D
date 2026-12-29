@@ -1,0 +1,227 @@
+{
+  "capy": {
+    "parallel": {
+      "front": {
+        "overlap": 0.0,
+        "missing": 68,
+        "extra": 60
+      },
+      "front_left": {
+        "overlap": 0.2586,
+        "missing": 27,
+        "extra": 16
+      },
+      "left": {
+        "overlap": 0.88,
+        "missing": 1,
+        "extra": 5
+      },
+      "right": {
+        "overlap": 0.8571,
+        "missing": 3,
+        "extra": 4
+      },
+      "front_right": {
+        "overlap": 0.0,
+        "missing": 42,
+        "extra": 26
+      }
+    },
+    "robust": {
+      "front": {
+        "overlap": 0.0,
+        "missing": 68,
+        "extra": 73
+      },
+      "front_left": {
+        "overlap": 0.2586,
+        "missing": 27,
+        "extra": 16
+      },
+      "left": {
+        "overlap": 0.0,
+        "missing": 45,
+        "extra": 21
+      },
+      "right": {
+        "overlap": 0.0,
+        "missing": 45,
+        "extra": 31
+      },
+      "front_right": {
+        "overlap": 0.75,
+        "missing": 9,
+        "extra": 2
+      }
+    },
+    "combined": {
+      "front": {
+        "overlap": 0.2061,
+        "missing": 41,
+        "extra": 63
+      },
+      "front_left": {
+        "overlap": 0.043,
+        "missing": 38,
+        "extra": 51
+      },
+      "left": {
+        "overlap": 0.3269,
+        "missing": 28,
+        "extra": 7
+      },
+      "right": {
+        "overlap": 0.169,
+        "missing": 33,
+        "extra": 26
+      },
+      "front_right": {
+        "overlap": 0.0,
+        "missing": 42,
+        "extra": 58
+      }
+    }
+  },
+  "cat": {
+    "parallel": {
+      "front": {
+        "overlap": 0.3724,
+        "missing": 154,
+        "extra": 87
+      },
+      "front_left": {
+        "overlap": 0.1816,
+        "missing": 213,
+        "extra": 143
+      },
+      "left": {
+        "overlap": 0.6213,
+        "missing": 33,
+        "extra": 31
+      },
+      "right": {
+        "overlap": 0.4811,
+        "missing": 46,
+        "extra": 50
+      },
+      "front_right": {
+        "overlap": 0.1818,
+        "missing": 175,
+        "extra": 131
+      }
+    },
+    "robust": {
+      "front": {
+        "overlap": 0.2289,
+        "missing": 202,
+        "extra": 118
+      },
+      "front_left": {
+        "overlap": 0.0455,
+        "missing": 272,
+        "extra": 148
+      },
+      "left": {
+        "overlap": 0.2909,
+        "missing": 90,
+        "extra": 27
+      },
+      "right": {
+        "overlap": 0.2486,
+        "missing": 91,
+        "extra": 42
+      },
+      "front_right": {
+        "overlap": 0.0497,
+        "missing": 225,
+        "extra": 119
+      }
+    },
+    "combined": {
+      "front": {
+        "overlap": 0.2528,
+        "missing": 186,
+        "extra": 142
+      },
+      "front_left": {
+        "overlap": 0.0802,
+        "missing": 256,
+        "extra": 157
+      },
+      "left": {
+        "overlap": 0.0517,
+        "missing": 126,
+        "extra": 94
+      },
+      "right": {
+        "overlap": 0.0542,
+        "missing": 126,
+        "extra": 31
+      },
+      "front_right": {
+        "overlap": 0.1102,
+        "missing": 204,
+        "extra": 111
+      }
+    }
+  },
+  "fisher": {
+    "parallel": {
+      "front": {
+        "overlap": 0.7711,
+        "missing": 32,
+        "extra": 14
+      },
+      "front_left": {
+        "overlap": 0.2263,
+        "missing": 154,
+        "extra": 99
+      },
+      "left": {
+        "overlap": 0.4538,
+        "missing": 8,
+        "extra": 57
+      },
+      "right": {
+        "overlap": 0.1711,
+        "missing": 21,
+        "extra": 105
+      },
+      "front_right": {
+        "overlap": 0.1667,
+        "missing": 150,
+        "extra": 115
+      }
+    },
+    "robust": {
+      "front": {
+        "overlap": 0.7526,
+        "missing": 44,
+        "extra": 3
+      },
+      "front_left": {
+        "overlap": 0.1863,
+        "missing": 168,
+        "extra": 94
+      },
+      "left": {
+        "overlap": 0.2627,
+        "missing": 31,
+        "extra": 56
+      },
+      "right": {
+        "overlap": 0.1711,
+        "missing": 21,
+        "extra": 105
+      },
+      "front_right": {
+        "overlap": 0.1792,
+        "missing": 146,
+        "extra": 115
+      }
+    }
+  },
+  "chest": {
+    "skip": "unrecognized"
+  }
+}

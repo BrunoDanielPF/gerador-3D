@@ -9,6 +9,9 @@ from app.texturing import SurfaceRenderer
 from .diagonal_fill import parallel_cameras, project
 from .mark_owner import marks, tiny_pairs
 from .detail_guard import trial
+from .drawn_eyes import detect, references
+from .eye_matches import check
+from .silhouette import align
 
 
 def footprint(ref, paint, valid):
@@ -85,7 +88,9 @@ def level(folder, stem, rejection=None):
 
     mesh = load_paint_mesh(folder / (stem + ".glb"))
     old = mesh.visual.material.baseColorTexture.convert("RGB")
-    cameras = parallel_cameras(mesh, folder)
+    transforms = {}
+    fitted = align(mesh, folder, 512, transforms=transforms)
+    cameras = parallel_cameras(mesh, folder, fitted=fitted)
     with Image.open(folder / "diagnostics" / (stem + "-conflicts.png")) as im:
         variants, stats = project(
             mesh, cameras, np.asarray(im.convert("RGB")), spread=True
@@ -104,11 +109,19 @@ def level(folder, stem, rejection=None):
     )
     if not trial(scores):
         return reject("views")
+    eyes = detect(references(folder)) or {}
+    eye_checks = {}
     renderer = SurfaceRenderer(mesh, uv_pass=True)
     changes = []
     try:
         for role, (_, _, matrix) in cameras.items():
             coords = renderer.render(matrix, 512, positions=True)
+            if role in eyes:
+                ok, eye_checks[role] = check(
+                    refs[role], coords, [old, new], eyes[role], transforms[role]
+                )
+                if not ok:
+                    return reject("eyes")
             changes.extend(check_marks(refs[role], coords, [old, new]))
     finally:
         renderer.close()
@@ -116,6 +129,7 @@ def level(folder, stem, rejection=None):
         return reject("marks")
     stats.update(
         selected="parallel",
+        eye_checks=eye_checks,
         mark_deltas=changes,
         scores=dict(
             original=scores["original"].tolist(), parallel=scores["detail"].tolist()

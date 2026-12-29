@@ -460,6 +460,7 @@ def build(home=HOME, *, run_queue=True):
                             "coverage": "Há regiões sem cobertura suficiente",
                             "views": "A comparação de cor e contornos não atingiu o mínimo nas oito vistas",
                             "marks": "A verificação de detalhes de contraste não passou",
+                            "eyes": "A pintura alternativa aumentou os traços ausentes ou extras na região dos olhos",
                         }
                         if type(info["level"]) is int and info["level"] in (0, 1, 2):
                             job["parallel_note"] = (

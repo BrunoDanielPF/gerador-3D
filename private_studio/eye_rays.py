@@ -41,7 +41,7 @@ def minimax(targets, matrices):
     return fit.x[:3], float(fit.fun)
 
 
-def surface(targets, matrices, depths):
+def surface(targets, matrices, depths, *, robust=False):
     # Search the frontal surface, including pixels outside the desired stroke.
     front = depths["front"]
     y, x = np.nonzero(front[:, :, 3] > 0.5)
@@ -71,7 +71,12 @@ def surface(targets, matrices, depths):
             for r, (c, h) in targets.items()
         ]
     )
-    idx = np.argmin(costs.max(0))
+    if robust:
+        # Let one displaced or partially occluded profile lose influence.
+        weights = np.array([2 if r == "front" else 1 for r in targets])
+        idx = np.argmin(weights @ np.log1p(costs**2))
+    else:
+        idx = np.argmin(costs.max(0))
     return xyz[idx], float(costs[:, idx].max())
 
 

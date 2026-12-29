@@ -1191,3 +1191,21 @@ A [comparação de texturas](experimentos/pose-paint.json) mantém a geometria, 
 Cada textura apresenta menor erro médio de cor quando avaliada com as câmeras que a produziram. A câmera intermediária revela perda de correspondência dos olhos nos três personagens. Persistem marcas duplicadas nas diagonais. O estúdio incorpora somente a comparação de silhuetas no modelo original. O reenquadramento não modifica o GLB, os níveis reduzidos ou a animação.
 
 Com os controles locais v1 e os quatro pacotes de ilustrações, executar em ordem os scripts Python `scripts/beta_drawn_eyes.py`, `scripts/beta_alpha_pose.py`, `scripts/beta_pose_paint.py` e `scripts/beta_pose_compare.py`. O painel `data/experiments/alpha-pose/comparison.png` mostra frente e diagonal esquerda na câmera intermediária.
+
+## Aplicação única dos olhos
+
+A [comparação de posicionamento](experimentos/eye-placement.json) parte da projeção paralela. O ensaio remove os traços detectados nas vistas de origem por preenchimento local e projeta cada traço frontal em uma região visível da malha. A máscara é extraída do componente escuro original. As alternativas usam o menor desvio máximo nas câmeras originais, o mesmo ajuste nas recalibradas ou um ajuste com peso duplo na frente e influência reduzida dos desvios extremos. O último usa projeção frontal para os pontos verticais e diagonal para os arcos.
+
+A [comparação com profundidade](experimentos/eye-combined.json) aplica o deslocamento contínuo da região ocular antes de posicionar os traços. As câmeras de medição permanecem fixas após a reabertura dos GLBs. A tabela mostra a sobreposição média de pixels escuros em cinco recortes do modelo principal. Valores maiores indicam coincidência de mais pixels e podem incluir marcas próximas.
+
+| Controle | Oito vistas | Aplicação única com peso frontal | Aplicação única com profundidade |
+|---|---:|---:|---:|
+| Capivara | 0,3991 | 0,2017 | 0,1490 |
+| Gato | 0,3676 | 0,1727 | 0,1098 |
+| Pescador | 0,3578 | 0,3104 | Vistas incompatíveis |
+
+A aplicação única elimina cópias visíveis na diagonal esquerda da capivara e no perfil esquerdo do gato, mas desloca os olhos. A profundidade melhora a leitura frontal da capivara e deforma a região ao redor do focinho. O pescador perde o olho de perfil. O baú fica fora da intervenção. As variantes permanecem restritas ao ensaio.
+
+A [verificação de traços](experimentos/eye-matches.json) mede separadamente as marcas reconhecíveis. Cada recorte busca o traço da referência em três larguras e compara os candidatos por sobreposição normalizada. O pareamento usa uma atribuição única por marca. A própria referência precisa passar na contagem antes de habilitar a verificação. As 22 marcas das 15 vistas passaram nesse controle interno. A comparação direta entre os GLBs original e paralelo sinalizou perda de correspondências na frente e nas duas diagonais do gato. Marcas deformadas podem deixar de ser reconhecidas mesmo quando ainda estão visíveis. A regra bloqueia apenas aumentos detectados de ausências ou excessos, em conjunto com os demais critérios do estúdio. A primeira rodada v1 permanece inalterada.
+
+Após os ensaios de olhos desenhados e posição tridimensional, executar em ordem os scripts Python `scripts/beta_eye_clean.py`, `scripts/beta_eye_placement.py`, `scripts/beta_eye_combined.py` e `scripts/beta_eye_matches.py`. Os painéis locais ficam em `data/experiments/eye-placement/comparison.png` e `data/experiments/eye-placement/combined.png`.
