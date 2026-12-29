@@ -181,6 +181,15 @@ def strokes(clean, frame):
     )
 
 
+def center_error(expected, seen):
+    if len(expected) != len(seen) or not seen:
+        return None
+    target = np.asarray(expected, float)
+    actual = np.array([s["center"] for s in seen])
+    delta = target[np.argsort(target[:, 0])] - actual[np.argsort(actual[:, 0])]
+    return float(np.linalg.norm(delta, axis=1).mean())
+
+
 def confirmed(rows, group, blank, revised):
     if len(rows) != 5 or len(blank) != 5 or len(revised) != 5:
         return False
@@ -243,9 +252,14 @@ def alternative(mesh, folder, group, fixed, rows, clean):
     )
     if not confirmed(rows, group, blank, revised):
         return None
+    errors = {}
+    for (role, _, _, _), clear, frame in zip(rows, blank, revised, strict=True):
+        scale, offset = t[role]
+        targets = [np.asarray(item["center"]) * scale + offset for item in group[role]]
+        errors[role] = center_error(targets, strokes(clear, frame))
     old = np.array(mesh.visual.material.baseColorTexture.convert("RGB"))
     with TemporaryDirectory(dir=folder.parent) as tmp:
         stage = Path(tmp)
         update(folder, stage, "model.glb", old, tex)
         (stage / "model.glb").replace(folder / "eye-alternative.glb")
-    return revised
+    return revised, errors

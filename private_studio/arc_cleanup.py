@@ -220,8 +220,10 @@ def review(folder, group, output):
     except Exception:
         logging.exception("Eye alternative unavailable")
         revised = None
+    errors = {}
     if revised:
-        versions.append(revised)
+        images, errors = revised
+        versions.append(images)
         titles.append("Reposicionado")
     width = 280 * len(versions)
     sheet = Image.new("RGB", (width, 1060), "#eef3f7")
@@ -236,6 +238,11 @@ def review(folder, group, output):
     for i, title in enumerate(
         ["Frente", "Frente ¾ E", "Lateral E", "Lateral D", "Frente ¾ D"]
     ):
+        if errors:
+            error = errors[rows[i][0]]
+            title += f"   ·   Última coluna, desvio médio de {error:.1f} px em 512 px".replace(
+                ".", ","
+            )
         boxes = rows[i][3]
         u, v = np.rint(np.mean(boxes[:, :2] + boxes[:, 2:] / 2, axis=0)).astype(int)
         draw.text(
@@ -251,4 +258,4 @@ def review(folder, group, output):
     temp = output.with_suffix(".tmp")
     sheet.save(temp, format="PNG")
     temp.replace(output)
-    return dict(centers=info)
+    return dict(centers=info, eye_error_px_512=errors)

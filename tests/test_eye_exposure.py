@@ -53,3 +53,12 @@ def test_rejects_partial_or_displaced_replacement():
         assert not confirmed(rows, group, blank, frames[:-1] + [bad])
     assert not confirmed(rows, group, blank, [trace([3, 85])] + frames[1:])
     assert not strokes(pair, pair)
+
+
+def test_center_error_pairs_by_side_and_refuses_missing_strokes():
+    from private_studio.eye_exposure import center_error
+
+    seen = [dict(center=[13, 14]), dict(center=[50, 10])]
+    assert center_error([[50, 10], [10, 10]], seen) == 2.5
+    assert center_error([[10, 10]], seen) is None
+    assert center_error([], []) is None

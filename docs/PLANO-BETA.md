@@ -37,6 +37,7 @@ A meta cobre as fases 1 a 3. O serviço continua local. A abertura para usuário
 - [x] [Medir o deslocamento do focinho e as depressões nas bochechas](VALIDACAO-BETA.md#controle-de-profundidade-do-focinho) com câmeras fixas. Calcular um limite de deslocamento comum aos três níveis e conferir os GLBs no Godot.
 - [x] [Isolar dois pares de arcos na textura original](VALIDACAO-BETA.md#remoção-de-arcos-duplicados-na-textura-original), comparar as remoções no estúdio e conferir as variantes nos três níveis de detalhe no Godot.
 - [x] [Medir a exposição de um traço por olho](VALIDACAO-BETA.md#visibilidade-dos-olhos-reposicionados) em oito ângulos e oferecer um GLB separado para inspeção no estúdio privado.
+- [x] [Medir o desvio dos centros dos olhos em cinco ângulos](VALIDACAO-BETA.md#posição-dos-olhos-e-volume-facial) no painel e comparar profundidade isolada e ajuste conjunto no Godot.
 - [ ] Medir o deslocamento dos olhos em relação às bochechas, focinho e orelhas em cada perfil. Verificar quando o olho aparece na referência traseira oblíqua antes de penalizar a exposição. Manter a pintura original como padrão.
 - [ ] Distinguir têmporas, sobrancelhas e acessórios antes de ajustar a profundidade. Confirmar um ponto de superfície por olho nas vistas em que ele é visível antes de eliminar marcas. Verificar resíduos nas armas e roupas à altura dos ombros.
 - [ ] Preservar contornos e olhos durante a remoção das marcas. Conferir a convexidade de perfil, a consistência visual entre níveis de detalhe e focinhos sem par frontal confirmado.

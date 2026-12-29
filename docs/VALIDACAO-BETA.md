@@ -1269,3 +1269,26 @@ Cada coluna reúne cinco direções por nível, com frente, diagonais frontais e
 As medidas cobrem a região interna comum. A silhueta permaneceu idêntica em todas as comparações. As mudanças médias são pequenas. No perfil do gato o olho ainda fica próximo ao nariz. Na capivara há uma emenda na testa e o focinho permanece alongado. O estúdio mantém o pacote original e oferece a última estratégia em um arquivo separado apenas quando confirma a duplicação frontal e a nova contagem nas cinco vistas. Os pixels das texturas principais exportadas pelo painel coincidiram com os das propostas avaliadas. O pescador e o baú ficaram sem proposta.
 
 Para reproduzir com os controles locais, executar `scripts/beta_arc_cleanup.py`, `scripts/beta_exposure.py` e `scripts/beta_exposure_review.py` nessa ordem com o Python do projeto e o Godot de avaliação. [Dados por ângulo](experimentos/eye-exposure.json). Os painéis locais ficam em `data/experiments/eye-exposure/comparison.png` e `mobile.png`. As 30 medições são observações repetidas de dois modelos de desenvolvimento e não alteram a fase 2.
+
+## Posição dos olhos e volume facial
+
+O painel privado mede a distância euclidiana entre o centro de cada traço da coluna Reposicionado e o centro do traço correspondente na referência alinhada. Os pares seguem a ordem horizontal. A média por direção utiliza o quadro completo de 512 × 512 pixels antes de ampliar os recortes. No modelo principal da capivara, o desvio varia de 24,6 px de frente a 53,0 px no perfil direito. No gato varia de 12,3 px de frente a 37,7 px no perfil esquerdo. A câmera aproximada e as diferenças entre ilustrações também contribuem para o erro.
+
+### Ensaio de geometria
+
+O ensaio usa as mesmas texturas e coordenadas UV da coluna Reposicionado. A partir dos dois pontos de superfície, o ajuste por mínimos quadrados estima deslocamentos comuns em altura e profundidade e deslocamentos simétricos em largura. A influência diminui em direção ao pescoço e à nuca. Os três níveis de cada modelo usam a mesma fração da correção estimada, limitada pela variação de área e orientação dos triângulos. A capivara admite 30% e o gato 40% na grade avaliada. As normais e tangentes acompanham a deformação. O teste de pintura no Godot desativa a iluminação e não avalia o acabamento sob luz dinâmica.
+
+| Modelo e variante | Desvio médio em px ↓ | Sobreposição de silhueta ↑ | Erro de cor ↓ | Vistas com piora de cor |
+|---|---:|---:|---:|---:|
+| Capivara, pintura | 48,46 | 0,87751 | 53,263 | — |
+| Capivara, profundidade | 38,49 | 0,88213 | 53,154 | 3/24 |
+| Capivara, conjunto | 34,56 | 0,88394 | 53,296 | 14/24 |
+| Gato, pintura | 32,06 | 0,88724 | 54,556 | — |
+| Gato, profundidade | 20,85 | 0,88840 | 54,542 | 15/24 |
+| Gato, conjunto | 19,54 | 0,88866 | 54,450 | 12/24 |
+
+O Godot usa quadros de 768 × 768 e enquadramento próprio. A referência fica fixa pelo alinhamento da variante de pintura. O desvio compara cinco vistas em três níveis por personagem. Os dois ajustes reduziram a distância em todas as 30 medições. A silhueta usa a interseção dividida pela união das máscaras. A cor considera somente a área interna comum às três variantes e à referência. Essas duas métricas incluem as oito vistas. A mudança de máscara comum impede comparar diretamente os erros de cor com o ensaio anterior.
+
+O ajuste conjunto expôs um traço na diagonal traseira direita da capivara principal, sem anotação para confirmar a posição. A emenda na testa e a distância entre olho e focinho ainda requerem revisão. As regressões por vista impedem promover a deformação a padrão. O pescador e o baú não apresentaram pares de arcos elegíveis. Esta comparação não gera aprovações na fase 2.
+
+Após o ensaio de visibilidade, executar `python scripts/beta_eye_volume.py` e `python scripts/beta_eye_volume_review.py`. [Medições e limites por nível](experimentos/eye-volume.json). A comparação visual fica em `data/experiments/eye-volume/comparison.png`.

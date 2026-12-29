@@ -31,6 +31,12 @@ METHODS = ["shift", "stretch"]
 
 
 def export(src, dest, rows, params, stretch):
+    return export_field(
+        src, dest, lambda mesh: warp(mesh.vertices, mesh.bounds, rows, params, stretch)
+    )
+
+
+def export_field(src, dest, field, transport=None):
     mesh = load_paint_mesh(src)
     doc = gl.GLTF2.load(str(src))
     if (
@@ -41,22 +47,30 @@ def export(src, dest, rows, params, stretch):
     ):
         raise ValueError("Static mesh only")
     attr = doc.meshes[0].primitives[0].attributes
-    if attr.TANGENT is not None or attr.NORMAL is None:
+    if (attr.TANGENT is not None and transport is None) or attr.NORMAL is None:
         raise ValueError("Unexpected shading")
     raw = bytearray(doc.binary_blob())
     points = array(doc, raw, attr.POSITION, "<f4", 3)
     if not np.array_equal(points, mesh.vertices):
         raise ValueError("Transformed coordinates")
-    result = warp(mesh.vertices, mesh.bounds, rows, params, stretch).astype("f")
+    result = field(mesh).astype("f")
     quality = validate(mesh.vertices, result, mesh.faces)
     moved = np.any(result != points, axis=1)
     points[:] = result
     acc = doc.accessors[attr.POSITION]
     acc.min, acc.max = points.min(0).tolist(), points.max(0).tolist()
     normals = array(doc, raw, attr.NORMAL, "<f4", 3)
-    mesh.vertices = result
-    adjacent = np.unique(mesh.faces[moved[mesh.faces].any(1)])
-    normals[adjacent] = mesh.vertex_normals[adjacent]
+    if transport is None:
+        mesh.vertices = result
+        adjacent = np.unique(mesh.faces[moved[mesh.faces].any(1)])
+        normals[adjacent] = mesh.vertex_normals[adjacent]
+    else:
+        tangents = (
+            array(doc, raw, attr.TANGENT, "<f4", 4)
+            if attr.TANGENT is not None
+            else None
+        )
+        transport(mesh.vertices, normals, tangents, moved)
     doc.set_binary_blob(bytes(raw))
     doc.save_binary(str(dest))
     check = load_paint_mesh(dest)
