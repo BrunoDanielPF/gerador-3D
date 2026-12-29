@@ -1,0 +1,1912 @@
+[
+  {
+    "path": "docs/images/adaptive/capy.jpg",
+    "sha256": "bb87bed6f402317161bb2930ffc43314180914db04b6d3a3bd55fcb68573d878",
+    "readme": false
+  },
+  {
+    "path": "docs/images/adaptive/cat.jpg",
+    "sha256": "a1cdf69ed9cfd7df99321b53bf5cad3f50204f9cdf2b51cc3e3570a55d787982",
+    "readme": false
+  },
+  {
+    "path": "docs/images/adaptive/chest.jpg",
+    "sha256": "b5e1314de10ff8a19dae0b18af06ec3c68d25f3b83f6cfcecf3d9ee61b1b6cd1",
+    "readme": false
+  },
+  {
+    "path": "docs/images/adaptive/compare.png",
+    "sha256": "983f519d5e4702a58b3d228e7f0ea391f705fe4d8d7431cb1c7c750173815548",
+    "readme": false
+  },
+  {
+    "path": "docs/images/adaptive/fisher.jpg",
+    "sha256": "2896125bb347395f36080634c50ad7dc14499220d15531ed34b37ab4a0be4eab",
+    "readme": false
+  },
+  {
+    "path": "docs/images/adaptive/godot.jpg",
+    "sha256": "a53f187b8c9b49b726888182ce4abcccbd43db5efa7d10909048b8e59932ca77",
+    "readme": false
+  },
+  {
+    "path": "docs/images/amostra-beta.png",
+    "sha256": "8ccc35c1363cffd1d33b34408b01554fb11afd203a184f856ecebc3593e24d28",
+    "readme": false
+  },
+  {
+    "path": "docs/images/articulation/android.jpg",
+    "sha256": "e18c1a108b3dd09e82bbf386a20482195e1a525e284fd40f86d052e24fc61da2",
+    "readme": false
+  },
+  {
+    "path": "docs/images/articulation/block.png",
+    "sha256": "3a231f9d5c6cccac263c6d5c2485a227c447982e323e295f958346ed4b03d833",
+    "readme": false
+  },
+  {
+    "path": "docs/images/articulation/coffer.png",
+    "sha256": "89a4411ff064b9701543d6c8f891060b691c4fc1b5140355621dbfa0356cbb56",
+    "readme": false
+  },
+  {
+    "path": "docs/images/articulation/features.png",
+    "sha256": "7bed5e7c3fb18e69cd1234d64dfa7553fdac06043c82803f0d41dea3b6b42eda",
+    "readme": false
+  },
+  {
+    "path": "docs/images/atlas-centers/capy.jpg",
+    "sha256": "7530f15c9415658683a27aa868bc237858848580bf7aa8ea2cd702c1aae3af27",
+    "readme": false
+  },
+  {
+    "path": "docs/images/atlas-centers/cat.jpg",
+    "sha256": "8ca01eb54cc7e183419ae9e8e6d111f957b89a6a65df366933664d51c8f3f1e9",
+    "readme": false
+  },
+  {
+    "path": "docs/images/atlas-centers/chest.jpg",
+    "sha256": "32b5be1820a7e54816c19f4c675e1141d7eeac418868a1c844a9b3bcfec82601",
+    "readme": false
+  },
+  {
+    "path": "docs/images/atlas-centers/fisher.jpg",
+    "sha256": "1c70837e4aa5c4747ab5b5aabd9943b734f0071aa1a40c4b3581683bff3afb0e",
+    "readme": false
+  },
+  {
+    "path": "docs/images/audit/alignment.jpg",
+    "sha256": "2d97176f0ce8a718e372e31be596c2c1671e9db76627dbbb6f164303f48ceb7e",
+    "readme": false
+  },
+  {
+    "path": "docs/images/audit/capy.jpg",
+    "sha256": "28a7c8922389f013c7c2f0b705198da5b153d4d16302ee6b6c716b9eed829645",
+    "readme": false
+  },
+  {
+    "path": "docs/images/audit/cat.jpg",
+    "sha256": "3b0166846f5da6b96bee9fe797a891f6a54355824f7733c29aba003073217b99",
+    "readme": false
+  },
+  {
+    "path": "docs/images/audit/chest.jpg",
+    "sha256": "270a6be71f0980b5b412c973c448b4cbd57fc5d78e94f75a7c5654a80f353b60",
+    "readme": false
+  },
+  {
+    "path": "docs/images/audit/compare.jpg",
+    "sha256": "77c06d699af125dc855d6934348e898fbbdc0dc48560c970b746c43ae168d0c0",
+    "readme": false
+  },
+  {
+    "path": "docs/images/audit/fisher.jpg",
+    "sha256": "76d76e0a20c3765fd51ffc110d21e06895d6d548be1a804177e464379a798cca",
+    "readme": false
+  },
+  {
+    "path": "docs/images/audit/godot.jpg",
+    "sha256": "40dedbfee6776ec1a41c2219ceeaa56aaa6564af85477398aa314fa7623f1f5e",
+    "readme": false
+  },
+  {
+    "path": "docs/images/beta-carro-01.png",
+    "sha256": "2f179f493e165eee3aa7fce70809afcd2c439b74f3fc0def901b7a9456276688",
+    "readme": false
+  },
+  {
+    "path": "docs/images/beta-carro.gif",
+    "sha256": "4cf3ce87e9a5111a7a5439a4f9fdbe4a6e12453476caaee8850d44579c85244c",
+    "readme": false
+  },
+  {
+    "path": "docs/images/beta-difusao.png",
+    "sha256": "55095c8b886195a03ea0b08f84d253fa34198683a79b9d03dc97b96a8504f765",
+    "readme": false
+  },
+  {
+    "path": "docs/images/beta-humano-01.png",
+    "sha256": "66772bf14fcdf2b663ad39f23d319e81343aa1e3b2cc17f5ac7e736b334d55d6",
+    "readme": false
+  },
+  {
+    "path": "docs/images/beta-pescoco.gif",
+    "sha256": "bfa0bc89ae44ae750dbeb37a85ea6f0655b4c022a82046f8ade840a5769061c9",
+    "readme": false
+  },
+  {
+    "path": "docs/images/beta-superficie.png",
+    "sha256": "f61b6303fbfca15fdd7dbcc34ec8fbce3afefa6467bc0cbe4ff8433cac7234bf",
+    "readme": false
+  },
+  {
+    "path": "docs/images/beta-vaca-01.png",
+    "sha256": "1c5997617afd93225b31cab52e5666e3fb1d2c884e4e1aa6695dc1b54bf5186b",
+    "readme": false
+  },
+  {
+    "path": "docs/images/camera-frames/capy-known-parallel.webp",
+    "sha256": "aa42f800f8409aeafe2838b8202e64129168adbe862ae1715a865f9af1fe88b0",
+    "readme": false
+  },
+  {
+    "path": "docs/images/camera-frames/capy-known-perspective.webp",
+    "sha256": "ea3eb28bc027fe76d56e6fcf10ad9b65a0a67c67acfcc1ff845a7736bb1efa6d",
+    "readme": false
+  },
+  {
+    "path": "docs/images/camera-frames/capy-original.webp",
+    "sha256": "f4d8be8ed6396e6f9ca8af80fc93574467520f93e5ce5687cbcac9353168d9fc",
+    "readme": false
+  },
+  {
+    "path": "docs/images/camera-frames/capy-restored.webp",
+    "sha256": "73c1ae28dd6b066d64f33ae04c134fcfca810df077f6722e73249d2ca6ce4a3a",
+    "readme": false
+  },
+  {
+    "path": "docs/images/camera-frames/cat-known-parallel.webp",
+    "sha256": "5976da5fea8acf538a301a434091d40156c2b5c738b5ba279a3abc246284f3c2",
+    "readme": false
+  },
+  {
+    "path": "docs/images/camera-frames/cat-known-perspective.webp",
+    "sha256": "6e2cb60636387b52dd156aee53d4390c11b70be7d1664c958cbc78854d5233af",
+    "readme": false
+  },
+  {
+    "path": "docs/images/camera-frames/cat-original.webp",
+    "sha256": "ca759387f624b4ae54ecefaf3f4b139087f7261907c3ac904abd97b907faa495",
+    "readme": false
+  },
+  {
+    "path": "docs/images/camera-frames/cat-restored.webp",
+    "sha256": "422b3042f6eb2d311050a3eba05c96163a8f6fe4f18879e771b59981272fef3e",
+    "readme": false
+  },
+  {
+    "path": "docs/images/camera-frames/chest-known-parallel.webp",
+    "sha256": "0a51f6278eddc9a4b3fc9c55f6ef8b164ce5f4e32565978c72ef0a9b14cd8dfb",
+    "readme": false
+  },
+  {
+    "path": "docs/images/camera-frames/chest-known-perspective.webp",
+    "sha256": "1d74a3fc7324179a39e3c732028377702baef1aa504738900afe6f6503cf910e",
+    "readme": false
+  },
+  {
+    "path": "docs/images/camera-frames/chest-original.webp",
+    "sha256": "4c59651de819c24550ec34ec31c8a9ff30019e60fce8f73987ffa55d95464fac",
+    "readme": false
+  },
+  {
+    "path": "docs/images/camera-frames/chest-restored.webp",
+    "sha256": "b694e0cbe2fd1a5de074af52b8e46455e277d8f9661218d08d201c67dfc87202",
+    "readme": false
+  },
+  {
+    "path": "docs/images/camera-frames/fisher-known-parallel.webp",
+    "sha256": "bc362ab188aad0d3d3368aceef22b79fac89a2ce82e7809860d2568cafe07bd2",
+    "readme": false
+  },
+  {
+    "path": "docs/images/camera-frames/fisher-known-perspective.webp",
+    "sha256": "97029c3c95e041940edfe0a1d9719bbfac5eefe6d8885bb55e6e560b7ff98aad",
+    "readme": false
+  },
+  {
+    "path": "docs/images/camera-frames/fisher-original.webp",
+    "sha256": "151837b70061ca19e25d0c1ac5bced21ccdee46cbb7cedfafdf6bb84ae5ae697",
+    "readme": false
+  },
+  {
+    "path": "docs/images/camera-frames/fisher-restored.webp",
+    "sha256": "fb0c321f0538cf068894cc198fca450618f997de152ae89da2528560a642b30e",
+    "readme": false
+  },
+  {
+    "path": "docs/images/cargo/capivara-rodas.gif",
+    "sha256": "3146e3552df9a076393ebf8b87c9f296664f8026ec8e3945fa747ec724f55d73",
+    "readme": true
+  },
+  {
+    "path": "docs/images/cargo/capivara.gif",
+    "sha256": "894024f60100217671eddcbcc03779809d71b664c99e91d42cfea4707bca5d8a",
+    "readme": true
+  },
+  {
+    "path": "docs/images/cargo/coelho.gif",
+    "sha256": "88836701605753539197f85a4ad70a3007144a9223152d996b8cb5eb0b846feb",
+    "readme": true
+  },
+  {
+    "path": "docs/images/cargo/eixos.png",
+    "sha256": "76e6ae63771a3a22e1d616a5498e2487da8862ee88e4a3f7c0070731d88747ff",
+    "readme": false
+  },
+  {
+    "path": "docs/images/cargo/gato-rodas.gif",
+    "sha256": "b78e6dc78ef844dec17302cea553c0c1dccb576b74481c30c5f59426942ff47a",
+    "readme": true
+  },
+  {
+    "path": "docs/images/cargo/gato.gif",
+    "sha256": "f62e81304af663ae8182004719ebe9352b4b74ace87d34eb4e48df5d1072f133",
+    "readme": true
+  },
+  {
+    "path": "docs/images/cargo/gestos.gif",
+    "sha256": "4ee449860cf3db5fffa4a7bb5837d8355bc7fa010fc5361cdf057dd8f64bcf09",
+    "readme": true
+  },
+  {
+    "path": "docs/images/cargo/gestos.png",
+    "sha256": "b25f3b4439d3d15797dea278a1b2c2c6614bd3d7dc01c1a98b09de079d7ada05",
+    "readme": false
+  },
+  {
+    "path": "docs/images/cargo/giro.gif",
+    "sha256": "a1de20f2cb85d8fd8c59eef7b6ee571a0621a7f7537eb813b9da06ba2191d816",
+    "readme": true
+  },
+  {
+    "path": "docs/images/cargo/pescador.gif",
+    "sha256": "ea9e13fd49e5373a662c792f1709fea544a3d30b0c0bc002bfccd87e67dc4a40",
+    "readme": true
+  },
+  {
+    "path": "docs/images/cargo/triciclo0.png",
+    "sha256": "a7df65bd578738a4719780b9460783ee36a8987a52373d086a5df938a55c1933",
+    "readme": false
+  },
+  {
+    "path": "docs/images/cargo/triciclo1.png",
+    "sha256": "c831a4dbf5f35aa514cbce1607129482c998987add5575401fc4d0f3783fc35f",
+    "readme": false
+  },
+  {
+    "path": "docs/images/cargo/urso.gif",
+    "sha256": "e323d5b0b71ab6ef1e37941f9b3e71c06f2ab6ba1c89695387ba7db9824f4eab",
+    "readme": true
+  },
+  {
+    "path": "docs/images/coherent-study/capy-canonical.webp",
+    "sha256": "248dfb4bb45abadc1322b20696e8d2a8475e27870138920d6d5b45c5389ba697",
+    "readme": false
+  },
+  {
+    "path": "docs/images/coherent-study/capy-geometry.webp",
+    "sha256": "3939990da6fbf75df85d0fb59684220924369cea0031e8a7da528d206d3de729",
+    "readme": false
+  },
+  {
+    "path": "docs/images/coherent-study/capy-identity-paint.webp",
+    "sha256": "dfced50b19062043ea7f183ab8c7dcb1fb31fe2ec62cc889f5eb83d77323580a",
+    "readme": false
+  },
+  {
+    "path": "docs/images/coherent-study/capy-paint.webp",
+    "sha256": "f0e1779abc91aec10c89cbda2b729540ddb5b8c4fd9a6972454b0b2ce5136491",
+    "readme": false
+  },
+  {
+    "path": "docs/images/coherent-study/cat-canonical.webp",
+    "sha256": "72a1dc9a65af8baba70df28c2f8591987c9a80ee5c00f3df9f90338d2b935841",
+    "readme": false
+  },
+  {
+    "path": "docs/images/coherent-study/cat-geometry.webp",
+    "sha256": "2f0145c1666a3f4e3d5e99c486f0a59b58af068a2205fa9e41140820bcad7971",
+    "readme": false
+  },
+  {
+    "path": "docs/images/coherent-study/cat-identity-paint.webp",
+    "sha256": "e113b62babdd46b85e6f1b4dabbdc70b2b0a1fd0590c8681572dacd1436e7063",
+    "readme": false
+  },
+  {
+    "path": "docs/images/coherent-study/cat-paint.webp",
+    "sha256": "6a22b0655cc0a4b1cf0977c412fcbf68e611b0824eea5160b0679f4422b3c6a8",
+    "readme": false
+  },
+  {
+    "path": "docs/images/coherent-study/chest-canonical.webp",
+    "sha256": "1df8fa6696c39663c1723d27acce8a7264a462f93b200fe7434131b3c0fbdc1a",
+    "readme": false
+  },
+  {
+    "path": "docs/images/coherent-study/chest-geometry.webp",
+    "sha256": "9ca632ee1486bee18f7b20fc8996a7f86f4adcfdc53ab0d6b132d3ff9f98b943",
+    "readme": false
+  },
+  {
+    "path": "docs/images/coherent-study/chest-identity-paint.webp",
+    "sha256": "d95fb58bbfaf957ae295f16e48ebda5f876b09fb2e27a4be2727c3c737d6cefc",
+    "readme": false
+  },
+  {
+    "path": "docs/images/coherent-study/chest-paint.webp",
+    "sha256": "f5873a62e9181afc2078cb5d30e117b2eae32de52a4b53c8aa96b45eb45e3fb7",
+    "readme": false
+  },
+  {
+    "path": "docs/images/coherent-study/fisher-canonical.webp",
+    "sha256": "6a167347e5fa5cffac823eac01a423b56303eed308311660d7ccc442d0e7abe3",
+    "readme": false
+  },
+  {
+    "path": "docs/images/coherent-study/fisher-geometry.webp",
+    "sha256": "0f01cfd36fb47e539b317e98cf63708c40db3d7e9e0bba51701b16ec2fc887ad",
+    "readme": false
+  },
+  {
+    "path": "docs/images/coherent-study/fisher-identity-paint.webp",
+    "sha256": "1a4a57248c7e0c5c9088f8db699f14847dcff5eb532b0fda6ca80b8cb5aee04a",
+    "readme": false
+  },
+  {
+    "path": "docs/images/coherent-study/fisher-paint.webp",
+    "sha256": "13706bda75f592d45542d6c529bea56e049a21309d134a80748106aa0c2bdd17",
+    "readme": false
+  },
+  {
+    "path": "docs/images/coherent-study/fisher-reference-sheet.webp",
+    "sha256": "e434a693e41c6f4b715ea67539885ba96448636df6d6bfe842a3ddd711a8c95f",
+    "readme": false
+  },
+  {
+    "path": "docs/images/coherent-study/reserved-robot.webp",
+    "sha256": "a1c9aba1cb92d791581de40415b60c725d6e7582cec385a3e4104257ece6e09b",
+    "readme": false
+  },
+  {
+    "path": "docs/images/coherent-study/reserved_robot-canonical.webp",
+    "sha256": "31860840164195e0b401cabeb2b423466e5d22e21b197e13db3fa8bdf91de882",
+    "readme": false
+  },
+  {
+    "path": "docs/images/component-contours/capy.webp",
+    "sha256": "dafac1f3f08ecc6f79ebab0146f5d5d3403c9b1945bf83ffab8036b471d4cd11",
+    "readme": false
+  },
+  {
+    "path": "docs/images/component-contours/chest.webp",
+    "sha256": "81c60c83b30982d4d3dbdbe2dcb98c7429b49da2d38743b4a1eda0136939d11b",
+    "readme": false
+  },
+  {
+    "path": "docs/images/component-contours/fisher.webp",
+    "sha256": "03705ce886badff8bd85107349886f050f33824b929fd0404607c2e4e55ef65c",
+    "readme": false
+  },
+  {
+    "path": "docs/images/component-depth/controls.png",
+    "sha256": "45a63bf088026837a171d512f7a45c5bcc05f57a0ed9f40188d3232fdc83eaf8",
+    "readme": false
+  },
+  {
+    "path": "docs/images/component-depth/drawings.png",
+    "sha256": "3ba39373bb78de19416e8a01edd8c9fca8f854cd2741b5a1507fcd801991155a",
+    "readme": false
+  },
+  {
+    "path": "docs/images/component-depth/fresh.png",
+    "sha256": "084040b1b3c9535d1ad44d85e0e92601b0d22fd1138da3dff96ea97f7a58305a",
+    "readme": false
+  },
+  {
+    "path": "docs/images/component-depth/prior.png",
+    "sha256": "f29606c8a67f42e7f738bbda72b5323ca73d8d42be31031b6f00ce4117c28ee2",
+    "readme": false
+  },
+  {
+    "path": "docs/images/component-sources/comparison.webp",
+    "sha256": "7ad56a145a7a5f122f0de445de7e39edc20f5546e4bdd7a87dbe8b57eadf8b30",
+    "readme": false
+  },
+  {
+    "path": "docs/images/component-sources/sources.webp",
+    "sha256": "8dd7c68111413b881b56c5bcff6726b47f16118b5e5b307a4c6e680417750751",
+    "readme": false
+  },
+  {
+    "path": "docs/images/depth-bands/capy-bands.webp",
+    "sha256": "30598f6ef7cf7dc8838437252699fc23fd8c0b0863d6a9ca7699078c9e5c3713",
+    "readme": false
+  },
+  {
+    "path": "docs/images/depth-bands/capy-dense.webp",
+    "sha256": "abd4755e3faa7af3ce80c518aa8a998941069a0bab6e44aefebc894a5d52612c",
+    "readme": false
+  },
+  {
+    "path": "docs/images/depth-bands/capy-guard.webp",
+    "sha256": "f17fba4e9c436b35b6a5dae298464a52a2e1bdbde2d878497c0fe2d68ff18907",
+    "readme": false
+  },
+  {
+    "path": "docs/images/depth-bands/cat-bands.webp",
+    "sha256": "6c288f33cf3f41e33287552a35c5621d370143272c2a6fbc3fa37e9a4a01bacf",
+    "readme": false
+  },
+  {
+    "path": "docs/images/depth-bands/cat-dense.webp",
+    "sha256": "a8098c154d23a0713d0373a4e8868ab874432c7818f8e9c5e5035f8267f0426c",
+    "readme": false
+  },
+  {
+    "path": "docs/images/depth-bands/cat-guard.webp",
+    "sha256": "8318a76e4c22eccac75534dfeb9ce47f08d50c3c2bb3ba28d97f9c114e59c3fe",
+    "readme": false
+  },
+  {
+    "path": "docs/images/depth-bands/chest-bands.webp",
+    "sha256": "dc274f042ba616f108aea9f479ff2ea65eae75e83ea02e199cf39bdd02e4833f",
+    "readme": false
+  },
+  {
+    "path": "docs/images/depth-bands/chest-dense.webp",
+    "sha256": "41ebe3fbea8a67c60c6fb179dc3c353a6e0fdb2eb0fff40824fcaffa17496199",
+    "readme": false
+  },
+  {
+    "path": "docs/images/depth-bands/chest-guard.webp",
+    "sha256": "c88ab76a7f634965b2b9b313cedff18f0838346fbfda4b9d8b166ae4a6e3c644",
+    "readme": false
+  },
+  {
+    "path": "docs/images/depth-bands/fisher-bands.webp",
+    "sha256": "a21fb9f320a65fd7a5cfc0371d2743aa0ec72424fa5581dfbfe54d95b23a27ce",
+    "readme": false
+  },
+  {
+    "path": "docs/images/depth-bands/fisher-dense.webp",
+    "sha256": "73b8426028eeafd1811080a26d86be3aff8041aa1c31b76d3b27e55f968066ec",
+    "readme": false
+  },
+  {
+    "path": "docs/images/depth-bands/fisher-guard.webp",
+    "sha256": "80bcbeae15e31ba85402ab4a5d94c367ac92eb4f290318ed24323485d1bbf375",
+    "readme": false
+  },
+  {
+    "path": "docs/images/diagonais.png",
+    "sha256": "90a619e800a2db573072bd2cd2646d649fe0d18ef225742df7718cd33e1acfb0",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/balanced.jpg",
+    "sha256": "ca424d7918418a1d068c390b5509c5ca3061082d4eadca4fc75e2d19dc8d73b5",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/comparison.jpg",
+    "sha256": "ba5e243f5c4b6aa8c5c4f84ffe1a1065ffafd81f6d77b3a1f7f72cff852f09b5",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/consensus-guarded-drawings.jpg",
+    "sha256": "f8240f0ea2d1edd278d7c56198fa2e858edfc3f2c8ed18877ec16cb919d5510b",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/drawings.jpg",
+    "sha256": "d44ae8535e5e0c99c39c6940793efe2af4b5ef343a020033f52fb0c02c537825",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/eye-ablation.png",
+    "sha256": "0dd6c8ba1ef613eec8e33f3371c40c3e6a83117dca1d2fbe6b28686f1ae192b6",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/eye-deform-rays.png",
+    "sha256": "a1daca4c70b404c11c3bb5df72249073cae0d36a7ca72e4decfa785d16b8e30f",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/eye-deform.png",
+    "sha256": "9b64a1a30f735471e6d979754f8d493fac7cb97a78f8d79af1036921174f55ed",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/eye-owner.png",
+    "sha256": "2208913aa215d83c2ed7677aecf0db94f0b7d9a2d302dd94f377bcb1009f9d35",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/eye-protected-rays.png",
+    "sha256": "8cbe8b0efacf40e6d402079a5997ffbec5192c1f63442ab8a696c9433661c71c",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/eye-protected.png",
+    "sha256": "fdab8997de0c1072976ad2abb79926c6ade2063689d506a99c632ab69051346d",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/eye-rays.png",
+    "sha256": "09b927e985d5b72800349c1433876f33e4c993c0164a8da3c7704816d4070af6",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/flow.jpg",
+    "sha256": "00b8f1b06a777c467d6d0631195e23828341da9e3a063694bbd4e1c506c4f201",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/grid-guarded-drawings.jpg",
+    "sha256": "b21072b392b8cdf48536c239008dd506b5b12373a60e2ba06cd92797f4f0a7ff",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/grid-guarded-split.jpg",
+    "sha256": "2458383e3e977a4b51fad65922c307f07c8d64fdc4b399c8a4b726687973a835",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/guarded-residual-drawings.jpg",
+    "sha256": "4d36d8951fb160006c904a44c8ef1423d753df133cd432e5aac758716212ea5b",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/head-guarded-drawings.jpg",
+    "sha256": "e385a9830d1573f8df74b544820db9d1c581539401d769212791e7654dfae3c9",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/lower-fit.jpg",
+    "sha256": "7a60468cae0a2c0d23abf59b310686eaaf45eccf2f5debf3c017b82d0820d624",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/membership.png",
+    "sha256": "4053e92f3e897c6a40be9ccaf734fbdde0e9a6bf3db5d0e217676b997f0637ec",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/placement.jpg",
+    "sha256": "cdfe31f3ad4629532816028ef5ddce537f7d436205c80433de5626fc2a1d1422",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/residual-drawings.jpg",
+    "sha256": "0d1645dbe0d21085faa67486c2fba297243641d90a8ff966bc6aaa249e8bf0a8",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/residual-split.jpg",
+    "sha256": "f68df2885843287a6217d7ac906db1c5b380b344c06005abe69197a071bb28a5",
+    "readme": false
+  },
+  {
+    "path": "docs/images/eight-input/split.jpg",
+    "sha256": "1215e5a323af7d192c90e5f0df32db488881c297a5d4dfff6a60df678a3ebcc8",
+    "readme": false
+  },
+  {
+    "path": "docs/images/face-parts/capy.jpg",
+    "sha256": "bcbe9e1172dc342e1e404eb12690fd5e820d4fddb467304d158b34a818ac1661",
+    "readme": false
+  },
+  {
+    "path": "docs/images/face-parts/cat.jpg",
+    "sha256": "3c91d461d0d8e154d9315ee8099fcfb6e76cdbb0acfe3285670be0952ea6da53",
+    "readme": false
+  },
+  {
+    "path": "docs/images/face-parts/godot.jpg",
+    "sha256": "9eff63f12528857ffa06fa22dd1185f20ceb5c7bbc225f9e8bf5281e9205ffc5",
+    "readme": false
+  },
+  {
+    "path": "docs/images/facial-tracks/capy-detector.webp",
+    "sha256": "1a8a201560a63932b4b545561ae9f682c6b1ea6ff002073b90ada8013a94cf1a",
+    "readme": false
+  },
+  {
+    "path": "docs/images/facial-tracks/fisher-detector.webp",
+    "sha256": "0458fa9e19e4b714b6fc0b591914830ee0308f17039b9826d206e0a6b4f48def",
+    "readme": false
+  },
+  {
+    "path": "docs/images/head-bundles/capy-3d.webp",
+    "sha256": "04d8b723dcea3bee6d74c6761fe3b609de042165214b34e52cd821e2207f6583",
+    "readme": false
+  },
+  {
+    "path": "docs/images/head-bundles/capy-mask-front.webp",
+    "sha256": "b9e724e0d64425ed0ace323e7571ec8c4cc17a1ad20d50e8ab16344172c7f794",
+    "readme": false
+  },
+  {
+    "path": "docs/images/head-bundles/capy-masks.webp",
+    "sha256": "77a4623f6f7c57c6548a5262f964fb1512c3fb2da9f88a15c8f990c4954e9ec9",
+    "readme": false
+  },
+  {
+    "path": "docs/images/head-bundles/capy-mobile.webp",
+    "sha256": "801d1a2b08f526959ce55cf017b2182d8450ea4aaada76bef9e3637e18ee06d7",
+    "readme": false
+  },
+  {
+    "path": "docs/images/head-bundles/cat-3d.webp",
+    "sha256": "71b7907ad839d6bbc1fb7674da286b22b9e6314f1832f8906d4a5502eacece66",
+    "readme": false
+  },
+  {
+    "path": "docs/images/head-bundles/cat-mask-front.webp",
+    "sha256": "f9098c1ebfe4686eb90bf299b6d42d64f522124c99e09143dbb8e5de98b9ee31",
+    "readme": false
+  },
+  {
+    "path": "docs/images/head-bundles/cat-masks.webp",
+    "sha256": "c9da227dec4c6b31b94bed602d64cc6bb1c804d0e3900bdd300be560a00691c3",
+    "readme": false
+  },
+  {
+    "path": "docs/images/head-bundles/chest-negative-control.webp",
+    "sha256": "c229655ddc5901c634d74c82e6b20618fc436a45ff6b640c9ab6deaa53070e51",
+    "readme": false
+  },
+  {
+    "path": "docs/images/head-bundles/fisher-3d.webp",
+    "sha256": "2e6d4538348b24d68b5f519aa942107271441e787e79f88c973000a45731d5cc",
+    "readme": false
+  },
+  {
+    "path": "docs/images/head-bundles/fisher-mask-front.webp",
+    "sha256": "b3f1070570c46da32d733005552f7f012b9f31fb7ea7e5e063bd317eab2dc1ec",
+    "readme": false
+  },
+  {
+    "path": "docs/images/head-bundles/fisher-masks.webp",
+    "sha256": "e7ae13b1478ed8c84f45e2a02907a22675609eb982f7851c09e849fa299e6b41",
+    "readme": false
+  },
+  {
+    "path": "docs/images/head-bundles/fisher-mobile.webp",
+    "sha256": "7a401c4dcf0ce1aa7bedd15b0cb1bf2ae3911ceeb1b014c7598661f57f89dbb4",
+    "readme": false
+  },
+  {
+    "path": "docs/images/head-zones/compare.png",
+    "sha256": "749784cb8d05c62c141563547c7332ae0040e9d19b3ba61830b47f7c9bae2f8d",
+    "readme": false
+  },
+  {
+    "path": "docs/images/head-zones/godot.jpg",
+    "sha256": "867162e1a1d07c237c766b02400d6de2772850161ec3c35294fa9edd67505673",
+    "readme": false
+  },
+  {
+    "path": "docs/images/identity-review/annotations.png",
+    "sha256": "b24b17051c13c4b0606545ad72818b0126185baaaf9310a52bac14c03570ab83",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/capy-all-views.webp",
+    "sha256": "0bb379b820f9e24cdddd7c81c39946249dc122b3b500c5d55babc2e00418dd37",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/capy-appearance.webp",
+    "sha256": "5c19d57acc5d362e43ea10f38578153b76d200de05b19303c2f4eb29caf0cc6a",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/capy-coherent.webp",
+    "sha256": "56a56b85672ec2e070e3cf9ae9a3c40ce4bb0ebf73e49c130f94c62193000a83",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/capy-original.webp",
+    "sha256": "852684b177bb18e4bd63c0a66a1f7d852539bf49a063a794822988918757f65b",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/capy-placement-mini.webp",
+    "sha256": "e8f083c068c398705cd2d094f17d3cdf43e1d29539007a3278b70e47feb78e5d",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/capy-placement-triposr.webp",
+    "sha256": "911257171159bd9f95f1920d6d54516f444b4cfffbc509c67eb1676ffc2a4747",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/capy-shape.webp",
+    "sha256": "903d8dbe587df10c67721be31d461cc887c7ed4a42e8d2b5ea5839bc026943ba",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/cat-all-views.webp",
+    "sha256": "687be51a597c86a717b61b0357725df55ceaca7b67f8642153f55b7dbda36811",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/cat-appearance.webp",
+    "sha256": "68fb0a4a72885ff273070497140fb64c4dee120f3129b40fb9e27e4ad64d0696",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/cat-coherent.webp",
+    "sha256": "351d0a95477c242aa35982be3c136fa76baa1a9b9e9a8b7713c24dba8391e770",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/cat-original.webp",
+    "sha256": "5ed71cbc7711e466a455a1a29dbaad93e57b80abd497eb9a1f61979267fdc915",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/cat-placement-mini.webp",
+    "sha256": "032a6146043486987db73088f257a108d8e036e9849f1580bdca263e04ef8736",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/cat-placement-triposr.webp",
+    "sha256": "690fdf5327124f0b7bc5e16d2f67252b37d3f67fd781486086d5709ab15fbf36",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/cat-shape.webp",
+    "sha256": "27ba62f834b50538b5f33623e208d4f836a2b64240b578af4b46ba7ea5cb5a25",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/chest-coherent.webp",
+    "sha256": "0a39b427d8c1e1c80459127ae47ccad14448f3675bfbb790ae42f5af7047aca2",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/chest-original.webp",
+    "sha256": "c3fb036dced32cf54a74b09308703d6a18058ac43eed7cea1bb65ff84c36343f",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/fisher-all-views.webp",
+    "sha256": "79f7f1c5bcc5857bf11077abdd65e619f45b8eba2bfba92048274c0ea0b2f6d6",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/fisher-appearance.webp",
+    "sha256": "a5e6ae31a272c05f119e2f09f12085d81f3be8ca24b985dddbe4869e2263d5b0",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/fisher-coherent.webp",
+    "sha256": "3d578d741d8e45229bff88dae950032c353570fbae6d0b22b56340b81c90fd07",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/fisher-original.webp",
+    "sha256": "cb41c7b55c50c6f5487a3602fce702ecb33b89d8d9734f97a983f960fe5bf998",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/fisher-placement-mini.webp",
+    "sha256": "cd7b4146ee13461d4f6a4902ea5debc10996f1549deeeffa315254e312d4c100",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/fisher-placement-triposr.webp",
+    "sha256": "5ae967b72658622c799ff5bc443260b873b82aa9eb88f561645de4bc45fb0f5a",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-head-study/fisher-shape.webp",
+    "sha256": "2b8d6ec0b0a32c46aa01f4a8c7eb2987984e6ad70c2d8ed3e29d2eb3e0267c76",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-pose-points/capy-head.webp",
+    "sha256": "6755053706f3d5443679ad2f88eafd1be7ad3e50cb253c1d4580ff59173613bf",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-pose-points/capy-points.webp",
+    "sha256": "a8f331118fe5668b310ff9f7e44abc166aa71d950146c204fcd4b4372e45017a",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-pose-points/capy-scene.webp",
+    "sha256": "9b24b2d3faabae045bf39db405c3b6f1386bdd05c789dc66548a0dd6bdba86f3",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-pose-points/cat-head.webp",
+    "sha256": "5c160d9814caec8cfee696dec6f6459d41fecbdc4cc5d1b67eb00ff2567c892f",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-pose-points/cat-points.webp",
+    "sha256": "fe3e00e6a345d6f2716f3194a85e77957b0d087b17d9a648fb3c210b306ef27f",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-pose-points/cat-scene.webp",
+    "sha256": "e2ec4258caf50ad69d9b8ce3cd526c7178ee23a8fe95110771bcc74ac1937406",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-pose-points/chest-comparison.webp",
+    "sha256": "c0b7e3cc63333e5cefeb964055e9ae5563b9184ec2c5eedaa40606ab4e292840",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-pose-points/fisher-head.webp",
+    "sha256": "d365a96a60cc8cc062e588f3ed1b10d5b1b75bd7b02c0265944038dd26219fbc",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-pose-points/fisher-mobile.webp",
+    "sha256": "269fd893becef1bc7e593eb7d444d2c49c06777768e4d30edea30530f5ddb4c3",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-pose-points/fisher-points.webp",
+    "sha256": "11b7d47aee3df819890902cec575e7e43d8a71ef54d4ce38b649a6c85c9160c4",
+    "readme": false
+  },
+  {
+    "path": "docs/images/joint-pose-points/fisher-scene.webp",
+    "sha256": "0bde07929fd4ad8738da6b89ba00b7585bfd1b62ef0c4f491008fefa75107da4",
+    "readme": false
+  },
+  {
+    "path": "docs/images/kettle/23456/paint.jpg",
+    "sha256": "e300d1d5573dd811a5b508133bbece15676b8c175dc13ddb6df05483038eafd6",
+    "readme": false
+  },
+  {
+    "path": "docs/images/kettle/23456/recovery/comparison.jpg",
+    "sha256": "db2c1a66205c7081967d3d3268716e1d1ea71fa0da9e86ba2a488adb289b805a",
+    "readme": false
+  },
+  {
+    "path": "docs/images/kettle/34567/comparison.jpg",
+    "sha256": "bb2c396b421aaf40a29f50a86806ee322f5c26941e4a9b95ac474a71c17b61b3",
+    "readme": false
+  },
+  {
+    "path": "docs/images/kettle/34567/paint.jpg",
+    "sha256": "382f5e8288f425f3709e04cd62e2b4524e82e03afcb12e4d12f97db6c15b4c1d",
+    "readme": false
+  },
+  {
+    "path": "docs/images/kettle/comparison.jpg",
+    "sha256": "6547fe862f798110684105aeb0b4ab3b39993ee3cbb80dfe1b76836f14606e96",
+    "readme": false
+  },
+  {
+    "path": "docs/images/kettle/export.png",
+    "sha256": "aa55ebfae4c3fbe5f0bee28736ab5b73978c272e9e6b590e3efeca01543ae0c9",
+    "readme": false
+  },
+  {
+    "path": "docs/images/kettle/mobile.png",
+    "sha256": "851e6ba882c9fbe1e64ecd093f0888220e6d345bd2ee51eddb367f8cfc58a59a",
+    "readme": false
+  },
+  {
+    "path": "docs/images/kettle/paint.jpg",
+    "sha256": "dcb19b56f84fe0ffe3843ae5eb4e3e84340fcd865cffb44877051a0e9709de30",
+    "readme": false
+  },
+  {
+    "path": "docs/images/kettle/sheet.png",
+    "sha256": "59e8bb75deb3da08152c5f0173d1f9c5c80d9ded62af5fd997c57e697d022900",
+    "readme": false
+  },
+  {
+    "path": "docs/images/known-paint/capy.jpg",
+    "sha256": "483deedb4c6cee22a273b45e3ae4c995a167fe95c109af41d7ab2629943010a5",
+    "readme": false
+  },
+  {
+    "path": "docs/images/known-paint/cat.jpg",
+    "sha256": "e3ed2c3627a74ad80549f90b126ce62d472538cf9a48b8844299cba0eabddef3",
+    "readme": false
+  },
+  {
+    "path": "docs/images/known-paint/chest.jpg",
+    "sha256": "96e27b87c064d542d5aeea8a5be4a7e27fe466cdc28802c43ecde0cf13eaa528",
+    "readme": false
+  },
+  {
+    "path": "docs/images/known-paint/fisher.jpg",
+    "sha256": "4fc71f204c331ed22059968b2ae9b7b676a600a3ecba4682e622413cb5e23847",
+    "readme": false
+  },
+  {
+    "path": "docs/images/known-pattern/capy.jpg",
+    "sha256": "31a52de2a28a9a32bd928fb37391ed998ad3fa897beb4f567a5543c199a8c88e",
+    "readme": false
+  },
+  {
+    "path": "docs/images/known-pattern/cat.jpg",
+    "sha256": "9ebeaa712835e88b09c401191bc366ab32f453880563994fa2f91b7ae160085f",
+    "readme": false
+  },
+  {
+    "path": "docs/images/known-pattern/chest.jpg",
+    "sha256": "3e83e534d85aec11c3f48bd97f08884ded00b073d42b5952832fe4847bf2eac8",
+    "readme": false
+  },
+  {
+    "path": "docs/images/known-pattern/fisher.jpg",
+    "sha256": "3e594f864d60670fd5e04f99d93289166e1d712f22a3d8571063de3ed44ac3c1",
+    "readme": false
+  },
+  {
+    "path": "docs/images/lantern/comparison.jpg",
+    "sha256": "1db0987add6179cf17b0e53e16b025bc83b9ea239e65db1c130de8708b9b6809",
+    "readme": false
+  },
+  {
+    "path": "docs/images/lantern/mobile.png",
+    "sha256": "8d34e915d218e4bec77b5d6b3764451cf92ce94c94e9dd31fcb7a6d4e9af3f2b",
+    "readme": false
+  },
+  {
+    "path": "docs/images/lantern/sheet.png",
+    "sha256": "73eb8e47388633e99b3af10de4340c1df455b0c553f4dfe8ae5d0a41f8cf81d0",
+    "readme": false
+  },
+  {
+    "path": "docs/images/local-detail/motion.png",
+    "sha256": "c6995d5125c8bd5cc98fcecdcd56994e4b08b4e2c65f2b8911c6240c807769c4",
+    "readme": false
+  },
+  {
+    "path": "docs/images/local-detail/synthetic.png",
+    "sha256": "01fb23f44cd55228ca898ff7a3d6434dc6f49bee12e9646ca24f72f92f461cc0",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-centers/capy.jpg",
+    "sha256": "25ed3a17b13fc6e9e064af9f1694bfc4b0f52e7795777bc000a795432c32fe42",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-centers/cat.jpg",
+    "sha256": "49d58afd3773a6709beb25fd5bd6174b1bddade138ae4f8dbd272eeb39df8ae9",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-centers/chest.jpg",
+    "sha256": "61942906a40a5779446a3349faa6e88d3ca8dc0c88e189f73b799cb4091c8764",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-centers/details.png",
+    "sha256": "da86259259f2df3506065ba76b61bd4480dd92ec5cfe3a9fa81c57a92a6d6e45",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-centers/fisher.jpg",
+    "sha256": "4aef2833a22284fee6d1472a98fccf5b3df0052acae32bb7cef4841d89a18135",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-fill/capy.jpg",
+    "sha256": "83ab0b3676038ea539e1282a132092153d6d0be8aac91cfcef5c81a571889da8",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-fill/cat.jpg",
+    "sha256": "c4dbb213c2640ab17a72140b81572f46ca92537b682594f40e26dfa05df06803",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-fill/chest.jpg",
+    "sha256": "9c95b183c681ef37d80cf2a35f66ed40e79aa7adb5d1e358a2b688c162e0f845",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-fill/details.png",
+    "sha256": "ae76498f185960782fc2502a878a6c26d37d6cbe04cf6e7709bc8a35fd7f20a1",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-fill/fisher.jpg",
+    "sha256": "c6b2d58064f0340ebc63c24fb5ff69b99d0aff5f469677b28c72864dc03ac762",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-geodesic/capy.jpg",
+    "sha256": "7e4456bdf1611e25db9e5cb06b595d4a28c3ed83b3a44f19a039678fd5361dea",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-geodesic/cat.jpg",
+    "sha256": "6164fb1684b9d3a6b7b92b0b8202c887ee8d0e97ac744415817f15d28e6ced75",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-geodesic/chest.jpg",
+    "sha256": "df378cbf14a76e418ee105dca89b7b0d078f3b65802f2c64c761761696aa0b64",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-geodesic/details.png",
+    "sha256": "c8cff0655dfdd6c680b63003f65e74e005af88b7f817a2430f809ab7fbeb2879",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-geodesic/fisher.jpg",
+    "sha256": "cced225d79e64d295455c00bb15ee3a85d362b9c92be1c34560dcb12aebed10f",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-guarded/capy.jpg",
+    "sha256": "1bb85f107040b510d2c39d47650cf6eadde1c209d9d320707fc8e88167170ec6",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-guarded/cat.jpg",
+    "sha256": "cdc9fcda81cca0c660bb70ae63d8a5d42d725c7617cbeffd267a3797dae3fb73",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-guarded/chest.jpg",
+    "sha256": "457eb6063826d49dbc7ac4d2e839fdcec9b0e16100f43548b2fdaca9d34200c6",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-guarded/details.png",
+    "sha256": "584566a842001ecd861069b062b028a1864b27fd676afb4de932e048343baf91",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-guarded/fisher.jpg",
+    "sha256": "bed516528d6a751cc33b01f767d5b4d9504b71cd8ff83e2f3b74dffe5ae26885",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-obliques/capy-conditioning.webp",
+    "sha256": "2145d07dda97023078b9ecf4b1c9d7c872455da16b2bc620cf1658b857ffd074",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-obliques/capy-paint-left.webp",
+    "sha256": "fc162640bd90f5ec02930455c719b06c9ccfbfbf4835d171edd314d8b386021d",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-obliques/capy-paint-right.webp",
+    "sha256": "3aa9e91e4513e4c731782c47558a1a7498f6abaa7ff55d021e7bf353791c9ff8",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-obliques/capy-regional-head.webp",
+    "sha256": "7c28649c4b5af8debf5efed0ebc07c750bf13f07b3fc13b4da037cae793e6a71",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-obliques/capy-shape.webp",
+    "sha256": "6dd6766e68c419cda6eadc778296f02f384e063603fc208513613f496b3577bc",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-obliques/capy-transfer.webp",
+    "sha256": "6644c596ab9638aa5b2341fa32e56572419afc1f08d2a2fbb26b92d0bdd4f04e",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-obliques/cat-paint-left.webp",
+    "sha256": "f7e8897237e436585a3c53963df595cf6cfc2580204c8fec24a3eba7978b26a6",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-obliques/cat-paint-right.webp",
+    "sha256": "b79afbb18a07977f4eb36fa918d7200d360d40b53f22bcc1b0801458ba678164",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-obliques/cat-shape.webp",
+    "sha256": "4a73ad9eefdead28e4d961a465fd1dd5f4a2836ec75b97fcd37eb2f1cad04661",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-obliques/chest-paint-left.webp",
+    "sha256": "12a60a48922df85d4d62800783e7797aa5b13e68861d69db2017432b67068947",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-obliques/chest-paint-right.webp",
+    "sha256": "29af9e0c22a7e969574ea2525aa90bfefc0da64feb9df79c32a1010ac8f2f746",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-obliques/chest-shape.webp",
+    "sha256": "fdb9144eac8f89e654ea8b055c891a547365302db79116d0844d004d0763da53",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-obliques/fisher-conditioning.webp",
+    "sha256": "60c4d7d921d88179b7fe11a31e4aacee81990a5b3448c113bddd433168294918",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-obliques/fisher-paint-left.webp",
+    "sha256": "63cb3c5be12750c4ff37972015b53bbd7e5dc11d707630ea33b13e8ec7188f40",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-obliques/fisher-paint-right.webp",
+    "sha256": "60edc4f1646b970e41dd583bcf45418b1d536edc708ab0b65d797b18022585b6",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-obliques/fisher-regional-head.webp",
+    "sha256": "c0ee00fc76b5fbf0ea9726b9b0f456fb9c5584a91ac72b1ccb8c27059bb93f6d",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-obliques/fisher-shape.webp",
+    "sha256": "26ffe94152c29af5779116319698163cda7ead252590fe94044f80a0f284b072",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-obliques/fisher-transfer.webp",
+    "sha256": "f71dc8fcbab8d9ede7a4167b9eb37c19445896a2ae5c0a313510a6f2b071568b",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-registration/capy.jpg",
+    "sha256": "3b69fd0d5b95742bbd562f4e7d61ee058384466e0633d0cb9632521832f749cf",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-registration/cat.jpg",
+    "sha256": "385ccaedb7052818a1d41932894ab7cd2f371ab3163b16e5bfbf3def8ea3ec42",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-registration/chest.jpg",
+    "sha256": "b761d8cfa07f6cc447e3aa9a0cd81afb88e9b10596ea693b99ebc07b48aed6c5",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-registration/details.png",
+    "sha256": "ef99f4de3c6148b1860c5c752912c9dc9e988dd1ee18e7deed06c2619b5200e6",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-registration/fisher.jpg",
+    "sha256": "83138c0dc922d9ddfa5b1e4864837cf037c8b9a2c6330eaafe149d43b85fbafc",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-seams/capy.jpg",
+    "sha256": "1c79ccb1c9247ef27f7cbed06b3b55dbbb91aa271916c3a7ee2a10bce5499751",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-seams/cat.jpg",
+    "sha256": "5c794daa0c3ae4b06646d1a545b9b4ffa426d30cc6c06fb26e7f8e4a8676cef7",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-seams/chest.jpg",
+    "sha256": "84015e6922480454aecaeb9615bc15caadb6442283a42ef7cf552afec15dbba1",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-seams/details.png",
+    "sha256": "d056cf46dbb793737763f6a731936002cb8c85253adaa24f2363d25a757732b0",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-seams/fisher.jpg",
+    "sha256": "14cf5773bb5f1ba82be2b08ad39f305490b4ffa2bd4376248faebe13e2be16dd",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-seven/capy.jpg",
+    "sha256": "0d085dbf5c66921f6bec11fc8a85555a4bcb23602799652ba7b8e5fe8f1f9fdd",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-seven/cat.jpg",
+    "sha256": "a7954bbd3ec92eedd4f5207063dc4d49c8e5875df63c42ea41d47e9254946227",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-seven/chest.jpg",
+    "sha256": "bfcb521acbfa44aa68bcec4a664ddae3ec5ddce678c1181fd7c35f0ce67efe4d",
+    "readme": false
+  },
+  {
+    "path": "docs/images/master-seven/fisher.jpg",
+    "sha256": "daf9c5d4bccf0bd1889ccf88a166ed4590861d8b154c175b73a97036a8169d38",
+    "readme": false
+  },
+  {
+    "path": "docs/images/materials/compare.png",
+    "sha256": "57c31253c82d91e29af519ae686c731c9c3bae1e5145a5636e7da13ad1b24313",
+    "readme": false
+  },
+  {
+    "path": "docs/images/materials/godot.jpg",
+    "sha256": "0a6a8680204e57a84918e27398d9a060c685413a69098e32429b5f9c07cb539d",
+    "readme": false
+  },
+  {
+    "path": "docs/images/muzzle/capy.jpg",
+    "sha256": "83a5351d43edfcbf13ead9fbbb4dceab89477d3c1d15aad5bcea23ce2511d913",
+    "readme": false
+  },
+  {
+    "path": "docs/images/muzzle/cat.jpg",
+    "sha256": "6f0720937b6af10f34e2c8dbfd0be66a93b598434ab2c68eb6689541b279687b",
+    "readme": false
+  },
+  {
+    "path": "docs/images/muzzle/godot.jpg",
+    "sha256": "ca35029dc96d05fd4f2fcfab228edc74fc57fdc5e5841d835bf2e4c1303eb584",
+    "readme": false
+  },
+  {
+    "path": "docs/images/native-appearance/capy-geometry-color.webp",
+    "sha256": "2c236fa2bd364a0b3639ab4ee0dd2f140f9032ef58099c3a4e2e24fc45e67d8e",
+    "readme": false
+  },
+  {
+    "path": "docs/images/native-appearance/capy-shared-cameras.webp",
+    "sha256": "870e993ce335aa620b47ba26893f0dfd4337d29f058236fae2db07ff190f94d4",
+    "readme": false
+  },
+  {
+    "path": "docs/images/native-appearance/cat-geometry-color.webp",
+    "sha256": "b89625c0202bfa448f665a0b1e70970479b4fe4ea883fe036277fed3652bc20d",
+    "readme": false
+  },
+  {
+    "path": "docs/images/native-appearance/cat-shared-cameras.webp",
+    "sha256": "133774fc180445a886501a55db94c8aa62112e1bce8218cffb07c58d32091fb2",
+    "readme": false
+  },
+  {
+    "path": "docs/images/native-appearance/chest-geometry-color.webp",
+    "sha256": "1d7b4507f92873dcb026d796f380ab3b7298bcd3695a19882746857e91b43007",
+    "readme": false
+  },
+  {
+    "path": "docs/images/native-appearance/chest-shared-cameras.webp",
+    "sha256": "789422dc0288be5064171cb6495480891804398030bcd4d014e608407dd42a5d",
+    "readme": false
+  },
+  {
+    "path": "docs/images/native-appearance/decoder.png",
+    "sha256": "055425faebedff2dd06245d96f29a9ad58bf0f447550832998f0155d2496277f",
+    "readme": false
+  },
+  {
+    "path": "docs/images/native-appearance/field-versus-native-uv.webp",
+    "sha256": "6e0df8e2292a8c30f897003967f67b28e91d3a1c0e47c6efb46427cb01f77047",
+    "readme": false
+  },
+  {
+    "path": "docs/images/native-appearance/fisher-geometry-color.webp",
+    "sha256": "9d417c1be50918e01b3b862a883d3238cf1629c6f4e8fb12cd3b36bf475b33ac",
+    "readme": false
+  },
+  {
+    "path": "docs/images/native-appearance/fisher-shared-cameras.webp",
+    "sha256": "be947ca76c0dcd7d1e399e94e0b47dadd52b40e797eaefcba6a86a69ac1d7bbb",
+    "readme": false
+  },
+  {
+    "path": "docs/images/native-appearance/frozen-uv.webp",
+    "sha256": "d02c81f42718bf97f162298bec5253ee5eed0c50be97c695ed0a5a40d2ffbfaf",
+    "readme": false
+  },
+  {
+    "path": "docs/images/native-appearance/seeds.jpg",
+    "sha256": "a73ce2800e0360f28e939aa48bd3931cab23a0567cc4dc56fcce42e3e2593b9b",
+    "readme": false
+  },
+  {
+    "path": "docs/images/neural-paint/fisher-normals-position.webp",
+    "sha256": "b2470907b5c936298e3bd6686a59940f68d5694701fe2eae0855d5df7d30c54f",
+    "readme": false
+  },
+  {
+    "path": "docs/images/neural-paint/multiref-head.webp",
+    "sha256": "c9979bbf061b5fe2a0c19fd3a018c03ad0c23d9ae8a6dfb02a12becb58bd4c82",
+    "readme": false
+  },
+  {
+    "path": "docs/images/neural-paint/normals-position.webp",
+    "sha256": "62dede59b5125db89ad3b0c30fc3c67aec51309b2d03961d8654e492c80cfd70",
+    "readme": false
+  },
+  {
+    "path": "docs/images/neural-paint/single-head.webp",
+    "sha256": "87fc71435f463a03035c74a903c2ccb4e8eb29d90bfb985f56dfd9cdeb7efb9e",
+    "readme": false
+  },
+  {
+    "path": "docs/images/paint-detail/detail.jpg",
+    "sha256": "2c6df9e3921f1f47b35bef32f40081ce3dd443a53de5ea94e88c794efd525e0a",
+    "readme": false
+  },
+  {
+    "path": "docs/images/paint-detail/faces.jpg",
+    "sha256": "5307288e2b91225e17c8f45042f2502d22482e244b8726e51e4e2bda09218065",
+    "readme": false
+  },
+  {
+    "path": "docs/images/paint-detail/godot.jpg",
+    "sha256": "ca768d837a4b75da96a2c7cf27b22a557f8ee6799b440213950b05b33840d65e",
+    "readme": false
+  },
+  {
+    "path": "docs/images/paired-levels/details.png",
+    "sha256": "eabb6c4f066d7876daf6cb20e32ca6a754201f897635d9466240da32f85238c7",
+    "readme": false
+  },
+  {
+    "path": "docs/images/part-finish/capy.png",
+    "sha256": "607e7e18470fcbacf7fb222391b7d8d15ad5b49408a489823e37707f4d7c1fd2",
+    "readme": false
+  },
+  {
+    "path": "docs/images/part-finish/cat.png",
+    "sha256": "df4b8a9e2594f1c9dca83fc31837af373f1867a8cf55a5921727b1b3e96950f0",
+    "readme": false
+  },
+  {
+    "path": "docs/images/part-finish/chest.png",
+    "sha256": "8dfda11092afbf649da3169ff0bfa286fb3b9f8a92cd14ab725c264393a3e608",
+    "readme": false
+  },
+  {
+    "path": "docs/images/part-finish/compare.png",
+    "sha256": "cd361d5958ece305f5a2f04344df5a9cd5721ea03cdb7692b3af7b044613f3a3",
+    "readme": false
+  },
+  {
+    "path": "docs/images/part-finish/fisher.png",
+    "sha256": "c42db99e2e72a187516144b0e15ae1adbc52ff76ce48e8675395b0ac62fc0bf8",
+    "readme": false
+  },
+  {
+    "path": "docs/images/part-geometry/capy.png",
+    "sha256": "5b3c379fba0df4a4446ef9e3a65e6f8c7dc689f64c9d38fead98aeec3d53a1b3",
+    "readme": false
+  },
+  {
+    "path": "docs/images/part-geometry/cat.png",
+    "sha256": "a75c0d550569dc320ab0540a28e48ab383c3928486655f7e0916e2e282c1a13e",
+    "readme": false
+  },
+  {
+    "path": "docs/images/part-geometry/chest.png",
+    "sha256": "19c465dc4a911f8ddefdc58a3070d6cff4cc4c8968014b2806b436d44adf42ba",
+    "readme": false
+  },
+  {
+    "path": "docs/images/part-geometry/compare.png",
+    "sha256": "df5f3d09890f046440f5e68ee0b7a73300f471e3025e7f68cdf018513d4f7402",
+    "readme": false
+  },
+  {
+    "path": "docs/images/part-geometry/fisher.png",
+    "sha256": "f09c651f7206c6395e1033c4eefe48d44b8ea68e2bfbea9e91b4482da678ba43",
+    "readme": false
+  },
+  {
+    "path": "docs/images/pipeline/01-referencias.webp",
+    "sha256": "31f9b5bff69255f85b0382790deb1d567a89c8c247d90f5767d64186330e0548",
+    "readme": true
+  },
+  {
+    "path": "docs/images/pipeline/02-bordas.webp",
+    "sha256": "23dc87ee60277a69bf7045fd695b908d91830164236fed6d9c92a80b63199990",
+    "readme": true
+  },
+  {
+    "path": "docs/images/pipeline/03-paleta.webp",
+    "sha256": "5344d5e65d45330406e2c5527b28b02453bc9adcaf0906ff782134c197f8cfea",
+    "readme": true
+  },
+  {
+    "path": "docs/images/pipeline/04-volume.webp",
+    "sha256": "3460b40dbeddd7e194c7fc56f870fd01c5b312eca50676b87c707ad147b8b007",
+    "readme": true
+  },
+  {
+    "path": "docs/images/pipeline/05-profundidade.webp",
+    "sha256": "b1aed494ee4231d612270871d0aff8950c1b2d2d0450daa60a198c52fd008e54",
+    "readme": true
+  },
+  {
+    "path": "docs/images/pipeline/06-regioes.webp",
+    "sha256": "6f47b0f3569e6751cd504ee9fe317204d8af09bb3fa2effdd2d4ea2729a3478b",
+    "readme": true
+  },
+  {
+    "path": "docs/images/pipeline/07-pintura.webp",
+    "sha256": "c9b941b805791dc8096967e92be5167d4cf695afec72f0ab5e0ee0d86a70ec97",
+    "readme": false
+  },
+  {
+    "path": "docs/images/pipeline/08-avaliacao.webp",
+    "sha256": "af868de3021a5c01a228f6d81aecff58bb434e07955ec037a152206f2a107a86",
+    "readme": false
+  },
+  {
+    "path": "docs/images/pneus-giro.gif",
+    "sha256": "177613a75b582d4d0aae506d272d909064835999046fed0507dd8af118836bd7",
+    "readme": false
+  },
+  {
+    "path": "docs/images/projection/capy.jpg",
+    "sha256": "760a4e478d542c2bb73f728c14089ac2b3fc31f46e861ea04aedaeaa4cff5a52",
+    "readme": false
+  },
+  {
+    "path": "docs/images/projection/cat.jpg",
+    "sha256": "a4d9e1255eba769964c90eaa51c3cf64ea1befb685ae4614f09e300ba835ffb6",
+    "readme": false
+  },
+  {
+    "path": "docs/images/projection/chest.jpg",
+    "sha256": "88f516002ce2e8e96a6408931d88989c3d2d993609e6b0a106b98e217318da94",
+    "readme": false
+  },
+  {
+    "path": "docs/images/projection/compare.png",
+    "sha256": "40c30afd125b886c6ccaa3d8e7dcf670ccc732707d2362a138b44288656c0372",
+    "readme": false
+  },
+  {
+    "path": "docs/images/projection/fisher.jpg",
+    "sha256": "e87198d8f327a02d4591b6f8da2ebd69659d3dc8a59b89ca2c8d2302b1914951",
+    "readme": false
+  },
+  {
+    "path": "docs/images/projection/godot.jpg",
+    "sha256": "d82a8fa4545bdbcbb79a47e6871bd208b23c4ff23d9ecc9876f934d427488680",
+    "readme": true
+  },
+  {
+    "path": "docs/images/protected-paint/capy-comparison.webp",
+    "sha256": "de0e4d7e3b9f249e1a237ce8b0fd2968244c05f37db9916ac070d81b73112515",
+    "readme": false
+  },
+  {
+    "path": "docs/images/protected-paint/fisher-comparison.webp",
+    "sha256": "61d94ba2d472fb1ee466c2bedc5382652d97dde3631164381ff6265c9de60085",
+    "readme": false
+  },
+  {
+    "path": "docs/images/qualidade-pacote.png",
+    "sha256": "de0bb2bd8ea82231e01873b22fae2ba43cd885c5639317f4ba3b33de2fda59ea",
+    "readme": false
+  },
+  {
+    "path": "docs/images/regional-profiles/capy.webp",
+    "sha256": "a7229d719ab02f37bf2d61299ae20a4f40c879bf2511ae52d4bb3f707e75d0e8",
+    "readme": false
+  },
+  {
+    "path": "docs/images/regional-profiles/cat.webp",
+    "sha256": "b184c467105496aa990179f0cca34e4e3913625374362e1ee7de09a585ad67bb",
+    "readme": false
+  },
+  {
+    "path": "docs/images/regional-profiles/fisher-dense-uv.webp",
+    "sha256": "13d94b57c1d7f66f72c66895842851abc659fc48d27cbd8b977a02d68576f598",
+    "readme": true
+  },
+  {
+    "path": "docs/images/regional-profiles/fisher-mobile.webp",
+    "sha256": "ebb90b1c94bd9a44a96806c8b8cbd1d89b36c9fe7852bc2f70212b8297d3ce0f",
+    "readme": false
+  },
+  {
+    "path": "docs/images/regional-profiles/fisher.webp",
+    "sha256": "518caf95a10ffcc6782a928969c27a7dd45eabeb3b24fefa03adfceb38ca1acb",
+    "readme": false
+  },
+  {
+    "path": "docs/images/regional-rays/capy-comparison.webp",
+    "sha256": "fa92479ecc769827397f3aabfae43eb2efa1ea48fa3ec4b0cb1542028ecd6434",
+    "readme": false
+  },
+  {
+    "path": "docs/images/regional-rays/capy-epipolar.webp",
+    "sha256": "1c788dbba9dbdca367fb48de7cdb84de77afc17cebc1fe7d3ba99476c34a0638",
+    "readme": false
+  },
+  {
+    "path": "docs/images/regional-rays/capy-stages.webp",
+    "sha256": "9e04025c0f929e5feaf91fd1cc9af2ec5004ea82079c1367b80812c44b7a4afd",
+    "readme": false
+  },
+  {
+    "path": "docs/images/regional-rays/cat-comparison.webp",
+    "sha256": "f3f077a3687c34c7c2c49f9b0f04c2b83da7be7b01a078e33d604776ab06a80e",
+    "readme": false
+  },
+  {
+    "path": "docs/images/regional-rays/cat-epipolar.webp",
+    "sha256": "5e745187d7b9d46d03c659dd2647f74f02c8304f0eb9091b81ba3ed14c1b655f",
+    "readme": false
+  },
+  {
+    "path": "docs/images/regional-rays/cat-stages.webp",
+    "sha256": "974488e0e1ae253a4798584fb959bf2fdf75ee3487a4e122ae25890258e44f16",
+    "readme": false
+  },
+  {
+    "path": "docs/images/regional-rays/chest-stages.webp",
+    "sha256": "ac1f7e5bcc614c52135e6c8513633ff37842be231badcbb95f241c9c63f01923",
+    "readme": false
+  },
+  {
+    "path": "docs/images/regional-rays/fisher-comparison.webp",
+    "sha256": "f456b58f1ba83c0d767ac6239088136d8f91ed7a2fc63bd4b3b42f11338b937f",
+    "readme": false
+  },
+  {
+    "path": "docs/images/regional-rays/fisher-epipolar.webp",
+    "sha256": "c41b243de07cfa39befe18a4d06e5e6246dbf98be4022c5f3ae3e8469c36a759",
+    "readme": false
+  },
+  {
+    "path": "docs/images/regional-rays/fisher-stages.webp",
+    "sha256": "60b1992dcab9ac12b61aa8459fa3073c61b8a71d632573757613d51894b24c9e",
+    "readme": false
+  },
+  {
+    "path": "docs/images/regional/forma.jpg",
+    "sha256": "8bca6411aafd75e8832dc42dc75a388f904b1299b253827487e40bcdf67c6be5",
+    "readme": false
+  },
+  {
+    "path": "docs/images/regional/godot.jpg",
+    "sha256": "c6e85267534a55a0230b2920c64d918bb53609211f399adbfdc0406004586ffe",
+    "readme": false
+  },
+  {
+    "path": "docs/images/regional/rodas.jpg",
+    "sha256": "32f5732ffd710812ab68ab68d97d92333f5932bc3c67b75cb3619913e5842a8c",
+    "readme": false
+  },
+  {
+    "path": "docs/images/rigid-parts/comparison.jpg",
+    "sha256": "5c94196929fdbe706b22a26d7ce2f7ca71a70ba8df24f9f5c79f2bfdb61d2a97",
+    "readme": false
+  },
+  {
+    "path": "docs/images/semantic-correspondences/capy-comparison.webp",
+    "sha256": "5efbae7a2a8f93ee050931824b65ebad0d3ee8fb940b5b786198cf67929db02c",
+    "readme": false
+  },
+  {
+    "path": "docs/images/semantic-correspondences/capy-correspondences.webp",
+    "sha256": "417b8a9d0705acd50c333bf540f494fbf82c44fa00726132c1db5830724ac17a",
+    "readme": false
+  },
+  {
+    "path": "docs/images/semantic-correspondences/cat-comparison.webp",
+    "sha256": "eb4607ee7c7a48f62478064c158b5bb7d5e993c1cf73bd719acf3d08e2832ec9",
+    "readme": false
+  },
+  {
+    "path": "docs/images/semantic-correspondences/cat-correspondences.webp",
+    "sha256": "4630f6e5f3cd38fe3ac35a075754bbe104184c0e158e6ce7ab4376dae715e0a6",
+    "readme": false
+  },
+  {
+    "path": "docs/images/semantic-correspondences/chest-comparison.webp",
+    "sha256": "c0b7e3cc63333e5cefeb964055e9ae5563b9184ec2c5eedaa40606ab4e292840",
+    "readme": false
+  },
+  {
+    "path": "docs/images/semantic-correspondences/fisher-comparison.webp",
+    "sha256": "48a0ed69e94b80c1d2a7f1facd5f90cfdca0a9070bf370539cb59d3ab217a74e",
+    "readme": false
+  },
+  {
+    "path": "docs/images/semantic-correspondences/fisher-correspondences.webp",
+    "sha256": "25fdce6614e77fd04129cbd3ff5563c3c15bf6d94eae67feadd15585b4901bca",
+    "readme": false
+  },
+  {
+    "path": "docs/images/semantic-correspondences/fisher-shape-comparison.webp",
+    "sha256": "d936529ea595f5ebb74813d6a7b126eda0df18abcb31550fc0a1b99f3d6a1106",
+    "readme": false
+  },
+  {
+    "path": "docs/images/semantic-correspondences/fisher-shape-mobile.webp",
+    "sha256": "81d1554786768283ba756f17067383f977c1ff9cb0a49fe953209f05bdaa3722",
+    "readme": false
+  },
+  {
+    "path": "docs/images/semantic-correspondences/fisher-tracks-mobile.webp",
+    "sha256": "34ed18ad66c6e87a10f0c4098692034c9fb994872245413d3f8edb466ef76cbf",
+    "readme": false
+  },
+  {
+    "path": "docs/images/single-view-study/capy-depth.webp",
+    "sha256": "de44c6ba2800e6ddffb7ed70652e8c404bf65429a657d546118fca1b152b9c3b",
+    "readme": false
+  },
+  {
+    "path": "docs/images/single-view-study/capy-engines.webp",
+    "sha256": "0b45a8a6edc29be1a9ba5f42355365d2c4d69e5213e64a25e85e04c570d22413",
+    "readme": false
+  },
+  {
+    "path": "docs/images/single-view-study/cat-depth.webp",
+    "sha256": "72f12ad4f151ec9f7d0f7a2464eff81a349c5da4d57d20c3093bf64500224f60",
+    "readme": false
+  },
+  {
+    "path": "docs/images/single-view-study/cat-engines.webp",
+    "sha256": "b5a3918f9aeee48352f3651f59c45bb6b7c2cae17876d110ea0a95c4acc393af",
+    "readme": false
+  },
+  {
+    "path": "docs/images/single-view-study/chest-depth.webp",
+    "sha256": "786a970ba7cb3333565733e01f0e72188438e4e35d1ac6cd0178b120606ed194",
+    "readme": false
+  },
+  {
+    "path": "docs/images/single-view-study/chest-engines.webp",
+    "sha256": "057c8bb152c0b2c79009c6d348b8db0604b494d33671fa710faa087533764a25",
+    "readme": false
+  },
+  {
+    "path": "docs/images/single-view-study/fisher-depth.webp",
+    "sha256": "78c9d20a2f6a342e4f28c5a3547d8a055914c49e6a9ddf24b9d95b62c2fa38ea",
+    "readme": false
+  },
+  {
+    "path": "docs/images/single-view-study/fisher-engines.webp",
+    "sha256": "a96b67166f17e478eba9a0fee25a6a22280aef5e4f074d4095a4bd5bcc355058",
+    "readme": false
+  },
+  {
+    "path": "docs/images/stage-quality/all-models.webp",
+    "sha256": "9ab74de7c11632f851989de84106328a50c4349f7e7371e6583f2ee88cebe8eb",
+    "readme": false
+  },
+  {
+    "path": "docs/images/stage-quality/capy-head-detail.webp",
+    "sha256": "bfd975f05bffb19bb9fe579daa44aedb4c1f767d7c415c8909dbe8557f374e50",
+    "readme": false
+  },
+  {
+    "path": "docs/images/stage-quality/capy-lods.webp",
+    "sha256": "56438740dd2d2353633d57f7777a147b598e9d1f3ee36eefe1223fca9943bc9f",
+    "readme": false
+  },
+  {
+    "path": "docs/images/stage-quality/capy-overview.webp",
+    "sha256": "a2f8e5a94e35722bd41ddb7620b28b1593695fd568f9b27440710560cf5bd8c3",
+    "readme": false
+  },
+  {
+    "path": "docs/images/stage-quality/capy-relief.webp",
+    "sha256": "1b9d1dd839938f5f05eb37151d71d65553fa9f4892affc22ca568970a153b300",
+    "readme": false
+  },
+  {
+    "path": "docs/images/stage-quality/capy-structural-ablation.webp",
+    "sha256": "50663c6799b3f90a264dad89986424dc75efa3de7b4ae449ac0d27abd7b4aa39",
+    "readme": false
+  },
+  {
+    "path": "docs/images/stage-quality/cat-lods.webp",
+    "sha256": "59e40db2bbe8023a7983d58dd7762e9a56ce0efe99a3bf9d7c83173308453714",
+    "readme": false
+  },
+  {
+    "path": "docs/images/stage-quality/cat-overview.webp",
+    "sha256": "6bab6bc89dffa72d0619f4b610c0eaee6f98a16edef6d3c7ee3060e346c3ba4e",
+    "readme": false
+  },
+  {
+    "path": "docs/images/stage-quality/cat-structural-ablation.webp",
+    "sha256": "810380698e22a391995799a47e794730149e602ca0139bbe157d1ac3ccac1372",
+    "readme": false
+  },
+  {
+    "path": "docs/images/stage-quality/chest-lods.webp",
+    "sha256": "ff6b59e0eb7587ff629d073d28ff6af17f5b112bf5ce62454c89ff1e7436fa1b",
+    "readme": false
+  },
+  {
+    "path": "docs/images/stage-quality/chest-overview.webp",
+    "sha256": "4795f081f16d7cf5246cea4df5d6006cc7912162795ef9bc377e8eb22206ef18",
+    "readme": false
+  },
+  {
+    "path": "docs/images/stage-quality/chest-relief.webp",
+    "sha256": "a197eb399b2dbb8c163b1237ea11db6426efae36208341b94226d4ca6caf26d4",
+    "readme": false
+  },
+  {
+    "path": "docs/images/stage-quality/fisher-head-detail.webp",
+    "sha256": "4a65a978c8a2fc4c82f5a926727c86b569b38976b6221df7950bc080e5ca947a",
+    "readme": false
+  },
+  {
+    "path": "docs/images/stage-quality/fisher-lods.webp",
+    "sha256": "374a889de5fcace8424755d9c78b58737230b47c7da046ca01ea35175539a567",
+    "readme": false
+  },
+  {
+    "path": "docs/images/stage-quality/fisher-overview.webp",
+    "sha256": "5a801ddf09fb6512a98939fe8587909420d369af1a35d45aee0050178ad83ed9",
+    "readme": false
+  },
+  {
+    "path": "docs/images/stage-quality/fisher-relief.webp",
+    "sha256": "033064432a67fa4ab44b8fad95ae5b85cce910668bff5d79f81c0a0f0453f164",
+    "readme": false
+  },
+  {
+    "path": "docs/images/surface/compare.png",
+    "sha256": "d0094facf14d0606a4e62fef86749daef233d276a207927f290ca40a4a6ab4c8",
+    "readme": false
+  },
+  {
+    "path": "docs/images/surface/godot.jpg",
+    "sha256": "02406b859e7616e9ba824100c4c110d752191a6a1f6f569cb49229da41160de3",
+    "readme": false
+  },
+  {
+    "path": "docs/images/triposg-study/capy-geometry.webp",
+    "sha256": "bd012262c6b4e79cf072e1ae5b6e85f7f5440e409b1fbb2a9cbf0507f7aa89b8",
+    "readme": false
+  },
+  {
+    "path": "docs/images/triposg-study/capy-head.webp",
+    "sha256": "7466736fb62f4587163e70026cc9cca534e9a0733f9c9ecc9c962e4d8dc97dc3",
+    "readme": false
+  },
+  {
+    "path": "docs/images/triposg-study/capy-shared.webp",
+    "sha256": "8d934e338b6b4953ac1ed104d705866a34ce2ac96f3c1f37dc89e331001b3fd1",
+    "readme": false
+  },
+  {
+    "path": "docs/images/triposg-study/cat-geometry.webp",
+    "sha256": "b421eb7c2de8b2eab1d51a6b99a7c0a8a10360676a3006b0525a941fbcaf9a6f",
+    "readme": false
+  },
+  {
+    "path": "docs/images/triposg-study/cat-head.webp",
+    "sha256": "4a043bff9e170904679da08dac9563c0a2f968f40c587759ba6f58320ca2c138",
+    "readme": false
+  },
+  {
+    "path": "docs/images/triposg-study/cat-shared.webp",
+    "sha256": "d4eee5c6cd53bf2c445906b666e6509f413d5c0786cac4b28a23f5da9b14b2fb",
+    "readme": false
+  },
+  {
+    "path": "docs/images/triposg-study/chest-geometry.webp",
+    "sha256": "240fe319ac09c9182f7115b54316b423c42f2e4ac3844e8de2d6e93c190c1a5e",
+    "readme": false
+  },
+  {
+    "path": "docs/images/triposg-study/chest-shared.webp",
+    "sha256": "97087c117b485d1fb879a8b7456180f29a9604fe9bcf2b6863df65af7ca12a28",
+    "readme": false
+  },
+  {
+    "path": "docs/images/triposg-study/fisher-geometry.webp",
+    "sha256": "e1bd427b0a2a2cee820ab0442ed6d56b453aca5e71d8db7c4f6323ab559fad56",
+    "readme": false
+  },
+  {
+    "path": "docs/images/triposg-study/fisher-head.webp",
+    "sha256": "00348ee833533818017c87283f1f73f27fa26541e21b0d3479e269ea1592e0f1",
+    "readme": false
+  },
+  {
+    "path": "docs/images/triposg-study/fisher-shared.webp",
+    "sha256": "74268359c5afe98fcd74cf3e2d926ed6367587113cfb528a30cf87257d7d4c91",
+    "readme": false
+  },
+  {
+    "path": "docs/images/visibility/capy.png",
+    "sha256": "2421a6eb60f63964a7a3ee2372da0c9940cf21abac51925f52304541aabf36bb",
+    "readme": false
+  },
+  {
+    "path": "docs/images/visibility/fisher.png",
+    "sha256": "1e704d26c7fcb072e3112129b28272d857e32831be0620b3aedf12095f627014",
+    "readme": false
+  },
+  {
+    "path": "docs/images/visibility/godot.jpg",
+    "sha256": "7cd6d43782176e4d8fe7127746e72399449a1a6fc78459e1547c8046638f119e",
+    "readme": false
+  },
+  {
+    "path": "docs/images/volume-parts/controles.png",
+    "sha256": "449bc7b98ba1b05aa165406531b9a8ff0171b6af626c0819325982fe1fb45737",
+    "readme": false
+  },
+  {
+    "path": "docs/images/volume-parts/ganhos.png",
+    "sha256": "6786472da934e5f69507d4026541f85df2ad9db778277ea4e12d9eb22b039ca3",
+    "readme": false
+  },
+  {
+    "path": "docs/images/volumes/compare.png",
+    "sha256": "f3023cae4a93dd1a4149ef790f94ce438771b85471fe39daee83678366124cbd",
+    "readme": false
+  },
+  {
+    "path": "docs/images/wheel-swap/comparacao.png",
+    "sha256": "215ae06ed47f1f22253ed2a5ed3c35d5f5c57f8bac89f096fad81098f485f45b",
+    "readme": false
+  },
+  {
+    "path": "docs/images/wheel-swap/giro.gif",
+    "sha256": "d28797e8e8a57d8ba74d626a5be07c6b02423db5174d90dafe5d385727c3a133",
+    "readme": false
+  },
+  {
+    "path": "docs/images/wheel-swap/montagem.png",
+    "sha256": "96bd436cc6a9a386d04ed49002d72a685b440e2ad46ae1621b42363bba2350ea",
+    "readme": false
+  },
+  {
+    "path": "docs/images/wheel-swap/outras-vistas.png",
+    "sha256": "6336bd7e1f1b0121b4895efe36f1a7778b86424d5d3ed8f44ec5fab1074356d7",
+    "readme": false
+  },
+  {
+    "path": "docs/images/whole-parts/controles.png",
+    "sha256": "ebbedf7ede79a8dc787fbbdee352a8f2cf8d7eefb3dee82110394bf1826d7b27",
+    "readme": false
+  },
+  {
+    "path": "docs/images/whole-parts/ilustracoes.png",
+    "sha256": "9cbf49883d81fcec80b7ccb1195af71030ecdd1e344212ff9180dcde550e5c8e",
+    "readme": false
+  },
+  {
+    "path": "docs/images/whole-parts/pintura.png",
+    "sha256": "8d002d1880ab466463f7725030ecc5eefe54ca2084a6653d6dc5f7cc5db0ee1d",
+    "readme": false
+  },
+  {
+    "path": "docs/modelos/prancha-referencias-8-vistas.png",
+    "sha256": "f11b032119bc4d7bd38a018d5214dc67ecf3277d123573a334c50150e00c313d",
+    "readme": false
+  }
+]
