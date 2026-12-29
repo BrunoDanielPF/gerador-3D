@@ -76,6 +76,7 @@ function updateEngineMode(reset=false){
   for(const id of ['head-details','regional-head','wheel-atlas','frontal-owner','full-lod-texture'])if($(id).disabled)$(id).checked=false;
   $('animated-parts').disabled=!game||!mv||!supportsPartRefinement||$('regular-wheels').checked||$('flat').checked||$('normal-maps').checked;
   if($('animated-parts').disabled)$('animated-parts').checked=false;
+  sheetCheck.setVehicle(mv && ($('wheel-atlas').checked || $('regular-wheels').checked));
   $('passenger-motion').disabled=!$('animated-parts').checked;
   if($('passenger-motion').disabled)$('passenger-motion').checked=false;
   $('parts-help').textContent=supportsPartRefinement?'A substituição geométrica das rodas é opcional e exige otimização para jogos.':'Refinamento indisponível.';
@@ -115,6 +116,7 @@ $('audit-character').onclick=()=>applyStudy(false);
 $('audit-vehicle').onclick=()=>applyStudy(true);
 $('regional-projection').onchange=()=>updateEngineMode();
 $('animated-parts').onchange=()=>updateEngineMode();
+$('wheel-atlas').onchange=()=>updateEngineMode();
 $('head-details').onchange=()=>updateEngineMode();
 $('export-mode').onchange=()=>updateEngineMode();
 $('segmented-head').onchange=()=>updateEngineMode();

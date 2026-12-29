@@ -1,0 +1,146 @@
+{
+  "publictransport__SchoolBus": {
+    "result": {
+      "id": "publictransport__SchoolBus",
+      "stage": "missing-motion",
+      "technical": false,
+      "seconds": 221.5,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "d0564eaf3dbd8bd819f30446ce248aadd061950c7789fb513870bedeee8fa776",
+      "godot": true,
+      "motion": false,
+      "elapsed": 230.3
+    },
+    "review": {
+      "model_sha256": "d0564eaf3dbd8bd819f30446ce248aadd061950c7789fb513870bedeee8fa776",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        }
+      },
+      "notes": "Faltam divisÃµes das janelas, hÃ¡ marrom na base, nas rodas e nos cantos e a cabine fica larga de frente e atrÃ¡s. Movimento ausente."
+    }
+  },
+  "furniture__Stool": {
+    "result": {
+      "id": "furniture__Stool",
+      "stage": "review",
+      "technical": true,
+      "seconds": 236.2,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "db5a2cba0a4f01e8ddd132065a5d14810da6eee043f7353f79144f7e6c8511ad",
+      "godot": true,
+      "motion": false,
+      "elapsed": 245.9
+    },
+    "review": {
+      "model_sha256": "db5a2cba0a4f01e8ddd132065a5d14810da6eee043f7353f79144f7e6c8511ad",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Aparecem ligações entre os pés de frente, atrás e nas diagonais, com manchas marrons nas pernas, nos pés e no assento."
+    }
+  }
+}

@@ -380,3 +380,25 @@ Para reproduzir, executar `python scripts/beta_material_strips.py`, `python scri
 ## Revisão das referências 41 e 42
 
 O [clérigo e o parassaurolofo](experimentos/beta-41-42.json) apresentaram falhas de pintura nos oito ângulos. No clérigo, a haste e as mãos perderam definição e faltou a animação. No dinossauro, a falha atingiu a crista, o dorso, a cauda e os membros. A revisão interna acumula 42 reprovações e 58 referências pendentes.
+
+## Orientação dos recortes de veículos
+
+A interface compara a razão entre largura e altura da silhueta aproximada em cada vista principal quando a opção de atlas de rodas ou rodas regulares está ativa. O aviso exige duas duplas de vistas opostas com proporções semelhantes (diferença máxima de 25% em relação à menor). As razões da frente e traseira devem superar 1,25 e exceder a maior razão lateral em mais de 35%. O cálculo usa fundo claro e pode falhar com sombras intensas, desenhos claros ou outros enquadramentos. O aviso não escolhe o sentido da rotação.
+
+O teste com `python scripts/beta_sheet_orientation.py` executa a função da interface no Node sobre os recortes do lote redimensionados pelo Pillow. Entre [nove veículos](experimentos/sheet-orientation.json), o aviso ocorreu apenas no ônibus com as laterais nas posições de frente e traseira. A razão na posição frontal foi 2,19 e na lateral esquerda foi 0,82. O ônibus escolar apresentou 0,64 e 2,01. A medição não cobre diferenças de interpolação do navegador.
+
+## Estampas antes do preenchimento
+
+O experimento projeta cinco pontos em cruz no plano tangente a cada lacuna. Duas câmeras precisam confirmar visibilidade, cor central e mudança de cor no mesmo sentido. A comparação encontrou 956 posições candidatas em sete dos dez modelos. A aplicação direta substitui somente essas posições após a difusão. A aplicação antecipada usa as cores confirmadas como pontos de partida para preencher as faces vizinhas.
+
+| Método nas 80 vistas | Erro de cor | Desalinhamento | Bordas falsas | Ausências |
+|---|---:|---:|---:|---:|
+| Preenchimento combinado | 34,4342 | 50,14% | 127.634 | 81.235 |
+| Aplicação direta | 34,4254 | 50,13% | 127.801 | 81.173 |
+| Aplicação antecipada | 34,4164 | 50,13% | 127.869 | 81.164 |
+
+A aplicação antecipada recuperou 71 pixels de contorno e adicionou 235 sem correspondência. Na zebra, 594 pontos receberam confirmação, mas a malha preenche parte do vão entre as pernas em uma diagonal. A próxima avaliação deve medir fundo ocupado pela malha e separar esse erro das falhas de material. As duas alternativas permanecem experimentais. Nenhuma passou no controle de exportação. O ensaio usa `python scripts/beta_patterns.py` após a preparação de `scripts/beta_material_strips.py`. Os [dados por vista](experimentos/patterns.json) seguem a mesma ordem da auditoria de contornos.
+
+## Revisão das referências 43 e 44
+
+O [ônibus escolar e o banco](experimentos/beta-43-44.json) tiveram falhas de pintura nas oito vistas. Faltaram divisões das janelas e movimento no veículo. Surgiram ligações entre os pés do banco. A revisão interna registra 44 reprovações em 44 saídas avaliadas.

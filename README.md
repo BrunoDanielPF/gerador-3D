@@ -16,6 +16,8 @@ Quando a animação solicitada falha em um humano de braços abertos, o estúdio
 
 O estúdio privado verifica a regularidade dos pneus em veículos com quatro rodas animadas. A correção atua no trecho externo da roda e conserva a textura, a carroceria e os pivôs. [Giro em câmera fixa e medidas por nível](docs/PNEUS.md).
 
+Antes da geração com o perfil de veículo, a plataforma compara as proporções dos recortes em fundo claro. Quando frente e traseira parecem mais largas que os dois perfis, surge um aviso para conferir os rótulos das oito vistas. A ordem pode ser corrigida diretamente na prancha. O aviso é opcional e não altera as imagens.
+
 Em novas gerações com oito vistas, o estúdio privado compara as silhuetas da malha com as referências. Quando as duas laterais e pelo menos três diagonais indicam possível inversão entre frente e traseira, um aviso orienta a conferência antes da exportação. O arquivo mantém a orientação original.
 
 ## Perfis e inspeção de cor

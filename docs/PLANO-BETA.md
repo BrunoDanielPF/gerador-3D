@@ -24,7 +24,7 @@ A meta cobre as fases 1 a 3. O serviço continua local. A abertura para usuário
 - [x] [Validar a profundidade por região com restrição de enquadramento após exportação](VALIDACAO-BETA.md#profundidade-local-com-textura-preservada). As duas variantes elegíveis são do mesmo personagem e continuam experimentais.
 - [x] [Medir a correção de olhos pequenos em três vistas](VALIDACAO-BETA.md#marcas-duplicadas-nas-têmporas) com proteção das regiões originais. A correção permanece experimental.
 - [ ] Preservar contornos e olhos durante a remoção das marcas. Conferir a convexidade de perfil, a consistência visual entre níveis de detalhe e focinhos sem par frontal confirmado.
-- [ ] Detectar pranchas com a lateral na posição frontal antes da reconstrução e da escolha de eixos. Manter o lote original como controle.
+- [x] [Alertar sobre possível lateral na posição frontal](VALIDACAO-BETA.md#orientação-dos-recortes-de-veículos) antes da reconstrução e da escolha de eixos. O lote original permanece como controle.
 - [x] [Testar a pintura independente da banda de rodagem](VALIDACAO-BETA.md#banda-de-rodagem-e-malha-fixa) com proteção do cubo e das estampas, inclusive nos pneus dianteiros do táxi com oscilação elevada.
 - [ ] Corrigir a parte fixa que aparece sob o veículo atrás dos pneus. Comparar a profundidade do corte com a largura observada nas vistas frontal e traseira e verificar a folga no giro antes de integrar a nova pintura.
 - [x] Comparar a qualidade do mestre, dos níveis exportados e da pintura no pacote final. Cobrir os casos com e sem rosto e testar regressões no Godot. [Resultados e reprodução](QUALIDADE-PACOTE.md).

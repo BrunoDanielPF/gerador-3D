@@ -181,7 +181,9 @@ def diffuse(mesh, ids, rgb, observed):
     return result, fill
 
 
-def proposals(folder, stem, *, visibility=False, materials=False, palette=False):
+def proposals(
+    folder, stem, *, visibility=False, materials=False, palette=False, patterns=False
+):
     mesh = load_paint_mesh(folder / (stem + ".glb"))
     tex = np.asarray(mesh.visual.material.baseColorTexture.convert("RGB"))[::-1].copy()
     with Image.open(folder / "diagnostics" / (stem + "-conflicts.png")) as im:
@@ -237,6 +239,21 @@ def proposals(folder, stem, *, visibility=False, materials=False, palette=False)
         votes=texture(repair, accepted),
         anchored=texture(anchored, more | accepted),
     )
+    if patterns:
+        from .patterns import patterns as sample_patterns
+
+        values, confirmed = sample_patterns(
+            mesh, folder, pos[surface, :3][target], norm[surface, :3][target]
+        )
+        pattern = np.zeros_like(target)
+        pattern[target] = confirmed
+        seeds = repair.copy()
+        seeds[pattern] = values[confirmed]
+        spread, linked = diffuse(mesh, ids, seeds, observed | accepted | pattern)
+        variants["patterns"] = texture(spread, linked | accepted | pattern)
+        direct = anchored.copy()
+        direct[pattern] = values[confirmed]
+        variants["direct"] = texture(direct, more | accepted | pattern)
     if visibility:
         from .visible_fill import visible_fill
 
@@ -305,6 +322,8 @@ def proposals(folder, stem, *, visibility=False, materials=False, palette=False)
         },
         scores={name: a.tolist() for name, a in scores.items()},
     )
+    if patterns:
+        stats["confirmed_patterns"] = int(pattern.sum())
     if palette:
         stats["openings"] = removed
         stats["extra_surface"] = int(extra[surface].sum())

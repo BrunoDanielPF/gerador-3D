@@ -56,7 +56,7 @@ async function page(initial, {cancelRequested=false, sheet={ready:true,roles:[]}
   const sandbox={
     document:{getElementById:el,querySelectorAll:()=>[]},
     ModelViewer:class{},ProcessView:class{update(){}},
-    ReferenceSheetCheck:class{get ready(){return sheet.ready;}get roles(){return sheet.roles;}setActive(){}setSource(){}},
+    ReferenceSheetCheck:class{get ready(){return sheet.ready;}get roles(){return sheet.roles;}setActive(){}setVehicle(value){this.vehicle=value;}setSource(){}},
     URL,URLSearchParams,fetch,
     location:{get href(){return url.href;},get search(){return url.search;}},
     history:{replaceState(_state,_title,next){url=new URL(next,url);}},
@@ -262,6 +262,7 @@ for(const vehicle of [false,true])test('audit preset posts production parameters
   const p=await page('http://localhost:8765/',{capabilities:{topology_available:true,part_refinement_available:true}});
   for(const key of ['flat','normal-maps','regular-wheels','coherent-parts','segmented-head','preserve-thin-parts'])p.el(key).checked=true;
   p.el(vehicle?'audit-vehicle':'audit-character').onclick();
+  assert.equal(vm.runInContext('sheetCheck.vehicle',p.context),vehicle);
   await vm.runInContext("asset={id:'test'}; $('generate').onclick()",p.context);
   const body=JSON.parse(p.requests.find(([path,method])=>path==='/api/models'&&method==='POST')[2]);
   assert.equal(body.wheel_atlas,vehicle);
