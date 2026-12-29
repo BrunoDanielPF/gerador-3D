@@ -701,3 +701,22 @@ No táxi o ganho médio ocultava piora de 0,12596 em uma vista, acima do limite 
 Reprodução em sequência com `python scripts/beta_residual.py` e `python scripts/beta_residual_guard.py`. Os painéis locais ficam em `data/experiments/residual/poles/phone.png` e `data/experiments/residual/guard/phone.png`. [Medições locais](experimentos/residual.json) e [controle de paleta](experimentos/residual-guard.json).
 
 O [cavaleiro](experimentos/beta-71-71.json) apresentou falhas na cabeça e nas pernas e não recebeu o clipe solicitado. A [arraia](experimentos/beta-72-72.json) apresentou manchas na cauda e na parte inferior. A rodada original acumula 72 reprovações em 72 avaliações, com 28 pendentes.
+
+## Folga entre o chassi e o piso
+
+O recorte cilíndrico das rodas deixou fragmentos na parte fixa, próximos ao solo. O ensaio estima a altura livre pelas duas laterais da referência e pelo trecho central da malha entre os eixos. A primeira variante corta a parte fixa abaixo de um plano limitado por essas medidas. O corte fecha a base com uma amostra escura do atlas e rejeita perda excessiva de volume, fragmentação ou presença de outras peças baixas fora das regiões das rodas. A segunda variante troca apenas a amostra de textura das faces inteiramente abaixo do limite nas regiões dos pneus. As duas usam como controle o pacote com banda de rodagem separada.
+
+O Godot verificou as mesmas 33 poses por clipe em três níveis por veículo nas duas variantes. A avaliação visual considera o nível principal, 24 instantes e oito vistas. A imagem da referência é escalada e centralizada uma vez por câmera usando a silhueta do controle no primeiro quadro. O erro médio absoluto por canal RGB usa os pontos opacos comuns aos três modelos e à referência nos 20% inferiores da altura do controle. A comparação com uma referência estática não isola a rotação das estampas.
+
+| Modelo | Erro anterior | Recorte | Pintura | Sobreposição anterior | Após recorte |
+|---|---:|---:|---:|---:|---:|
+| Táxi | 38,10 | 38,75 | 38,67 | 88,05% | 88,03% |
+| Gato | 56,36 | 55,32 | 55,33 | 89,15% | 89,26% |
+| Capivara | 40,67 | 39,34 | 39,46 | 88,60% | 88,76% |
+| Viatura | 39,98 | 39,12 | 39,49 | 88,67% | 88,71% |
+
+A pintura preservou o canal alfa nas 768 comparações. Na capivara reduziu o erro em 144 de 192 comparações, sem aumento nas demais. A melhora média do gato e da viatura inclui pequenas perdas pontuais. O táxi teve aumento médio de erro com as duas variantes e ainda apresenta amarelo na roda dianteira. O recorte alterou a silhueta e apresentou perdas pontuais nos quatro casos. Nenhuma variante é aplicada automaticamente.
+
+Executar `python scripts/beta_clearance.py`, `python scripts/beta_clearance.py --paint` e `python scripts/beta_floor_compare.py` após o ensaio da banda de rodagem. O GIF local fica em `data/experiments/clearance/compare.gif`. Medições do [recorte](experimentos/clearance.json), da [pintura](experimentos/clearance-paint.json) e da [cor na base](experimentos/floor-compare.json).
+
+A [nave e o botijão](experimentos/beta-73-74.json) apresentaram áreas marrons. A abertura frontal da nave ficou fechada e a alça do botijão perdeu definição. A rodada original acumula 74 avaliações, todas reprovadas em pintura.

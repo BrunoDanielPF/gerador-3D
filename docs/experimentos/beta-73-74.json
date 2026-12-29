@@ -1,0 +1,138 @@
+{
+  "spaceships__Spaceship": {
+    "result": {
+      "id": "spaceships__Spaceship",
+      "stage": "review",
+      "technical": true,
+      "seconds": 210.3,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "359b14a3581ac7b31aa6c7aae7c0b4dcff696d63c6cdcce46a2c7c998e9f9bca",
+      "godot": true,
+      "motion": false,
+      "elapsed": 229.7
+    },
+    "review": {
+      "model_sha256": "359b14a3581ac7b31aa6c7aae7c0b4dcff696d63c6cdcce46a2c7c998e9f9bca",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Faixas marrons nas laterais e na traseira. A abertura frontal entre as pontas ficou fechada e a traseira perdeu definição."
+    }
+  },
+  "survival__PropaneTank": {
+    "result": {
+      "id": "survival__PropaneTank",
+      "stage": "review",
+      "technical": true,
+      "seconds": 243.6,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "e58260a8a0a5637817d1fc0ce3cf8bdd52ab46c591b648e7cb5509c4ed85b5ee",
+      "godot": true,
+      "motion": false,
+      "elapsed": 253.6
+    },
+    "review": {
+      "model_sha256": "e58260a8a0a5637817d1fc0ce3cf8bdd52ab46c591b648e7cb5509c4ed85b5ee",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Falhas marrons no anel superior e na base. A abertura da alça ficou irregular e o registro perdeu contorno."
+    }
+  }
+}
