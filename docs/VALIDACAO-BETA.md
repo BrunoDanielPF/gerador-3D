@@ -1292,3 +1292,26 @@ O Godot usa quadros de 768 × 768 e enquadramento próprio. A referência fica f
 O ajuste conjunto expôs um traço na diagonal traseira direita da capivara principal, sem anotação para confirmar a posição. A emenda na testa e a distância entre olho e focinho ainda requerem revisão. As regressões por vista impedem promover a deformação a padrão. O pescador e o baú não apresentaram pares de arcos elegíveis. Esta comparação não gera aprovações na fase 2.
 
 Após o ensaio de visibilidade, executar `python scripts/beta_eye_volume.py` e `python scripts/beta_eye_volume_review.py`. [Medições e limites por nível](experimentos/eye-volume.json). A comparação visual fica em `data/experiments/eye-volume/comparison.png`.
+
+## Continuidade da pintura na testa
+
+### Repintura depois do ajuste de volume
+
+A comparação no Godot abrange 36 arquivos estáticos, com oito direções, três níveis e três versões para cada um dos quatro controles. A capivara e o gato utilizam o ajuste conjunto de volume e a máscara de proteção dos olhos. O pescador e o baú utilizam a geometria original e a textura inteira como controles. A versão de tons aproxima as cores de superfícies lisas quando uma amostra tem apoio de pelo menos duas outras câmeras visíveis. A versão de remoção também substitui marcas escuras sem evidência próxima nas projeções. A tabela apresenta diferenças médias em relação à pintura anterior de cada malha. Valores negativos indicam menor erro.
+
+| Controle | Tons, cor | Tons, bordas | Com remoção, cor | Com remoção, bordas |
+|---|---:|---:|---:|---:|
+| Capivara | −0,01933 | −0,00035 | −0,02048 | ≈ 0 |
+| Gato | −0,01052 | −0,00115 | −0,02769 | −0,00716 |
+| Pescador | −0,16858 | +0,01910 | −0,18994 | +0,03609 |
+| Baú | −0,88141 | −0,02358 | −0,88141 | −0,02358 |
+
+A remoção danificou a boca do gato mesmo com erro médio menor. O pescador perdeu precisão de borda em 15 de 24 vistas. As duas estratégias permanecem restritas ao estudo. A alternativa localizada usa a distância entre os olhos para alinhar a faixa superior à referência frontal. Restringe a transferência à superfície visível, preserva os pixels protegidos e reduz o peso nas bordas. A variação de cor na referência central bloqueou a intervenção nas listras do gato nos três níveis. Na capivara com volume ajustado, o erro médio de borda diminuiu 0,01413 e o de cor diminuiu 0,00314. Houve aumento de erro de cor em 9 das 24 vistas.
+
+### Arquivos do estúdio privado
+
+O painel gera a opção Testa ajustada sobre a malha principal sem a deformação experimental. A opção exige o reconhecimento prévio dos olhos, faixa central uniforme e pelo menos quatro pixels frontais que passam de intensidade abaixo de 85 para acima de 135 na prévia. A capivara recebeu a alternativa. O gato manteve somente a opção de olhos. Pescador e baú permaneceram sem as duas propostas.
+
+Na reimportação dos arquivos do painel no Godot, o risco escuro central desapareceu nas três direções frontais da capivara. O erro de borda caiu 0,03478 de frente, 0,00108 na diagonal esquerda e 0,01592 na direita. O erro de cor aumentou respectivamente 0,07651, 0,00827 e 0,04068. Permanecem pequenas manchas acima do focinho e uma descontinuidade junto à fruta. A correção fica separada do pacote principal. A amostra confirma o comportamento do painel nesses controles e não conta para as aprovações da fase 2.
+
+Após o ensaio de volume facial, executar com o Python do projeto, em ordem, `scripts/beta_surface_consensus.py`, `scripts/beta_forehead.py`, `scripts/beta_surface_review.py` e `scripts/beta_forehead_panel.py`. [Resultados dos quatro controles](experimentos/surface-consensus.json) e [arquivos do painel](experimentos/forehead-panel.json). A comparação dos downloads fica em `data/experiments/surface-consensus/panel/capy.png`.

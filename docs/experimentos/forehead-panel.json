@@ -1,0 +1,130 @@
+{
+  "capy": {
+    "eyes": true,
+    "forehead": true,
+    "front": {
+      "eye": {
+        "rgb": 55.92482376098633,
+        "edges": 13.68212604522705,
+        "changed": 0,
+        "cleared": 0
+      },
+      "forehead": {
+        "rgb": 56.00133514404297,
+        "edges": 13.647344589233398,
+        "changed": 3147,
+        "cleared": 39
+      }
+    },
+    "front_left": {
+      "eye": {
+        "rgb": 59.36973571777344,
+        "edges": 13.363798141479492,
+        "changed": 0,
+        "cleared": 0
+      },
+      "forehead": {
+        "rgb": 59.37800979614258,
+        "edges": 13.36272144317627,
+        "changed": 2486,
+        "cleared": 25
+      }
+    },
+    "left": {
+      "eye": {
+        "rgb": 47.07395553588867,
+        "edges": 12.146068572998047,
+        "changed": 0,
+        "cleared": 0
+      },
+      "forehead": {
+        "rgb": 47.07465744018555,
+        "edges": 12.146286964416504,
+        "changed": 1219,
+        "cleared": 1
+      }
+    },
+    "back_left": {
+      "eye": {
+        "rgb": 57.96381378173828,
+        "edges": 13.561347961425781,
+        "changed": 0,
+        "cleared": 0
+      },
+      "forehead": {
+        "rgb": 57.96381378173828,
+        "edges": 13.56135082244873,
+        "changed": 164,
+        "cleared": 0
+      }
+    },
+    "back": {
+      "eye": {
+        "rgb": 48.40468978881836,
+        "edges": 12.668563842773438,
+        "changed": 0,
+        "cleared": 0
+      },
+      "forehead": {
+        "rgb": 48.40468978881836,
+        "edges": 12.668563842773438,
+        "changed": 0,
+        "cleared": 0
+      }
+    },
+    "back_right": {
+      "eye": {
+        "rgb": 58.60158920288086,
+        "edges": 13.237702369689941,
+        "changed": 0,
+        "cleared": 0
+      },
+      "forehead": {
+        "rgb": 58.60158920288086,
+        "edges": 13.237702369689941,
+        "changed": 152,
+        "cleared": 0
+      }
+    },
+    "right": {
+      "eye": {
+        "rgb": 46.815223693847656,
+        "edges": 12.515874862670898,
+        "changed": 0,
+        "cleared": 0
+      },
+      "forehead": {
+        "rgb": 46.815467834472656,
+        "edges": 12.515922546386719,
+        "changed": 1071,
+        "cleared": 16
+      }
+    },
+    "front_right": {
+      "eye": {
+        "rgb": 60.60222244262695,
+        "edges": 13.909014701843262,
+        "changed": 0,
+        "cleared": 0
+      },
+      "forehead": {
+        "rgb": 60.64290237426758,
+        "edges": 13.89309310913086,
+        "changed": 2346,
+        "cleared": 35
+      }
+    }
+  },
+  "cat": {
+    "eyes": true,
+    "forehead": false
+  },
+  "fisher": {
+    "eyes": false,
+    "forehead": false
+  },
+  "chest": {
+    "eyes": false,
+    "forehead": false
+  }
+}

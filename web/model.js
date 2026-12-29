@@ -273,6 +273,10 @@ async function paintResult(job){
   return job;
 }
 function eyeReview(job){
+  const extra=$('forehead-download');
+  extra.hidden=!(job.forehead_alternative&&job.eye_alternative&&job.arc_review&&job.url==='/models/'+job.id);
+  if(extra.hidden)extra.removeAttribute('href');
+  else extra.href=job.url+'/forehead-alternative.glb';
   const download=$('arc-download');
   download.hidden=!(job.eye_alternative&&job.arc_review&&job.url==='/models/'+job.id);
   if(download.hidden)download.removeAttribute('href');

@@ -417,6 +417,8 @@ def build(home=HOME, *, run_queue=True):
                     job["arc_review"] = True
                     if (folder / "eye-alternative.glb").is_file():
                         job["eye_alternative"] = True
+                        if (folder / "forehead-alternative.glb").is_file():
+                            job["forehead_alternative"] = True
             if (folder / "paint" / "godot-asset.zip").is_file():
                 job["paint_available"] = True
                 if (folder / "selective" / "godot-asset.zip").is_file():

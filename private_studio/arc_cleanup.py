@@ -214,6 +214,7 @@ def review(folder, group, output):
     import logging
 
     titles = ["Referência", "Original", "Par central", "Par lateral"]
+    (folder / "forehead-alternative.glb").unlink(missing_ok=True)
     (folder / "eye-alternative.glb").unlink(missing_ok=True)
     try:
         revised = alternative(mesh, folder, group, fixed, rows, variants["clean"])
@@ -222,9 +223,12 @@ def review(folder, group, output):
         revised = None
     errors = {}
     if revised:
-        images, errors = revised
+        images, errors, preview = revised
         versions.append(images)
         titles.append("Reposicionado")
+        if preview:
+            versions.append(preview)
+            titles.append("Testa ajustada")
     width = 280 * len(versions)
     sheet = Image.new("RGB", (width, 1060), "#eef3f7")
     draw = ImageDraw.Draw(sheet)
@@ -240,7 +244,7 @@ def review(folder, group, output):
     ):
         if errors:
             error = errors[rows[i][0]]
-            title += f"   ·   Última coluna, desvio médio de {error:.1f} px em 512 px".replace(
+            title += f"   ·   Olhos reposicionados, desvio médio de {error:.1f} px em 512 px".replace(
                 ".", ","
             )
         boxes = rows[i][3]

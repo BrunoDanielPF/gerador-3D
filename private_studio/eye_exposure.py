@@ -262,4 +262,14 @@ def alternative(mesh, folder, group, fixed, rows, clean):
         stage = Path(tmp)
         update(folder, stage, "model.glb", old, tex)
         (stage / "model.glb").replace(folder / "eye-alternative.glb")
-    return revised, errors
+        from .surface_consensus import forehead_preview
+        import logging
+
+        try:
+            preview = forehead_preview(
+                mesh, folder, group, fixed, choice, refs, clean, tex, revised, stage
+            )
+        except Exception:
+            logging.exception("Forehead preview unavailable")
+            preview = None
+    return revised, errors, preview
