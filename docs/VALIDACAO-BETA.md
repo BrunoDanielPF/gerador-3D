@@ -402,3 +402,26 @@ A aplicação antecipada recuperou 71 pixels de contorno e adicionou 235 sem cor
 ## Revisão das referências 43 e 44
 
 O [ônibus escolar e o banco](experimentos/beta-43-44.json) tiveram falhas de pintura nas oito vistas. Faltaram divisões das janelas e movimento no veículo. Surgiram ligações entre os pés do banco. A revisão interna registra 44 reprovações em 44 saídas avaliadas.
+
+## Ligações indevidas junto ao chão
+
+O ensaio estático examinou as primeiras 44 referências nos três níveis de detalhe, totalizando 132 malhas. A detecção compara a área de 24 seções horizontais nos primeiros 12% da altura. Uma proposta exige aumento superior a quatro vezes, estabilidade em cinco seções, pelo menos três apoios separados, preservação de componentes e retenção de pelo menos 99% do volume. Esses critérios indicam uma possível base falsa. Um objeto com pés estreitos intencionais também pode satisfazê-los.
+
+Somente o banco recebeu proposta, nos três níveis. O corte retirou uma ligação abaixo dos quatro pés e conservou 99,19% do volume principal. O arquivo de teste mantém a textura nas faces existentes e atribui às novas faces inferiores amostras próximas. A comparação no Godot normaliza a maior dimensão de cada arquivo. O corte reduz a altura física da malha e a validação não inclui colisão, animação, peças identificadas ou a aparência por baixo. A medição de cor considera a interseção das máscaras do par com a referência.
+
+| Banco, média de oito vistas do nível principal | Sobreposição | Erro de cor | Contornos desalinhados | Excesso |
+|---|---:|---:|---:|---:|
+| Original | 84,71% | 38,14 | 74,47% | 3,81% |
+| Corte | 91,00% | 35,75 | 64,56% | 3,28% |
+| Preenchimento combinado sem corte | 84,71% | 31,23 | 74,34% | 3,81% |
+| Corte e preenchimento combinado | 91,00% | 30,34 | 66,04% | 3,28% |
+
+A última coluna mede a área projetada a mais de três pixels da silhueta de referência, dividida pela área original da referência. O corte com preenchimento melhorou sobreposição e cor nas 24 comparações. Nas duas laterais, o excesso aumentou cerca de 1,70 ponto percentual. No nível principal houve ainda piora de contornos em uma ou mais vistas. O critério de preservação por vista rejeitou a mudança em todos os níveis. A plataforma continua com a malha original.
+
+Na zebra, as seções a 3%, 9%, 17% e 27% da altura já continham quatro contornos distintos. A coincidência de pernas na projeção oblíqua exige verificar câmera, distância e espessura dos membros antes de retirar material.
+
+Reprodução local com `python scripts/beta_ground.py`. Os [dados por nível](experimentos/ground.json) registram os quatro cenários na ordem da tabela e as métricas na ordem das colunas. Um nível nulo indica ausência de proposta. O campo de seleção da pintura informa a escolha do avaliador interno para a malha original. Para isolar o efeito da geometria, os dois testes com pintura utilizam a mesma variante combinada. Os renders e os GLBs estáticos permanecem em `data/experiments/ground`.
+
+## Revisão da referência 45
+
+O [fantasma](experimentos/beta-45.json) apresenta uma cópia parcial dos olhos acima das sobrancelhas e áreas marrons nas laterais e na barra. A revisão interna chegou a nove referências por categoria, com 45 reprovações e 55 avaliações pendentes.
