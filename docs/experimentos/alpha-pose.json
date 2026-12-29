@@ -1,0 +1,8218 @@
+{
+  "controls": {
+    "animateddinosaurs__Apatosaurus": {
+      "views": {
+        "front": {
+          "before": 0.667394,
+          "after": 0.671207,
+          "pose": [
+            0,
+            5,
+            -1
+          ]
+        },
+        "front_left": {
+          "before": 0.49601,
+          "after": 0.525274,
+          "pose": [
+            4,
+            -6,
+            -4
+          ]
+        },
+        "left": {
+          "before": 0.527799,
+          "after": 0.549683,
+          "pose": [
+            -8,
+            6,
+            7
+          ]
+        },
+        "back_left": {
+          "before": 0.496104,
+          "after": 0.533206,
+          "pose": [
+            -4,
+            -7,
+            -3
+          ]
+        },
+        "back": {
+          "before": 0.5078,
+          "after": 0.51447,
+          "pose": [
+            0,
+            -3,
+            6
+          ]
+        },
+        "back_right": {
+          "before": 0.496013,
+          "after": 0.531181,
+          "pose": [
+            -4,
+            7,
+            -3
+          ]
+        },
+        "right": {
+          "before": 0.510216,
+          "after": 0.539686,
+          "pose": [
+            -8,
+            -4,
+            7
+          ]
+        },
+        "front_right": {
+          "before": 0.490325,
+          "after": 0.518373,
+          "pose": [
+            4,
+            6,
+            -4
+          ]
+        }
+      }
+    },
+    "animateddinosaurs__Parasaurolophus": {
+      "views": {
+        "front": {
+          "before": 0.651295,
+          "after": 0.656461,
+          "pose": [
+            4,
+            0,
+            -6
+          ]
+        },
+        "front_left": {
+          "before": 0.557284,
+          "after": 0.638322,
+          "pose": [
+            0,
+            0,
+            8
+          ]
+        },
+        "left": {
+          "before": 0.637934,
+          "after": 0.713045,
+          "pose": [
+            4,
+            1,
+            7
+          ]
+        },
+        "back_left": {
+          "before": 0.56986,
+          "after": 0.635795,
+          "pose": [
+            0,
+            -1,
+            8
+          ]
+        },
+        "back": {
+          "before": 0.571532,
+          "after": 0.580812,
+          "pose": [
+            0,
+            3,
+            1
+          ]
+        },
+        "back_right": {
+          "before": 0.566004,
+          "after": 0.629914,
+          "pose": [
+            0,
+            0,
+            8
+          ]
+        },
+        "right": {
+          "before": 0.62223,
+          "after": 0.714038,
+          "pose": [
+            4,
+            -1,
+            8
+          ]
+        },
+        "front_right": {
+          "before": 0.556305,
+          "after": 0.645584,
+          "pose": [
+            0,
+            0,
+            8
+          ]
+        }
+      }
+    },
+    "animateddinosaurs__Stegosaurus": {
+      "views": {
+        "front": {
+          "before": 0.612814,
+          "after": 0.631424,
+          "pose": [
+            4,
+            0,
+            -9
+          ]
+        },
+        "front_left": {
+          "before": 0.674403,
+          "after": 0.713365,
+          "pose": [
+            4,
+            -4,
+            -8
+          ]
+        },
+        "left": {
+          "before": 0.731226,
+          "after": 0.755077,
+          "pose": [
+            -8,
+            -1,
+            -6
+          ]
+        },
+        "back_left": {
+          "before": 0.678489,
+          "after": 0.703706,
+          "pose": [
+            0,
+            -1,
+            -9
+          ]
+        },
+        "back": {
+          "before": 0.620063,
+          "after": 0.625713,
+          "pose": [
+            0,
+            1,
+            -3
+          ]
+        },
+        "back_right": {
+          "before": 0.677967,
+          "after": 0.703915,
+          "pose": [
+            0,
+            2,
+            -10
+          ]
+        },
+        "right": {
+          "before": 0.728691,
+          "after": 0.7526,
+          "pose": [
+            -8,
+            1,
+            -6
+          ]
+        },
+        "front_right": {
+          "before": 0.670668,
+          "after": 0.711599,
+          "pose": [
+            4,
+            4,
+            -8
+          ]
+        }
+      }
+    },
+    "animateddinosaurs__Trex": {
+      "views": {
+        "front": {
+          "before": 0.7103,
+          "after": 0.7103,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.578463,
+          "after": 0.652731,
+          "pose": [
+            0,
+            2,
+            12
+          ]
+        },
+        "left": {
+          "before": 0.641617,
+          "after": 0.769122,
+          "pose": [
+            -8,
+            3,
+            12
+          ]
+        },
+        "back_left": {
+          "before": 0.612489,
+          "after": 0.663309,
+          "pose": [
+            0,
+            3,
+            12
+          ]
+        },
+        "back": {
+          "before": 0.690264,
+          "after": 0.702254,
+          "pose": [
+            4,
+            0,
+            5
+          ]
+        },
+        "back_right": {
+          "before": 0.614544,
+          "after": 0.668749,
+          "pose": [
+            0,
+            -3,
+            12
+          ]
+        },
+        "right": {
+          "before": 0.643789,
+          "after": 0.771382,
+          "pose": [
+            -8,
+            -3,
+            12
+          ]
+        },
+        "front_right": {
+          "before": 0.578515,
+          "after": 0.652395,
+          "pose": [
+            0,
+            -3,
+            12
+          ]
+        }
+      }
+    },
+    "animateddinosaurs__Triceratops": {
+      "views": {
+        "front": {
+          "before": 0.817934,
+          "after": 0.817934,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.786582,
+          "after": 0.800029,
+          "pose": [
+            0,
+            -4,
+            -1
+          ]
+        },
+        "left": {
+          "before": 0.796817,
+          "after": 0.807198,
+          "pose": [
+            -8,
+            -1,
+            -1
+          ]
+        },
+        "back_left": {
+          "before": 0.771139,
+          "after": 0.780969,
+          "pose": [
+            0,
+            -3,
+            0
+          ]
+        },
+        "back": {
+          "before": 0.688429,
+          "after": 0.700514,
+          "pose": [
+            -4,
+            0,
+            3
+          ]
+        },
+        "back_right": {
+          "before": 0.771008,
+          "after": 0.780715,
+          "pose": [
+            0,
+            3,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.796448,
+          "after": 0.807965,
+          "pose": [
+            -8,
+            2,
+            -2
+          ]
+        },
+        "front_right": {
+          "before": 0.782987,
+          "after": 0.794929,
+          "pose": [
+            0,
+            4,
+            -1
+          ]
+        }
+      }
+    },
+    "animateddinosaurs__Velociraptor": {
+      "views": {
+        "front": {
+          "before": 0.541682,
+          "after": 0.548942,
+          "pose": [
+            0,
+            3,
+            2
+          ]
+        },
+        "front_left": {
+          "before": 0.601344,
+          "after": 0.617183,
+          "pose": [
+            0,
+            2,
+            4
+          ]
+        },
+        "left": {
+          "before": 0.679761,
+          "after": 0.724875,
+          "pose": [
+            -8,
+            5,
+            3
+          ]
+        },
+        "back_left": {
+          "before": 0.611593,
+          "after": 0.617267,
+          "pose": [
+            0,
+            1,
+            3
+          ]
+        },
+        "back": {
+          "before": 0.604905,
+          "after": 0.612621,
+          "pose": [
+            4,
+            -2,
+            9
+          ]
+        },
+        "back_right": {
+          "before": 0.606372,
+          "after": 0.611605,
+          "pose": [
+            0,
+            -1,
+            3
+          ]
+        },
+        "right": {
+          "before": 0.686383,
+          "after": 0.731862,
+          "pose": [
+            -8,
+            -5,
+            3
+          ]
+        },
+        "front_right": {
+          "before": 0.598768,
+          "after": 0.615326,
+          "pose": [
+            0,
+            -2,
+            4
+          ]
+        }
+      }
+    },
+    "animatedfish__Dolphin": {
+      "views": {
+        "front": {
+          "before": 0.612681,
+          "after": 0.788701,
+          "pose": [
+            4,
+            0,
+            12
+          ]
+        },
+        "front_left": {
+          "before": 0.757551,
+          "after": 0.757551,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.770459,
+          "after": 0.778135,
+          "pose": [
+            -8,
+            -1,
+            0
+          ]
+        },
+        "back_left": {
+          "before": 0.753743,
+          "after": 0.759924,
+          "pose": [
+            0,
+            2,
+            2
+          ]
+        },
+        "back": {
+          "before": 0.623898,
+          "after": 0.788568,
+          "pose": [
+            4,
+            0,
+            12
+          ]
+        },
+        "back_right": {
+          "before": 0.755645,
+          "after": 0.759227,
+          "pose": [
+            0,
+            -2,
+            1
+          ]
+        },
+        "right": {
+          "before": 0.77389,
+          "after": 0.780906,
+          "pose": [
+            -8,
+            1,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.757473,
+          "after": 0.757473,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animatedfish__Manta-ray": {
+      "views": {
+        "front": {
+          "before": 0.858771,
+          "after": 0.920422,
+          "pose": [
+            4,
+            -1,
+            -6
+          ]
+        },
+        "front_left": {
+          "before": 0.798939,
+          "after": 0.801944,
+          "pose": [
+            0,
+            -2,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.748501,
+          "after": 0.782328,
+          "pose": [
+            -4,
+            4,
+            2
+          ]
+        },
+        "back_left": {
+          "before": 0.731398,
+          "after": 0.756962,
+          "pose": [
+            0,
+            0,
+            -2
+          ]
+        },
+        "back": {
+          "before": 0.900476,
+          "after": 0.932206,
+          "pose": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "back_right": {
+          "before": 0.726242,
+          "after": 0.760357,
+          "pose": [
+            0,
+            0,
+            -3
+          ]
+        },
+        "right": {
+          "before": 0.751334,
+          "after": 0.78602,
+          "pose": [
+            -4,
+            -3,
+            1
+          ]
+        },
+        "front_right": {
+          "before": 0.801811,
+          "after": 0.806897,
+          "pose": [
+            0,
+            3,
+            0
+          ]
+        }
+      }
+    },
+    "animatedfish__Shark": {
+      "views": {
+        "front": {
+          "before": 0.569176,
+          "after": 0.641376,
+          "pose": [
+            4,
+            0,
+            12
+          ]
+        },
+        "front_left": {
+          "before": 0.73952,
+          "after": 0.752962,
+          "pose": [
+            0,
+            0,
+            4
+          ]
+        },
+        "left": {
+          "before": 0.757907,
+          "after": 0.782551,
+          "pose": [
+            -8,
+            1,
+            6
+          ]
+        },
+        "back_left": {
+          "before": 0.738678,
+          "after": 0.746895,
+          "pose": [
+            0,
+            1,
+            -3
+          ]
+        },
+        "back": {
+          "before": 0.678012,
+          "after": 0.740999,
+          "pose": [
+            4,
+            0,
+            4
+          ]
+        },
+        "back_right": {
+          "before": 0.736581,
+          "after": 0.745856,
+          "pose": [
+            0,
+            -1,
+            -4
+          ]
+        },
+        "right": {
+          "before": 0.756367,
+          "after": 0.78078,
+          "pose": [
+            -8,
+            -1,
+            6
+          ]
+        },
+        "front_right": {
+          "before": 0.73587,
+          "after": 0.749443,
+          "pose": [
+            0,
+            0,
+            5
+          ]
+        }
+      }
+    },
+    "animatedfish__Whale": {
+      "views": {
+        "front": {
+          "before": 0.677592,
+          "after": 0.847551,
+          "pose": [
+            4,
+            0,
+            5
+          ]
+        },
+        "front_left": {
+          "before": 0.62415,
+          "after": 0.739909,
+          "pose": [
+            0,
+            2,
+            12
+          ]
+        },
+        "left": {
+          "before": 0.637495,
+          "after": 0.783438,
+          "pose": [
+            -8,
+            8,
+            12
+          ]
+        },
+        "back_left": {
+          "before": 0.568347,
+          "after": 0.718089,
+          "pose": [
+            0,
+            0,
+            12
+          ]
+        },
+        "back": {
+          "before": 0.683809,
+          "after": 0.797124,
+          "pose": [
+            4,
+            0,
+            12
+          ]
+        },
+        "back_right": {
+          "before": 0.565369,
+          "after": 0.718301,
+          "pose": [
+            0,
+            0,
+            12
+          ]
+        },
+        "right": {
+          "before": 0.638049,
+          "after": 0.779316,
+          "pose": [
+            -8,
+            -9,
+            12
+          ]
+        },
+        "front_right": {
+          "before": 0.624854,
+          "after": 0.73976,
+          "pose": [
+            0,
+            -2,
+            12
+          ]
+        }
+      }
+    },
+    "animatedmech__George": {
+      "views": {
+        "front": {
+          "before": 0.808967,
+          "after": 0.867308,
+          "pose": [
+            -4,
+            0,
+            -4
+          ]
+        },
+        "front_left": {
+          "before": 0.729504,
+          "after": 0.837897,
+          "pose": [
+            0,
+            -5,
+            -5
+          ]
+        },
+        "left": {
+          "before": 0.829372,
+          "after": 0.841573,
+          "pose": [
+            0,
+            0,
+            -2
+          ]
+        },
+        "back_left": {
+          "before": 0.753011,
+          "after": 0.838967,
+          "pose": [
+            0,
+            -6,
+            -2
+          ]
+        },
+        "back": {
+          "before": 0.83502,
+          "after": 0.862426,
+          "pose": [
+            4,
+            0,
+            -2
+          ]
+        },
+        "back_right": {
+          "before": 0.748081,
+          "after": 0.829316,
+          "pose": [
+            0,
+            6,
+            -2
+          ]
+        },
+        "right": {
+          "before": 0.842259,
+          "after": 0.844434,
+          "pose": [
+            0,
+            1,
+            -1
+          ]
+        },
+        "front_right": {
+          "before": 0.744183,
+          "after": 0.844253,
+          "pose": [
+            0,
+            5,
+            -5
+          ]
+        }
+      }
+    },
+    "animatedmech__Leela": {
+      "views": {
+        "front": {
+          "before": 0.852861,
+          "after": 0.852861,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.839294,
+          "after": 0.850203,
+          "pose": [
+            0,
+            5,
+            1
+          ]
+        },
+        "left": {
+          "before": 0.789835,
+          "after": 0.84335,
+          "pose": [
+            0,
+            8,
+            0
+          ]
+        },
+        "back_left": {
+          "before": 0.813463,
+          "after": 0.837693,
+          "pose": [
+            0,
+            6,
+            1
+          ]
+        },
+        "back": {
+          "before": 0.877239,
+          "after": 0.877239,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.832468,
+          "after": 0.857716,
+          "pose": [
+            0,
+            -6,
+            1
+          ]
+        },
+        "right": {
+          "before": 0.775749,
+          "after": 0.828812,
+          "pose": [
+            0,
+            -9,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.833664,
+          "after": 0.843915,
+          "pose": [
+            0,
+            -4,
+            0
+          ]
+        }
+      }
+    },
+    "animatedmech__Mike": {
+      "views": {
+        "front": {
+          "before": 0.872953,
+          "after": 0.902553,
+          "pose": [
+            0,
+            0,
+            3
+          ]
+        },
+        "front_left": {
+          "before": 0.687412,
+          "after": 0.817079,
+          "pose": [
+            0,
+            -10,
+            3
+          ]
+        },
+        "left": {
+          "before": 0.723619,
+          "after": 0.765341,
+          "pose": [
+            -8,
+            -6,
+            3
+          ]
+        },
+        "back_left": {
+          "before": 0.655782,
+          "after": 0.819829,
+          "pose": [
+            0,
+            -9,
+            7
+          ]
+        },
+        "back": {
+          "before": 0.780241,
+          "after": 0.892246,
+          "pose": [
+            0,
+            0,
+            7
+          ]
+        },
+        "back_right": {
+          "before": 0.651504,
+          "after": 0.813926,
+          "pose": [
+            0,
+            9,
+            7
+          ]
+        },
+        "right": {
+          "before": 0.723594,
+          "after": 0.764832,
+          "pose": [
+            -8,
+            6,
+            3
+          ]
+        },
+        "front_right": {
+          "before": 0.70018,
+          "after": 0.820067,
+          "pose": [
+            0,
+            10,
+            2
+          ]
+        }
+      }
+    },
+    "animatedmech__Stan": {
+      "views": {
+        "front": {
+          "before": 0.780115,
+          "after": 0.842194,
+          "pose": [
+            -4,
+            -1,
+            5
+          ]
+        },
+        "front_left": {
+          "before": 0.724064,
+          "after": 0.85635,
+          "pose": [
+            0,
+            -7,
+            -1
+          ]
+        },
+        "left": {
+          "before": 0.747576,
+          "after": 0.788409,
+          "pose": [
+            -8,
+            -5,
+            3
+          ]
+        },
+        "back_left": {
+          "before": 0.685217,
+          "after": 0.831236,
+          "pose": [
+            0,
+            -8,
+            3
+          ]
+        },
+        "back": {
+          "before": 0.666759,
+          "after": 0.811938,
+          "pose": [
+            4,
+            0,
+            6
+          ]
+        },
+        "back_right": {
+          "before": 0.683202,
+          "after": 0.826783,
+          "pose": [
+            0,
+            8,
+            3
+          ]
+        },
+        "right": {
+          "before": 0.746474,
+          "after": 0.786391,
+          "pose": [
+            -8,
+            5,
+            3
+          ]
+        },
+        "front_right": {
+          "before": 0.72353,
+          "after": 0.855451,
+          "pose": [
+            0,
+            7,
+            -1
+          ]
+        }
+      }
+    },
+    "animatedmen__Male_Casual": {
+      "views": {
+        "front": {
+          "before": 0.71051,
+          "after": 0.909344,
+          "pose": [
+            -8,
+            0,
+            9
+          ]
+        },
+        "front_left": {
+          "before": 0.860641,
+          "after": 0.900669,
+          "pose": [
+            0,
+            -2,
+            1
+          ]
+        },
+        "left": {
+          "before": 0.819894,
+          "after": 0.870733,
+          "pose": [
+            0,
+            3,
+            1
+          ]
+        },
+        "back_left": {
+          "before": 0.858284,
+          "after": 0.902431,
+          "pose": [
+            0,
+            -3,
+            1
+          ]
+        },
+        "back": {
+          "before": 0.710847,
+          "after": 0.898631,
+          "pose": [
+            4,
+            0,
+            7
+          ]
+        },
+        "back_right": {
+          "before": 0.867235,
+          "after": 0.902329,
+          "pose": [
+            0,
+            2,
+            1
+          ]
+        },
+        "right": {
+          "before": 0.802685,
+          "after": 0.873491,
+          "pose": [
+            0,
+            -3,
+            1
+          ]
+        },
+        "front_right": {
+          "before": 0.863875,
+          "after": 0.902324,
+          "pose": [
+            0,
+            2,
+            1
+          ]
+        }
+      }
+    },
+    "animatedmen__Male_LongSleeve": {
+      "views": {
+        "front": {
+          "before": 0.717558,
+          "after": 0.907546,
+          "pose": [
+            -8,
+            0,
+            10
+          ]
+        },
+        "front_left": {
+          "before": 0.776529,
+          "after": 0.891598,
+          "pose": [
+            0,
+            -5,
+            2
+          ]
+        },
+        "left": {
+          "before": 0.812603,
+          "after": 0.881597,
+          "pose": [
+            0,
+            4,
+            1
+          ]
+        },
+        "back_left": {
+          "before": 0.793334,
+          "after": 0.90045,
+          "pose": [
+            0,
+            -5,
+            2
+          ]
+        },
+        "back": {
+          "before": 0.703696,
+          "after": 0.889449,
+          "pose": [
+            0,
+            0,
+            9
+          ]
+        },
+        "back_right": {
+          "before": 0.793577,
+          "after": 0.899773,
+          "pose": [
+            0,
+            5,
+            2
+          ]
+        },
+        "right": {
+          "before": 0.808793,
+          "after": 0.882497,
+          "pose": [
+            0,
+            -4,
+            1
+          ]
+        },
+        "front_right": {
+          "before": 0.778056,
+          "after": 0.891745,
+          "pose": [
+            0,
+            5,
+            2
+          ]
+        }
+      }
+    },
+    "animatedmen__Male_Shirt": {
+      "views": {
+        "front": {
+          "before": 0.727434,
+          "after": 0.913083,
+          "pose": [
+            -8,
+            0,
+            9
+          ]
+        },
+        "front_left": {
+          "before": 0.860489,
+          "after": 0.901322,
+          "pose": [
+            0,
+            -2,
+            1
+          ]
+        },
+        "left": {
+          "before": 0.830181,
+          "after": 0.873572,
+          "pose": [
+            0,
+            2,
+            1
+          ]
+        },
+        "back_left": {
+          "before": 0.852361,
+          "after": 0.902918,
+          "pose": [
+            0,
+            -2,
+            2
+          ]
+        },
+        "back": {
+          "before": 0.695675,
+          "after": 0.892548,
+          "pose": [
+            0,
+            0,
+            10
+          ]
+        },
+        "back_right": {
+          "before": 0.866377,
+          "after": 0.902139,
+          "pose": [
+            0,
+            2,
+            1
+          ]
+        },
+        "right": {
+          "before": 0.83528,
+          "after": 0.877968,
+          "pose": [
+            0,
+            -2,
+            1
+          ]
+        },
+        "front_right": {
+          "before": 0.874263,
+          "after": 0.898778,
+          "pose": [
+            0,
+            2,
+            1
+          ]
+        }
+      }
+    },
+    "animatedmen__Male_Suit": {
+      "views": {
+        "front": {
+          "before": 0.739592,
+          "after": 0.914112,
+          "pose": [
+            -8,
+            0,
+            9
+          ]
+        },
+        "front_left": {
+          "before": 0.807654,
+          "after": 0.899735,
+          "pose": [
+            0,
+            -4,
+            1
+          ]
+        },
+        "left": {
+          "before": 0.842511,
+          "after": 0.874376,
+          "pose": [
+            0,
+            2,
+            2
+          ]
+        },
+        "back_left": {
+          "before": 0.810836,
+          "after": 0.894642,
+          "pose": [
+            0,
+            -4,
+            2
+          ]
+        },
+        "back": {
+          "before": 0.703818,
+          "after": 0.899848,
+          "pose": [
+            4,
+            0,
+            8
+          ]
+        },
+        "back_right": {
+          "before": 0.809234,
+          "after": 0.890124,
+          "pose": [
+            0,
+            4,
+            1
+          ]
+        },
+        "right": {
+          "before": 0.843514,
+          "after": 0.87665,
+          "pose": [
+            0,
+            -2,
+            2
+          ]
+        },
+        "front_right": {
+          "before": 0.807152,
+          "after": 0.896389,
+          "pose": [
+            0,
+            4,
+            1
+          ]
+        }
+      }
+    },
+    "animatedmonster__Skeleton": {
+      "views": {
+        "front": {
+          "before": 0.671738,
+          "after": 0.80544,
+          "pose": [
+            4,
+            1,
+            12
+          ]
+        },
+        "front_left": {
+          "before": 0.698899,
+          "after": 0.795452,
+          "pose": [
+            0,
+            0,
+            12
+          ]
+        },
+        "left": {
+          "before": 0.858854,
+          "after": 0.863323,
+          "pose": [
+            4,
+            0,
+            1
+          ]
+        },
+        "back_left": {
+          "before": 0.699822,
+          "after": 0.792434,
+          "pose": [
+            0,
+            -2,
+            12
+          ]
+        },
+        "back": {
+          "before": 0.656606,
+          "after": 0.793757,
+          "pose": [
+            4,
+            -1,
+            12
+          ]
+        },
+        "back_right": {
+          "before": 0.693366,
+          "after": 0.786712,
+          "pose": [
+            0,
+            0,
+            12
+          ]
+        },
+        "right": {
+          "before": 0.858236,
+          "after": 0.865443,
+          "pose": [
+            0,
+            -1,
+            3
+          ]
+        },
+        "front_right": {
+          "before": 0.688759,
+          "after": 0.798008,
+          "pose": [
+            0,
+            3,
+            12
+          ]
+        }
+      }
+    },
+    "animatedmonster__Slime": {
+      "views": {
+        "front": {
+          "before": 0.941732,
+          "after": 0.976653,
+          "pose": [
+            4,
+            0,
+            -2
+          ]
+        },
+        "front_left": {
+          "before": 0.926524,
+          "after": 0.958033,
+          "pose": [
+            4,
+            0,
+            1
+          ]
+        },
+        "left": {
+          "before": 0.936853,
+          "after": 0.94786,
+          "pose": [
+            4,
+            0,
+            -8
+          ]
+        },
+        "back_left": {
+          "before": 0.925136,
+          "after": 0.955583,
+          "pose": [
+            4,
+            0,
+            1
+          ]
+        },
+        "back": {
+          "before": 0.93942,
+          "after": 0.974103,
+          "pose": [
+            4,
+            0,
+            -2
+          ]
+        },
+        "back_right": {
+          "before": 0.926812,
+          "after": 0.954117,
+          "pose": [
+            4,
+            0,
+            1
+          ]
+        },
+        "right": {
+          "before": 0.932616,
+          "after": 0.948039,
+          "pose": [
+            4,
+            0,
+            -7
+          ]
+        },
+        "front_right": {
+          "before": 0.925451,
+          "after": 0.952785,
+          "pose": [
+            4,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "animatedtanks__Tank": {
+      "views": {
+        "front": {
+          "before": 0.900456,
+          "after": 0.921291,
+          "pose": [
+            4,
+            -4,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.841146,
+          "after": 0.857994,
+          "pose": [
+            -4,
+            0,
+            -1
+          ]
+        },
+        "left": {
+          "before": 0.653981,
+          "after": 0.802991,
+          "pose": [
+            -8,
+            0,
+            -9
+          ]
+        },
+        "back_left": {
+          "before": 0.836078,
+          "after": 0.856857,
+          "pose": [
+            -4,
+            1,
+            -1
+          ]
+        },
+        "back": {
+          "before": 0.895446,
+          "after": 0.918201,
+          "pose": [
+            4,
+            5,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.84586,
+          "after": 0.850918,
+          "pose": [
+            0,
+            0,
+            -4
+          ]
+        },
+        "right": {
+          "before": 0.636006,
+          "after": 0.742128,
+          "pose": [
+            -4,
+            -4,
+            -12
+          ]
+        },
+        "front_right": {
+          "before": 0.847784,
+          "after": 0.853621,
+          "pose": [
+            0,
+            0,
+            -4
+          ]
+        }
+      }
+    },
+    "animatedtanks__Tank3": {
+      "views": {
+        "front": {
+          "before": 0.912338,
+          "after": 0.948437,
+          "pose": [
+            0,
+            -4,
+            -4
+          ]
+        },
+        "front_left": {
+          "before": 0.872833,
+          "after": 0.897133,
+          "pose": [
+            -4,
+            0,
+            -4
+          ]
+        },
+        "left": {
+          "before": 0.756818,
+          "after": 0.862694,
+          "pose": [
+            -8,
+            0,
+            5
+          ]
+        },
+        "back_left": {
+          "before": 0.87617,
+          "after": 0.898082,
+          "pose": [
+            -4,
+            -1,
+            -4
+          ]
+        },
+        "back": {
+          "before": 0.907162,
+          "after": 0.948496,
+          "pose": [
+            0,
+            4,
+            -4
+          ]
+        },
+        "back_right": {
+          "before": 0.862893,
+          "after": 0.900812,
+          "pose": [
+            -4,
+            1,
+            -3
+          ]
+        },
+        "right": {
+          "before": 0.743913,
+          "after": 0.851065,
+          "pose": [
+            -8,
+            0,
+            6
+          ]
+        },
+        "front_right": {
+          "before": 0.861014,
+          "after": 0.899579,
+          "pose": [
+            -4,
+            -2,
+            -3
+          ]
+        }
+      }
+    },
+    "animatedwomen__Female_Alternative": {
+      "views": {
+        "front": {
+          "before": 0.714701,
+          "after": 0.889288,
+          "pose": [
+            -8,
+            0,
+            8
+          ]
+        },
+        "front_left": {
+          "before": 0.864263,
+          "after": 0.889999,
+          "pose": [
+            0,
+            -2,
+            1
+          ]
+        },
+        "left": {
+          "before": 0.847211,
+          "after": 0.878591,
+          "pose": [
+            0,
+            3,
+            1
+          ]
+        },
+        "back_left": {
+          "before": 0.859968,
+          "after": 0.888866,
+          "pose": [
+            0,
+            -2,
+            1
+          ]
+        },
+        "back": {
+          "before": 0.702424,
+          "after": 0.879314,
+          "pose": [
+            4,
+            0,
+            7
+          ]
+        },
+        "back_right": {
+          "before": 0.860667,
+          "after": 0.887504,
+          "pose": [
+            0,
+            2,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.848257,
+          "after": 0.882075,
+          "pose": [
+            0,
+            -3,
+            1
+          ]
+        },
+        "front_right": {
+          "before": 0.866577,
+          "after": 0.888129,
+          "pose": [
+            0,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "animatedwomen__Female_Casual": {
+      "views": {
+        "front": {
+          "before": 0.684525,
+          "after": 0.887284,
+          "pose": [
+            -8,
+            0,
+            10
+          ]
+        },
+        "front_left": {
+          "before": 0.830159,
+          "after": 0.884184,
+          "pose": [
+            0,
+            -3,
+            2
+          ]
+        },
+        "left": {
+          "before": 0.889174,
+          "after": 0.893734,
+          "pose": [
+            0,
+            1,
+            1
+          ]
+        },
+        "back_left": {
+          "before": 0.854519,
+          "after": 0.891257,
+          "pose": [
+            0,
+            -2,
+            1
+          ]
+        },
+        "back": {
+          "before": 0.692623,
+          "after": 0.872529,
+          "pose": [
+            0,
+            0,
+            9
+          ]
+        },
+        "back_right": {
+          "before": 0.840363,
+          "after": 0.891317,
+          "pose": [
+            0,
+            3,
+            1
+          ]
+        },
+        "right": {
+          "before": 0.89417,
+          "after": 0.897444,
+          "pose": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.830294,
+          "after": 0.882484,
+          "pose": [
+            0,
+            3,
+            2
+          ]
+        }
+      }
+    },
+    "animatedwomen__Female_Dress": {
+      "views": {
+        "front": {
+          "before": 0.745879,
+          "after": 0.885088,
+          "pose": [
+            -8,
+            0,
+            8
+          ]
+        },
+        "front_left": {
+          "before": 0.805645,
+          "after": 0.899752,
+          "pose": [
+            0,
+            -5,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.871101,
+          "after": 0.884692,
+          "pose": [
+            0,
+            -1,
+            2
+          ]
+        },
+        "back_left": {
+          "before": 0.815479,
+          "after": 0.905265,
+          "pose": [
+            0,
+            -5,
+            1
+          ]
+        },
+        "back": {
+          "before": 0.693209,
+          "after": 0.872663,
+          "pose": [
+            4,
+            0,
+            8
+          ]
+        },
+        "back_right": {
+          "before": 0.82169,
+          "after": 0.909842,
+          "pose": [
+            0,
+            5,
+            1
+          ]
+        },
+        "right": {
+          "before": 0.874769,
+          "after": 0.888904,
+          "pose": [
+            0,
+            1,
+            2
+          ]
+        },
+        "front_right": {
+          "before": 0.798948,
+          "after": 0.9008,
+          "pose": [
+            0,
+            6,
+            0
+          ]
+        }
+      }
+    },
+    "animatedwomen__Female_TankTop": {
+      "views": {
+        "front": {
+          "before": 0.758725,
+          "after": 0.904812,
+          "pose": [
+            -8,
+            0,
+            7
+          ]
+        },
+        "front_left": {
+          "before": 0.865013,
+          "after": 0.901878,
+          "pose": [
+            0,
+            -2,
+            1
+          ]
+        },
+        "left": {
+          "before": 0.890678,
+          "after": 0.895882,
+          "pose": [
+            0,
+            1,
+            0
+          ]
+        },
+        "back_left": {
+          "before": 0.878185,
+          "after": 0.897392,
+          "pose": [
+            0,
+            -2,
+            1
+          ]
+        },
+        "back": {
+          "before": 0.735318,
+          "after": 0.874514,
+          "pose": [
+            -8,
+            0,
+            10
+          ]
+        },
+        "back_right": {
+          "before": 0.874924,
+          "after": 0.898528,
+          "pose": [
+            0,
+            2,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.894056,
+          "after": 0.898972,
+          "pose": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.874561,
+          "after": 0.897287,
+          "pose": [
+            0,
+            2,
+            1
+          ]
+        }
+      }
+    },
+    "cars__Cop": {
+      "views": {
+        "front": {
+          "before": 0.841842,
+          "after": 0.914357,
+          "pose": [
+            4,
+            0,
+            3
+          ]
+        },
+        "front_left": {
+          "before": 0.912928,
+          "after": 0.916602,
+          "pose": [
+            0,
+            2,
+            1
+          ]
+        },
+        "left": {
+          "before": 0.871785,
+          "after": 0.933212,
+          "pose": [
+            -4,
+            -2,
+            0
+          ]
+        },
+        "back_left": {
+          "before": 0.917953,
+          "after": 0.924736,
+          "pose": [
+            0,
+            4,
+            0
+          ]
+        },
+        "back": {
+          "before": 0.857934,
+          "after": 0.929815,
+          "pose": [
+            4,
+            0,
+            -7
+          ]
+        },
+        "back_right": {
+          "before": 0.920106,
+          "after": 0.926499,
+          "pose": [
+            0,
+            -4,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.871822,
+          "after": 0.933851,
+          "pose": [
+            -4,
+            1,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.89275,
+          "after": 0.896939,
+          "pose": [
+            0,
+            -2,
+            2
+          ]
+        }
+      }
+    },
+    "cars__NormalCar1": {
+      "views": {
+        "front": {
+          "before": 0.830298,
+          "after": 0.9287,
+          "pose": [
+            4,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.914841,
+          "after": 0.923507,
+          "pose": [
+            0,
+            2,
+            3
+          ]
+        },
+        "left": {
+          "before": 0.866502,
+          "after": 0.942552,
+          "pose": [
+            -4,
+            0,
+            2
+          ]
+        },
+        "back_left": {
+          "before": 0.914101,
+          "after": 0.918773,
+          "pose": [
+            0,
+            3,
+            1
+          ]
+        },
+        "back": {
+          "before": 0.842387,
+          "after": 0.899049,
+          "pose": [
+            4,
+            0,
+            -5
+          ]
+        },
+        "back_right": {
+          "before": 0.910052,
+          "after": 0.915003,
+          "pose": [
+            0,
+            -3,
+            1
+          ]
+        },
+        "right": {
+          "before": 0.866287,
+          "after": 0.942612,
+          "pose": [
+            -4,
+            0,
+            2
+          ]
+        },
+        "front_right": {
+          "before": 0.912662,
+          "after": 0.925745,
+          "pose": [
+            0,
+            -2,
+            4
+          ]
+        }
+      }
+    },
+    "cars__SportsCar": {
+      "views": {
+        "front": {
+          "before": 0.868644,
+          "after": 0.953703,
+          "pose": [
+            4,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.924565,
+          "after": 0.934198,
+          "pose": [
+            0,
+            2,
+            2
+          ]
+        },
+        "left": {
+          "before": 0.880863,
+          "after": 0.94054,
+          "pose": [
+            -4,
+            0,
+            1
+          ]
+        },
+        "back_left": {
+          "before": 0.912175,
+          "after": 0.918223,
+          "pose": [
+            0,
+            4,
+            1
+          ]
+        },
+        "back": {
+          "before": 0.877557,
+          "after": 0.934253,
+          "pose": [
+            4,
+            0,
+            -6
+          ]
+        },
+        "back_right": {
+          "before": 0.907062,
+          "after": 0.914961,
+          "pose": [
+            0,
+            -4,
+            1
+          ]
+        },
+        "right": {
+          "before": 0.880628,
+          "after": 0.940631,
+          "pose": [
+            -4,
+            0,
+            1
+          ]
+        },
+        "front_right": {
+          "before": 0.923934,
+          "after": 0.935128,
+          "pose": [
+            0,
+            -2,
+            3
+          ]
+        }
+      }
+    },
+    "cars__SUV": {
+      "views": {
+        "front": {
+          "before": 0.845251,
+          "after": 0.942949,
+          "pose": [
+            4,
+            0,
+            -2
+          ]
+        },
+        "front_left": {
+          "before": 0.92876,
+          "after": 0.934029,
+          "pose": [
+            0,
+            4,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.890758,
+          "after": 0.940338,
+          "pose": [
+            -4,
+            0,
+            1
+          ]
+        },
+        "back_left": {
+          "before": 0.914215,
+          "after": 0.922867,
+          "pose": [
+            0,
+            6,
+            0
+          ]
+        },
+        "back": {
+          "before": 0.860111,
+          "after": 0.927532,
+          "pose": [
+            4,
+            0,
+            -6
+          ]
+        },
+        "back_right": {
+          "before": 0.912954,
+          "after": 0.92554,
+          "pose": [
+            0,
+            -6,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.887867,
+          "after": 0.941758,
+          "pose": [
+            -8,
+            1,
+            3
+          ]
+        },
+        "front_right": {
+          "before": 0.9247,
+          "after": 0.931213,
+          "pose": [
+            0,
+            -4,
+            -1
+          ]
+        }
+      }
+    },
+    "cars__Taxi": {
+      "views": {
+        "front": {
+          "before": 0.812303,
+          "after": 0.896076,
+          "pose": [
+            4,
+            0,
+            1
+          ]
+        },
+        "front_left": {
+          "before": 0.900438,
+          "after": 0.90561,
+          "pose": [
+            0,
+            5,
+            2
+          ]
+        },
+        "left": {
+          "before": 0.872059,
+          "after": 0.932257,
+          "pose": [
+            -4,
+            0,
+            1
+          ]
+        },
+        "back_left": {
+          "before": 0.906214,
+          "after": 0.914139,
+          "pose": [
+            0,
+            5,
+            0
+          ]
+        },
+        "back": {
+          "before": 0.849182,
+          "after": 0.909353,
+          "pose": [
+            4,
+            0,
+            -7
+          ]
+        },
+        "back_right": {
+          "before": 0.904641,
+          "after": 0.915038,
+          "pose": [
+            0,
+            -6,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.873597,
+          "after": 0.933982,
+          "pose": [
+            -4,
+            0,
+            1
+          ]
+        },
+        "front_right": {
+          "before": 0.902135,
+          "after": 0.906846,
+          "pose": [
+            0,
+            -5,
+            2
+          ]
+        }
+      }
+    },
+    "cutemonsters__Alien": {
+      "views": {
+        "front": {
+          "before": 0.925388,
+          "after": 0.948451,
+          "pose": [
+            4,
+            0,
+            -6
+          ]
+        },
+        "front_left": {
+          "before": 0.89959,
+          "after": 0.89959,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.875554,
+          "after": 0.878791,
+          "pose": [
+            -4,
+            2,
+            2
+          ]
+        },
+        "back_left": {
+          "before": 0.899024,
+          "after": 0.900233,
+          "pose": [
+            0,
+            2,
+            0
+          ]
+        },
+        "back": {
+          "before": 0.929316,
+          "after": 0.948038,
+          "pose": [
+            4,
+            0,
+            -5
+          ]
+        },
+        "back_right": {
+          "before": 0.896877,
+          "after": 0.89858,
+          "pose": [
+            0,
+            -2,
+            -1
+          ]
+        },
+        "right": {
+          "before": 0.872615,
+          "after": 0.876779,
+          "pose": [
+            -4,
+            -3,
+            2
+          ]
+        },
+        "front_right": {
+          "before": 0.904292,
+          "after": 0.904848,
+          "pose": [
+            0,
+            -1,
+            0
+          ]
+        }
+      }
+    },
+    "cutemonsters__Bat": {
+      "views": {
+        "front": {
+          "before": 0.893183,
+          "after": 0.90651,
+          "pose": [
+            -4,
+            0,
+            2
+          ]
+        },
+        "front_left": {
+          "before": 0.84772,
+          "after": 0.848737,
+          "pose": [
+            0,
+            0,
+            1
+          ]
+        },
+        "left": {
+          "before": 0.741599,
+          "after": 0.745155,
+          "pose": [
+            -4,
+            -3,
+            2
+          ]
+        },
+        "back_left": {
+          "before": 0.860783,
+          "after": 0.860783,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back": {
+          "before": 0.883964,
+          "after": 0.916335,
+          "pose": [
+            -8,
+            0,
+            3
+          ]
+        },
+        "back_right": {
+          "before": 0.857145,
+          "after": 0.857145,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.742803,
+          "after": 0.746247,
+          "pose": [
+            -4,
+            3,
+            2
+          ]
+        },
+        "front_right": {
+          "before": 0.848194,
+          "after": 0.848194,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "cutemonsters__Bee": {
+      "views": {
+        "front": {
+          "before": 0.837789,
+          "after": 0.876927,
+          "pose": [
+            -4,
+            0,
+            -7
+          ]
+        },
+        "front_left": {
+          "before": 0.73933,
+          "after": 0.741406,
+          "pose": [
+            0,
+            1,
+            -3
+          ]
+        },
+        "left": {
+          "before": 0.840198,
+          "after": 0.849096,
+          "pose": [
+            -4,
+            8,
+            0
+          ]
+        },
+        "back_left": {
+          "before": 0.738572,
+          "after": 0.748826,
+          "pose": [
+            -4,
+            3,
+            0
+          ]
+        },
+        "back": {
+          "before": 0.821189,
+          "after": 0.895274,
+          "pose": [
+            -8,
+            0,
+            -8
+          ]
+        },
+        "back_right": {
+          "before": 0.741001,
+          "after": 0.750856,
+          "pose": [
+            -4,
+            -3,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.839391,
+          "after": 0.849151,
+          "pose": [
+            -4,
+            -7,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.795686,
+          "after": 0.828208,
+          "pose": [
+            0,
+            9,
+            -3
+          ]
+        }
+      }
+    },
+    "cutemonsters__Cactus": {
+      "views": {
+        "front": {
+          "before": 0.916633,
+          "after": 0.925146,
+          "pose": [
+            4,
+            1,
+            -6
+          ]
+        },
+        "front_left": {
+          "before": 0.920607,
+          "after": 0.926815,
+          "pose": [
+            4,
+            -1,
+            -3
+          ]
+        },
+        "left": {
+          "before": 0.86546,
+          "after": 0.872114,
+          "pose": [
+            -8,
+            -2,
+            0
+          ]
+        },
+        "back_left": {
+          "before": 0.925208,
+          "after": 0.926868,
+          "pose": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "back": {
+          "before": 0.910625,
+          "after": 0.924211,
+          "pose": [
+            4,
+            0,
+            -6
+          ]
+        },
+        "back_right": {
+          "before": 0.919403,
+          "after": 0.921303,
+          "pose": [
+            4,
+            -1,
+            -2
+          ]
+        },
+        "right": {
+          "before": 0.861838,
+          "after": 0.868147,
+          "pose": [
+            -8,
+            0,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.919542,
+          "after": 0.919542,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "cutemonsters__Crab": {
+      "views": {
+        "front": {
+          "before": 0.92676,
+          "after": 0.948867,
+          "pose": [
+            -8,
+            0,
+            2
+          ]
+        },
+        "front_left": {
+          "before": 0.851972,
+          "after": 0.861579,
+          "pose": [
+            -4,
+            2,
+            2
+          ]
+        },
+        "left": {
+          "before": 0.819823,
+          "after": 0.83138,
+          "pose": [
+            4,
+            3,
+            3
+          ]
+        },
+        "back_left": {
+          "before": 0.853573,
+          "after": 0.858465,
+          "pose": [
+            0,
+            5,
+            4
+          ]
+        },
+        "back": {
+          "before": 0.920753,
+          "after": 0.948049,
+          "pose": [
+            -4,
+            0,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.854005,
+          "after": 0.859579,
+          "pose": [
+            0,
+            -5,
+            4
+          ]
+        },
+        "right": {
+          "before": 0.819668,
+          "after": 0.831673,
+          "pose": [
+            4,
+            -4,
+            4
+          ]
+        },
+        "front_right": {
+          "before": 0.855321,
+          "after": 0.865331,
+          "pose": [
+            -4,
+            -2,
+            2
+          ]
+        }
+      }
+    },
+    "cutemonsters__Cthulhu": {
+      "views": {
+        "front": {
+          "before": 0.865156,
+          "after": 0.89682,
+          "pose": [
+            -8,
+            0,
+            -3
+          ]
+        },
+        "front_left": {
+          "before": 0.818913,
+          "after": 0.829212,
+          "pose": [
+            0,
+            1,
+            -4
+          ]
+        },
+        "left": {
+          "before": 0.825524,
+          "after": 0.846357,
+          "pose": [
+            4,
+            3,
+            8
+          ]
+        },
+        "back_left": {
+          "before": 0.806585,
+          "after": 0.822495,
+          "pose": [
+            0,
+            1,
+            -6
+          ]
+        },
+        "back": {
+          "before": 0.866328,
+          "after": 0.905506,
+          "pose": [
+            -4,
+            0,
+            -5
+          ]
+        },
+        "back_right": {
+          "before": 0.805792,
+          "after": 0.820955,
+          "pose": [
+            0,
+            -1,
+            -6
+          ]
+        },
+        "right": {
+          "before": 0.826099,
+          "after": 0.848077,
+          "pose": [
+            4,
+            -4,
+            7
+          ]
+        },
+        "front_right": {
+          "before": 0.818411,
+          "after": 0.829339,
+          "pose": [
+            0,
+            -1,
+            -4
+          ]
+        }
+      }
+    },
+    "cutemonsters__Cyclops": {
+      "views": {
+        "front": {
+          "before": 0.971514,
+          "after": 0.97487,
+          "pose": [
+            0,
+            0,
+            1
+          ]
+        },
+        "front_left": {
+          "before": 0.907585,
+          "after": 0.913786,
+          "pose": [
+            0,
+            10,
+            1
+          ]
+        },
+        "left": {
+          "before": 0.943095,
+          "after": 0.948277,
+          "pose": [
+            -4,
+            -3,
+            2
+          ]
+        },
+        "back_left": {
+          "before": 0.908413,
+          "after": 0.916164,
+          "pose": [
+            0,
+            9,
+            1
+          ]
+        },
+        "back": {
+          "before": 0.960256,
+          "after": 0.960256,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.907143,
+          "after": 0.914269,
+          "pose": [
+            0,
+            -9,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.942071,
+          "after": 0.948673,
+          "pose": [
+            -4,
+            3,
+            2
+          ]
+        },
+        "front_right": {
+          "before": 0.908671,
+          "after": 0.914021,
+          "pose": [
+            0,
+            -10,
+            1
+          ]
+        }
+      }
+    },
+    "cutemonsters__Demon": {
+      "views": {
+        "front": {
+          "before": 0.917421,
+          "after": 0.930991,
+          "pose": [
+            0,
+            0,
+            -7
+          ]
+        },
+        "front_left": {
+          "before": 0.876499,
+          "after": 0.897626,
+          "pose": [
+            -8,
+            9,
+            3
+          ]
+        },
+        "left": {
+          "before": 0.884897,
+          "after": 0.894691,
+          "pose": [
+            -4,
+            3,
+            -4
+          ]
+        },
+        "back_left": {
+          "before": 0.886158,
+          "after": 0.910194,
+          "pose": [
+            4,
+            9,
+            -3
+          ]
+        },
+        "back": {
+          "before": 0.926023,
+          "after": 0.960864,
+          "pose": [
+            -8,
+            0,
+            -6
+          ]
+        },
+        "back_right": {
+          "before": 0.885134,
+          "after": 0.90785,
+          "pose": [
+            0,
+            -9,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.890137,
+          "after": 0.897625,
+          "pose": [
+            -4,
+            -2,
+            -3
+          ]
+        },
+        "front_right": {
+          "before": 0.871214,
+          "after": 0.894051,
+          "pose": [
+            -8,
+            -10,
+            3
+          ]
+        }
+      }
+    },
+    "cutemonsters__Ghost": {
+      "views": {
+        "front": {
+          "before": 0.971919,
+          "after": 0.971919,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.860788,
+          "after": 0.883561,
+          "pose": [
+            4,
+            6,
+            3
+          ]
+        },
+        "left": {
+          "before": 0.955869,
+          "after": 0.966274,
+          "pose": [
+            0,
+            -4,
+            0
+          ]
+        },
+        "back_left": {
+          "before": 0.862195,
+          "after": 0.887814,
+          "pose": [
+            4,
+            8,
+            2
+          ]
+        },
+        "back": {
+          "before": 0.975126,
+          "after": 0.975126,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.859353,
+          "after": 0.883858,
+          "pose": [
+            4,
+            -7,
+            2
+          ]
+        },
+        "right": {
+          "before": 0.954595,
+          "after": 0.966239,
+          "pose": [
+            0,
+            4,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.856891,
+          "after": 0.885205,
+          "pose": [
+            4,
+            -8,
+            4
+          ]
+        }
+      }
+    },
+    "cutemonsters__Mushroom": {
+      "views": {
+        "front": {
+          "before": 0.908692,
+          "after": 0.912103,
+          "pose": [
+            -4,
+            0,
+            2
+          ]
+        },
+        "front_left": {
+          "before": 0.938901,
+          "after": 0.940586,
+          "pose": [
+            0,
+            2,
+            -1
+          ]
+        },
+        "left": {
+          "before": 0.910237,
+          "after": 0.914449,
+          "pose": [
+            -4,
+            -2,
+            1
+          ]
+        },
+        "back_left": {
+          "before": 0.909675,
+          "after": 0.911106,
+          "pose": [
+            0,
+            2,
+            0
+          ]
+        },
+        "back": {
+          "before": 0.924735,
+          "after": 0.924735,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.902301,
+          "after": 0.90624,
+          "pose": [
+            0,
+            -4,
+            -1
+          ]
+        },
+        "right": {
+          "before": 0.89525,
+          "after": 0.903096,
+          "pose": [
+            -4,
+            2,
+            1
+          ]
+        },
+        "front_right": {
+          "before": 0.938925,
+          "after": 0.939757,
+          "pose": [
+            0,
+            -1,
+            0
+          ]
+        }
+      }
+    },
+    "cutemonsters__Skull": {
+      "views": {
+        "front": {
+          "before": 0.940082,
+          "after": 0.941619,
+          "pose": [
+            -4,
+            0,
+            1
+          ]
+        },
+        "front_left": {
+          "before": 0.930118,
+          "after": 0.940164,
+          "pose": [
+            -4,
+            4,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.936529,
+          "after": 0.942288,
+          "pose": [
+            -4,
+            0,
+            3
+          ]
+        },
+        "back_left": {
+          "before": 0.938108,
+          "after": 0.957308,
+          "pose": [
+            -4,
+            5,
+            -2
+          ]
+        },
+        "back": {
+          "before": 0.955799,
+          "after": 0.962458,
+          "pose": [
+            -4,
+            1,
+            -2
+          ]
+        },
+        "back_right": {
+          "before": 0.943004,
+          "after": 0.958524,
+          "pose": [
+            -4,
+            -4,
+            -3
+          ]
+        },
+        "right": {
+          "before": 0.937543,
+          "after": 0.94357,
+          "pose": [
+            -4,
+            1,
+            2
+          ]
+        },
+        "front_right": {
+          "before": 0.926537,
+          "after": 0.938108,
+          "pose": [
+            -4,
+            -3,
+            0
+          ]
+        }
+      }
+    },
+    "cutemonsters__Tree": {
+      "views": {
+        "front": {
+          "before": 0.789442,
+          "after": 0.889632,
+          "pose": [
+            4,
+            0,
+            -12
+          ]
+        },
+        "front_left": {
+          "before": 0.782152,
+          "after": 0.81466,
+          "pose": [
+            4,
+            -8,
+            -6
+          ]
+        },
+        "left": {
+          "before": 0.773632,
+          "after": 0.801497,
+          "pose": [
+            0,
+            -6,
+            -4
+          ]
+        },
+        "back_left": {
+          "before": 0.792076,
+          "after": 0.838381,
+          "pose": [
+            4,
+            -6,
+            -5
+          ]
+        },
+        "back": {
+          "before": 0.811292,
+          "after": 0.888253,
+          "pose": [
+            4,
+            0,
+            -11
+          ]
+        },
+        "back_right": {
+          "before": 0.785405,
+          "after": 0.833697,
+          "pose": [
+            4,
+            6,
+            -6
+          ]
+        },
+        "right": {
+          "before": 0.778436,
+          "after": 0.802928,
+          "pose": [
+            0,
+            5,
+            -4
+          ]
+        },
+        "front_right": {
+          "before": 0.77983,
+          "after": 0.817071,
+          "pose": [
+            4,
+            7,
+            -6
+          ]
+        }
+      }
+    },
+    "cutemonsters__YellowDragon": {
+      "views": {
+        "front": {
+          "before": 0.862746,
+          "after": 0.881785,
+          "pose": [
+            -4,
+            0,
+            -2
+          ]
+        },
+        "front_left": {
+          "before": 0.82612,
+          "after": 0.8277,
+          "pose": [
+            0,
+            3,
+            -1
+          ]
+        },
+        "left": {
+          "before": 0.797769,
+          "after": 0.811282,
+          "pose": [
+            4,
+            12,
+            3
+          ]
+        },
+        "back_left": {
+          "before": 0.811992,
+          "after": 0.817785,
+          "pose": [
+            0,
+            3,
+            -3
+          ]
+        },
+        "back": {
+          "before": 0.874634,
+          "after": 0.90029,
+          "pose": [
+            -4,
+            -1,
+            -1
+          ]
+        },
+        "back_right": {
+          "before": 0.815515,
+          "after": 0.821573,
+          "pose": [
+            0,
+            -3,
+            -3
+          ]
+        },
+        "right": {
+          "before": 0.798407,
+          "after": 0.811622,
+          "pose": [
+            4,
+            -12,
+            3
+          ]
+        },
+        "front_right": {
+          "before": 0.821388,
+          "after": 0.822833,
+          "pose": [
+            0,
+            -2,
+            0
+          ]
+        }
+      }
+    },
+    "cutemonsters__Yeti": {
+      "views": {
+        "front": {
+          "before": 0.944897,
+          "after": 0.955867,
+          "pose": [
+            -8,
+            0,
+            4
+          ]
+        },
+        "front_left": {
+          "before": 0.937382,
+          "after": 0.944628,
+          "pose": [
+            0,
+            5,
+            1
+          ]
+        },
+        "left": {
+          "before": 0.942966,
+          "after": 0.946502,
+          "pose": [
+            4,
+            -1,
+            -3
+          ]
+        },
+        "back_left": {
+          "before": 0.93941,
+          "after": 0.94583,
+          "pose": [
+            0,
+            4,
+            1
+          ]
+        },
+        "back": {
+          "before": 0.930252,
+          "after": 0.940625,
+          "pose": [
+            4,
+            0,
+            -2
+          ]
+        },
+        "back_right": {
+          "before": 0.937221,
+          "after": 0.946552,
+          "pose": [
+            0,
+            -5,
+            1
+          ]
+        },
+        "right": {
+          "before": 0.941709,
+          "after": 0.946243,
+          "pose": [
+            4,
+            1,
+            -4
+          ]
+        },
+        "front_right": {
+          "before": 0.933771,
+          "after": 0.938899,
+          "pose": [
+            0,
+            -4,
+            1
+          ]
+        }
+      }
+    },
+    "cyberpunkgamekit__Character": {
+      "views": {
+        "front": {
+          "before": 0.849555,
+          "after": 0.876944,
+          "pose": [
+            -4,
+            1,
+            -7
+          ]
+        },
+        "front_left": {
+          "before": 0.658621,
+          "after": 0.698481,
+          "pose": [
+            0,
+            0,
+            4
+          ]
+        },
+        "left": {
+          "before": 0.305105,
+          "after": 0.605216,
+          "pose": [
+            4,
+            12,
+            6
+          ]
+        },
+        "back_left": {
+          "before": 0.588787,
+          "after": 0.755777,
+          "pose": [
+            0,
+            -12,
+            3
+          ]
+        },
+        "back": {
+          "before": 0.816662,
+          "after": 0.869993,
+          "pose": [
+            4,
+            -1,
+            -3
+          ]
+        },
+        "back_right": {
+          "before": 0.613253,
+          "after": 0.648656,
+          "pose": [
+            -4,
+            0,
+            10
+          ]
+        },
+        "right": {
+          "before": 0.39007,
+          "after": 0.686774,
+          "pose": [
+            -4,
+            -12,
+            9
+          ]
+        },
+        "front_right": {
+          "before": 0.586548,
+          "after": 0.73826,
+          "pose": [
+            0,
+            12,
+            -1
+          ]
+        }
+      }
+    },
+    "easyenemy__Frog": {
+      "views": {
+        "front": {
+          "before": 0.846993,
+          "after": 0.857833,
+          "pose": [
+            0,
+            1,
+            -2
+          ]
+        },
+        "front_left": {
+          "before": 0.871969,
+          "after": 0.874678,
+          "pose": [
+            0,
+            2,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.878083,
+          "after": 0.891117,
+          "pose": [
+            0,
+            -6,
+            0
+          ]
+        },
+        "back_left": {
+          "before": 0.84342,
+          "after": 0.868166,
+          "pose": [
+            0,
+            10,
+            0
+          ]
+        },
+        "back": {
+          "before": 0.867617,
+          "after": 0.868854,
+          "pose": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.856999,
+          "after": 0.876084,
+          "pose": [
+            0,
+            -8,
+            1
+          ]
+        },
+        "right": {
+          "before": 0.878649,
+          "after": 0.893408,
+          "pose": [
+            0,
+            7,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.865684,
+          "after": 0.868506,
+          "pose": [
+            0,
+            -2,
+            0
+          ]
+        }
+      }
+    },
+    "easyenemy__Snake": {
+      "views": {
+        "front": {
+          "before": 0.962981,
+          "after": 0.962981,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.76626,
+          "after": 0.891846,
+          "pose": [
+            0,
+            12,
+            3
+          ]
+        },
+        "left": {
+          "before": 0.684925,
+          "after": 0.835611,
+          "pose": [
+            4,
+            12,
+            4
+          ]
+        },
+        "back_left": {
+          "before": 0.756745,
+          "after": 0.895308,
+          "pose": [
+            0,
+            12,
+            1
+          ]
+        },
+        "back": {
+          "before": 0.971393,
+          "after": 0.971393,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.771133,
+          "after": 0.902831,
+          "pose": [
+            0,
+            -12,
+            2
+          ]
+        },
+        "right": {
+          "before": 0.691986,
+          "after": 0.844739,
+          "pose": [
+            4,
+            -12,
+            4
+          ]
+        },
+        "front_right": {
+          "before": 0.764666,
+          "after": 0.897158,
+          "pose": [
+            0,
+            -12,
+            3
+          ]
+        }
+      }
+    },
+    "easyenemy__Spider": {
+      "views": {
+        "front": {
+          "before": 0.591693,
+          "after": 0.677236,
+          "pose": [
+            -4,
+            0,
+            -6
+          ]
+        },
+        "front_left": {
+          "before": 0.53381,
+          "after": 0.663858,
+          "pose": [
+            -4,
+            -7,
+            -7
+          ]
+        },
+        "left": {
+          "before": 0.645855,
+          "after": 0.698584,
+          "pose": [
+            -8,
+            3,
+            -12
+          ]
+        },
+        "back_left": {
+          "before": 0.583473,
+          "after": 0.66015,
+          "pose": [
+            -4,
+            -6,
+            -5
+          ]
+        },
+        "back": {
+          "before": 0.556662,
+          "after": 0.570468,
+          "pose": [
+            -4,
+            -7,
+            4
+          ]
+        },
+        "back_right": {
+          "before": 0.584855,
+          "after": 0.639515,
+          "pose": [
+            -4,
+            7,
+            -5
+          ]
+        },
+        "right": {
+          "before": 0.641175,
+          "after": 0.696291,
+          "pose": [
+            -8,
+            -3,
+            -11
+          ]
+        },
+        "front_right": {
+          "before": 0.531845,
+          "after": 0.657676,
+          "pose": [
+            -4,
+            6,
+            -7
+          ]
+        }
+      }
+    },
+    "farmanimal__Cow": {
+      "views": {
+        "front": {
+          "before": 0.857798,
+          "after": 0.857798,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.807555,
+          "after": 0.832535,
+          "pose": [
+            0,
+            -1,
+            9
+          ]
+        },
+        "left": {
+          "before": 0.831741,
+          "after": 0.861974,
+          "pose": [
+            4,
+            1,
+            6
+          ]
+        },
+        "back_left": {
+          "before": 0.795646,
+          "after": 0.835239,
+          "pose": [
+            0,
+            -1,
+            12
+          ]
+        },
+        "back": {
+          "before": 0.790496,
+          "after": 0.803648,
+          "pose": [
+            4,
+            0,
+            9
+          ]
+        },
+        "back_right": {
+          "before": 0.781336,
+          "after": 0.820535,
+          "pose": [
+            0,
+            1,
+            12
+          ]
+        },
+        "right": {
+          "before": 0.831772,
+          "after": 0.863935,
+          "pose": [
+            4,
+            -2,
+            7
+          ]
+        },
+        "front_right": {
+          "before": 0.808904,
+          "after": 0.833843,
+          "pose": [
+            0,
+            1,
+            9
+          ]
+        }
+      }
+    },
+    "farmanimal__Horse": {
+      "views": {
+        "front": {
+          "before": 0.870444,
+          "after": 0.872962,
+          "pose": [
+            0,
+            0,
+            1
+          ]
+        },
+        "front_left": {
+          "before": 0.759454,
+          "after": 0.761265,
+          "pose": [
+            0,
+            -2,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.818033,
+          "after": 0.837574,
+          "pose": [
+            0,
+            0,
+            8
+          ]
+        },
+        "back_left": {
+          "before": 0.796105,
+          "after": 0.797203,
+          "pose": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "back": {
+          "before": 0.82853,
+          "after": 0.829469,
+          "pose": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "back_right": {
+          "before": 0.792638,
+          "after": 0.792638,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.826556,
+          "after": 0.845764,
+          "pose": [
+            0,
+            -1,
+            8
+          ]
+        },
+        "front_right": {
+          "before": 0.75067,
+          "after": 0.753696,
+          "pose": [
+            0,
+            2,
+            0
+          ]
+        }
+      }
+    },
+    "farmanimal__Llama": {
+      "views": {
+        "front": {
+          "before": 0.912638,
+          "after": 0.912638,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.847641,
+          "after": 0.880751,
+          "pose": [
+            0,
+            2,
+            4
+          ]
+        },
+        "left": {
+          "before": 0.814929,
+          "after": 0.841104,
+          "pose": [
+            0,
+            4,
+            4
+          ]
+        },
+        "back_left": {
+          "before": 0.870417,
+          "after": 0.889802,
+          "pose": [
+            0,
+            2,
+            2
+          ]
+        },
+        "back": {
+          "before": 0.900274,
+          "after": 0.900274,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.866852,
+          "after": 0.889708,
+          "pose": [
+            4,
+            -3,
+            5
+          ]
+        },
+        "right": {
+          "before": 0.829458,
+          "after": 0.85344,
+          "pose": [
+            0,
+            -4,
+            3
+          ]
+        },
+        "front_right": {
+          "before": 0.856397,
+          "after": 0.881569,
+          "pose": [
+            0,
+            -2,
+            4
+          ]
+        }
+      }
+    },
+    "farmanimal__Pig": {
+      "views": {
+        "front": {
+          "before": 0.856886,
+          "after": 0.856886,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.832253,
+          "after": 0.837812,
+          "pose": [
+            0,
+            1,
+            4
+          ]
+        },
+        "left": {
+          "before": 0.844413,
+          "after": 0.86818,
+          "pose": [
+            -8,
+            1,
+            3
+          ]
+        },
+        "back_left": {
+          "before": 0.829066,
+          "after": 0.831707,
+          "pose": [
+            0,
+            0,
+            2
+          ]
+        },
+        "back": {
+          "before": 0.810479,
+          "after": 0.818009,
+          "pose": [
+            0,
+            2,
+            -3
+          ]
+        },
+        "back_right": {
+          "before": 0.831973,
+          "after": 0.83394,
+          "pose": [
+            0,
+            0,
+            2
+          ]
+        },
+        "right": {
+          "before": 0.841428,
+          "after": 0.867888,
+          "pose": [
+            -8,
+            0,
+            4
+          ]
+        },
+        "front_right": {
+          "before": 0.831547,
+          "after": 0.837685,
+          "pose": [
+            0,
+            -1,
+            4
+          ]
+        }
+      }
+    },
+    "farmanimal__Pug": {
+      "views": {
+        "front": {
+          "before": 0.949832,
+          "after": 0.949832,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.901875,
+          "after": 0.903871,
+          "pose": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.905451,
+          "after": 0.915589,
+          "pose": [
+            -8,
+            -1,
+            4
+          ]
+        },
+        "back_left": {
+          "before": 0.894871,
+          "after": 0.896982,
+          "pose": [
+            0,
+            -2,
+            0
+          ]
+        },
+        "back": {
+          "before": 0.951786,
+          "after": 0.952809,
+          "pose": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "back_right": {
+          "before": 0.893413,
+          "after": 0.894529,
+          "pose": [
+            0,
+            1,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.905969,
+          "after": 0.915613,
+          "pose": [
+            -8,
+            1,
+            4
+          ]
+        },
+        "front_right": {
+          "before": 0.898077,
+          "after": 0.901425,
+          "pose": [
+            0,
+            2,
+            0
+          ]
+        }
+      }
+    },
+    "farmanimal__Sheep": {
+      "views": {
+        "front": {
+          "before": 0.918349,
+          "after": 0.92337,
+          "pose": [
+            0,
+            0,
+            -2
+          ]
+        },
+        "front_left": {
+          "before": 0.798737,
+          "after": 0.815373,
+          "pose": [
+            4,
+            6,
+            2
+          ]
+        },
+        "left": {
+          "before": 0.785797,
+          "after": 0.844176,
+          "pose": [
+            0,
+            -11,
+            -4
+          ]
+        },
+        "back_left": {
+          "before": 0.805581,
+          "after": 0.850106,
+          "pose": [
+            0,
+            6,
+            1
+          ]
+        },
+        "back": {
+          "before": 0.87934,
+          "after": 0.87934,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.805494,
+          "after": 0.848836,
+          "pose": [
+            0,
+            -6,
+            1
+          ]
+        },
+        "right": {
+          "before": 0.765981,
+          "after": 0.787165,
+          "pose": [
+            -8,
+            -4,
+            9
+          ]
+        },
+        "front_right": {
+          "before": 0.797737,
+          "after": 0.812681,
+          "pose": [
+            4,
+            -5,
+            3
+          ]
+        }
+      }
+    },
+    "farmanimal__Zebra": {
+      "views": {
+        "front": {
+          "before": 0.801005,
+          "after": 0.807449,
+          "pose": [
+            -4,
+            0,
+            11
+          ]
+        },
+        "front_left": {
+          "before": 0.806964,
+          "after": 0.813252,
+          "pose": [
+            0,
+            0,
+            3
+          ]
+        },
+        "left": {
+          "before": 0.776679,
+          "after": 0.807839,
+          "pose": [
+            -8,
+            -3,
+            7
+          ]
+        },
+        "back_left": {
+          "before": 0.802503,
+          "after": 0.810053,
+          "pose": [
+            0,
+            1,
+            4
+          ]
+        },
+        "back": {
+          "before": 0.791681,
+          "after": 0.793122,
+          "pose": [
+            0,
+            0,
+            3
+          ]
+        },
+        "back_right": {
+          "before": 0.799993,
+          "after": 0.807593,
+          "pose": [
+            0,
+            -1,
+            4
+          ]
+        },
+        "right": {
+          "before": 0.765543,
+          "after": 0.798613,
+          "pose": [
+            -8,
+            4,
+            6
+          ]
+        },
+        "front_right": {
+          "before": 0.807873,
+          "after": 0.814759,
+          "pose": [
+            0,
+            0,
+            3
+          ]
+        }
+      }
+    },
+    "furniture__Bed": {
+      "views": {
+        "front": {
+          "before": 0.7575,
+          "after": 0.947327,
+          "pose": [
+            -8,
+            0,
+            3
+          ]
+        },
+        "front_left": {
+          "before": 0.736743,
+          "after": 0.794247,
+          "pose": [
+            -4,
+            -1,
+            -6
+          ]
+        },
+        "left": {
+          "before": 0.758032,
+          "after": 0.899885,
+          "pose": [
+            -8,
+            0,
+            -2
+          ]
+        },
+        "back_left": {
+          "before": 0.667015,
+          "after": 0.729861,
+          "pose": [
+            0,
+            2,
+            -12
+          ]
+        },
+        "back": {
+          "before": 0.68096,
+          "after": 0.843988,
+          "pose": [
+            -8,
+            0,
+            -6
+          ]
+        },
+        "back_right": {
+          "before": 0.664619,
+          "after": 0.729404,
+          "pose": [
+            0,
+            -1,
+            -12
+          ]
+        },
+        "right": {
+          "before": 0.761265,
+          "after": 0.902068,
+          "pose": [
+            -8,
+            0,
+            -1
+          ]
+        },
+        "front_right": {
+          "before": 0.733405,
+          "after": 0.791217,
+          "pose": [
+            -4,
+            1,
+            -6
+          ]
+        }
+      }
+    },
+    "furniture__BookCaseBooks": {
+      "views": {
+        "front": {
+          "before": 0.946993,
+          "after": 0.946993,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.933309,
+          "after": 0.933309,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.885632,
+          "after": 0.885632,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_left": {
+          "before": 0.930078,
+          "after": 0.930078,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back": {
+          "before": 0.945173,
+          "after": 0.945173,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.931939,
+          "after": 0.931939,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.884251,
+          "after": 0.884251,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.929974,
+          "after": 0.929974,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "furniture__Chair": {
+      "views": {
+        "front": {
+          "before": 0.929493,
+          "after": 0.929493,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.663393,
+          "after": 0.682016,
+          "pose": [
+            0,
+            8,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.617938,
+          "after": 0.683372,
+          "pose": [
+            -4,
+            4,
+            4
+          ]
+        },
+        "back_left": {
+          "before": 0.621195,
+          "after": 0.65232,
+          "pose": [
+            -8,
+            11,
+            0
+          ]
+        },
+        "back": {
+          "before": 0.868746,
+          "after": 0.868746,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.626669,
+          "after": 0.655841,
+          "pose": [
+            -8,
+            -11,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.589123,
+          "after": 0.649337,
+          "pose": [
+            -4,
+            -4,
+            4
+          ]
+        },
+        "front_right": {
+          "before": 0.665327,
+          "after": 0.681871,
+          "pose": [
+            0,
+            -8,
+            0
+          ]
+        }
+      }
+    },
+    "furniture__Closet": {
+      "views": {
+        "front": {
+          "before": 0.951545,
+          "after": 0.951545,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.935291,
+          "after": 0.940913,
+          "pose": [
+            0,
+            -3,
+            1
+          ]
+        },
+        "left": {
+          "before": 0.843414,
+          "after": 0.846864,
+          "pose": [
+            4,
+            0,
+            -3
+          ]
+        },
+        "back_left": {
+          "before": 0.93142,
+          "after": 0.934285,
+          "pose": [
+            0,
+            -2,
+            0
+          ]
+        },
+        "back": {
+          "before": 0.952039,
+          "after": 0.952039,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.938662,
+          "after": 0.94238,
+          "pose": [
+            0,
+            3,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.846546,
+          "after": 0.847684,
+          "pose": [
+            4,
+            0,
+            -3
+          ]
+        },
+        "front_right": {
+          "before": 0.93526,
+          "after": 0.939285,
+          "pose": [
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    },
+    "furniture__CoffeeTable": {
+      "views": {
+        "front": {
+          "before": 0.684353,
+          "after": 0.857896,
+          "pose": [
+            -8,
+            0,
+            -1
+          ]
+        },
+        "front_left": {
+          "before": 0.68076,
+          "after": 0.740569,
+          "pose": [
+            -4,
+            5,
+            4
+          ]
+        },
+        "left": {
+          "before": 0.748631,
+          "after": 0.926594,
+          "pose": [
+            -8,
+            0,
+            2
+          ]
+        },
+        "back_left": {
+          "before": 0.677191,
+          "after": 0.736658,
+          "pose": [
+            -4,
+            -5,
+            5
+          ]
+        },
+        "back": {
+          "before": 0.684417,
+          "after": 0.857966,
+          "pose": [
+            -8,
+            0,
+            -1
+          ]
+        },
+        "back_right": {
+          "before": 0.680985,
+          "after": 0.740499,
+          "pose": [
+            -4,
+            5,
+            4
+          ]
+        },
+        "right": {
+          "before": 0.748577,
+          "after": 0.924542,
+          "pose": [
+            -8,
+            0,
+            2
+          ]
+        },
+        "front_right": {
+          "before": 0.677195,
+          "after": 0.736955,
+          "pose": [
+            -4,
+            -5,
+            5
+          ]
+        }
+      }
+    },
+    "furniture__Lamp": {
+      "views": {
+        "front": {
+          "before": 0.928806,
+          "after": 0.928806,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.929352,
+          "after": 0.929352,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.93473,
+          "after": 0.93473,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_left": {
+          "before": 0.926297,
+          "after": 0.926297,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back": {
+          "before": 0.925051,
+          "after": 0.925051,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.926998,
+          "after": 0.926998,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.930261,
+          "after": 0.930261,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.928931,
+          "after": 0.930114,
+          "pose": [
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "furniture__Plant": {
+      "views": {
+        "front": {
+          "before": 0.855059,
+          "after": 0.855059,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.794611,
+          "after": 0.825899,
+          "pose": [
+            -4,
+            -3,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.715545,
+          "after": 0.768582,
+          "pose": [
+            0,
+            -8,
+            4
+          ]
+        },
+        "back_left": {
+          "before": 0.776063,
+          "after": 0.822071,
+          "pose": [
+            4,
+            -3,
+            1
+          ]
+        },
+        "back": {
+          "before": 0.838602,
+          "after": 0.838602,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.779966,
+          "after": 0.816675,
+          "pose": [
+            4,
+            2,
+            1
+          ]
+        },
+        "right": {
+          "before": 0.720078,
+          "after": 0.770756,
+          "pose": [
+            0,
+            8,
+            4
+          ]
+        },
+        "front_right": {
+          "before": 0.803285,
+          "after": 0.827526,
+          "pose": [
+            -4,
+            3,
+            0
+          ]
+        }
+      }
+    },
+    "furniture__Sofa": {
+      "views": {
+        "front": {
+          "before": 0.822839,
+          "after": 0.911818,
+          "pose": [
+            -8,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.873254,
+          "after": 0.913491,
+          "pose": [
+            -4,
+            2,
+            -1
+          ]
+        },
+        "left": {
+          "before": 0.902078,
+          "after": 0.908999,
+          "pose": [
+            0,
+            3,
+            -2
+          ]
+        },
+        "back_left": {
+          "before": 0.886309,
+          "after": 0.897471,
+          "pose": [
+            -8,
+            6,
+            9
+          ]
+        },
+        "back": {
+          "before": 0.835398,
+          "after": 0.848744,
+          "pose": [
+            -8,
+            0,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.881068,
+          "after": 0.891291,
+          "pose": [
+            -8,
+            -4,
+            10
+          ]
+        },
+        "right": {
+          "before": 0.900199,
+          "after": 0.907994,
+          "pose": [
+            0,
+            -4,
+            -2
+          ]
+        },
+        "front_right": {
+          "before": 0.875305,
+          "after": 0.91391,
+          "pose": [
+            -4,
+            -2,
+            -1
+          ]
+        }
+      }
+    },
+    "furniture__Stool": {
+      "views": {
+        "front": {
+          "before": 0.713379,
+          "after": 0.74059,
+          "pose": [
+            4,
+            0,
+            5
+          ]
+        },
+        "front_left": {
+          "before": 0.843195,
+          "after": 0.845501,
+          "pose": [
+            0,
+            -2,
+            -1
+          ]
+        },
+        "left": {
+          "before": 0.832074,
+          "after": 0.836654,
+          "pose": [
+            4,
+            0,
+            1
+          ]
+        },
+        "back_left": {
+          "before": 0.845129,
+          "after": 0.847427,
+          "pose": [
+            0,
+            1,
+            -1
+          ]
+        },
+        "back": {
+          "before": 0.713934,
+          "after": 0.740402,
+          "pose": [
+            4,
+            0,
+            5
+          ]
+        },
+        "back_right": {
+          "before": 0.843028,
+          "after": 0.845316,
+          "pose": [
+            0,
+            -2,
+            -1
+          ]
+        },
+        "right": {
+          "before": 0.831986,
+          "after": 0.836716,
+          "pose": [
+            4,
+            0,
+            1
+          ]
+        },
+        "front_right": {
+          "before": 0.84515,
+          "after": 0.847572,
+          "pose": [
+            0,
+            1,
+            -1
+          ]
+        }
+      }
+    },
+    "furniture__Vase": {
+      "views": {
+        "front": {
+          "before": 0.982246,
+          "after": 0.982246,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.968845,
+          "after": 0.968845,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.971363,
+          "after": 0.971363,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_left": {
+          "before": 0.968937,
+          "after": 0.968937,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back": {
+          "before": 0.982149,
+          "after": 0.982149,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.968664,
+          "after": 0.968664,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.971294,
+          "after": 0.971294,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.968875,
+          "after": 0.968875,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "kaykit__Barbarian": {
+      "views": {
+        "front": {
+          "before": 0.843847,
+          "after": 0.856269,
+          "pose": [
+            0,
+            -4,
+            1
+          ]
+        },
+        "front_left": {
+          "before": 0.786208,
+          "after": 0.805023,
+          "pose": [
+            0,
+            8,
+            2
+          ]
+        },
+        "left": {
+          "before": 0.825524,
+          "after": 0.859651,
+          "pose": [
+            0,
+            8,
+            1
+          ]
+        },
+        "back_left": {
+          "before": 0.840669,
+          "after": 0.859319,
+          "pose": [
+            0,
+            -4,
+            4
+          ]
+        },
+        "back": {
+          "before": 0.841493,
+          "after": 0.862142,
+          "pose": [
+            0,
+            6,
+            1
+          ]
+        },
+        "back_right": {
+          "before": 0.783583,
+          "after": 0.797403,
+          "pose": [
+            0,
+            -7,
+            2
+          ]
+        },
+        "right": {
+          "before": 0.78858,
+          "after": 0.83034,
+          "pose": [
+            4,
+            -7,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.854084,
+          "after": 0.865596,
+          "pose": [
+            0,
+            5,
+            2
+          ]
+        }
+      }
+    },
+    "kaykit__Knight": {
+      "views": {
+        "front": {
+          "before": 0.86028,
+          "after": 0.878573,
+          "pose": [
+            0,
+            4,
+            -1
+          ]
+        },
+        "front_left": {
+          "before": 0.756303,
+          "after": 0.767464,
+          "pose": [
+            0,
+            -1,
+            -3
+          ]
+        },
+        "left": {
+          "before": 0.782708,
+          "after": 0.844062,
+          "pose": [
+            0,
+            9,
+            -1
+          ]
+        },
+        "back_left": {
+          "before": 0.750949,
+          "after": 0.851221,
+          "pose": [
+            0,
+            -12,
+            1
+          ]
+        },
+        "back": {
+          "before": 0.68402,
+          "after": 0.742862,
+          "pose": [
+            -4,
+            -11,
+            6
+          ]
+        },
+        "back_right": {
+          "before": 0.770386,
+          "after": 0.774106,
+          "pose": [
+            0,
+            -1,
+            -1
+          ]
+        },
+        "right": {
+          "before": 0.775047,
+          "after": 0.839888,
+          "pose": [
+            0,
+            -9,
+            -3
+          ]
+        },
+        "front_right": {
+          "before": 0.714276,
+          "after": 0.825294,
+          "pose": [
+            0,
+            12,
+            -4
+          ]
+        }
+      }
+    },
+    "kaykit__Mage": {
+      "views": {
+        "front": {
+          "before": 0.888648,
+          "after": 0.924649,
+          "pose": [
+            0,
+            6,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.764468,
+          "after": 0.832962,
+          "pose": [
+            4,
+            12,
+            1
+          ]
+        },
+        "left": {
+          "before": 0.827193,
+          "after": 0.856922,
+          "pose": [
+            0,
+            9,
+            0
+          ]
+        },
+        "back_left": {
+          "before": 0.817226,
+          "after": 0.834926,
+          "pose": [
+            0,
+            -7,
+            0
+          ]
+        },
+        "back": {
+          "before": 0.750503,
+          "after": 0.807325,
+          "pose": [
+            0,
+            12,
+            3
+          ]
+        },
+        "back_right": {
+          "before": 0.789961,
+          "after": 0.856297,
+          "pose": [
+            0,
+            -12,
+            2
+          ]
+        },
+        "right": {
+          "before": 0.821638,
+          "after": 0.859074,
+          "pose": [
+            -4,
+            -8,
+            6
+          ]
+        },
+        "front_right": {
+          "before": 0.792164,
+          "after": 0.826481,
+          "pose": [
+            4,
+            7,
+            0
+          ]
+        }
+      }
+    },
+    "kaykit__Rogue": {
+      "views": {
+        "front": {
+          "before": 0.823303,
+          "after": 0.840124,
+          "pose": [
+            0,
+            -6,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.799118,
+          "after": 0.88643,
+          "pose": [
+            0,
+            -12,
+            1
+          ]
+        },
+        "left": {
+          "before": 0.787758,
+          "after": 0.849826,
+          "pose": [
+            0,
+            -12,
+            0
+          ]
+        },
+        "back_left": {
+          "before": 0.896985,
+          "after": 0.90428,
+          "pose": [
+            0,
+            -3,
+            -1
+          ]
+        },
+        "back": {
+          "before": 0.832301,
+          "after": 0.845927,
+          "pose": [
+            4,
+            5,
+            -4
+          ]
+        },
+        "back_right": {
+          "before": 0.794895,
+          "after": 0.882063,
+          "pose": [
+            0,
+            12,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.78965,
+          "after": 0.85027,
+          "pose": [
+            0,
+            12,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.887996,
+          "after": 0.897016,
+          "pose": [
+            0,
+            4,
+            0
+          ]
+        }
+      }
+    },
+    "knightcharacter__KnightCharacter": {
+      "views": {
+        "front": {
+          "before": 0.778337,
+          "after": 0.925944,
+          "pose": [
+            -8,
+            0,
+            9
+          ]
+        },
+        "front_left": {
+          "before": 0.832844,
+          "after": 0.895342,
+          "pose": [
+            0,
+            -5,
+            3
+          ]
+        },
+        "left": {
+          "before": 0.878358,
+          "after": 0.934189,
+          "pose": [
+            -4,
+            4,
+            2
+          ]
+        },
+        "back_left": {
+          "before": 0.832881,
+          "after": 0.89927,
+          "pose": [
+            0,
+            -4,
+            4
+          ]
+        },
+        "back": {
+          "before": 0.76264,
+          "after": 0.926836,
+          "pose": [
+            0,
+            0,
+            9
+          ]
+        },
+        "back_right": {
+          "before": 0.837283,
+          "after": 0.89965,
+          "pose": [
+            0,
+            4,
+            4
+          ]
+        },
+        "right": {
+          "before": 0.878154,
+          "after": 0.933739,
+          "pose": [
+            -4,
+            -4,
+            2
+          ]
+        },
+        "front_right": {
+          "before": 0.835219,
+          "after": 0.890325,
+          "pose": [
+            0,
+            5,
+            3
+          ]
+        }
+      }
+    },
+    "publictransport__Ambulance": {
+      "views": {
+        "front": {
+          "before": 0.941516,
+          "after": 0.941516,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.754708,
+          "after": 0.777354,
+          "pose": [
+            -4,
+            12,
+            2
+          ]
+        },
+        "left": {
+          "before": 0.669847,
+          "after": 0.731208,
+          "pose": [
+            -8,
+            12,
+            0
+          ]
+        },
+        "back_left": {
+          "before": 0.704413,
+          "after": 0.779352,
+          "pose": [
+            -8,
+            12,
+            -3
+          ]
+        },
+        "back": {
+          "before": 0.83938,
+          "after": 0.840392,
+          "pose": [
+            0,
+            -12,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.705997,
+          "after": 0.780758,
+          "pose": [
+            -8,
+            -12,
+            -3
+          ]
+        },
+        "right": {
+          "before": 0.672086,
+          "after": 0.732709,
+          "pose": [
+            -8,
+            -12,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.753016,
+          "after": 0.77713,
+          "pose": [
+            -4,
+            -12,
+            2
+          ]
+        }
+      }
+    },
+    "publictransport__Bicycle": {
+      "views": {
+        "front": {
+          "before": 0.723214,
+          "after": 0.723214,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.448412,
+          "after": 0.474013,
+          "pose": [
+            4,
+            -3,
+            3
+          ]
+        },
+        "left": {
+          "before": 0.290409,
+          "after": 0.337018,
+          "pose": [
+            4,
+            -8,
+            5
+          ]
+        },
+        "back_left": {
+          "before": 0.455634,
+          "after": 0.486675,
+          "pose": [
+            0,
+            0,
+            7
+          ]
+        },
+        "back": {
+          "before": 0.715355,
+          "after": 0.721543,
+          "pose": [
+            0,
+            1,
+            -1
+          ]
+        },
+        "back_right": {
+          "before": 0.464261,
+          "after": 0.483525,
+          "pose": [
+            0,
+            0,
+            7
+          ]
+        },
+        "right": {
+          "before": 0.298953,
+          "after": 0.337607,
+          "pose": [
+            4,
+            8,
+            5
+          ]
+        },
+        "front_right": {
+          "before": 0.466265,
+          "after": 0.486189,
+          "pose": [
+            4,
+            1,
+            4
+          ]
+        }
+      }
+    },
+    "publictransport__Bus": {
+      "views": {
+        "front": {
+          "before": 0.911661,
+          "after": 0.982352,
+          "pose": [
+            -8,
+            2,
+            -1
+          ]
+        },
+        "front_left": {
+          "before": 0.874814,
+          "after": 0.915182,
+          "pose": [
+            -4,
+            3,
+            1
+          ]
+        },
+        "left": {
+          "before": 0.842507,
+          "after": 0.842507,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_left": {
+          "before": 0.873971,
+          "after": 0.915782,
+          "pose": [
+            -4,
+            -3,
+            1
+          ]
+        },
+        "back": {
+          "before": 0.91041,
+          "after": 0.980877,
+          "pose": [
+            -8,
+            -2,
+            -1
+          ]
+        },
+        "back_right": {
+          "before": 0.8749,
+          "after": 0.922766,
+          "pose": [
+            -4,
+            -3,
+            -1
+          ]
+        },
+        "right": {
+          "before": 0.839469,
+          "after": 0.84021,
+          "pose": [
+            0,
+            -6,
+            -1
+          ]
+        },
+        "front_right": {
+          "before": 0.876872,
+          "after": 0.923968,
+          "pose": [
+            -4,
+            3,
+            0
+          ]
+        }
+      }
+    },
+    "publictransport__SchoolBus": {
+      "views": {
+        "front": {
+          "before": 0.924784,
+          "after": 0.924784,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.89477,
+          "after": 0.908506,
+          "pose": [
+            -4,
+            2,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.870506,
+          "after": 0.912947,
+          "pose": [
+            -8,
+            -1,
+            1
+          ]
+        },
+        "back_left": {
+          "before": 0.884477,
+          "after": 0.895738,
+          "pose": [
+            -4,
+            -1,
+            3
+          ]
+        },
+        "back": {
+          "before": 0.929444,
+          "after": 0.929444,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.888479,
+          "after": 0.896784,
+          "pose": [
+            -4,
+            0,
+            4
+          ]
+        },
+        "right": {
+          "before": 0.871074,
+          "after": 0.913586,
+          "pose": [
+            -8,
+            0,
+            1
+          ]
+        },
+        "front_right": {
+          "before": 0.8958,
+          "after": 0.910316,
+          "pose": [
+            -4,
+            -2,
+            0
+          ]
+        }
+      }
+    },
+    "publictransport__Train": {
+      "views": {
+        "front": {
+          "before": 0.860814,
+          "after": 0.860814,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.885944,
+          "after": 0.902688,
+          "pose": [
+            -4,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.841919,
+          "after": 0.913191,
+          "pose": [
+            -8,
+            1,
+            -1
+          ]
+        },
+        "back_left": {
+          "before": 0.888502,
+          "after": 0.900381,
+          "pose": [
+            -4,
+            0,
+            0
+          ]
+        },
+        "back": {
+          "before": 0.862337,
+          "after": 0.862337,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.887122,
+          "after": 0.898367,
+          "pose": [
+            -4,
+            0,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.841731,
+          "after": 0.912273,
+          "pose": [
+            -8,
+            -1,
+            -1
+          ]
+        },
+        "front_right": {
+          "before": 0.887949,
+          "after": 0.90528,
+          "pose": [
+            -4,
+            -1,
+            0
+          ]
+        }
+      }
+    },
+    "rpg__Barrel": {
+      "views": {
+        "front": {
+          "before": 0.918269,
+          "after": 0.918269,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.926172,
+          "after": 0.926172,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.934315,
+          "after": 0.934315,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_left": {
+          "before": 0.927673,
+          "after": 0.927673,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back": {
+          "before": 0.919245,
+          "after": 0.919245,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.925825,
+          "after": 0.925825,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.93469,
+          "after": 0.93469,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.928302,
+          "after": 0.928302,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "rpg__Book": {
+      "views": {
+        "front": {
+          "before": 0.959585,
+          "after": 0.96608,
+          "pose": [
+            4,
+            -3,
+            1
+          ]
+        },
+        "front_left": {
+          "before": 0.947518,
+          "after": 0.948719,
+          "pose": [
+            0,
+            3,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.848677,
+          "after": 0.854572,
+          "pose": [
+            -4,
+            6,
+            -7
+          ]
+        },
+        "back_left": {
+          "before": 0.936498,
+          "after": 0.940782,
+          "pose": [
+            0,
+            -4,
+            -1
+          ]
+        },
+        "back": {
+          "before": 0.937927,
+          "after": 0.944566,
+          "pose": [
+            4,
+            4,
+            1
+          ]
+        },
+        "back_right": {
+          "before": 0.930924,
+          "after": 0.930924,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.844618,
+          "after": 0.851667,
+          "pose": [
+            4,
+            1,
+            1
+          ]
+        },
+        "front_right": {
+          "before": 0.951852,
+          "after": 0.951852,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "rpg__Shield": {
+      "views": {
+        "front": {
+          "before": 0.928017,
+          "after": 0.933082,
+          "pose": [
+            -8,
+            0,
+            7
+          ]
+        },
+        "front_left": {
+          "before": 0.973178,
+          "after": 0.973178,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.777854,
+          "after": 0.812181,
+          "pose": [
+            0,
+            3,
+            0
+          ]
+        },
+        "back_left": {
+          "before": 0.975225,
+          "after": 0.976782,
+          "pose": [
+            0,
+            1,
+            0
+          ]
+        },
+        "back": {
+          "before": 0.932005,
+          "after": 0.936175,
+          "pose": [
+            -8,
+            0,
+            -6
+          ]
+        },
+        "back_right": {
+          "before": 0.971674,
+          "after": 0.974606,
+          "pose": [
+            0,
+            -2,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.788737,
+          "after": 0.810823,
+          "pose": [
+            0,
+            -2,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.972971,
+          "after": 0.972971,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "rpgcharacters__Cleric": {
+      "views": {
+        "front": {
+          "before": 0.736664,
+          "after": 0.877128,
+          "pose": [
+            -4,
+            6,
+            9
+          ]
+        },
+        "front_left": {
+          "before": 0.75677,
+          "after": 0.887485,
+          "pose": [
+            0,
+            10,
+            3
+          ]
+        },
+        "left": {
+          "before": 0.77698,
+          "after": 0.898206,
+          "pose": [
+            0,
+            9,
+            -1
+          ]
+        },
+        "back_left": {
+          "before": 0.867189,
+          "after": 0.881296,
+          "pose": [
+            0,
+            0,
+            3
+          ]
+        },
+        "back": {
+          "before": 0.75095,
+          "after": 0.873627,
+          "pose": [
+            4,
+            -7,
+            7
+          ]
+        },
+        "back_right": {
+          "before": 0.781576,
+          "after": 0.910132,
+          "pose": [
+            0,
+            -10,
+            3
+          ]
+        },
+        "right": {
+          "before": 0.759153,
+          "after": 0.879846,
+          "pose": [
+            0,
+            -8,
+            2
+          ]
+        },
+        "front_right": {
+          "before": 0.866466,
+          "after": 0.890015,
+          "pose": [
+            0,
+            1,
+            4
+          ]
+        }
+      }
+    },
+    "rpgcharacters__Monk": {
+      "views": {
+        "front": {
+          "before": 0.84649,
+          "after": 0.907048,
+          "pose": [
+            4,
+            0,
+            5
+          ]
+        },
+        "front_left": {
+          "before": 0.843162,
+          "after": 0.900039,
+          "pose": [
+            0,
+            -5,
+            3
+          ]
+        },
+        "left": {
+          "before": 0.904634,
+          "after": 0.912595,
+          "pose": [
+            4,
+            0,
+            2
+          ]
+        },
+        "back_left": {
+          "before": 0.85905,
+          "after": 0.900195,
+          "pose": [
+            0,
+            -4,
+            3
+          ]
+        },
+        "back": {
+          "before": 0.851729,
+          "after": 0.9107,
+          "pose": [
+            4,
+            0,
+            5
+          ]
+        },
+        "back_right": {
+          "before": 0.851436,
+          "after": 0.900829,
+          "pose": [
+            0,
+            5,
+            3
+          ]
+        },
+        "right": {
+          "before": 0.902468,
+          "after": 0.909927,
+          "pose": [
+            4,
+            0,
+            2
+          ]
+        },
+        "front_right": {
+          "before": 0.842745,
+          "after": 0.901543,
+          "pose": [
+            0,
+            5,
+            3
+          ]
+        }
+      }
+    },
+    "rpgcharacters__Ranger": {
+      "views": {
+        "front": {
+          "before": 0.819081,
+          "after": 0.906582,
+          "pose": [
+            0,
+            -1,
+            7
+          ]
+        },
+        "front_left": {
+          "before": 0.653062,
+          "after": 0.859066,
+          "pose": [
+            0,
+            12,
+            4
+          ]
+        },
+        "left": {
+          "before": 0.868632,
+          "after": 0.88366,
+          "pose": [
+            0,
+            2,
+            -2
+          ]
+        },
+        "back_left": {
+          "before": 0.654086,
+          "after": 0.849977,
+          "pose": [
+            0,
+            -12,
+            3
+          ]
+        },
+        "back": {
+          "before": 0.820449,
+          "after": 0.902547,
+          "pose": [
+            0,
+            1,
+            6
+          ]
+        },
+        "back_right": {
+          "before": 0.64394,
+          "after": 0.858216,
+          "pose": [
+            0,
+            -12,
+            4
+          ]
+        },
+        "right": {
+          "before": 0.887345,
+          "after": 0.892745,
+          "pose": [
+            0,
+            -1,
+            1
+          ]
+        },
+        "front_right": {
+          "before": 0.626647,
+          "after": 0.832472,
+          "pose": [
+            0,
+            12,
+            4
+          ]
+        }
+      }
+    },
+    "rpgcharacters__Rogue": {
+      "views": {
+        "front": {
+          "before": 0.892529,
+          "after": 0.927515,
+          "pose": [
+            -4,
+            0,
+            8
+          ]
+        },
+        "front_left": {
+          "before": 0.888106,
+          "after": 0.908443,
+          "pose": [
+            0,
+            -2,
+            2
+          ]
+        },
+        "left": {
+          "before": 0.750769,
+          "after": 0.910047,
+          "pose": [
+            0,
+            10,
+            1
+          ]
+        },
+        "back_left": {
+          "before": 0.833236,
+          "after": 0.89985,
+          "pose": [
+            0,
+            -5,
+            4
+          ]
+        },
+        "back": {
+          "before": 0.867736,
+          "after": 0.921827,
+          "pose": [
+            0,
+            0,
+            5
+          ]
+        },
+        "back_right": {
+          "before": 0.871185,
+          "after": 0.898414,
+          "pose": [
+            0,
+            2,
+            4
+          ]
+        },
+        "right": {
+          "before": 0.740725,
+          "after": 0.879723,
+          "pose": [
+            0,
+            -10,
+            1
+          ]
+        },
+        "front_right": {
+          "before": 0.825381,
+          "after": 0.891991,
+          "pose": [
+            0,
+            5,
+            2
+          ]
+        }
+      }
+    },
+    "rpgcharacters__Warrior": {
+      "views": {
+        "front": {
+          "before": 0.901862,
+          "after": 0.905888,
+          "pose": [
+            0,
+            0,
+            1
+          ]
+        },
+        "front_left": {
+          "before": 0.746238,
+          "after": 0.782169,
+          "pose": [
+            0,
+            -3,
+            4
+          ]
+        },
+        "left": {
+          "before": 0.649664,
+          "after": 0.852117,
+          "pose": [
+            0,
+            12,
+            -2
+          ]
+        },
+        "back_left": {
+          "before": 0.83446,
+          "after": 0.897246,
+          "pose": [
+            0,
+            -6,
+            2
+          ]
+        },
+        "back": {
+          "before": 0.862354,
+          "after": 0.893132,
+          "pose": [
+            0,
+            0,
+            4
+          ]
+        },
+        "back_right": {
+          "before": 0.747418,
+          "after": 0.792179,
+          "pose": [
+            0,
+            5,
+            4
+          ]
+        },
+        "right": {
+          "before": 0.655111,
+          "after": 0.854375,
+          "pose": [
+            0,
+            -12,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.839088,
+          "after": 0.904494,
+          "pose": [
+            0,
+            6,
+            0
+          ]
+        }
+      }
+    },
+    "rpgcharacters__Wizard": {
+      "views": {
+        "front": {
+          "before": 0.912381,
+          "after": 0.927477,
+          "pose": [
+            0,
+            0,
+            3
+          ]
+        },
+        "front_left": {
+          "before": 0.804442,
+          "after": 0.878183,
+          "pose": [
+            0,
+            6,
+            2
+          ]
+        },
+        "left": {
+          "before": 0.662231,
+          "after": 0.853807,
+          "pose": [
+            0,
+            12,
+            2
+          ]
+        },
+        "back_left": {
+          "before": 0.3731,
+          "after": 0.47096,
+          "pose": [
+            -4,
+            -12,
+            -1
+          ]
+        },
+        "back": {
+          "before": 0.915204,
+          "after": 0.924758,
+          "pose": [
+            0,
+            0,
+            2
+          ]
+        },
+        "back_right": {
+          "before": 0.795645,
+          "after": 0.879163,
+          "pose": [
+            0,
+            -7,
+            3
+          ]
+        },
+        "right": {
+          "before": 0.632368,
+          "after": 0.803995,
+          "pose": [
+            0,
+            -12,
+            2
+          ]
+        },
+        "front_right": {
+          "before": 0.38801,
+          "after": 0.476648,
+          "pose": [
+            0,
+            12,
+            5
+          ]
+        }
+      }
+    },
+    "ships__CruiseShip": {
+      "views": {
+        "front": {
+          "before": 0.796666,
+          "after": 0.801635,
+          "pose": [
+            -4,
+            0,
+            6
+          ]
+        },
+        "front_left": {
+          "before": 0.847887,
+          "after": 0.852793,
+          "pose": [
+            0,
+            3,
+            -2
+          ]
+        },
+        "left": {
+          "before": 0.841843,
+          "after": 0.886988,
+          "pose": [
+            -8,
+            1,
+            -12
+          ]
+        },
+        "back_left": {
+          "before": 0.845093,
+          "after": 0.852388,
+          "pose": [
+            0,
+            3,
+            -4
+          ]
+        },
+        "back": {
+          "before": 0.765956,
+          "after": 0.769557,
+          "pose": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "back_right": {
+          "before": 0.841126,
+          "after": 0.848556,
+          "pose": [
+            0,
+            -2,
+            -4
+          ]
+        },
+        "right": {
+          "before": 0.840173,
+          "after": 0.882542,
+          "pose": [
+            -8,
+            -1,
+            -12
+          ]
+        },
+        "front_right": {
+          "before": 0.851925,
+          "after": 0.85692,
+          "pose": [
+            0,
+            -2,
+            -5
+          ]
+        }
+      }
+    },
+    "ships__Lifeboat": {
+      "views": {
+        "front": {
+          "before": 0.804566,
+          "after": 0.94372,
+          "pose": [
+            4,
+            1,
+            -1
+          ]
+        },
+        "front_left": {
+          "before": 0.787217,
+          "after": 0.837991,
+          "pose": [
+            -4,
+            0,
+            -2
+          ]
+        },
+        "left": {
+          "before": 0.655542,
+          "after": 0.667479,
+          "pose": [
+            -4,
+            1,
+            -2
+          ]
+        },
+        "back_left": {
+          "before": 0.714525,
+          "after": 0.744323,
+          "pose": [
+            0,
+            2,
+            4
+          ]
+        },
+        "back": {
+          "before": 0.6567,
+          "after": 0.796944,
+          "pose": [
+            4,
+            -3,
+            12
+          ]
+        },
+        "back_right": {
+          "before": 0.672888,
+          "after": 0.682771,
+          "pose": [
+            0,
+            -1,
+            7
+          ]
+        },
+        "right": {
+          "before": 0.575512,
+          "after": 0.68824,
+          "pose": [
+            -8,
+            -1,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.737845,
+          "after": 0.797688,
+          "pose": [
+            -4,
+            2,
+            -1
+          ]
+        }
+      }
+    },
+    "ships__Sail-ship": {
+      "views": {
+        "front": {
+          "before": 0.798548,
+          "after": 0.799696,
+          "pose": [
+            -4,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.691298,
+          "after": 0.716404,
+          "pose": [
+            0,
+            3,
+            -12
+          ]
+        },
+        "left": {
+          "before": 0.539293,
+          "after": 0.589385,
+          "pose": [
+            -8,
+            2,
+            -12
+          ]
+        },
+        "back_left": {
+          "before": 0.661811,
+          "after": 0.69496,
+          "pose": [
+            0,
+            6,
+            -12
+          ]
+        },
+        "back": {
+          "before": 0.745108,
+          "after": 0.769647,
+          "pose": [
+            -8,
+            0,
+            5
+          ]
+        },
+        "back_right": {
+          "before": 0.652787,
+          "after": 0.68777,
+          "pose": [
+            0,
+            -4,
+            -12
+          ]
+        },
+        "right": {
+          "before": 0.535419,
+          "after": 0.587229,
+          "pose": [
+            -8,
+            -2,
+            -12
+          ]
+        },
+        "front_right": {
+          "before": 0.676229,
+          "after": 0.699156,
+          "pose": [
+            0,
+            -3,
+            -11
+          ]
+        }
+      }
+    },
+    "ships__Viking-boat": {
+      "views": {
+        "front": {
+          "before": 0.848319,
+          "after": 0.850201,
+          "pose": [
+            0,
+            -1,
+            -1
+          ]
+        },
+        "front_left": {
+          "before": 0.693084,
+          "after": 0.74566,
+          "pose": [
+            0,
+            4,
+            -12
+          ]
+        },
+        "left": {
+          "before": 0.463029,
+          "after": 0.670375,
+          "pose": [
+            4,
+            12,
+            -12
+          ]
+        },
+        "back_left": {
+          "before": 0.674752,
+          "after": 0.73002,
+          "pose": [
+            0,
+            5,
+            -12
+          ]
+        },
+        "back": {
+          "before": 0.837633,
+          "after": 0.837633,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.681549,
+          "after": 0.73327,
+          "pose": [
+            0,
+            -6,
+            -12
+          ]
+        },
+        "right": {
+          "before": 0.461662,
+          "after": 0.669209,
+          "pose": [
+            4,
+            -12,
+            -12
+          ]
+        },
+        "front_right": {
+          "before": 0.686879,
+          "after": 0.736889,
+          "pose": [
+            0,
+            -3,
+            -12
+          ]
+        }
+      }
+    },
+    "spaceships__Spaceship": {
+      "views": {
+        "front": {
+          "before": 0.641185,
+          "after": 0.754467,
+          "pose": [
+            4,
+            0,
+            2
+          ]
+        },
+        "front_left": {
+          "before": 0.70641,
+          "after": 0.775901,
+          "pose": [
+            -4,
+            12,
+            1
+          ]
+        },
+        "left": {
+          "before": 0.627339,
+          "after": 0.785242,
+          "pose": [
+            -8,
+            1,
+            4
+          ]
+        },
+        "back_left": {
+          "before": 0.719362,
+          "after": 0.733525,
+          "pose": [
+            0,
+            12,
+            -1
+          ]
+        },
+        "back": {
+          "before": 0.700239,
+          "after": 0.74714,
+          "pose": [
+            4,
+            0,
+            0
+          ]
+        },
+        "back_right": {
+          "before": 0.719242,
+          "after": 0.732936,
+          "pose": [
+            -4,
+            -12,
+            5
+          ]
+        },
+        "right": {
+          "before": 0.623739,
+          "after": 0.788873,
+          "pose": [
+            -8,
+            -1,
+            4
+          ]
+        },
+        "front_right": {
+          "before": 0.712104,
+          "after": 0.776053,
+          "pose": [
+            -4,
+            -12,
+            1
+          ]
+        }
+      }
+    },
+    "spaceships__Spaceship2": {
+      "views": {
+        "front": {
+          "before": 0.755863,
+          "after": 0.814621,
+          "pose": [
+            -4,
+            0,
+            -6
+          ]
+        },
+        "front_left": {
+          "before": 0.649065,
+          "after": 0.686882,
+          "pose": [
+            0,
+            1,
+            -5
+          ]
+        },
+        "left": {
+          "before": 0.865396,
+          "after": 0.875273,
+          "pose": [
+            0,
+            0,
+            -2
+          ]
+        },
+        "back_left": {
+          "before": 0.715858,
+          "after": 0.726773,
+          "pose": [
+            0,
+            1,
+            2
+          ]
+        },
+        "back": {
+          "before": 0.722985,
+          "after": 0.79849,
+          "pose": [
+            -4,
+            0,
+            7
+          ]
+        },
+        "back_right": {
+          "before": 0.725979,
+          "after": 0.73664,
+          "pose": [
+            0,
+            -1,
+            2
+          ]
+        },
+        "right": {
+          "before": 0.86346,
+          "after": 0.874111,
+          "pose": [
+            -8,
+            0,
+            -4
+          ]
+        },
+        "front_right": {
+          "before": 0.647776,
+          "after": 0.685939,
+          "pose": [
+            0,
+            -1,
+            -5
+          ]
+        }
+      }
+    },
+    "spaceships__Spaceship3": {
+      "views": {
+        "front": {
+          "before": 0.628573,
+          "after": 0.843894,
+          "pose": [
+            0,
+            0,
+            -10
+          ]
+        },
+        "front_left": {
+          "before": 0.578888,
+          "after": 0.65788,
+          "pose": [
+            -8,
+            -3,
+            9
+          ]
+        },
+        "left": {
+          "before": 0.508712,
+          "after": 0.54818,
+          "pose": [
+            -8,
+            12,
+            -2
+          ]
+        },
+        "back_left": {
+          "before": 0.56742,
+          "after": 0.666938,
+          "pose": [
+            -8,
+            -11,
+            -8
+          ]
+        },
+        "back": {
+          "before": 0.473382,
+          "after": 0.782168,
+          "pose": [
+            -4,
+            0,
+            10
+          ]
+        },
+        "back_right": {
+          "before": 0.569304,
+          "after": 0.666724,
+          "pose": [
+            -8,
+            12,
+            -8
+          ]
+        },
+        "right": {
+          "before": 0.508377,
+          "after": 0.547549,
+          "pose": [
+            -8,
+            -12,
+            -2
+          ]
+        },
+        "front_right": {
+          "before": 0.580795,
+          "after": 0.661827,
+          "pose": [
+            -8,
+            3,
+            10
+          ]
+        }
+      }
+    },
+    "spaceships__Spaceship5": {
+      "views": {
+        "front": {
+          "before": 0.744358,
+          "after": 0.8064,
+          "pose": [
+            0,
+            0,
+            -5
+          ]
+        },
+        "front_left": {
+          "before": 0.786553,
+          "after": 0.835931,
+          "pose": [
+            -4,
+            -10,
+            -1
+          ]
+        },
+        "left": {
+          "before": 0.910676,
+          "after": 0.940083,
+          "pose": [
+            -8,
+            0,
+            -1
+          ]
+        },
+        "back_left": {
+          "before": 0.82994,
+          "after": 0.8375,
+          "pose": [
+            0,
+            2,
+            -3
+          ]
+        },
+        "back": {
+          "before": 0.837173,
+          "after": 0.866528,
+          "pose": [
+            -4,
+            0,
+            4
+          ]
+        },
+        "back_right": {
+          "before": 0.832841,
+          "after": 0.840153,
+          "pose": [
+            0,
+            -3,
+            -3
+          ]
+        },
+        "right": {
+          "before": 0.910808,
+          "after": 0.938293,
+          "pose": [
+            -8,
+            0,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.780225,
+          "after": 0.833982,
+          "pose": [
+            -4,
+            -1,
+            -2
+          ]
+        }
+      }
+    },
+    "survival__Backpack": {
+      "views": {
+        "front": {
+          "before": 0.921946,
+          "after": 0.932511,
+          "pose": [
+            -8,
+            0,
+            5
+          ]
+        },
+        "front_left": {
+          "before": 0.92876,
+          "after": 0.931786,
+          "pose": [
+            0,
+            3,
+            1
+          ]
+        },
+        "left": {
+          "before": 0.892574,
+          "after": 0.893766,
+          "pose": [
+            0,
+            -2,
+            -1
+          ]
+        },
+        "back_left": {
+          "before": 0.929538,
+          "after": 0.934807,
+          "pose": [
+            0,
+            3,
+            1
+          ]
+        },
+        "back": {
+          "before": 0.923678,
+          "after": 0.93584,
+          "pose": [
+            4,
+            0,
+            4
+          ]
+        },
+        "back_right": {
+          "before": 0.931825,
+          "after": 0.934826,
+          "pose": [
+            0,
+            -1,
+            1
+          ]
+        },
+        "right": {
+          "before": 0.896504,
+          "after": 0.89731,
+          "pose": [
+            0,
+            1,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.928663,
+          "after": 0.931933,
+          "pose": [
+            0,
+            -5,
+            1
+          ]
+        }
+      }
+    },
+    "survival__Compass_Open": {
+      "views": {
+        "front": {
+          "before": 0.781932,
+          "after": 0.80323,
+          "pose": [
+            4,
+            6,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.808361,
+          "after": 0.817475,
+          "pose": [
+            4,
+            6,
+            4
+          ]
+        },
+        "left": {
+          "before": 0.832313,
+          "after": 0.837683,
+          "pose": [
+            0,
+            -2,
+            3
+          ]
+        },
+        "back_left": {
+          "before": 0.862526,
+          "after": 0.885459,
+          "pose": [
+            0,
+            9,
+            2
+          ]
+        },
+        "back": {
+          "before": 0.779065,
+          "after": 0.79839,
+          "pose": [
+            4,
+            -7,
+            -5
+          ]
+        },
+        "back_right": {
+          "before": 0.804688,
+          "after": 0.818676,
+          "pose": [
+            4,
+            -6,
+            -10
+          ]
+        },
+        "right": {
+          "before": 0.874702,
+          "after": 0.887967,
+          "pose": [
+            4,
+            5,
+            -10
+          ]
+        },
+        "front_right": {
+          "before": 0.890241,
+          "after": 0.913166,
+          "pose": [
+            0,
+            -6,
+            -3
+          ]
+        }
+      }
+    },
+    "survival__GasCan": {
+      "views": {
+        "front": {
+          "before": 0.925129,
+          "after": 0.935606,
+          "pose": [
+            4,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.961596,
+          "after": 0.963486,
+          "pose": [
+            0,
+            2,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.987731,
+          "after": 0.987731,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "back_left": {
+          "before": 0.957144,
+          "after": 0.95872,
+          "pose": [
+            0,
+            -2,
+            0
+          ]
+        },
+        "back": {
+          "before": 0.930082,
+          "after": 0.940589,
+          "pose": [
+            4,
+            1,
+            -1
+          ]
+        },
+        "back_right": {
+          "before": 0.967524,
+          "after": 0.970433,
+          "pose": [
+            0,
+            -2,
+            1
+          ]
+        },
+        "right": {
+          "before": 0.981947,
+          "after": 0.981947,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.963174,
+          "after": 0.966794,
+          "pose": [
+            0,
+            2,
+            1
+          ]
+        }
+      }
+    },
+    "survival__Pan": {
+      "views": {
+        "front": {
+          "before": 0.870331,
+          "after": 0.970897,
+          "pose": [
+            4,
+            0,
+            -2
+          ]
+        },
+        "front_left": {
+          "before": 0.839017,
+          "after": 0.866584,
+          "pose": [
+            0,
+            -12,
+            2
+          ]
+        },
+        "left": {
+          "before": 0.843,
+          "after": 0.926276,
+          "pose": [
+            -4,
+            0,
+            -1
+          ]
+        },
+        "back_left": {
+          "before": 0.88126,
+          "after": 0.889222,
+          "pose": [
+            0,
+            -2,
+            -1
+          ]
+        },
+        "back": {
+          "before": 0.869297,
+          "after": 0.956309,
+          "pose": [
+            4,
+            0,
+            7
+          ]
+        },
+        "back_right": {
+          "before": 0.885188,
+          "after": 0.890063,
+          "pose": [
+            0,
+            2,
+            -1
+          ]
+        },
+        "right": {
+          "before": 0.83808,
+          "after": 0.928394,
+          "pose": [
+            -4,
+            0,
+            -1
+          ]
+        },
+        "front_right": {
+          "before": 0.832657,
+          "after": 0.865536,
+          "pose": [
+            0,
+            12,
+            3
+          ]
+        }
+      }
+    },
+    "survival__PropaneTank": {
+      "views": {
+        "front": {
+          "before": 0.954311,
+          "after": 0.954311,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.938203,
+          "after": 0.938203,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.929181,
+          "after": 0.930082,
+          "pose": [
+            0,
+            -2,
+            1
+          ]
+        },
+        "back_left": {
+          "before": 0.932426,
+          "after": 0.933131,
+          "pose": [
+            0,
+            1,
+            1
+          ]
+        },
+        "back": {
+          "before": 0.954411,
+          "after": 0.955277,
+          "pose": [
+            0,
+            1,
+            1
+          ]
+        },
+        "back_right": {
+          "before": 0.939113,
+          "after": 0.939113,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        },
+        "right": {
+          "before": 0.936557,
+          "after": 0.937323,
+          "pose": [
+            0,
+            3,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.935642,
+          "after": 0.935642,
+          "pose": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "survival__Radio": {
+      "views": {
+        "front": {
+          "before": 0.890389,
+          "after": 0.908411,
+          "pose": [
+            4,
+            1,
+            0
+          ]
+        },
+        "front_left": {
+          "before": 0.890096,
+          "after": 0.918084,
+          "pose": [
+            0,
+            -4,
+            1
+          ]
+        },
+        "left": {
+          "before": 0.781937,
+          "after": 0.817065,
+          "pose": [
+            0,
+            -5,
+            0
+          ]
+        },
+        "back_left": {
+          "before": 0.870347,
+          "after": 0.907957,
+          "pose": [
+            0,
+            -5,
+            4
+          ]
+        },
+        "back": {
+          "before": 0.876246,
+          "after": 0.889427,
+          "pose": [
+            4,
+            -1,
+            1
+          ]
+        },
+        "back_right": {
+          "before": 0.881193,
+          "after": 0.907967,
+          "pose": [
+            0,
+            3,
+            3
+          ]
+        },
+        "right": {
+          "before": 0.797365,
+          "after": 0.825557,
+          "pose": [
+            0,
+            4,
+            0
+          ]
+        },
+        "front_right": {
+          "before": 0.895856,
+          "after": 0.920749,
+          "pose": [
+            0,
+            6,
+            1
+          ]
+        }
+      }
+    },
+    "survival__Tent": {
+      "views": {
+        "front": {
+          "before": 0.636124,
+          "after": 0.805869,
+          "pose": [
+            4,
+            -12,
+            12
+          ]
+        },
+        "front_left": {
+          "before": 0.79119,
+          "after": 0.883433,
+          "pose": [
+            -4,
+            12,
+            4
+          ]
+        },
+        "left": {
+          "before": 0.786705,
+          "after": 0.922056,
+          "pose": [
+            -8,
+            2,
+            8
+          ]
+        },
+        "back_left": {
+          "before": 0.860209,
+          "after": 0.876468,
+          "pose": [
+            -4,
+            -3,
+            5
+          ]
+        },
+        "back": {
+          "before": 0.631172,
+          "after": 0.805388,
+          "pose": [
+            4,
+            -12,
+            12
+          ]
+        },
+        "back_right": {
+          "before": 0.854069,
+          "after": 0.899691,
+          "pose": [
+            -4,
+            -5,
+            -1
+          ]
+        },
+        "right": {
+          "before": 0.870419,
+          "after": 0.921866,
+          "pose": [
+            -8,
+            -1,
+            6
+          ]
+        },
+        "front_right": {
+          "before": 0.917092,
+          "after": 0.91912,
+          "pose": [
+            0,
+            1,
+            -1
+          ]
+        }
+      }
+    }
+  },
+  "illustrations": {
+    "capy": {
+      "views": {
+        "front": {
+          "before": 0.894675,
+          "after": 0.895423,
+          "pose": [
+            0,
+            1,
+            1
+          ]
+        },
+        "front_left": {
+          "before": 0.849623,
+          "after": 0.855242,
+          "pose": [
+            0,
+            7,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.925333,
+          "after": 0.932399,
+          "pose": [
+            -4,
+            0,
+            5
+          ]
+        },
+        "back_left": {
+          "before": 0.846072,
+          "after": 0.853353,
+          "pose": [
+            0,
+            -6,
+            1
+          ]
+        },
+        "back": {
+          "before": 0.898321,
+          "after": 0.899275,
+          "pose": [
+            4,
+            -1,
+            -4
+          ]
+        },
+        "back_right": {
+          "before": 0.855314,
+          "after": 0.86288,
+          "pose": [
+            0,
+            5,
+            3
+          ]
+        },
+        "right": {
+          "before": 0.912915,
+          "after": 0.928608,
+          "pose": [
+            -4,
+            -3,
+            5
+          ]
+        },
+        "front_right": {
+          "before": 0.872705,
+          "after": 0.882176,
+          "pose": [
+            0,
+            -8,
+            2
+          ]
+        }
+      },
+      "base": [
+        {
+          "state": "surface_unconfirmed",
+          "free": {
+            "xyz": [
+              -0.13210418188323597,
+              1.7045366532307995,
+              0.19184159222863956
+            ],
+            "error": 0.6161576734710529
+          },
+          "surface": {
+            "xyz": [
+              -0.2068547010421753,
+              1.7255418300628662,
+              0.23043832182884216
+            ],
+            "error": 1.5349714525444933
+          },
+          "views": [
+            "front",
+            "right",
+            "front_right"
+          ]
+        },
+        {
+          "state": "surface_unconfirmed",
+          "free": {
+            "xyz": [
+              0.1541745291076521,
+              1.7034500936942525,
+              0.19166568557840755
+            ],
+            "error": 0.6197533684075816
+          },
+          "surface": {
+            "xyz": [
+              0.2158655822277069,
+              1.7204536199569702,
+              0.23379389941692352
+            ],
+            "error": 1.2021491097771169
+          },
+          "views": [
+            "front",
+            "front_left",
+            "left"
+          ]
+        }
+      ],
+      "fit": [
+        {
+          "state": "surface_unconfirmed",
+          "free": {
+            "xyz": [
+              -0.13357025533224068,
+              1.7165779005953263,
+              0.22256093381860934
+            ],
+            "error": 0.731955264060903
+          },
+          "surface": {
+            "xyz": [
+              -0.20136433839797974,
+              1.7276668548583984,
+              0.24561499059200287
+            ],
+            "error": 1.2189853888614874
+          },
+          "views": [
+            "front",
+            "right",
+            "front_right"
+          ]
+        },
+        {
+          "state": "surface_unconfirmed",
+          "free": {
+            "xyz": [
+              0.14167338587368566,
+              1.7012113380492573,
+              0.2204613827051576
+            ],
+            "error": 0.8215169170463749
+          },
+          "surface": {
+            "xyz": [
+              0.20488381385803223,
+              1.7274385690689087,
+              0.24407747387886047
+            ],
+            "error": 1.433624319341809
+          },
+          "views": [
+            "front",
+            "front_left",
+            "left"
+          ]
+        }
+      ]
+    },
+    "cat": {
+      "views": {
+        "front": {
+          "before": 0.900535,
+          "after": 0.903855,
+          "pose": [
+            -4,
+            0,
+            4
+          ]
+        },
+        "front_left": {
+          "before": 0.888889,
+          "after": 0.895867,
+          "pose": [
+            0,
+            6,
+            2
+          ]
+        },
+        "left": {
+          "before": 0.890862,
+          "after": 0.910732,
+          "pose": [
+            -4,
+            4,
+            7
+          ]
+        },
+        "back_left": {
+          "before": 0.853254,
+          "after": 0.857138,
+          "pose": [
+            0,
+            -3,
+            5
+          ]
+        },
+        "back": {
+          "before": 0.885935,
+          "after": 0.895368,
+          "pose": [
+            0,
+            4,
+            2
+          ]
+        },
+        "back_right": {
+          "before": 0.883029,
+          "after": 0.893615,
+          "pose": [
+            0,
+            6,
+            2
+          ]
+        },
+        "right": {
+          "before": 0.920898,
+          "after": 0.9252,
+          "pose": [
+            -4,
+            3,
+            4
+          ]
+        },
+        "front_right": {
+          "before": 0.891009,
+          "after": 0.894715,
+          "pose": [
+            0,
+            -3,
+            1
+          ]
+        }
+      },
+      "base": [
+        {
+          "state": "surface_unconfirmed",
+          "free": {
+            "xyz": [
+              -0.0944679799754409,
+              1.5925767216022353,
+              0.20128993733704414
+            ],
+            "error": 0.8430108668647244
+          },
+          "surface": {
+            "xyz": [
+              -0.1428777575492859,
+              1.632358193397522,
+              0.35312220454216003
+            ],
+            "error": 1.9176978518240357
+          },
+          "views": [
+            "front",
+            "front_left",
+            "right",
+            "front_right"
+          ]
+        },
+        {
+          "state": "surface_unconfirmed",
+          "free": {
+            "xyz": [
+              0.1803207691908473,
+              1.593165796096277,
+              0.16802266049802309
+            ],
+            "error": 0.3312695583062393
+          },
+          "surface": {
+            "xyz": [
+              0.19869138300418854,
+              1.6531418561935425,
+              0.30597227811813354
+            ],
+            "error": 2.2258026589624436
+          },
+          "views": [
+            "front",
+            "front_left",
+            "left",
+            "front_right"
+          ]
+        }
+      ],
+      "fit": [
+        {
+          "state": "surface_unconfirmed",
+          "free": {
+            "xyz": [
+              -0.10974940128433962,
+              1.6041592741571866,
+              0.235282638239854
+            ],
+            "error": 0.7986714416339286
+          },
+          "surface": {
+            "xyz": [
+              -0.19709467887878418,
+              1.6291792392730713,
+              0.33720746636390686
+            ],
+            "error": 1.7680518845511437
+          },
+          "views": [
+            "front",
+            "front_left",
+            "right",
+            "front_right"
+          ]
+        },
+        {
+          "state": "surface_unconfirmed",
+          "free": {
+            "xyz": [
+              0.16677441614699895,
+              1.6040446653766611,
+              0.20932311258828845
+            ],
+            "error": 0.2535395211751562
+          },
+          "surface": {
+            "xyz": [
+              0.19869260489940643,
+              1.649152159690857,
+              0.3116825222969055
+            ],
+            "error": 1.9429612981856388
+          },
+          "views": [
+            "front",
+            "front_left",
+            "left",
+            "front_right"
+          ]
+        }
+      ]
+    },
+    "fisher": {
+      "views": {
+        "front": {
+          "before": 0.894572,
+          "after": 0.900259,
+          "pose": [
+            -8,
+            0,
+            2
+          ]
+        },
+        "front_left": {
+          "before": 0.787156,
+          "after": 0.826148,
+          "pose": [
+            -4,
+            -6,
+            0
+          ]
+        },
+        "left": {
+          "before": 0.677628,
+          "after": 0.792626,
+          "pose": [
+            0,
+            12,
+            -12
+          ]
+        },
+        "back_left": {
+          "before": 0.635274,
+          "after": 0.762308,
+          "pose": [
+            -4,
+            12,
+            -10
+          ]
+        },
+        "back": {
+          "before": 0.790627,
+          "after": 0.871207,
+          "pose": [
+            -4,
+            7,
+            -5
+          ]
+        },
+        "back_right": {
+          "before": 0.703515,
+          "after": 0.78429,
+          "pose": [
+            -8,
+            12,
+            -1
+          ]
+        },
+        "right": {
+          "before": 0.735486,
+          "after": 0.810634,
+          "pose": [
+            -4,
+            -10,
+            -2
+          ]
+        },
+        "front_right": {
+          "before": 0.745674,
+          "after": 0.805234,
+          "pose": [
+            -8,
+            11,
+            -1
+          ]
+        }
+      },
+      "base": [
+        {
+          "state": "inconsistent_views",
+          "free": {
+            "xyz": [
+              -0.07241399275025599,
+              1.6296565787517738,
+              0.14041593174431588
+            ],
+            "error": 2.0629866847172664
+          },
+          "surface": {
+            "xyz": [
+              -0.07100342959165573,
+              1.7073593139648438,
+              0.14104844629764557
+            ],
+            "error": 2.121027700949373
+          },
+          "views": [
+            "front",
+            "front_left",
+            "right",
+            "front_right"
+          ]
+        },
+        {
+          "state": "inconsistent_views",
+          "free": {
+            "xyz": [
+              0.11515390718833082,
+              1.7535458490343552,
+              0.13893655194145244
+            ],
+            "error": 2.190836993144129
+          },
+          "surface": {
+            "xyz": [
+              0.11702270060777664,
+              1.7023202180862427,
+              0.1407894343137741
+            ],
+            "error": 2.3212277755509043
+          },
+          "views": [
+            "front",
+            "front_left",
+            "left",
+            "front_right"
+          ]
+        }
+      ],
+      "fit": [
+        {
+          "state": "inconsistent_views",
+          "free": {
+            "xyz": [
+              -0.07467082751833805,
+              1.7026431081114122,
+              0.15519257564091637
+            ],
+            "error": 1.1215491867593794
+          },
+          "surface": {
+            "xyz": [
+              -0.05616266280412674,
+              1.6214420795440674,
+              0.14923571050167084
+            ],
+            "error": 1.668165077918578
+          },
+          "views": [
+            "front",
+            "front_left",
+            "right",
+            "front_right"
+          ]
+        },
+        {
+          "state": "surface_unconfirmed",
+          "free": {
+            "xyz": [
+              0.08856019288212988,
+              1.69055455110382,
+              0.15736840101706126
+            ],
+            "error": 0.6905478569631384
+          },
+          "surface": {
+            "xyz": [
+              0.08237562328577042,
+              1.6511216163635254,
+              0.14989878237247467
+            ],
+            "error": 1.2161988286044105
+          },
+          "views": [
+            "front",
+            "front_left",
+            "left",
+            "front_right"
+          ]
+        }
+      ]
+    },
+    "chest": {
+      "views": {
+        "front": {
+          "before": 0.948561,
+          "after": 0.980702,
+          "pose": [
+            -8,
+            -1,
+            5
+          ]
+        },
+        "front_left": {
+          "before": 0.805235,
+          "after": 0.847087,
+          "pose": [
+            -8,
+            2,
+            9
+          ]
+        },
+        "left": {
+          "before": 0.954434,
+          "after": 0.95718,
+          "pose": [
+            0,
+            1,
+            -1
+          ]
+        },
+        "back_left": {
+          "before": 0.806921,
+          "after": 0.849436,
+          "pose": [
+            -8,
+            -1,
+            9
+          ]
+        },
+        "back": {
+          "before": 0.937059,
+          "after": 0.98301,
+          "pose": [
+            -8,
+            1,
+            5
+          ]
+        },
+        "back_right": {
+          "before": 0.80198,
+          "after": 0.844159,
+          "pose": [
+            -8,
+            1,
+            6
+          ]
+        },
+        "right": {
+          "before": 0.93857,
+          "after": 0.944881,
+          "pose": [
+            0,
+            -2,
+            -1
+          ]
+        },
+        "front_right": {
+          "before": 0.801469,
+          "after": 0.843537,
+          "pose": [
+            -8,
+            -1,
+            6
+          ]
+        }
+      }
+    }
+  }
+}

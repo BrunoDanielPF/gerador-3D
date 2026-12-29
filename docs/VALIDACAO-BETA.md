@@ -1172,3 +1172,22 @@ O ajuste amplo reduziu a silhueta média da capivara para 0,8732 e a do gato par
 O estúdio exibe somente o diagnóstico. Os ajustes são experimentais e mantêm a textura de origem. A convergência dos centros não demonstra a eliminação de cópias na pintura. A avaliação da fase 2 permanece inalterada.
 
 Com os quatro controles locais, executar `python scripts/beta_eye_rays.py`. A pasta `data/experiments/eye-rays` contém os GLBs de teste, a comparação de volumes `clay.png` e os diagramas sobre as referências. Os círculos verdes mostram a estimativa livre e os azuis mostram a projeção da superfície. As linhas seguem a ordem original, ajuste amplo, ajuste local e faixa contínua.
+
+## Calibração pela silhueta
+
+O [ensaio de câmeras](experimentos/alpha-pose.json) preserva a malha e as imagens de referência. Para cada vista, a busca compara a elevação inicial com variações de −8°, −4° e +4° e testa deslocamentos de até 12 pixels por eixo em 512 × 512. A função de ajuste usa apenas a máscara. A nova câmera precisa melhorar a interseção sobre união em mais de 0,0005 após nova renderização.
+
+Nas 100 pranchas de controle v1, 721 das 800 vistas melhoraram e 79 mantiveram o enquadramento. A sobreposição média passou de 80,45% para 84,74%. A medição usa as mesmas máscaras da seleção. Esse resultado mede o enquadramento e não aumenta a contagem de aprovação visual da fase 2.
+
+A [comparação de texturas](experimentos/pose-paint.json) mantém a geometria, os índices e as coordenadas UV do modelo principal. As duas projeções paralelas usam as mesmas oito imagens. A medição apresenta as duas pinturas nas câmeras iniciais, nas recalibradas e na posição intermediária entre elas. As diferenças abaixo correspondem à pintura recalibrada menos a pintura paralela anterior na câmera intermediária. Erros menores de cor e gradiente são melhores. Para os olhos, a sobreposição maior é melhor.
+
+| Controle | Silhueta inicial | Silhueta ajustada | Δ erro RGB | Δ erro de gradiente | Δ sobreposição dos olhos |
+|---|---:|---:|---:|---:|---:|
+| Capivara | 88,19% | 88,87% | +1,031 | +0,332 | −0,062 |
+| Gato | 88,93% | 89,71% | −0,321 | −0,221 | −0,019 |
+| Pescador | 74,62% | 81,91% | −2,174 | −0,498 | −0,026 |
+| Baú | 87,43% | 90,62% | −0,112 | −0,082 | Sem par detectado |
+
+Cada textura apresenta menor erro médio de cor quando avaliada com as câmeras que a produziram. A câmera intermediária revela perda de correspondência dos olhos nos três personagens. Persistem marcas duplicadas nas diagonais. O estúdio incorpora somente a comparação de silhuetas no modelo original. O reenquadramento não modifica o GLB, os níveis reduzidos ou a animação.
+
+Com os controles locais v1 e os quatro pacotes de ilustrações, executar em ordem os scripts Python `scripts/beta_drawn_eyes.py`, `scripts/beta_alpha_pose.py`, `scripts/beta_pose_paint.py` e `scripts/beta_pose_compare.py`. O painel `data/experiments/alpha-pose/comparison.png` mostra frente e diagonal esquerda na câmera intermediária.

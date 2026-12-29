@@ -403,6 +403,10 @@ def build(home=HOME, *, run_queue=True):
                 ),
                 message="Modelo pronto.",
             )
+            if (folder / "pose-review.png").is_file() and (
+                folder / "pose-review.json"
+            ).is_file():
+                job["pose_review"] = True
             if (folder / "eye-review.png").is_file() and (
                 folder / "eye-review.json"
             ).is_file():

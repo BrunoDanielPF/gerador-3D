@@ -18,11 +18,12 @@ def admissible(rgb, seen, missing, protected, diagonal):
     return missing & ~seen & ~protected & diagonal & np.all(rgb == FALLBACK, axis=2)
 
 
-def parallel_cameras(mesh, job):
+def parallel_cameras(mesh, job, *, fitted=None):
     from .silhouette import align
     from app.turnaround import CANONICAL_AZIMUTHS
 
-    fitted = align(mesh, job, 512)
+    if fitted is None:
+        fitted = align(mesh, job, 512)
     result = {}
     for role in CANONICAL_AZIMUTHS:
         matrix, ref = fitted[role]

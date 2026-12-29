@@ -303,10 +303,16 @@ def test_projection_comparison_is_private_and_optional(studio, variant):
     endpoint = "/api/models/" + key
     assert "2 de 3" in c.get(endpoint).json()["message"]
     assert f"{variant}_available" not in c.get(endpoint).json()
+    (folder / "pose-review.png").write_bytes(b"pose")
     (folder / "eye-review.png").write_bytes(b"eyes")
     assert "eye_review" not in c.get(endpoint).json()
     s.finish(key, "completed")
     assert "eye_review" not in c.get(endpoint).json()
+    assert "pose_review" not in c.get(endpoint).json()
+    (folder / "pose-review.json").write_text("{}")
+    pose = f"/models/{key}/pose-review.png"
+    assert c.get(endpoint).json()["pose_review"]
+    assert c.get(pose).content == b"pose"
     (folder / "eye-review.json").write_text("{}")
     assert c.get(endpoint).json()["eye_review"]
     preview = f"/models/{key}/eye-review.png"
@@ -316,6 +322,7 @@ def test_projection_comparison_is_private_and_optional(studio, variant):
     assert c.get(download).content == b"zip"
     enter(c, s, "other")
     assert c.get(preview).status_code == 404
+    assert c.get(pose).status_code == 404
     assert c.get(download).status_code == 404
 
 

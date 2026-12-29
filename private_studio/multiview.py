@@ -242,6 +242,13 @@ def generate():
             read_verified_export(folder)
             atomic_job_json(marker, dict(state="aspect_unavailable"))
     try:
+        from .alpha_pose import review as pose_review
+
+        poses = pose_review(folder, folder / "pose-review.png")
+        atomic_job_json(folder / "pose-review.json", poses)
+    except Exception:
+        read_verified_export(folder)
+    try:
         from .drawn_eyes import review
 
         evidence = review(folder, folder / "eye-review.png")

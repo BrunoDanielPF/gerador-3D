@@ -273,15 +273,18 @@ async function paintResult(job){
   return job;
 }
 function eyeReview(job){
-  const panel=$('eye-review');
-  panel.hidden=!(job.eye_review&&job.url==='/models/'+job.id);
-  panel.open=false;
-  if(panel.hidden){
-    $('eye-crops').removeAttribute('src');
-    $('eye-enlarge').removeAttribute('href');
-    return;
+  for(const name of ['eye','pose']){
+    const panel=$(name+'-review');
+    const img=$(name+'-crops'),link=$(name+'-enlarge');
+    panel.hidden=!(job[name+'_review']&&job.url==='/models/'+job.id);
+    panel.open=false;
+    if(panel.hidden){
+      img.removeAttribute('src');
+      link.removeAttribute('href');
+    }else{
+      link.href=img.src=job.url+'/'+name+'-review.png';
+    }
   }
-  $('eye-enlarge').href=$('eye-crops').src=job.url+'/eye-review.png';
 }
 async function showResult(job){
   await engineReady;

@@ -431,3 +431,18 @@ test('eye inspection follows only the original model with a report',async()=>{
     assert.equal(p.el('eye-enlarge').href,undefined);
   }
 });
+
+test('silhouette comparison is independent of drawn eye detection',async()=>{
+  const p=await page('http://localhost:8766/?model=B');
+  const run=job=>vm.runInContext(`eyeReview(${JSON.stringify(job)})`,p.context);
+  const job={id:'B',url:'/models/B',pose_review:true};
+  run(job);
+  assert.equal(p.el('pose-review').hidden,false);
+  assert.equal(p.el('eye-review').hidden,true);
+  assert.equal(p.el('pose-crops').src,'/models/B/pose-review.png');
+  assert.equal(p.el('pose-enlarge').href,p.el('pose-crops').src);
+  run({...job,url:'/models/B/parallel'});
+  assert.equal(p.el('pose-review').hidden,true);
+  assert.equal(p.el('pose-crops').src,undefined);
+  assert.equal(p.el('pose-enlarge').href,undefined);
+});
