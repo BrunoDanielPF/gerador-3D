@@ -1,0 +1,132 @@
+{
+  "0": [
+    {
+      "median_runs": 2.0,
+      "dark_pixels": 9442
+    },
+    {
+      "median_runs": 4.0,
+      "dark_pixels": 12120
+    },
+    {
+      "median_runs": 4.0,
+      "dark_pixels": 14313
+    },
+    {
+      "median_runs": 4.0,
+      "dark_pixels": 13814
+    },
+    {
+      "median_runs": 4.0,
+      "dark_pixels": 13804
+    },
+    {
+      "median_runs": 3.0,
+      "dark_pixels": 12887
+    }
+  ],
+  "1": [
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 8763
+    },
+    {
+      "median_runs": 2.0,
+      "dark_pixels": 7747
+    },
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 10387
+    },
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 10155
+    },
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 10112
+    },
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 9105
+    }
+  ],
+  "2": [
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 5829
+    },
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 4695
+    },
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 6351
+    },
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 6227
+    },
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 6218
+    },
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 5292
+    }
+  ],
+  "6": [
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 5318
+    },
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 5249
+    },
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 6275
+    },
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 5809
+    },
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 5785
+    },
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 4985
+    }
+  ],
+  "7": [
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 7605
+    },
+    {
+      "median_runs": 2.0,
+      "dark_pixels": 7979
+    },
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 9947
+    },
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 9423
+    },
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 9404
+    },
+    {
+      "median_runs": 1.0,
+      "dark_pixels": 8361
+    }
+  ]
+}

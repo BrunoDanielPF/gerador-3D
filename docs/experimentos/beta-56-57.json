@@ -1,0 +1,146 @@
+{
+  "rpgcharacters__Rogue": {
+    "result": {
+      "id": "rpgcharacters__Rogue",
+      "stage": "missing-motion",
+      "technical": false,
+      "seconds": 195.6,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "0adbdccd3c0d2874ac6026b626a9d28fbe88d0808c32e4237c810e31865cab54",
+      "godot": true,
+      "motion": false,
+      "elapsed": 204.9
+    },
+    "review": {
+      "model_sha256": "0adbdccd3c0d2874ac6026b626a9d28fbe88d0808c32e4237c810e31865cab54",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false,
+          "motion": false
+        }
+      },
+      "notes": "Perda de continuidade nos braços e nas mãos. Áreas marrons no capuz e nos membros. Clipe solicitado ausente."
+    }
+  },
+  "animateddinosaurs__Triceratops": {
+    "result": {
+      "id": "animateddinosaurs__Triceratops",
+      "stage": "review",
+      "technical": true,
+      "seconds": 205.5,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "9a8f839fa8dd0677c8796a417be5b0946930cc0c74f99bcd429c225bfc33f23f",
+      "godot": true,
+      "motion": false,
+      "elapsed": 214.1
+    },
+    "review": {
+      "model_sha256": "9a8f839fa8dd0677c8796a417be5b0946930cc0c74f99bcd429c225bfc33f23f",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        }
+      },
+      "notes": "Manchas marrons no dorso, patas e cauda. Chifres com contorno impreciso na frente e perda de um chifre na vista traseira."
+    }
+  }
+}

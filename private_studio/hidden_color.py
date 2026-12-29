@@ -90,3 +90,42 @@ def consensus(xyz, normals, rgb, weight, uniform, extent):
         changed[target] = accepted[lookup.ravel()]
         out[target[changed[target]]] = colors[lookup.ravel()[changed[target]]]
     return out, changed
+
+
+def supported_color(observations):
+    """Vote on one 3D point, using only views with verified depth."""
+    if not observations:
+        raise ValueError("No cameras")
+    out = np.empty_like(observations[0][0])
+    for start in range(0, len(out), 16384):
+        sl = slice(start, start + 16384)
+        colors = np.stack([c[sl] for c, w in observations], axis=1)
+        weights = np.stack([w[sl] for c, w in observations], axis=1)
+        # Reward agreement between cameras without averaging away thin contours.
+        cost = np.zeros_like(weights, dtype=np.float32)
+        for j in range(colors.shape[1]):
+            diff = np.abs(colors.astype(np.int16) - colors[:, j, None]).mean(2)
+            cost[:, j] = (np.minimum(diff, 85) * weights).sum(1)
+        cost += 12 * (1 - weights)
+        cost[weights <= 0] = np.inf
+        out[sl] = colors[np.arange(len(colors)), cost.argmin(1)]
+    return out
+
+
+def reject_isolated_dark(observations):
+    """Challenge a dark stroke when another well-facing view sees a lighter surface."""
+    out = supported_color(observations)
+    peak = np.maximum.reduce([w for _, w in observations])
+    threshold = np.maximum(0.32, 0.55 * peak)
+    original = out.mean(1)
+    chosen = np.zeros(len(out))
+    for c, w in observations:
+        take = (
+            (w >= threshold)
+            & (w > chosen)
+            & (c.mean(1) > original + 24)
+            & (original < 85)
+        )
+        out[take] = c[take]
+        chosen[take] = w[take]
+    return out

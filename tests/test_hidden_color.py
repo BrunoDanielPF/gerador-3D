@@ -53,3 +53,44 @@ def test_consensus_only_changes_weak_top_with_enough_support():
     assert np.array_equal(out[~mask], rgb[~mask])
     rgb[:50] = 0
     assert not consensus(xyz, normals, rgb, weight, uniform, 1)[1].any()
+
+
+def test_uv_padding_and_flip_match_export():
+    from private_studio.silhouette import atlas_mask
+    from scipy.ndimage import distance_transform_edt
+
+    surface = np.array([[True, False], [False, False], [False, True]])
+    margin = distance_transform_edt(
+        ~surface, return_indices=True, return_distances=False
+    )
+    mask = atlas_mask(surface, margin, [True, False])
+    assert mask.tolist() == [[False, False], [True, False], [True, True]]
+
+
+def test_cross_camera_selection_rejects_outlier_and_hidden():
+    from private_studio.hidden_color import supported_color
+
+    colors = [np.array([[v, v, v], [v, v, v]], np.uint8) for v in (5, 132, 141, 6)]
+    out = supported_color(
+        list(
+            zip(
+                colors,
+                [
+                    np.array(w)
+                    for w in ((0.9, 0.9), (0.8, 0.4), (0.79, 0.0), (0.0, 0.0))
+                ],
+            )
+        )
+    )
+    assert out[:, 0].tolist() == [132, 5]
+
+
+def test_dark_filter_requires_a_visible_strong_alternative():
+    from private_studio.hidden_color import reject_isolated_dark
+
+    dark = np.full((3, 3), 20, np.uint8)
+    light = np.full((3, 3), 120, np.uint8)
+    assert reject_isolated_dark(
+        [(dark, np.ones(3)), (light, np.array([0.0, 0.4, 0.65]))]
+    )[:, 0].tolist() == [20, 20, 120]
+    assert (dark == 20).all()

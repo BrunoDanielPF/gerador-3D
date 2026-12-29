@@ -509,21 +509,50 @@ O [navio e a mochila](experimentos/beta-53-54.json) apresentaram falhas de pintu
 
 O controle utiliza a reprojeção por vizinho mais próximo nos oito personagens e animais e a versão com proteção de traços nos quatro veículos. As comparações abrangem o GLB principal e oito vistas no Godot por modelo. As silhuetas permaneceram idênticas às dos GLBs de controle. Os resultados são ensaios de desenvolvimento fora da pontuação do lote congelado.
 
-A [seleção de amostras por direção da superfície](experimentos/hidden-color.json) preservou os pontos observados e mudou apenas o preenchimento das lacunas. O erro médio de cor aumentou em 0,170 na vaca e 0,131 na zebra. O [consenso local](experimentos/angular.json) também inclui observações oblíquas com variação forte de cor nas superfícies superiores. Exige ao menos 24 amostras próximas com cores semelhantes e acordo de 65%. O erro médio caiu em quatro modelos e aumentou em oito.
+A [seleção de amostras por direção da superfície](experimentos/hidden-color.json) preservou os pontos observados e mudou apenas o preenchimento das lacunas. O erro médio de cor aumentou em 0,170 na vaca e 0,131 na zebra. O [consenso local](experimentos/angular.json) também inclui observações oblíquas com variação forte de cor nas superfícies superiores. Exige ao menos 24 amostras próximas com cores semelhantes e acordo de 65%. O erro médio caiu em três modelos e aumentou em nove.
+
+As medições dos veículos foram refeitas com a máscara de seleção alinhada à inversão vertical do atlas após preencher as margens. O ensaio inicial usava a máscara antes da inversão e foi descartado.
 
 A [variante restrita](experimentos/stroke-vote.json) usa o consenso apenas na vizinhança de traços repetidos dos veículos e exclui lacunas e regiões protegidas. Valores negativos indicam redução do erro absoluto médio por canal em relação ao controle.
 
 | Veículo | Consenso local | Restrito aos traços | Maior variação por vista na versão restrita |
 |---|---:|---:|---:|
-| Táxi | +0,079 | −0,295 | +0,017 |
-| Viatura | +0,219 | −0,015 | +0,025 |
-| SUV | −0,019 | −0,065 | −0,007 |
+| Táxi | +0,367 | −0,008 | +0,011 |
+| Viatura | +0,241 | +0,002 | +0,069 |
+| SUV | +0,029 | −0,015 | 0 |
 | Ambulância | +0,072 | 0 | 0 |
 
-Na diagonal traseira direita do táxi, o recorte manual acima das letras mede a proporção de pixels com média RGB inferior a 90. O controle apresentou 41,7%, o consenso 14,7% e a versão restrita 41,7%. A diferença média nas letras em relação ao GLB original foi 0,51, 0,67 e 0,51, respectivamente. A leitura regional evita interpretar uma melhora global como correção do letreiro. A posição do recorte é específica do diagnóstico e fica fora do algoritmo. As variantes permanecem experimentais.
+Na diagonal traseira direita do táxi, o recorte manual acima das letras mede a proporção de pixels com média RGB inferior a 90. O controle apresentou 41,7%, o consenso 14,7% e a versão restrita 41,7%. A diferença média nas letras em relação ao GLB original foi 0,51, 1,10 e 0,96, respectivamente. A leitura regional evita interpretar uma melhora global como correção do letreiro. A posição do recorte é específica do diagnóstico e fica fora do algoritmo. As variantes permanecem experimentais.
 
 Após os controles de proteção de traços, executar `python scripts/beta_hidden_color.py` e `python scripts/beta_stroke_vote.py`. Os relatórios usam `original` para o controle de repintura e `anchored` para a variante. Cada vetor contém erro RGB, desalinhamento de contorno, total de pixels de borda, bordas excedentes e ausentes. Os vetores `roof` e `label` seguem a ordem GLB original, controle, consenso e versão restrita. A comparação para celular fica em `data/experiments/hidden-color/stroke/phone.png`.
 
 ## Revisão da referência 55
 
 A [caveira](experimentos/beta-55.json) manteve a silhueta. As órbitas aparecem duplicadas nas laterais e diagonais frontais. A nuca apresenta uma faixa marrom. O lote congelado acumula 11 reprovações por categoria e 45 avaliações pendentes. Mesmo com aprovação de todos os casos restantes, o máximo possível é 45 de 100.
+
+## Revisão das referências 56 a 58
+
+O [personagem de capuz e o tricerátops](experimentos/beta-56-57.json) apresentaram manchas marrons nos membros. O personagem perdeu a continuidade nos braços e o clipe solicitado. O [bote](experimentos/beta-58.json) apresentou faixas duplicadas e perda das aberturas. O lote original acumula 58 reprovações e 42 casos pendentes.
+
+## Cobertura das câmeras e duplicação das órbitas
+
+Os [metadados dos primeiros 57 modelos](experimentos/camera-usage.json) registram quatro câmeras na pintura inicial. O ajuste específico de pintura diagonal foi aplicado no nível principal de três modelos. A projeção regional também consulta as diagonais. Os dois mecanismos são independentes.
+
+O [ensaio de repintura](experimentos/camera-vote.json) manteve a mesma malha e o mesmo atlas UV do GLB principal em oito modelos. Cada variante preservou a silhueta nas oito câmeras do Godot. As colunas de quatro e oito vistas usam a mesma projeção pelo melhor ângulo visível. A votação escolhe uma das cores observadas segundo o acordo entre câmeras com profundidade compatível. O filtro questiona marcas escuras quando outra câmera bem posicionada observa uma superfície mais clara. Valores menores indicam menor erro médio absoluto de cor por canal.
+
+| Modelo | GLB original | 4 vistas | 8 vistas | Votação | Filtro |
+|---|---:|---:|---:|---:|---:|
+| Caveira | 18,61 | 16,44 | 16,29 | 16,23 | 16,30 |
+| Fantasma | 31,15 | 20,56 | 21,03 | 20,91 | 20,86 |
+| Ciclope | 18,64 | 14,84 | 15,00 | 15,20 | 15,61 |
+| Humano | 27,27 | 24,13 | 23,62 | 24,46 | 24,25 |
+| Zebra | 75,63 | 51,37 | 49,87 | 52,76 | 53,10 |
+| Táxi | 42,81 | 33,11 | 32,58 | 30,84 | 32,10 |
+| Mochila | 17,31 | 14,92 | 14,54 | 14,44 | 14,31 |
+| Navio | 53,61 | 33,91 | 32,79 | 30,81 | 31,72 |
+
+A inclusão das diagonais reduziu o erro de cor em seis modelos e o desalinhamento dos contornos em quatro. A comparação com o GLB original inclui diferenças de projeção e preenchimento. Apenas a comparação entre as colunas de quatro e oito vistas isola o efeito do número de câmeras.
+
+Na caveira, a malha cinza mostrou uma cavidade por lado. A textura acrescentou uma segunda marca na diagonal. A [medição das faixas escuras](experimentos/skull-band.json) usa as linhas 315 a 399 de cada vista de 768 px. Conta sequências de pelo menos 12 pixels com média RGB inferior a 55 e alfa superior a 180 após fechamento horizontal de sete pixels. A mediana frontal passou de quatro faixas no original para três com o filtro. A referência contém duas. Nas diagonais, faixas adjacentes foram contadas como uma, embora a duplicação ainda seja visível. O filtro também removeu partes da pintura legítima. As variantes seguem fora da plataforma.
+
+Reprodução com `python scripts/beta_camera_vote.py` após a revisão dos controles. As medições regionais seguem a ordem referência, original, quatro vistas, oito vistas, votação e filtro. Os vetores globais registram erro RGB, desalinhamento, total de bordas, excedentes e ausentes. Comparações locais em `data/experiments/camera-vote/detail.png` e `data/experiments/camera-vote/all.png`.

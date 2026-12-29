@@ -21,7 +21,7 @@ from scripts.beta_detail_guard import (
     variants,
 )
 from scripts.beta_edge_audit import measure
-from private_studio.silhouette import bake
+from private_studio.silhouette import bake, atlas_mask
 from private_studio.hidden_color import fill, consensus
 from app.local_paint import recorded_paint_masks
 from app.asset_attributes import load_paint_mesh
@@ -77,11 +77,12 @@ def prepare(angular=False):
                     image = guard if not angular else image
                 if angular:
                     protect = recorded_paint_masks(diagnostic)[2]
-                    override = np.zeros(protect.shape, bool)
-                    override[evidence["surface"]] = evidence["changed"]
+                    override = atlas_mask(
+                        evidence["surface"], evidence["margin"], evidence["changed"]
+                    )
                     image = Image.fromarray(
                         np.where(
-                            (override[evidence["margin"]] & ~protect)[:, :, None],
+                            (override & ~protect)[:, :, None],
                             np.asarray(image),
                             np.asarray(guard),
                         )

@@ -145,6 +145,13 @@ def propose(mesh, region, offset):
     return cut
 
 
+def atlas_mask(surface, margin, selected):
+    """Map surface samples into the exported atlas, including padding and UV flip."""
+    mask = np.zeros(surface.shape, bool)
+    mask[surface] = selected
+    return mask[tuple(margin)][::-1]
+
+
 def bake(
     mesh,
     folder,
@@ -154,6 +161,7 @@ def bake(
     registered=None,
     completion=None,
     evidence=None,
+    combine=None,
 ):
     from app.texturing import rasterize_uv
     from scipy.ndimage import distance_transform_edt
@@ -177,6 +185,7 @@ def bake(
     normals = norm[surface, :3]
     normals /= np.maximum(np.linalg.norm(normals, axis=1, keepdims=True), 1e-8)
     weight = np.zeros(len(xyz))
+    observations = []
     uniform = np.zeros(len(xyz), bool) if completion is not None else None
     rgb = np.zeros_like(xyz, dtype=np.uint8)
     renderer = SurfaceRenderer(mesh, clay=True)
@@ -201,6 +210,10 @@ def bake(
             confidence = facing - 8 * gap
             if front_priority and role == "front":
                 confidence += np.where(facing > 0.32, 1.0, 0.0)
+            if combine is not None:
+                observations.append(
+                    (ref[y, x, :3], np.where(valid, confidence, 0).astype("f"))
+                )
             take = valid & (confidence > weight)
             if uniform is not None:
                 kernel = np.ones((7, 7), np.uint8)
@@ -213,6 +226,8 @@ def bake(
     seen = weight > 0
     if not seen.any():
         raise ValueError("No visible evidence")
+    if combine is not None:
+        rgb = combine(observations)
     if completion is None:
         tree = cKDTree(xyz[seen])
         rgb[~seen] = rgb[seen][tree.query(xyz[~seen], workers=3)[1]]

@@ -1,0 +1,287 @@
+{
+  "animateddinosaurs__Apatosaurus": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "animateddinosaurs__Parasaurolophus": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "animateddinosaurs__Stegosaurus": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "animateddinosaurs__Trex": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "animateddinosaurs__Triceratops": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "animatedmen__Male_Casual": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "animatedmen__Male_LongSleeve": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "animatedmen__Male_Shirt": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "animatedmen__Male_Suit": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "animatedwomen__Female_Alternative": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "animatedwomen__Female_Casual": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "animatedwomen__Female_Dress": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "animatedwomen__Female_TankTop": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "cars__Cop": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "anchor"
+  },
+  "cars__NormalCar1": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "anchor"
+  },
+  "cars__SUV": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "adaptive_anchor"
+  },
+  "cars__SportsCar": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "cars__Taxi": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "adaptive_anchor"
+  },
+  "cutemonsters__Alien": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "cutemonsters__Bat": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "cutemonsters__Bee": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "anchor"
+  },
+  "cutemonsters__Cactus": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "cutemonsters__Crab": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "cutemonsters__Cthulhu": {
+    "diagonal": true,
+    "initial": 4,
+    "regional": "original"
+  },
+  "cutemonsters__Cyclops": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "cutemonsters__Demon": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "cutemonsters__Ghost": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "cutemonsters__Mushroom": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "protected"
+  },
+  "cutemonsters__Skull": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "register"
+  },
+  "farmanimal__Cow": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "farmanimal__Horse": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "farmanimal__Llama": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "farmanimal__Pig": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "farmanimal__Pug": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "farmanimal__Sheep": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "farmanimal__Zebra": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "furniture__Bed": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "furniture__BookCaseBooks": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "furniture__Chair": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "furniture__Closet": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "furniture__CoffeeTable": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "furniture__Lamp": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "furniture__Plant": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "furniture__Sofa": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "furniture__Stool": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "furniture__Vase": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "publictransport__Ambulance": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "publictransport__Bicycle": {
+    "diagonal": true,
+    "initial": 4,
+    "regional": "original"
+  },
+  "publictransport__Bus": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "publictransport__SchoolBus": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "publictransport__Train": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "rpgcharacters__Cleric": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "rpgcharacters__Monk": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "register"
+  },
+  "rpgcharacters__Ranger": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "anchor"
+  },
+  "rpgcharacters__Rogue": {
+    "diagonal": true,
+    "initial": 4,
+    "regional": "original"
+  },
+  "ships__CruiseShip": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  },
+  "survival__Backpack": {
+    "diagonal": false,
+    "initial": 4,
+    "regional": "original"
+  }
+}
