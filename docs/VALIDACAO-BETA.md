@@ -986,3 +986,21 @@ O teste seguinte estima as escalas relativas de largura e altura com a profundid
 O último método melhorou a silhueta em 69 das 80 vistas, a cor em 68 e os contornos em 75. As médias dos três indicadores melhoraram nos dez modelos. A comparação visual seleciona para cada objeto o ângulo de menor sobreposição inicial. Ainda existem letras cortadas, deformações de olhos e pneus. A escala da largura atingiu o limite de busca na baleia e no tubarão. O ensaio se restringe ao nível principal estático. A integração exige avaliar as perdas por vista, preservar articulações e círculos das rodas e conferir os níveis reduzidos.
 
 Reprodução com `python scripts/beta_eight_projection.py --transfer`, `python scripts/beta_boundary_fit.py`, `python scripts/beta_boundary_choice.py`, `python scripts/beta_aspect_fit.py` e `python scripts/beta_aspect_fit.py --repaint`. A comparação de bordas exige a mesma versão das renderizações de controle.
+
+### Proporções nos três níveis e movimento das rodas
+
+A [comparação em três níveis](experimentos/aspect-levels.json) usa o GLB inicial de cada nível como controle. A rodada inclui táxi, carro de polícia, SUV, ambulância, baleia, robô Mike, livro e bárbaro. O ajuste usa as proporções estimadas no primeiro nível para todos os níveis do mesmo modelo. Nos veículos, o ajuste de altura começa acima dos pneus e o ajuste de largura desloca os pivôs. O estudo anterior usava o modelo com difusão como controle e uma seleção diferente de dez casos. As médias entre os dois ensaios não são diretamente comparáveis.
+
+| Nível | Sobreposição antes → depois | Erro RGB antes → depois | Divergência de contornos antes → depois |
+|---|---:|---:|---:|
+| Principal | 82,46% → 88,66% | 25,18 → 11,54 | 54,77% → 26,25% |
+| Intermediário | 82,47% → 88,66% | 25,08 → 11,47 | 54,81% → 26,65% |
+| Reduzido | 82,46% → 88,61% | 25,19 → 11,47 | 55,01% → 26,60% |
+
+As 192 combinações de modelo, ângulo e nível melhoraram em cor e contornos nas regiões comuns às silhuetas. A sobreposição melhorou em 186. A vista frontal da ambulância perdeu até 3,27 pontos percentuais e a diagonal traseira esquerda do bárbaro perdeu até 0,25 ponto. O resultado permanece experimental.
+
+Na [verificação das animações](experimentos/aspect-motion.json), o Godot reproduziu quatro veículos em três níveis e 33 poses por nível. As 396 comparações preservaram a rotação e confirmaram a posição transformada dos pivôs. O raio e a oscilação radial dos 48 pneus permaneceram iguais aos originais. Essa verificação não garante circularidade perfeita.
+
+A [pintura isolada das rodas](experimentos/aspect-hubs.json) usa um segundo material, recupera os centros da textura anterior exceto em áreas próximas da cor de reserva e estima a cor da banda nas laterais. A ambulância não forneceu uma amostra confiável. No táxi, carro de polícia e SUV, as 99 poses de cada veículo coincidiram após a troca de material. A prova com rodas de cor sólida detectou 577.887 alterações acima de dez unidades em algum canal nos 24 quadros de oito vistas por veículo do nível principal. Nenhuma apareceu fora das regiões atingidas pela prova. Persistem partes fixas sob a carroceria, sobretudo no táxi. O teste de isolamento não mede fidelidade dos desenhos no centro das rodas.
+
+Executar na ordem `python scripts/beta_aspect_levels.py`, `python scripts/beta_aspect_motion.py` e `python scripts/beta_aspect_hubs.py`. As comparações em GIF ficam em `data/experiments/aspect-levels/<modelo>/complete/comparison.gif` para os três veículos elegíveis. Os pacotes de teste e as imagens permanecem locais.

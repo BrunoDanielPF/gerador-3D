@@ -32,3 +32,20 @@ def test_repair_only_bright_material_in_tread():
 def test_prevent_overwrite(tmp_path):
     with pytest.raises(ValueError, match="copy"):
         separate(tmp_path / "file.glb", tmp_path / "file.glb", np.zeros(3))
+
+
+def test_restore_hub_respects_protected_area_and_missing_paint():
+    from private_studio.tread import restore_hub
+
+    original = np.array(
+        [[[0, 0, 0], [165, 107, 56], [169, 110, 52], [45, 45, 45]]], dtype="uint8"
+    )
+    new = np.full_like(original, 220)
+    mask = np.array([[True, True, True, False]])
+    colors, count = restore_hub(new, original, mask)
+    assert count == 1 and colors[0, 0].tolist() == [0, 0, 0]
+    assert (colors[0, 1:] == 220).all() and (new == 220).all()
+    with pytest.raises(ValueError):
+        restore_hub(new, original, mask[:, :2])
+    with pytest.raises(ValueError):
+        restore_hub(new, original.astype("f"), mask)

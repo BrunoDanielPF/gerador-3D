@@ -123,7 +123,25 @@ def recolor(img, mask, color):
     return result, foreign
 
 
-def separate(source, dest, color):
+def restore_hub(repaint, original, protected):
+    from .paint import FALLBACK
+
+    if (
+        original.shape != repaint.shape
+        or original.dtype != np.uint8
+        or repaint.dtype != np.uint8
+        or protected.dtype != bool
+        or protected.shape != repaint.shape[:2]
+    ):
+        raise ValueError("Incompatible wheel sources")
+    distance = np.max(np.abs(original.astype(np.int16) - FALLBACK), axis=2)
+    use = protected & (distance > 12) & np.any(repaint != original, axis=2)
+    restored = repaint.copy()
+    restored[use] = original[use]
+    return restored, int(use.sum())
+
+
+def separate(source, dest, color, *, hub_source=None):
     source, dest = Path(source), Path(dest)
     if source.resolve() == dest.resolve():
         raise ValueError("Use a copy")
@@ -134,6 +152,9 @@ def separate(source, dest, color):
     new, changed = recolor(img, band, color)
     if not changed.any() or (protected & changed).any():
         return None
+    restored = 0
+    if hub_source is not None:
+        new, restored = restore_hub(new, hub_source, protected)
     raw = source.read_bytes()
     size = struct.unpack_from("<I", raw, 12)[0]
     doc = json.loads(raw[20 : 20 + size])
@@ -180,5 +201,6 @@ def separate(source, dest, color):
         band=int(band.sum()),
         changed=int(changed.sum()),
         protected=int(protected.sum()),
+        restored=restored,
         extra_bytes=dest.stat().st_size - source.stat().st_size,
     )

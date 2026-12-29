@@ -16,6 +16,7 @@ A meta cobre as fases 1 a 3. O serviço continua local. A abertura para usuário
 - [x] [Reavaliar a orientação antes da pintura do mestre e da criação dos eixos](VALIDACAO-BETA.md#orientação-do-mestre-e-eixos). Conferir o movimento após nova segmentação. O ensaio da ambulância reprovou em silhueta frontal e pintura traseira.
 - [ ] Recuperar os detalhes frontais e traseiros após corrigir a orientação, com controle por câmera. Separar a roda inteira do para-lama e verificar o colisor em contato com o piso.
 - [x] [Testar a articulação de uma mecha traseira junto à cabeça](VALIDACAO-BETA.md#cabelo-e-movimento-da-cabeça). Medir o contato com o tronco e a fidelidade em repouso nos três níveis.
+- [x] [Medir os três níveis e o movimento das rodas](VALIDACAO-BETA.md#proporções-nos-três-níveis-e-movimento-das-rodas) em oito modelos e quatro animações.
 - [ ] Validar o [ajuste de proporções antes da repintura](VALIDACAO-BETA.md#ajuste-das-proporções-antes-da-pintura) nos níveis reduzidos e nas peças móveis, com proteção de olhos, letras e rodas por vista.
 - [ ] Validar em mais personagens com cabelo longo e acessórios antes de incorporar o recorte ao fluxo principal. Evitar transferência de cor entre roupa, pele e cabelo.
 - [x] [Avaliar excedentes de volume por silhuetas opostas e diagonais](VALIDACAO-BETA.md#correção-experimental-de-volumes-e-projeção-ortográfica) e conferir a projeção ortográfica no Godot.

@@ -57,3 +57,13 @@ def test_choice_rejects_new_losses_and_incomplete_metrics():
     assert not choose(base, current, candidate)
     with pytest.raises(ValueError):
         choose(base[:7], current[:7], candidate[:7])
+
+
+def test_aspect_copy_requires_distinct_files_and_single_transform(tmp_path):
+    from private_studio.aspect_fit import static_copy
+
+    src = tmp_path / "model.glb"
+    with pytest.raises(ValueError, match="target"):
+        static_copy(src, src, tmp_path)
+    with pytest.raises(ValueError, match="conflicting"):
+        static_copy(src, tmp_path / "output.glb", tmp_path, scale=[1, 1, 1], chassis={})

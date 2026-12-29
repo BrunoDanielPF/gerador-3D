@@ -18,49 +18,12 @@ from scripts.beta_boundary_fit import (
     input_brightness,
     measure,
 )
-from private_studio.aspect_fit import axes
-from private_studio.chassis_fit import ratios
-from private_studio.tire import gl, array
-from private_studio.paint_package import image_and_buffer
+from private_studio.aspect_fit import static_copy as export
 from app.asset_attributes import load_paint_mesh
 
 REPAINT = "--repaint" in sys.argv
 RUN = "aspect-repaint" if REPAINT else "aspect-fit"
 OUT = HOME.parent / RUN
-
-
-def export(src, dest, job):
-    mesh = load_paint_mesh(src)
-    scale = axes(mesh.vertices, ratios(job))
-    doc = gl.GLTF2.load(str(src))
-    (obj,) = doc.meshes
-    (prim,) = obj.primitives
-    attr = prim.attributes
-    if doc.skins or doc.animations or attr.TANGENT is not None:
-        raise ValueError("Static without tangents required")
-    raw = bytearray(doc.binary_blob())
-    xyz = array(doc, raw, attr.POSITION, "<f4", 3)
-    if not np.array_equal(xyz, mesh.vertices):
-        raise ValueError("Unexpected transform")
-    center = mesh.bounds.mean(0)
-    center[1] = mesh.bounds[0, 1]
-    xyz[:] = (mesh.vertices - center) * scale + center
-    acc = doc.accessors[attr.POSITION]
-    acc.min, acc.max = xyz.min(0).tolist(), xyz.max(0).tolist()
-    normals = array(doc, raw, attr.NORMAL, "<f4", 3)
-    normals[:] /= scale
-    normals[:] /= np.maximum(np.linalg.norm(normals, axis=1, keepdims=True), 1e-8)
-    doc.set_binary_blob(bytes(raw))
-    doc.save_binary(str(dest))
-    check = load_paint_mesh(dest)
-    if not (
-        np.array_equal(check.vertices, xyz)
-        and np.array_equal(check.faces, mesh.faces)
-        and np.array_equal(check.visual.uv, mesh.visual.uv)
-        and np.array_equal(image_and_buffer(src)[0], image_and_buffer(dest)[0])
-    ):
-        raise ValueError("Invalid GLB")
-    return scale.tolist()
 
 
 def repaint(source, dest, job):
