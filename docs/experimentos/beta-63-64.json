@@ -1,0 +1,138 @@
+{
+  "ships__Sail-ship": {
+    "result": {
+      "id": "ships__Sail-ship",
+      "stage": "review",
+      "technical": true,
+      "seconds": 239.0,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "4d0522465f7d08873f2204d2a78bcf1bfe73d3cf3223f7dc8e362f64e12b6e1d",
+      "godot": true,
+      "motion": false,
+      "elapsed": 250.0
+    },
+    "review": {
+      "model_sha256": "4d0522465f7d08873f2204d2a78bcf1bfe73d3cf3223f7dc8e362f64e12b6e1d",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Grandes lacunas marrons sobre as velas e perda de bandeiras, mastros e partes finas da proa."
+    }
+  },
+  "survival__GasCan": {
+    "result": {
+      "id": "survival__GasCan",
+      "stage": "review",
+      "technical": true,
+      "seconds": 271.0,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "801c6a5ce1569a335136c212e8b2575abda1cd218df1aebb67e0048f3dbaf920",
+      "godot": true,
+      "motion": false,
+      "elapsed": 282.4
+    },
+    "review": {
+      "model_sha256": "801c6a5ce1569a335136c212e8b2575abda1cd218df1aebb67e0048f3dbaf920",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        }
+      },
+      "notes": "Alça e tampa reconhecíveis, mas com manchas marrons no topo e na abertura. A lateral perdeu parte dos relevos."
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "rpgcharacters__Warrior": {
+    "result": {
+      "id": "rpgcharacters__Warrior",
+      "stage": "missing-motion",
+      "technical": false,
+      "seconds": 205.0,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "deb65079a738ef81a53fe0993ef62bb6f800d56d87887ec78629d1bfbcb53277",
+      "godot": true,
+      "motion": false,
+      "elapsed": 215.0
+    },
+    "review": {
+      "model_sha256": "deb65079a738ef81a53fe0993ef62bb6f800d56d87887ec78629d1bfbcb53277",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        }
+      },
+      "notes": "Faixas marrons no cabelo, nos ombros, na lâmina e nas pernas. Clipe solicitado ausente."
+    }
+  },
+  "animateddinosaurs__Velociraptor": {
+    "result": {
+      "id": "animateddinosaurs__Velociraptor",
+      "stage": "review",
+      "technical": true,
+      "seconds": 181.8,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "59d23848e597d94f13802c27b1fb9de09b9fd99b3a694b77e59691432b18f8bd",
+      "godot": true,
+      "motion": false,
+      "elapsed": 189.4
+    },
+    "review": {
+      "model_sha256": "59d23848e597d94f13802c27b1fb9de09b9fd99b3a694b77e59691432b18f8bd",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        }
+      },
+      "notes": "Manchas marrons no focinho, ao longo do dorso e nos membros. Patas dianteiras mais alongadas na vista frontal e perda das garras."
+    }
+  }
+}

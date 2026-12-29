@@ -578,3 +578,41 @@ Os relatórios de [limite rígido](experimentos/recess-lod.json) e [limite suave
 A mediana das faixas escuras na frente caiu de quatro para duas nos três níveis. Nas duas diagonais frontais, o limite suave reduziu a mediana de duas para uma. Os dois perfis mantiveram uma. A contagem coincide com a referência nas 15 leituras, mas a órbita ainda aparece estreita no perfil. Persistem emendas nas têmporas, lacunas na nuca e nos dentes e aumento do desalinhamento de contornos. Um único exemplo positivo não comprova generalização. A pintura padrão e os resultados do lote independente permanecem inalterados.
 
 Após os testes de cobertura das câmeras, executar `python scripts/beta_recess.py`, `python scripts/beta_recess_lod.py` e `python scripts/beta_recess_lod.py --feather`. Os vetores de faixas seguem a ordem referência, original e correção nas vistas 0, 1, 2, 6 e 7. O comparativo para celular fica em `data/experiments/recess/feather/cutemonsters__Skull.png`.
+
+## Revisão das referências 61 e 62
+
+O [guerreiro e o velociraptor](experimentos/beta-61-62.json) apresentam pintura incompleta nos membros e na cabeça. O guerreiro também perdeu o clipe solicitado. O velociraptor apresenta alongamento das patas dianteiras e perda de definição nas garras.
+
+## Alinhamento das órbitas por correspondências
+
+O [ensaio de geometria](experimentos/orbit-fit.json) comparou um deslocamento vertical com uma segunda variante que também ajusta a altura da região. Os vetores registram sobreposição da silhueta, erro RGB e desalinhamento de contornos. A alteração foi aplicada em cópias estáticas com os mesmos índices, UVs e textura. O ensaio utilizou renders de referência para calcular o deslocamento e constitui um diagnóstico de desenvolvimento.
+
+Na caveira com transição suave, o ajuste de altura e escala reduziu o erro RGB de 17,36 para 16,90 no nível principal, com queda da sobreposição da silhueta de 94,99% para 94,24%. No nível leve, as vistas não concordaram sobre o deslocamento. Na repintura do morcego, as duas marcas do olho se moveram juntas e o desalinhamento aumentou de 47,62% para 49,45%. O fantasma repintado passou de 21,03 para 20,65 de erro RGB com sobreposição de 91,53%. A variação de resultados entre níveis impede o uso automático desse ajuste.
+
+## Seleção de uma referência por olho
+
+A [comparação inicial](experimentos/eye-owner.json) localizou um par de regiões escuras na frente, conferiu as duas diagonais e estimou a profundidade pela posição horizontal. O método testa uma fonte frontal, uma diagonal por lado e uma diagonal com área ampliada. Os recortes diagonais melhoraram nas cinco criaturas com correspondências. O ensaio usa as mesmas vistas para pintar e medir. Os erros dos recortes superestimam a fidelidade em imagens de clientes. A avaliação da prancha recortada é independente desse ajuste de câmera.
+
+### Validação a partir da prancha
+
+O [ensaio com recortes da entrada](experimentos/eye-sheet.json) estima a câmera de cada vista usando as dimensões projetadas da malha e o retângulo ocupado pelo recorte. As texturas são calculadas a partir das vistas frontal e diagonais da prancha. Os renders de referência que originaram a prancha servem à avaliação. Os 62 modelos pertencem ao conjunto de desenvolvimento após a inspeção do lote congelado.
+
+O detector encontrou pares de olhos com correspondência em cinco dos 62 modelos nos três níveis de detalhe. Nos outros 57 casos, não produziu propostas. Foram comparadas três alternativas. A primeira amplia a área de projeção da diagonal. A segunda combina cores da frente e da diagonal pela orientação da superfície. A terceira usa coordenadas da frente para reposicionar a amostragem da diagonal. Os 45 candidatos foram comparados com os controles nas oito câmeras do Godot com silhuetas idênticas.
+
+Erro absoluto médio de cor nos [recortes faciais](experimentos/eye-checks.json) dos três níveis. Cada nível inclui os dois olhos na frente e um olho em cada diagonal frontal.
+
+| Modelo | Original | Diagonal ampliada | Cores combinadas | Coordenadas ajustadas |
+|---|---:|---:|---:|---:|
+| Alienígena | 26,25 | 13,86 | 13,13 | 14,15 |
+| Morcego | 23,95 | 16,37 | 15,23 | 16,47 |
+| Fantasma | 48,56 | 30,76 | 29,76 | 32,58 |
+| Cogumelo | 22,02 | 18,69 | 18,00 | 20,03 |
+| Caveira | 22,57 | 17,19 | 16,38 | 17,78 |
+
+A triagem experimental exige redução média de erro RGB e desalinhamento, tanto nos recortes quanto nas vistas completas. Cada vista aceita aumento máximo de 0,05 de erro RGB e 0,006 de desalinhamento. Nos recortes, os limites são 0,25 e 0,006. A mesma variante precisa passar nos três níveis. Somente o fantasma com cores combinadas passou na triagem. A revisão visual revelou uma emenda no olho do fantasma e reflexos repetidos no morcego. A variante de coordenadas ajustadas reduziu a duplicação visível na diagonal, mas manteve assimetrias e falhas de contorno. Nenhuma variante entrou no fluxo automático. A revisão deve incluir a continuidade dos reflexos e as transições entre a íris e a superfície vizinha.
+
+Reprodução após os controles de repintura e relevo com `python scripts/beta_orbit_fit.py`, `python scripts/beta_eye_owner.py`, `python scripts/beta_eye_sheet.py` e `python scripts/beta_eye_checks.py`. Os recortes da diagonal com ajuste de coordenadas ficam em `data/experiments/recess/sheet/detail.png`, os de combinação de cores em `blend.png` e as vistas completas em `phone.png` na mesma pasta.
+
+## Revisão das referências 63 e 64
+
+O [veleiro e o galão](experimentos/beta-63-64.json) apresentaram lacunas nas velas, na alça e na tampa. O veleiro também perdeu bandeiras e trechos finos da estrutura. O lote original acumula 64 reprovações e 36 casos pendentes.
