@@ -1154,3 +1154,21 @@ O [ensaio de pintura](experimentos/drawn-eyes.json) compara três texturas na me
 Os números representam a média da interseção sobre união dos pixels escuros nos recortes de cinco vistas, sem iluminação, em câmeras aproximadas. A medida inclui marcas vizinhas e depende do alinhamento. A projeção paralela melhora a média nos três controles, mas mantém cópias nas diagonais. A variante frontal melhora o recorte de frente do gato e do pescador e apaga olhos de perfil. Nenhuma variante foi promovida a padrão. A avaliação visual da fase 2 permanece inalterada.
 
 Com os pacotes locais dos quatro controles e as referências v1, executar `python scripts/beta_drawn_eyes.py`. O painel `data/experiments/drawn-eyes/comparison.png` apresenta frente, diagonal esquerda e perfil esquerdo. Os painéis individuais incluem também o lado direito.
+
+## Posição tridimensional dos olhos
+
+O [ensaio com câmeras fixas](experimentos/eye-rays.json) usa a ordem frontal para associar as marcas nas diagonais e o lado visível no perfil. Cada centro tem uma tolerância por eixo de meia dimensão do traço mais um pixel. O primeiro ajuste minimiza o maior desvio normalizado em espaço livre. O segundo procura um ponto da superfície visível na vizinhança frontal e verifica a profundidade nas demais vistas. Até 1, o ponto cabe nas tolerâncias. A busca na malha é amostral e o enquadramento é aproximado.
+
+| Modelo principal | Erros na superfície original | Erros com faixa contínua | Silhueta média original | Silhueta média com faixa |
+|---|---:|---:|---:|---:|
+| Capivara | 1,53 / 1,20 | 0,69 / 0,67 | 0,8819 | 0,8831 |
+| Gato | 1,92 / 2,23 | 0,96 / 0,44 | 0,8893 | 0,8867 |
+| Pescador | 2,12 / 2,32 | Sem ajuste | 0,7462 | Sem ajuste |
+
+A ordem dos erros corresponde à esquerda e à direita na imagem frontal. A silhueta mede a interseção sobre união das máscaras nas oito vistas. No pescador, os desvios mínimos em espaço livre foram 2,06 e 2,19. Mesmo sem a restrição da malha, a posição única ficou fora da tolerância. O baú não acionou a análise.
+
+O ajuste amplo reduziu a silhueta média da capivara para 0,8732 e a do gato para 0,8739. O ajuste local criou depressões e foi rejeitado por inversão de face no nível intermediário do gato. A faixa contínua preservou a orientação nos três níveis, mas reduziu a sobreposição do perfil direito do gato em 2,31 pontos percentuais no principal. Um olho ainda excedeu a tolerância no nível mais reduzido do gato (1,07). Na capivara, a média subiu, mas a diagonal traseira esquerda perdeu 0,74 ponto no principal.
+
+O estúdio exibe somente o diagnóstico. Os ajustes são experimentais e mantêm a textura de origem. A convergência dos centros não demonstra a eliminação de cópias na pintura. A avaliação da fase 2 permanece inalterada.
+
+Com os quatro controles locais, executar `python scripts/beta_eye_rays.py`. A pasta `data/experiments/eye-rays` contém os GLBs de teste, a comparação de volumes `clay.png` e os diagramas sobre as referências. Os círculos verdes mostram a estimativa livre e os azuis mostram a projeção da superfície. As linhas seguem a ordem original, ajuste amplo, ajuste local e faixa contínua.

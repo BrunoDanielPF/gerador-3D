@@ -93,6 +93,19 @@ def transform(points, plan, curve):
         depth = delta @ ray
         vertical = delta[:, :, 1] * ray[2] - delta[:, :, 2] * ray[1]
         lateral = delta[:, :, 0]
+        if curve == "joined":
+            # Smooth the pair together to avoid separate depressions under the brows.
+            distance = (
+                (lateral.mean(1) / 1.95) ** 4
+                + (vertical.mean(1) / 1.5) ** 2
+                + (depth.mean(1) / 1.6) ** 2
+            )
+            return size * offset * np.exp(-distance)
+        if curve == "regional":
+            distance = (
+                (lateral / 0.92) ** 2 + (vertical / 0.92) ** 2 + (depth / 1.55) ** 2
+            )
+            return size * offset * (1 - np.prod(1 - np.exp(-distance), axis=1))
         if curve:
             slope = lateral * np.array([1.0, -1.0])
             distance = (
@@ -122,7 +135,7 @@ def transform(points, plan, curve):
     return revised, gradient
 
 
-def export(src, dest, plan, curve):
+def export(src, dest, plan, curve, *, transport_tangents=False):
     from .tire import gl, array
     from .paint_package import image_and_buffer
     from app.asset_attributes import load_paint_mesh
@@ -134,7 +147,11 @@ def export(src, dest, plan, curve):
     (obj,) = doc.meshes
     (prim,) = obj.primitives
     attr = prim.attributes
-    if doc.skins or doc.animations or attr.TANGENT is not None:
+    if (
+        doc.skins
+        or doc.animations
+        or (attr.TANGENT is not None and not transport_tangents)
+    ):
         raise ValueError("Static geometry required")
     raw = bytearray(doc.binary_blob())
     xyz = array(doc, raw, attr.POSITION, "<f4", 3)
@@ -152,6 +169,16 @@ def export(src, dest, plan, curve):
     ray = np.asarray(plan["ray"])
     normals[:] -= gradient * ((normals @ ray) / (1 + gradient @ ray))[:, None]
     normals[:] /= np.maximum(np.linalg.norm(normals, axis=1, keepdims=True), 1e-8)
+    if attr.TANGENT is not None:
+        # Apply the forward Jacobian to tangents and retain handedness.
+        tangent = array(doc, raw, attr.TANGENT, "<f4", 4)
+        direction = tangent[:, :3]
+        direction[:] += np.sum(direction * gradient, axis=1, keepdims=True) * ray
+        direction[:] -= np.sum(direction * normals, axis=1, keepdims=True) * normals
+        length = np.linalg.norm(direction, axis=1, keepdims=True)
+        if not np.isfinite(length).all() or np.any(length < 1e-6):
+            raise ValueError("Invalid tangent frame")
+        direction[:] /= length
     doc.set_binary_blob(bytes(raw))
     doc.save_binary(str(dest))
     check = load_paint_mesh(dest)

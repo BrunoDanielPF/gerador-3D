@@ -108,6 +108,8 @@ A cabeça da capivara apresenta erro médio de largura de **1,59%** na vista fro
 
 ### Recursos experimentais para pranchas
 
+**Posição dos olhos em 3D** identifica cada lado pela imagem frontal. Nas pranchas reconhecidas, o painel informa se as marcas admitem uma posição comum na superfície visível, se falta confirmar o encaixe ou se as próprias vistas divergem nas câmeras estimadas. A análise preserva a geometria e a textura. [Método e resultados](docs/VALIDACAO-BETA.md#posição-tridimensional-dos-olhos).
+
 **Inspeção dos olhos** apresenta recortes ampliados da referência e da textura do modelo original em cinco ângulos no estúdio privado. O painel aparece em novas gerações quando há um par frontal de arcos escuros ou pontos verticais com sobrancelhas e marcas compatíveis nas diagonais e nos perfis. A comparação usa câmeras aproximadas. O painel fica fora do pacote do Godot e preserva a pintura original. [Cobertura e limites](docs/VALIDACAO-BETA.md#inspeção-de-olhos-desenhados).
 
 No estúdio privado, **Comparar proporções e pintura** cria uma segunda versão no perfil de jogos para pranchas de oito vistas. O ajuste recalcula a forma, a textura e a colisão nos três níveis de detalhe. Aceita modelos estáticos ou com quatro rodas articuladas, sem mapas de normais ou ciclo facial. O resultado original permanece disponível.

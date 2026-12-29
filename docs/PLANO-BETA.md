@@ -31,6 +31,8 @@ A meta cobre as fases 1 a 3. O serviço continua local. A abertura para usuário
 - [x] [Comparar a projeção do corpo e a recuperação do rosto](VALIDACAO-BETA.md#projeção-do-corpo-e-recuperação-do-rosto) nas oito vistas de quatro personagens, com preservação de superfícies desconectadas.
 - [x] [Separar falhas de posição e cor na região dos olhos](VALIDACAO-BETA.md#faixa-ocular-e-profundidade-dos-perfis) e medir as marcas por ângulo, mantendo a versão anterior quando houver regressões.
 - [x] [Inspeção de olhos desenhados](VALIDACAO-BETA.md#inspeção-de-olhos-desenhados) em cinco vistas sem exigir ombros visíveis. Comparação privada dos recortes do original com a referência.
+- [x] [Separar divergência entre as vistas e falta de encaixe na malha](VALIDACAO-BETA.md#posição-tridimensional-dos-olhos). Medir três estratégias de profundidade nos três níveis de detalhe.
+- [ ] Recalibrar as câmeras com pontos externos aos olhos. Preservar a convexidade das bochechas e o contorno de cada vista ao alinhar a superfície antes de repintar.
 - [ ] Distinguir têmporas, sobrancelhas e acessórios antes de ajustar a profundidade. Confirmar um ponto de superfície por olho nas vistas em que ele é visível antes de eliminar marcas. Verificar resíduos nas armas e roupas à altura dos ombros.
 - [ ] Preservar contornos e olhos durante a remoção das marcas. Conferir a convexidade de perfil, a consistência visual entre níveis de detalhe e focinhos sem par frontal confirmado.
 - [x] [Alertar sobre possível lateral na posição frontal](VALIDACAO-BETA.md#orientação-dos-recortes-de-veículos) antes da reconstrução e da escolha de eixos. O lote original permanece como controle.

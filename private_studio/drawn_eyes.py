@@ -191,10 +191,10 @@ def score(ref, frame, boxes):
     )
 
 
-def panel(rows):
+def panel(rows, rays=None):
     from PIL import Image, ImageDraw, ImageFont
 
-    out = Image.new("RGB", (780, 886), "#f6f8fb")
+    out = Image.new("RGB", (780, 954 if rays else 886), "#f6f8fb")
     draw = ImageDraw.Draw(out)
     try:
         font = ImageFont.truetype("arial.ttf", 23)
@@ -220,11 +220,26 @@ def panel(rows):
                 .resize((316, 158), Image.Resampling.LANCZOS)
             )
             out.paste(pic, (137 + j * 323, 59 + i * 166), pic)
+    if rays:
+        labels = {
+            "supported": "posição compatível",
+            "inconsistent_views": "vistas divergentes",
+            "surface_unconfirmed": "sem encaixe confirmado",
+        }
+        for i, item in enumerate(rays):
+            side = ("Esquerda", "Direita")[i]
+            draw.text(
+                (14, 890 + i * 30),
+                f"{side} na imagem frontal • {labels[item['state']]}",
+                fill="#183447",
+                font=font,
+            )
     return out
 
 
 def review(folder, output):
     from app.asset_attributes import load_paint_mesh
+    from .eye_rays import inspect
 
     group = detect(references(folder))
     if not group:
@@ -232,8 +247,9 @@ def review(folder, output):
     mesh = load_paint_mesh(folder / "model.glb")
     rows = list(render(mesh, folder, group))
     stats = {role: score(ref, frame, boxes) for role, ref, frame, boxes in rows}
-    image = panel(rows)
+    rays = inspect(mesh, folder, group)
+    image = panel(rows, rays)
     temp = output.with_suffix(".tmp")
     image.save(temp, format="PNG")
     temp.replace(output)
-    return dict(features=group, views=stats)
+    return dict(features=group, views=stats, rays=rays)
