@@ -26,6 +26,8 @@ A meta cobre as fases 1 a 3. O serviço continua local. A abertura para usuário
 - [x] [Medir correspondências faciais em duas diagonais e conferir o GLB exportado](VALIDACAO-BETA.md#correspondências-faciais-e-profundidade). A verificação do experimento rejeita perdas locais mesmo com melhora média.
 - [x] [Validar a profundidade por região com restrição de enquadramento após exportação](VALIDACAO-BETA.md#profundidade-local-com-textura-preservada). As duas variantes elegíveis são do mesmo personagem e continuam experimentais.
 - [x] [Medir a correção de olhos pequenos em três vistas](VALIDACAO-BETA.md#marcas-duplicadas-nas-têmporas) com proteção das regiões originais. A correção permanece experimental.
+- [x] [Medir a recuperação facial e o preenchimento conjunto](VALIDACAO-BETA.md#preenchimento-e-projeção-frontal) nos três níveis e destacar vistas com marcas desalinhadas no comparador de proporções.
+- [ ] Delimitar a região da cabeça pela geometria para evitar transferência de cor a armas e roupas. Comparar a fronteira da projeção facial com as diagonais e testar em novos controles.
 - [ ] Preservar contornos e olhos durante a remoção das marcas. Conferir a convexidade de perfil, a consistência visual entre níveis de detalhe e focinhos sem par frontal confirmado.
 - [x] [Alertar sobre possível lateral na posição frontal](VALIDACAO-BETA.md#orientação-dos-recortes-de-veículos) antes da reconstrução e da escolha de eixos. O lote original permanece como controle.
 - [x] [Testar a pintura independente da banda de rodagem](VALIDACAO-BETA.md#banda-de-rodagem-e-malha-fixa) com proteção do cubo e das estampas, inclusive nos pneus dianteiros do táxi com oscilação elevada.

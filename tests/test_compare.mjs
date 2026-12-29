@@ -140,3 +140,39 @@ test('reviewed oblique cameras pair with exactly their own crops and never repla
   assert.equal(views[1].previewOnly,true);
   assert.deepEqual(Object.keys(meta.reference_cameras),['front']);
 });
+
+test('aspect comparison flags weak marks per angle and level and never follows arbitrary paths',async()=>{
+  const e=()=>({hidden:true,classList:{toggle(){},remove(){}},style:{setProperty(){}},setAttribute(){},replaceChildren(){},focus(){},scrollIntoView(){}});
+  globalThis.document={createElement:e};
+  const nodes=Object.fromEntries(['toggle','root','angles','models','image','imageError','viewport','status','close','floor'].map(k=>[k,e()]));
+  const urls=[];
+  const vm=new ComparisonView(nodes,()=>({
+    async load(url){urls.push(url);this.object={};},referenceView(){},originHeight(){return 80;},dispose(){}
+  }));
+  const meta={reference_images:{front:'reference-front.png',left:'reference-left.png'},reference_cameras:{front:camera,left:camera},
+    lods:['model.glb','model-lod1.glb','model-lod2.glb'].map(file=>({file})),
+    paint_variant:{method:'aspect',levels:[[.65,.3],[null,.66],[.5,.8]].map(([left,front])=>({adjusted:{front:[0,0,0,[front]],left:[0,0,0,[left]]}}))}};
+  vm.setJob('/models/test/aspect',meta);
+  vm.open();await Promise.resolve();
+  assert.equal(vm.view.role,'front');
+  assert.match(vm.buttons[0].button.textContent,/revisar/);
+  assert.doesNotMatch(vm.buttons[1].button.textContent,/revisar/);
+  assert.match(nodes.status.textContent,/30%/);
+  vm.selectModel(vm.variants[1]);await Promise.resolve();
+  assert.equal(vm.view.role,'front');
+  assert.match(nodes.status.textContent,/66%/);
+  assert.equal(urls[1],'/models/test/aspect/model-lod1.glb');
+  vm.select(vm.views[1]);
+  assert.match(nodes.status.textContent,/Sem marca/);
+  vm.selectModel(vm.variants[2]);await Promise.resolve();
+  assert.match(nodes.status.textContent,/50%/);
+  vm.hide();
+  meta.paint_variant.levels[2].adjusted.left[3]=[.1];
+  vm.setJob('/models/test/aspect',meta);
+  vm.open();await Promise.resolve();
+  assert.equal(vm.view.role,'left');
+  assert.equal(vm.variant.file,'model-lod2.glb');
+  assert.match(nodes.status.textContent,/10%/);
+  meta.lods[1].file='../other.glb';
+  assert.equal(comparableModels(meta).length,1);
+});

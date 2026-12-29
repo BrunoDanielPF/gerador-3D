@@ -1056,3 +1056,29 @@ Cada linha reúne 24 medições. Em cada nível, a sobreposição média precisa
 Os 12 GLBs estáticos disponibilizados coincidiram byte a byte com os arquivos do ensaio de proporções. O Godot reproduziu 33 poses do SUV por nível. A inspeção encontrou marcas com sobreposição inferior a 65% nas quatro diagonais do SUV e nas vistas frontal e frontal esquerda do robô. O aviso é indicativo e depende da detecção das marcas. As médias não asseguram fidelidade de olhos, letras ou áreas ocultas. As alternativas permanecem experimentais e não alteram a avaliação independente da fase 2.
 
 Reprodução com `python scripts/beta_studio_aspect.py` após o ensaio de proporções nos três níveis. A rotina reaproveita pacotes de comparação existentes em `data/experiments/studio-aspect-v2`. Para avaliar uma mudança do gerador, use um diretório de saída novo.
+
+### Marcas pequenas e pintura frontal contínua
+
+O comparador de proporções destaca a menor sobreposição mensurável por vista e por nível, abre o pior caso abaixo de 65% e mantém o ângulo ao trocar de malha. Esse percentual mede a interseção das máscaras de contraste dividida pela união. Uma marca ausente no detector não recebe nota.
+
+O ensaio de pintura mantém a geometria e as coordenadas de textura de cada controle. As propostas usam somente a prancha recortada e os dados do próprio modelo. O Godot renderiza os GLBs sem iluminação adicional em oito ângulos. O relatório registra a variação do erro médio absoluto RGB e da divergência de contornos contra as renderizações de referência com o brilho da prancha. Valores negativos indicam melhora. A avaliação exige silhuetas idênticas e registra perdas por ângulo, mesmo quando a média melhora.
+
+- [Correção inversa em oito modelos](experimentos/mark-residual.json). As marcas ocuparam 15 dos 24 níveis. A média ponderada aumentou o erro RGB em 0,357 nas 120 vistas. Exigir concordância de sinal entre observações relevantes por canal reduziu o aumento para 0,153. Surgiram listras nas janelas do SUV.
+- [Controles adicionais](experimentos/mark-residual-faces.json). Sete dos 14 níveis apresentaram marcas. A média melhorou em 0,206 e o consenso em 0,244, mas 32 e 26 das 56 vistas perderam precisão de contorno, respectivamente. A projeção anterior do morcego encontrou superfícies desconectadas. Os cinco personagens adicionais usam os originais. Rádio, tubarão e sapo usam a projeção paralela nos três níveis.
+- [Fonte frontal com margem de 24 pixels](experimentos/mark-residual-front.json) e [margem de 60 pixels](experimentos/mark-residual-wide.json). A detecção inclui regiões escuras em relação à luminosidade do objeto. A projeção frontal verifica profundidade e suaviza os 16 pixels externos da margem. Houve seleção em seis dos 17 níveis, incluindo o bárbaro com ajuste de proporções. A margem maior removeu a segunda boca frontal do ciclope e melhorou a média de divergência de contorno em 0,0242 nas 48 vistas. Ainda houve perda de contorno em 24 vistas. Os resultados seguem em avaliação.
+
+A reprodução usa `python scripts/beta_mark_residual.py` após os ensaios de proporções e projeção paralela por nível. As execuções adicionais usam separadamente `--faces`, `--front`, `--wide` e `--combined`. A opção `--audit` reaproveita as renderizações. Os conjuntos se sobrepõem e servem ao desenvolvimento.
+
+#### Preenchimento e projeção frontal
+
+O [teste conjunto](experimentos/mark-residual-combined.json) recomeça nos quatro originais da primeira avaliação. Compara preenchimento de lacunas pela superfície e preenchimento seguido da projeção frontal de margem ampla. Os 36 arquivos geraram 288 vistas no Godot. Cada valor abaixo é a média das três malhas. A coluna geral inclui oito ângulos.
+
+| Modelo | Erro RGB frontal original → conjunto | Erro RGB geral original → preenchimento → conjunto | Vistas sem perda em cor e contorno contra o original |
+|---|---:|---:|---:|
+| Morcego | 9,70 → 3,90 | 12,57 → 6,93 → 6,33 | 22/24 |
+| Caveira | 9,99 → 4,67 | 7,89 → 7,59 → 6,56 | 16/24 |
+| Ciclope | 18,88 → 3,08 | 9,51 → 7,96 → 4,45 | 15/24 |
+| Bárbaro | 19,91 → 14,87 | 22,01 → 21,22 → 21,54 | 11/24 |
+| Média ou total | 14,62 → 6,63 | 13,00 → 10,92 → 9,72 | 64/96 |
+
+A divergência média de contorno passou de 0,5958 para 0,5449. Houve aumento dessa divergência em 30 vistas e do erro RGB em 15. Somente a malha intermediária do morcego manteve ambas as medidas nas oito vistas sem piora. A região dos olhos da caveira mantém uma duplicação oblíqua. O bárbaro ganhou definição facial, mas o preenchimento isolado preservou melhor a cor geral. A combinação segue fora da geração padrão. Os painéis locais ficam em `data/experiments/residual-combined/comparison-0.png` e `comparison-1.png`. O recorte para exibição ajusta cada imagem à célula, sem interferir nas medições.

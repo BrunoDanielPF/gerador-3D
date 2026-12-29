@@ -17,7 +17,20 @@ export function comparableViews(meta){
     return [{role,label,file,camera}];
   });
 }
+function overlap(variant,role){
+  const marks=variant?.adjusted?.[role]?.[3];
+  if(!Array.isArray(marks))return null;
+  const valid=marks.filter(v=>Number.isFinite(v)&&v>=0&&v<=1);
+  return valid.length?Math.min(...valid):null;
+}
+
 export function comparableModels(meta){
+  const levels=meta?.paint_variant?.levels;
+  const files=['model.glb','model-lod1.glb','model-lod2.glb'];
+  if(meta?.paint_variant?.method==='aspect'&&Array.isArray(levels)&&levels.length===3&&
+    files.every((file,i)=>meta.lods?.[i]?.file===file&&levels[i]?.adjusted)){
+    return files.map((file,i)=>({file,label:['Principal','LOD 1','LOD 2'][i],adjusted:levels[i].adjusted}));
+  }
   const models=[{file:'model.glb',label:'Modelo atual',note:''}];
   if(meta?.high_mesh==='model-high.glb'){
     models.push({file:meta.high_mesh,label:'Volume original · antes da redução',note:'Geometria reconstruída antes dos refinamentos e da redução. A pintura final não foi aplicada a esta versão. Arquivo mais pesado: o carregamento pode demorar.'});
@@ -82,7 +95,14 @@ export class ComparisonView{
     if(!this.views?.length||!this.root.hidden)return;
     this.root.hidden=false;
     this.toggle.setAttribute('aria-expanded','true');
-    const initial=this.views.find(view=>view.role==='left')||this.views[0];
+    let initial=this.views.find(view=>view.role==='left')||this.views[0];
+    let lowest=.65;
+    for(const variant of this.variants){
+      for(const view of this.views){
+        const score=overlap(variant,view.role);
+        if(score!==null&&score<lowest){initial=view;lowest=score;this.variant=variant;}
+      }
+    }
     this.buttons=this.views.map(view=>{
       const button=document.createElement('button');
       button.type='button';button.className='text-button';button.textContent=view.label;
@@ -107,6 +127,10 @@ export class ComparisonView{
   }
   selectModel(variant){
     this.variant=variant;
+    for(const {button,view} of this.buttons){
+      const score=overlap(variant,view.role);
+      button.textContent=view.label+(score!==null&&score<.65?' · revisar':'');
+    }
     for(const row of this.modelButtons||[])row.button.setAttribute('aria-pressed',String(row.variant===variant));
     const viewer=this.viewer,version=++this.loadVersion;
     if(viewer){
@@ -143,6 +167,13 @@ export class ComparisonView{
     if(Number.isFinite(y))this.floor.style.setProperty('--floor-guide',y+'%');
   }
   updateStatus(){
+    if(this.variant?.adjusted){
+      const score=overlap(this.variant,this.view.role);
+      const message=score===null?'Sem marca pequena mensurável neste ângulo.':
+        'Menor sobreposição de marca nesta vista: '+(score*100).toLocaleString('pt-BR',{maximumFractionDigits:1})+'%.'+(score<.65?' Confira a posição e o contorno.':'');
+      this.status.textContent=message+' A câmera da prévia aproxima a projeção paralela usada na medição.';
+      return;
+    }
     const framing=this.view.camera.projection_enabled===false?
       'Enquadramento aproximado: esta vista não alinhou bem com a malha.':'Linha pontilhada: altura do chão na prévia 3D.';
     const preview=this.view.previewOnly?'Câmera ajustada para a comparação. A malha e a textura não mudaram.':'';
