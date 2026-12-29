@@ -1,0 +1,138 @@
+{
+  "spaceships__Spaceship2": {
+    "result": {
+      "id": "spaceships__Spaceship2",
+      "stage": "review",
+      "technical": true,
+      "seconds": 185.0,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "5be157248edbc7fe1e8be2ab372ebf2f2f6483c020153489942861cf221372d3",
+      "godot": true,
+      "motion": false,
+      "elapsed": 193.0
+    },
+    "review": {
+      "model_sha256": "5be157248edbc7fe1e8be2ab372ebf2f2f6483c020153489942861cf221372d3",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Faixas marrons entre painéis e nas pontas das asas. Perda de definição nos recortes laterais da fuselagem."
+    }
+  },
+  "survival__Radio": {
+    "result": {
+      "id": "survival__Radio",
+      "stage": "review",
+      "technical": true,
+      "seconds": 211.5,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "111bdca9a5266075b92708d63224fdd5d34c164bbe154eb85916207ea2370092",
+      "godot": true,
+      "motion": false,
+      "elapsed": 219.5
+    },
+    "review": {
+      "model_sha256": "111bdca9a5266075b92708d63224fdd5d34c164bbe154eb85916207ea2370092",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "A antena, cantos da caixa e contornos dos alto-falantes têm manchas marrons. Alça mais fina e irregular."
+    }
+  }
+}

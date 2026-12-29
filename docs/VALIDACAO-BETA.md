@@ -743,3 +743,22 @@ A silhueta e o erro global melhoraram em todas as comparações. A base apresent
 A reprodução parte dos pacotes do ensaio de banda separada. Executar em sequência os scripts Python `scripts/beta_chassis_fit.py`, `scripts/beta_chassis_review.py`, `scripts/beta_chassis_levels.py`, `scripts/beta_chassis_search.py` e `scripts/beta_chassis_motion.py`. O GIF local fica em `data/experiments/chassis-fit/search/motion/phone.gif`.
 
 Na rodada original, o [esqueleto e o personagem mecânico](experimentos/beta-75-76.json) apresentam falhas nos membros e manchas na cabeça. O personagem mecânico ficou sem o clipe solicitado. O [tubarão](experimentos/beta-77-77.json) perdeu altura e apresenta manchas nas nadadeiras. Foram avaliadas 77 saídas, todas reprovadas em pintura.
+
+## Material independente nas faces dos pneus
+
+A variante móvel separa os triângulos da banda externa e da face interna em uma segunda superfície por roda. A cor vem da amostragem dos pneus nas laterais opostas. Os triângulos que tocam o centro externo mantêm a textura. Nas rodas com poucos pontos centrais a seleção da parte interna é mais restrita. Uma segunda variante também trata triângulos fixos inteiramente dentro da região de uma roda, abaixo da soleira central. O método aumenta a quantidade de superfícies renderizadas. O custo em celular físico permanece sem medição.
+
+Os controles são os clipes com proporções ajustadas do táxi e da viatura e os clipes com banda separada do gato e da capivara. Cada variante preservou o bloco binário original, as 33 poses por nível no Godot e a transparência em 2.304 comparações de imagem (quatro veículos, três níveis, oito câmeras e 24 instantes). O teste de cor usa a mesma região inferior e a mesma interseção de pixels do ensaio de proporções. O movimento dos pneus é comparado com referências estáticas.
+
+| Veículo | Erro anterior na base | Só rodas | Rodas e base | Decisão experimental |
+|---|---:|---:|---:|---|
+| Táxi | 30,72 | 30,16 | 30,96 | Manter |
+| Gato | 54,06 | 54,14 | 53,47 | Manter |
+| Capivara | 38,97 | 38,85 | 37,87 | Manter |
+| Viatura | 28,81 | 27,51 | 26,62 | Rodas e base |
+
+A seleção rejeita qualquer aumento do erro global ou inferior em um quadro de qualquer nível em relação ao controle imediato. A viatura foi o único caso sem perda. Entre as duas variantes válidas, prevaleceu a de maior redução mínima no erro médio da base entre os níveis. No táxi a variante móvel recuperou duas comparações e perdeu oito. Na viatura a móvel recuperou dez e a combinada recuperou 17, ambas sem novas perdas. As 44 falhas originais em 1.152 comparações do táxi e da viatura caem para 27 com a escolha por veículo. Restam 17 no táxi e dez na viatura. A aprovação neste ensaio não representa aprovação visual do modelo integral nem distribuição do recurso no estúdio.
+
+Reprodução após a comparação de proporções com `python scripts/beta_tire_surface.py` e `python scripts/beta_tire_audit.py`. Repetir ambos com `--fixed` e executar `python scripts/beta_tire_phone.py`. O GIF fica em `data/experiments/tire-surface/comparison.gif`. Medições da [banda móvel](experimentos/tire-surface.json), do [tratamento combinado](experimentos/tire-fixed.json) e da [decisão](experimentos/tire-decision.json).
+
+Na rodada original, a [segunda nave e o rádio](experimentos/beta-78-79.json) apresentaram pintura marrom na fuselagem e na antena, respectivamente. A revisão soma 79 reprovações em pintura e 21 casos pendentes.
