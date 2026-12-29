@@ -425,3 +425,31 @@ Reprodução local com `python scripts/beta_ground.py`. Os [dados por nível](ex
 ## Revisão da referência 45
 
 O [fantasma](experimentos/beta-45.json) apresenta uma cópia parcial dos olhos acima das sobrancelhas e áreas marrons nas laterais e na barra. A revisão interna chegou a nove referências por categoria, com 45 reprovações e 55 avaliações pendentes.
+
+## Proporções e posição dos apoios
+
+Entre as 44 primeiras malhas, oito apresentaram quatro contornos separados nas seções a 5%, 12%, 20% e 26% da altura. Sete também apresentaram quatro grupos conectados da base até pelo menos 18% da altura. O banco não satisfez essa segunda condição.
+
+O ajuste global estima a largura e a profundidade a partir das razões entre largura e altura nas oito vistas. As câmeras de avaliação permanecem fixas. A estimativa assume projeção ortográfica com elevação de aproximadamente oito graus. A etapa local estima deslocamento e espessura dos quatro apoios a partir de faixas da silhueta em direções independentes. O deslocamento diminui até zerar a 26% da altura. A redução do passo limita mudanças de área e orientação dos triângulos. Essa verificação não exclui interseções entre superfícies.
+
+As duas variantes de geometria foram avaliadas com a pintura antiga e com nova projeção das imagens. Uma terceira variante usa a nova projeção sobre a forma original. A cor vem da vista visível mais favorável e, onde falta observação, do ponto observado mais próximo em 3D. Esse preenchimento pode atravessar fronteiras entre peças. Os testes mantêm os mesmos triângulos e coordenadas de textura, com malhas estáticas no nível principal. A repetição da renderização dos 21 GLBs repintados produziu métricas idênticas no Godot.
+
+| Modelo | Sobreposição original → ajuste local | Erro de cor original → ajuste local com nova pintura | Variantes repintadas que passaram no controle geométrico e de pintura |
+|---|---:|---:|---|
+| Lhama | 86,85% → 88,69% | 23,77 → 17,59 | Nenhuma |
+| Porco | 80,63% → 93,10% | 34,23 → 29,56 | Global e local |
+| Pug | 91,33% → 92,61% | 42,40 → 31,09 | Global |
+| Mesa | 72,89% → 81,02% | 44,44 → 33,45 | Global e local |
+| Ovelha | 77,69% → 84,81% | 40,62 → 34,27 | Nenhuma |
+| Zebra | 78,17% → 80,99% | 75,54 → 48,70 | Local |
+| Vaca | 80,81% → 91,64% | 52,54 → 29,30 | Global e local |
+
+O controle exige melhora média de sobreposição e nenhuma regressão por vista em sobreposição, erro de cor, desalinhamento de contornos e excesso de silhueta. Por definição, a repintura isolada não pode passar no critério de ganho geométrico. Na zebra, ela já reduziu o erro de cor em 26,09 pontos. A contribuição adicional do ajuste local foi de 0,75 ponto. O erro nos 66.544 pixels de possível preenchimento marrom da zebra caiu de 77,83 para 40,76 na geometria original. A máscara aproximada inclui somente pixels opacos nas duas imagens, com diferença máxima de cinco por canal da cor padrão no original e superior a 32 em pelo menos um canal na referência.
+
+O controle comparativo não garante aceitabilidade visual. Persistem descontinuidades de estampa, em especial nas pernas e no dorso da zebra. A mesa teve menos de 44% de cobertura direta. A validação dos níveis menores, da separação por material e das animações continua pendente antes de qualquer integração. Os originais do lote permanecem inalterados.
+
+Reprodução com `python scripts/beta_support_fit.py` e `python scripts/beta_support_paint.py`. Os dados de [geometria](experimentos/support-fit.json) e [repintura](experimentos/support-paint.json) registram por vista o par original e candidato, na ordem sobreposição, erro de cor, desalinhamento e excesso. As comparações locais ficam em `data/experiments/support-fit/phone.png` e `data/experiments/support-paint/phone.png`.
+
+## Revisão das referências 46 a 48
+
+O [monge, o estegossauro e o trem](experimentos/beta-46-48.json) apresentaram manchas de cor nas extremidades. O monge ficou sem o clipe solicitado. As placas dorsais do estegossauro perderam separação. O trem perdeu as divisões dos painéis. A revisão inicial acumula 48 reprovações e 52 avaliações pendentes.

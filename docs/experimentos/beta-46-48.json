@@ -1,0 +1,214 @@
+{
+  "rpgcharacters__Monk": {
+    "result": {
+      "id": "rpgcharacters__Monk",
+      "stage": "missing-motion",
+      "technical": false,
+      "seconds": 212.6,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "0eed72a8224fc7a4889460a7a7c50f2fdf9681357d6c24f31162421bf1bf1798",
+      "godot": true,
+      "motion": false,
+      "elapsed": 222.8
+    },
+    "review": {
+      "model_sha256": "0eed72a8224fc7a4889460a7a7c50f2fdf9681357d6c24f31162421bf1bf1798",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        }
+      },
+      "notes": "Marrom na cabeça, braços e pernas. O colar perde definição nos perfis e há falhas nas mãos. Sem animação."
+    }
+  },
+  "animateddinosaurs__Stegosaurus": {
+    "result": {
+      "id": "animateddinosaurs__Stegosaurus",
+      "stage": "review",
+      "technical": true,
+      "seconds": 200.9,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "382b9464c2ca2a59bd0e72a0f6a8dbde0eabf08ba20e82801722c37421ec51c5",
+      "godot": true,
+      "motion": false,
+      "elapsed": 210.9
+    },
+    "review": {
+      "model_sha256": "382b9464c2ca2a59bd0e72a0f6a8dbde0eabf08ba20e82801722c37421ec51c5",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Áreas alaranjadas nas placas dorsais, patas e cauda. Algumas placas se fundem e a distância entre as pernas diverge da referência."
+    }
+  },
+  "publictransport__Train": {
+    "result": {
+      "id": "publictransport__Train",
+      "stage": "review",
+      "technical": true,
+      "seconds": 220.4,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "cfa182b653e61904fd18c30aee7ebad1f6a9b56893ba24d0364c02d38ca655bb",
+      "godot": true,
+      "motion": false,
+      "elapsed": 230.8
+    },
+    "review": {
+      "model_sha256": "cfa182b653e61904fd18c30aee7ebad1f6a9b56893ba24d0364c02d38ca655bb",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Marrom na base e no teto. A cabine ficou mais larga nas pontas e faltam divisões dos painéis nas diagonais."
+    }
+  }
+}
