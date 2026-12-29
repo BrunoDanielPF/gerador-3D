@@ -321,6 +321,11 @@ def test_projection_comparison_is_private_and_optional(studio, variant):
     assert c.get(endpoint).json()["arc_review"]
     arc = f"/models/{key}/arc-review.png"
     assert c.get(arc).content == b"arcs"
+    assert "eye_alternative" not in c.get(endpoint).json()
+    (folder/"eye-alternative.glb").write_bytes(b"proposal")
+    assert c.get(endpoint).json()["eye_alternative"]
+    proposal=f"/models/{key}/eye-alternative.glb"
+    assert c.get(proposal).content==b"proposal"
     preview = f"/models/{key}/eye-review.png"
     assert c.get(preview).content == b"eyes"
     assert c.get(endpoint).json()[f"{variant}_available"]
@@ -329,6 +334,7 @@ def test_projection_comparison_is_private_and_optional(studio, variant):
     enter(c, s, "other")
     assert c.get(preview).status_code == 404
     assert c.get(arc).status_code == 404
+    assert c.get(proposal).status_code==404
     assert c.get(pose).status_code == 404
     assert c.get(download).status_code == 404
 

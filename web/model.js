@@ -273,6 +273,10 @@ async function paintResult(job){
   return job;
 }
 function eyeReview(job){
+  const download=$('arc-download');
+  download.hidden=!(job.eye_alternative&&job.arc_review&&job.url==='/models/'+job.id);
+  if(download.hidden)download.removeAttribute('href');
+  else download.href=job.url+'/eye-alternative.glb';
   for(const name of ['eye','pose','arc']){
     const panel=$(name+'-review');
     const img=$(name+'-crops'),link=$(name+'-enlarge');

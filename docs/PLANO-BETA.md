@@ -36,7 +36,8 @@ A meta cobre as fases 1 a 3. O serviço continua local. A abertura para usuário
 - [x] [Comparar aplicação única de cada olho](VALIDACAO-BETA.md#aplicação-única-dos-olhos) com e sem ajuste de profundidade. Bloquear regressões detectáveis de traços na pintura paralela.
 - [x] [Medir o deslocamento do focinho e as depressões nas bochechas](VALIDACAO-BETA.md#controle-de-profundidade-do-focinho) com câmeras fixas. Calcular um limite de deslocamento comum aos três níveis e conferir os GLBs no Godot.
 - [x] [Isolar dois pares de arcos na textura original](VALIDACAO-BETA.md#remoção-de-arcos-duplicados-na-textura-original), comparar as remoções no estúdio e conferir as variantes nos três níveis de detalhe no Godot.
-- [ ] Medir quanto de cada olho permanece visível em cada ângulo. Exigir posições compatíveis com o focinho, as bochechas e a leitura de perfil antes de substituir a pintura.
+- [x] [Medir a exposição de um traço por olho](VALIDACAO-BETA.md#visibilidade-dos-olhos-reposicionados) em oito ângulos e oferecer um GLB separado para inspeção no estúdio privado.
+- [ ] Medir o deslocamento dos olhos em relação às bochechas, focinho e orelhas em cada perfil. Verificar quando o olho aparece na referência traseira oblíqua antes de penalizar a exposição. Manter a pintura original como padrão.
 - [ ] Distinguir têmporas, sobrancelhas e acessórios antes de ajustar a profundidade. Confirmar um ponto de superfície por olho nas vistas em que ele é visível antes de eliminar marcas. Verificar resíduos nas armas e roupas à altura dos ombros.
 - [ ] Preservar contornos e olhos durante a remoção das marcas. Conferir a convexidade de perfil, a consistência visual entre níveis de detalhe e focinhos sem par frontal confirmado.
 - [x] [Alertar sobre possível lateral na posição frontal](VALIDACAO-BETA.md#orientação-dos-recortes-de-veículos) antes da reconstrução e da escolha de eixos. O lote original permanece como controle.

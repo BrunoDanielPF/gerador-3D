@@ -1247,3 +1247,25 @@ A avaliação considera a área interna comum à referência e ao modelo. A pres
 O campo `cleared` conta pixels opacos cuja intensidade passou de menos de 74 para mais de 110 após a remoção. No gato principal, retirar o par central clareia 246 pixels na frente e 37 no perfil esquerdo. Retirar o par lateral clareia 73 e 108, respectivamente. Essa diferença estima a exposição de cada par, sem identificar a posição correta. Nas duas diagonais traseiras dos seis modelos de origem só a remoção do par lateral clareou pixels. A traseira direta permaneceu idêntica.
 
 Com os quatro controles locais e o ambiente de avaliação do Godot, executar em ordem `python scripts/beta_arc_cleanup.py` e `python scripts/beta_arc_compare.py`. O painel local `data/experiments/arc-cleanup/comparison.png` apresenta frente, diagonal e perfil esquerdos do modelo principal. Esses controles de desenvolvimento não alteram a contagem de aprovações da fase 2.
+
+## Visibilidade dos olhos reposicionados
+
+Os controles são capivara, gato, pescador e baú. Somente os dois primeiros apresentaram dois pares de arcos elegíveis. A busca compara posições na superfície oblíqua com a profundidade das oito câmeras. Cada lado recebe um traço extraído da referência frontal. A posição comum do modelo principal é reaplicada aos dois níveis reduzidos. Uma cópia sem os arcos serve de controle para isolar a tinta de cada versão no Godot.
+
+| Estratégia | Capivara, contagem compatível em 15 | Gato, contagem compatível em 15 |
+|---|---:|---:|
+| Original | 0 | 0 |
+| Alinhamento global | 15 | 13 |
+| Alinhamento pelo focinho | 15 | 15 |
+| Focinho com peso frontal maior e penalidade traseira | 15 | 15 |
+
+Cada coluna reúne cinco direções por nível, com frente, diagonais frontais e perfis. Cada marca deve escurecer mais de 45 níveis em relação ao controle, ter intensidade inferior a 125, opacidade acima de 180, seis pixels ou mais e dimensões mínimas de 3 × 2. A contagem mede traços isolados. Ela não comprova posição, expressão ou aceitação visual. Nas 18 imagens traseiras da última estratégia não houve traços acima do limiar. Nessas vistas o campo `expected` igual a zero indica ausência de anotação. Há um pequeno traço na referência oblíqua traseira da capivara que merece revisão.
+
+| Média em oito vistas e três níveis | Cor original → proposta | Bordas originais → proposta | Vistas com aumento do erro de cor | Vistas com aumento do erro de borda |
+|---|---:|---:|---:|---:|
+| Capivara | 53,206 → 53,194 | 12,465 → 12,443 | 5/24 | 0/24 |
+| Gato | 54,642 → 54,549 | 14,108 → 14,069 | 6/24 | 1/24 |
+
+As medidas cobrem a região interna comum. A silhueta permaneceu idêntica em todas as comparações. As mudanças médias são pequenas. No perfil do gato o olho ainda fica próximo ao nariz. Na capivara há uma emenda na testa e o focinho permanece alongado. O estúdio mantém o pacote original e oferece a última estratégia em um arquivo separado apenas quando confirma a duplicação frontal e a nova contagem nas cinco vistas. Os pixels das texturas principais exportadas pelo painel coincidiram com os das propostas avaliadas. O pescador e o baú ficaram sem proposta.
+
+Para reproduzir com os controles locais, executar `scripts/beta_arc_cleanup.py`, `scripts/beta_exposure.py` e `scripts/beta_exposure_review.py` nessa ordem com o Python do projeto e o Godot de avaliação. [Dados por ângulo](experimentos/eye-exposure.json). Os painéis locais ficam em `data/experiments/eye-exposure/comparison.png` e `mobile.png`. As 30 medições são observações repetidas de dois modelos de desenvolvimento e não alteram a fase 2.

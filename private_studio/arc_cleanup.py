@@ -210,23 +210,37 @@ def review(folder, group, output):
                 )
             ]
         )
-    sheet = Image.new("RGB", (1120, 1060), "#eef3f7")
+    from .eye_exposure import alternative
+    import logging
+
+    titles = ["Referência", "Original", "Par central", "Par lateral"]
+    (folder / "eye-alternative.glb").unlink(missing_ok=True)
+    try:
+        revised = alternative(mesh, folder, group, fixed, rows, variants["clean"])
+    except Exception:
+        logging.exception("Eye alternative unavailable")
+        revised = None
+    if revised:
+        versions.append(revised)
+        titles.append("Reposicionado")
+    width = 280 * len(versions)
+    sheet = Image.new("RGB", (width, 1060), "#eef3f7")
     draw = ImageDraw.Draw(sheet)
     try:
         font = ImageFont.truetype("arial.ttf", 24)
     except OSError:
         font = ImageFont.load_default(22)
-    draw.rectangle((0, 0, 1120, 56), fill="#183447")
-    for col, title in enumerate(
-        ["Referência", "Original", "Par central", "Par lateral"]
-    ):
+    draw.rectangle((0, 0, width, 56), fill="#183447")
+    for col, title in enumerate(titles):
         draw.text((140 + 280 * col, 29), title, font=font, anchor="mm", fill="white")
     for i, title in enumerate(
         ["Frente", "Frente ¾ E", "Lateral E", "Lateral D", "Frente ¾ D"]
     ):
         boxes = rows[i][3]
         u, v = np.rint(np.mean(boxes[:, :2] + boxes[:, 2:] / 2, axis=0)).astype(int)
-        draw.text((560, 77 + i * 200), title, font=font, anchor="mm", fill="#183447")
+        draw.text(
+            (width // 2, 77 + i * 200), title, font=font, anchor="mm", fill="#183447"
+        )
         for col, version in enumerate(versions):
             pic = (
                 Image.fromarray(version[i])
