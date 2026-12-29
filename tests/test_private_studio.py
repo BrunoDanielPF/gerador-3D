@@ -305,3 +305,45 @@ def test_parallel_comparison_is_private_and_optional(studio):
     assert c.get(download).content == b"zip"
     enter(c, s, "other")
     assert c.get(download).status_code == 404
+
+
+def test_parallel_review_reports_only_known_reasons(studio):
+    c, s = studio
+    enter(c, s, "owner")
+    image = upload(c)
+    url = "/api/models?parallel=true"
+    assert c.get("/api/models/engine").json()["parallel_trial_available"]
+    assert c.post(url, json={"asset_id": image}).status_code == 422
+    result = c.post(
+        url,
+        json=dict(
+            asset_id=image,
+            name="test",
+            engine="hunyuan-mv",
+            export_mode="game",
+            appearance="texture",
+            flat=False,
+        ),
+    )
+    assert result.status_code == 202, result.text
+    key = result.json()["id"]
+    assert s.next() == key
+    folder = s.home / "models" / key
+    assert (folder / "parallel-request.json").is_file()
+    (folder / "metadata.json").write_text("{}")
+    report = folder / "parallel-review.json"
+    endpoint = "/api/models/" + key
+    s.finish(key, "completed")
+    report.write_text('{"reason":"marks","level":1}')
+    job = c.get(endpoint).json()
+    assert not job["parallel_available"]
+    assert "2 de 3" in job["parallel_note"]
+    for invalid in (
+        '{"reason":"private","level":0}',
+        '{"reason":"views","level":true}',
+        '{"reason":"coverage","level":3}',
+        "{}",
+        "broken",
+    ):
+        report.write_text(invalid)
+        assert "parallel_note" not in c.get(endpoint).json()

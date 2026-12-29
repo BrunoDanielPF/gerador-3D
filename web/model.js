@@ -250,7 +250,7 @@ async function showResult(job){
   $('reference-view-select').hidden=!referenceVariants;$('reference-view-select').value='all';if(referenceVariants)$('reference-view').disabled=true;
   const saved=meta.settings||{};
   $('audit-summary').textContent=referenceVariants?[
-    job.parallel_requested&&!job.parallel_available?'A comparação paralela ficou indisponível. A pintura original foi preservada.':'',
+    job.parallel_requested&&!job.parallel_available?(job.parallel_note||'A comparação paralela ficou indisponível.')+' A pintura original foi preservada.':'',
     job.detail_requested&&!job.detail_available?'A comparação com traços protegidos não ficou disponível. A versão original foi preservada.':'',
     job.heading_review?'Possível inversão da frente e da traseira. Confira as duas laterais na comparação antes de exportar.':'',
     meta.reused_master?'Reexportação de mestre salvo. Tempo sem inferência.':'Resultado salvo.',

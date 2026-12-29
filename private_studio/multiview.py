@@ -191,7 +191,12 @@ def generate():
             def parallel_progress(level):
                 atomic_job_json(marker, dict(state="parallel", level=level))
 
-            available = build_variant(folder, parallel_progress, parallel=True)
+            rejection = {}
+            available = build_variant(
+                folder, parallel_progress, parallel=True, rejection=rejection
+            )
+            if not available and rejection:
+                atomic_job_json(folder / "parallel-review.json", rejection)
             atomic_job_json(
                 marker,
                 dict(state="parallel_ready" if available else "parallel_skipped"),

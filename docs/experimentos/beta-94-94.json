@@ -1,0 +1,70 @@
+{
+  "rpg__Book": {
+    "result": {
+      "id": "rpg__Book",
+      "stage": "review",
+      "technical": true,
+      "seconds": 183.0,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "a837b838195ecd2191ce8c5d3867c48a66902b78be4f0914bd452e0cbe7c4461",
+      "godot": true,
+      "motion": false,
+      "elapsed": 192.2
+    },
+    "review": {
+      "model_sha256": "a837b838195ecd2191ce8c5d3867c48a66902b78be4f0914bd452e0cbe7c4461",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "A capa e a lombada preservam o volume geral. Faixas marrons no topo e na base destoam da referência. O marcador se multiplica nas diagonais e o miolo perde definição."
+    }
+  }
+}

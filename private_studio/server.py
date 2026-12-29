@@ -404,6 +404,22 @@ def build(home=HOME, *, run_queue=True):
                 job["parallel_available"] = (
                     folder / "parallel" / "godot-asset.zip"
                 ).is_file()
+                if not job["parallel_available"]:
+                    try:
+                        info = json.loads(
+                            (folder / "parallel-review.json").read_text(encoding="utf8")
+                        )
+                        reasons = {
+                            "coverage": "Há regiões sem cobertura suficiente",
+                            "views": "A comparação de cor e contornos não atingiu o mínimo nas oito vistas",
+                            "marks": "A verificação de detalhes de contraste não passou",
+                        }
+                        if type(info["level"]) is int and info["level"] in (0, 1, 2):
+                            job["parallel_note"] = (
+                                f"{reasons[info['reason']]} no nível {info['level'] + 1} de 3."
+                            )
+                    except (OSError, ValueError, KeyError, TypeError):
+                        pass
             if (folder / "detail-request.json").exists():
                 job["detail_requested"] = True
                 job["detail_available"] = (

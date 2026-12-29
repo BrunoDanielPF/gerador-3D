@@ -72,6 +72,7 @@ def build_variant(
     detail=False,
     selective=False,
     parallel=False,
+    rejection=None,
 ):
     folder = Path(folder)
     if sum([openings, detail, selective, parallel]) > 1:
@@ -158,7 +159,7 @@ def build_variant(
             if notify:
                 notify(index)
             stats, variants = (
-                parallel_level(folder, stem)
+                parallel_level(folder, stem, rejection)
                 if parallel
                 else veto_level(folder, stem, previous[index])
                 if selective

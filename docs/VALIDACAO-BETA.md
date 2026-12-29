@@ -910,6 +910,18 @@ A [primeira execução da cobra](experimentos/interrupted-snake.json) foi interr
 
 A opção explícita de comparação está disponível para novas pranchas com perfil de jogos, sem ciclo facial ou mapas normais. O cálculo ocorre dentro da fila privada após a geração original. Cada nível exige cobertura conectada, queda média superior a um ponto de erro RGB e ausência de piora de cor e contornos nas oito projeções internas. Os recortes detectados exigem ausência de piora média em cor e gradientes. Quando o contraste permite estimar a forma da marca, exige-se sobreposição mínima de 65%. Esse valor foi escolhido no desenvolvimento após observar o sapo. Marcas não detectadas ou sem contraste suficiente ficam sem essa verificação de forma.
 
-A [validação dos pacotes](experimentos/parallel-package.json) reproduzida com scripts/beta_parallel_packages.py utilizou cópias dos projetos de controle. O rádio e o tubarão receberam a alternativa e seus seis GLBs coincidiram byte a byte com os arquivos avaliados no Godot. O tubarão não teve marcas compactas detectadas. O sapo foi bloqueado pelo teste de forma das marcas nas diagonais e o mago pelas métricas globais. A proposta permanece experimental. Os testes da interface e da API verificam a seleção por projeto, o retorno ao original e o isolamento do pacote entre usuários. A geração com animações requer validação adicional.
+A [validação dos pacotes](experimentos/parallel-package.json) reproduzida com scripts/beta_parallel_packages.py utilizou cópias dos projetos de controle. O rádio e o tubarão receberam a alternativa e seus seis GLBs coincidiram byte a byte com os arquivos avaliados no Godot. O tubarão não teve marcas compactas detectadas. O sapo foi bloqueado pelo teste de forma das marcas nas diagonais e o mago pelas métricas globais. A proposta permanece experimental. Os testes da interface e da API verificam a seleção por projeto, o retorno ao original e o isolamento do pacote entre usuários.
 
 O [tanque](experimentos/beta-93-93.json) manteve a orientação da prancha e apresentou falhas nas esteiras e na torre. A rodada soma 92 avaliações visuais, uma interrupção e sete casos pendentes.
+
+### Pintura paralela em movimento
+
+O ensaio [com quatro veículos](experimentos/parallel-motion.json) usa cópias dos pacotes originais em pastas temporárias. O comando `python scripts/beta_parallel_motion.py` compara a textura estática com a animada de cada nível e confere 33 poses por nível no Godot. Em cada veículo aceito, as 99 poses coincidiram e os 24 quadros em oito vistas mantiveram a máscara de transparência do original. O GIF local apresenta três ângulos, com o original à esquerda.
+
+- O carro de polícia recuperou a faixa azul da sinalização e reduziu as manchas no teto e nos pneus. Persistem falhas nos faróis.
+- A ambulância recuperou a cor da cabine e da traseira. As rodas ainda se sobrepõem a partes fixas.
+- O táxi e o SUV falharam na verificação de marcas de contraste no primeiro nível. O estúdio conserva o original e informa o critério que interrompeu o processamento.
+
+Esses testes medem a preservação da animação existente. A aprovação automática da variante para comparação não equivale à aprovação visual do veículo.
+
+O [livro](experimentos/beta-94-94.json) e o [robô](experimentos/beta-95-95.json) preservaram a forma geral e perderam detalhes nas diagonais. As áreas marrons aparecem no miolo do livro e na cabeça e pernas do robô. Dos 95 casos contabilizados, 94 falharam na revisão visual e um sofreu interrupção. Cinco permanecem pendentes. A rodada original já não alcança o mínimo de 85 aprovações. Resultados das variantes de desenvolvimento ficam separados da contagem original.

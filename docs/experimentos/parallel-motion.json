@@ -1,0 +1,46 @@
+{
+  "cars__Taxi": {
+    "available": false,
+    "checked": [
+      0
+    ],
+    "rejection": {
+      "reason": "marks",
+      "level": 0
+    }
+  },
+  "cars__Cop": {
+    "available": true,
+    "checked": [
+      0,
+      1,
+      2
+    ],
+    "frames": 24,
+    "gif_frames": 24,
+    "views": 8,
+    "poses": 99
+  },
+  "cars__SUV": {
+    "available": false,
+    "checked": [
+      0
+    ],
+    "rejection": {
+      "reason": "marks",
+      "level": 0
+    }
+  },
+  "publictransport__Ambulance": {
+    "available": true,
+    "checked": [
+      0,
+      1,
+      2
+    ],
+    "frames": 24,
+    "gif_frames": 24,
+    "views": 8,
+    "poses": 99
+  }
+}

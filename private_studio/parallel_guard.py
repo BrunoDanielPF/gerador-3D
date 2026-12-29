@@ -75,7 +75,14 @@ def allow(scores, changes):
     )
 
 
-def level(folder, stem):
+def level(folder, stem, rejection=None):
+    def reject(reason):
+        if rejection is not None:
+            rejection.update(
+                reason=reason, level=["model", "model-lod1", "model-lod2"].index(stem)
+            )
+        return None, None
+
     mesh = load_paint_mesh(folder / (stem + ".glb"))
     old = mesh.visual.material.baseColorTexture.convert("RGB")
     cameras = parallel_cameras(mesh, folder)
@@ -84,7 +91,7 @@ def level(folder, stem):
             mesh, cameras, np.asarray(im.convert("RGB")), spread=True
         )
     if stats["unlinked"]:
-        return None, None
+        return reject("coverage")
     new = variants["spread"]
     refs = {r: np.asarray(im) for r, (im, _, _) in cameras.items()}
     scores = assess(
@@ -96,7 +103,7 @@ def level(folder, stem):
         cameras={r: (None, m) for r, (_, _, m) in cameras.items()},
     )
     if not trial(scores):
-        return None, None
+        return reject("views")
     renderer = SurfaceRenderer(mesh, uv_pass=True)
     changes = []
     try:
@@ -106,7 +113,7 @@ def level(folder, stem):
     finally:
         renderer.close()
     if not allow(scores, changes):
-        return None, None
+        return reject("marks")
     stats.update(
         selected="parallel",
         mark_deltas=changes,
