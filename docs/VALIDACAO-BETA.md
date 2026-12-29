@@ -925,3 +925,31 @@ O ensaio [com quatro veículos](experimentos/parallel-motion.json) usa cópias d
 Esses testes medem a preservação da animação existente. A aprovação automática da variante para comparação não equivale à aprovação visual do veículo.
 
 O [livro](experimentos/beta-94-94.json) e o [robô](experimentos/beta-95-95.json) preservaram a forma geral e perderam detalhes nas diagonais. As áreas marrons aparecem no miolo do livro e na cabeça e pernas do robô. Dos 95 casos contabilizados, 94 falharam na revisão visual e um sofreu interrupção. Cinco permanecem pendentes. A rodada original já não alcança o mínimo de 85 aprovações. Resultados das variantes de desenvolvimento ficam separados da contagem original.
+
+### Cor de reserva e contornos
+
+O comando `python scripts/beta_eight_projection.py --transfer` mede [dez controles de desenvolvimento](experimentos/parallel-transfer.json) no Godot. O ensaio usa o primeiro nível de detalhe sem luz adicional e inclui candidatos que o estúdio pode rejeitar. A máscara de transparência coincide nas quatro versões de cada vista. A cor de reserva RGB (165, 107, 56) apareceu em 1.779.429 amostras de superfície do original. Todas coincidiam com lacunas registradas. A máscara evita atribuir o problema a elementos realmente marrons. O livro tinha 177.184 amostras e o robô, 163.729. Ambas as alternativas de preenchimento eliminaram essa cor exata nos dez casos.
+
+O relatório conserva as medidas contra a renderização inicial e acrescenta `input_brightness`, com o mesmo fator de brilho de 0,85 da montagem da prancha antes da composição em branco. O cálculo mantém a resolução e o alfa da renderização para isolar esse fator. A tabela apresenta médias das 80 vistas. Valores menores indicam maior proximidade com a referência.
+
+| Pintura | Erro RGB inicial | Erro RGB com brilho da entrada | Divergência de contornos com brilho da entrada |
+|---|---:|---:|---:|
+| Original | 34,44 | 22,56 | 54,58% |
+| Projeção paralela em oito vistas | 26,95 | 13,79 | 45,46% |
+| Projeção paralela com difusão | 26,79 | 13,61 | 45,44% |
+| Projeção paralela com vizinho na superfície | 26,79 | 13,62 | 45,41% |
+
+As duas formas de preenchimento partem das mesmas observações e alcançam as mesmas lacunas. A maior redução de erro ocorre na reprojeção. O vizinho segue faces conectadas da mesma peça com penalização nas dobras e não apresentou vantagem consistente sobre a difusão. A opção do estúdio continua usando difusão.
+
+Com brilho equivalente, a difusão reduziu o erro de cor em 80 vistas e a divergência de contornos em 63. Somente robô, tubarão e bárbaro melhoraram nos dois indicadores em todos os ângulos. Houve piora de contornos nas seguintes 17 vistas.
+
+| Modelo | Vistas com perda |
+|---|---|
+| Livro | Duas diagonais frontais |
+| Táxi | Traseira |
+| SUV e nave | Frente e traseira de cada modelo |
+| Baleia | Duas diagonais frontais, dois perfis, traseira e diagonal traseira direita |
+| Rádio | Diagonal frontal esquerda |
+| Criatura verde | Frente, diagonal traseira direita e diagonal frontal direita |
+
+A revisão do [personagem com besta](experimentos/beta-96-96.json) registrou falhas nos olhos e ausência do movimento pedido. A [aranha](experimentos/beta-97-97.json) apresentou união de patas e áreas marrons. O lote original soma 96 revisões visuais reprovadas, uma interrupção e três pendências. Os ensaios de preenchimento não alteram as notas.

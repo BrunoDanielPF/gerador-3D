@@ -1,0 +1,78 @@
+{
+  "kaykit__Rogue": {
+    "result": {
+      "id": "kaykit__Rogue",
+      "stage": "missing-motion",
+      "technical": false,
+      "seconds": 192.0,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "50829c69852e58e7c86e3ca99e2eea1d5a48e3e88d9cd016fb1824ec31ca3c93",
+      "godot": true,
+      "motion": false,
+      "elapsed": 199.9
+    },
+    "review": {
+      "model_sha256": "50829c69852e58e7c86e3ca99e2eea1d5a48e3e88d9cd016fb1824ec31ca3c93",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        }
+      },
+      "notes": "A pose e a capa permanecem reconhecíveis. A cabeça, as armas e as pernas têm áreas marrons. Os olhos se fragmentam na diagonal frontal esquerda. Faltou a animação solicitada."
+    }
+  }
+}

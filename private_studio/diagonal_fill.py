@@ -38,7 +38,9 @@ def parallel_cameras(mesh, job):
     return result
 
 
-def project(mesh, cameras, conflicts, *, spread=False):
+def project(mesh, cameras, conflicts, *, spread=False, compare_transport=False):
+    if compare_transport and not spread:
+        raise ValueError("Comparison requires diffusion")
     names = list(cameras)
     if (
         len(names) != 8
@@ -91,9 +93,40 @@ def project(mesh, cameras, conflicts, *, spread=False):
         from .paint import diffuse
 
         ids = np.rint(norm[surface, 3] - 1).astype(int)
+        if compare_transport:
+            from .surface_owner import transport
+            from .paint import unsupported_prior
+
+            absent = ~sampler.last_observed
+            owned, reached = transport(
+                mesh, ids, points, colors, sampler.last_observed, absent
+            )
+            tex[surface] = owned
+            variants["transport"] = Image.fromarray(tex[tuple(nearest)][::-1])
+            stats["unreachable"] = int((absent & ~reached).sum())
+            stats["unsupported"] = unsupported_prior(
+                {k: np.asarray(v[0]) for k, v in cameras.items()}
+            )
+            for method, pixels in (("original", old[surface]), ("transport", owned)):
+                matches = np.all(pixels == FALLBACK, axis=1)
+                stats[method + "_prior"] = int(matches.sum())
+                stats[method + "_missing_prior"] = int(
+                    (
+                        matches
+                        & missing[surface]
+                        & ~protected[surface]
+                        & ~seen[surface]
+                    ).sum()
+                )
         values, linked = diffuse(mesh, ids, colors.astype(float), sampler.last_observed)
         use = linked & ~sampler.last_observed
         colors[use] = np.rint(values[use]).clip(0, 255).astype(np.uint8)
+        if compare_transport:
+            stats["spread_prior"] = int(np.all(colors == FALLBACK, axis=1).sum())
+            if not np.array_equal(
+                colors[~absent], owned[~absent]
+            ) or not np.array_equal(reached, use):
+                raise ValueError("Inconsistent surface controls")
         tex[surface] = colors
         variants["spread"] = Image.fromarray(tex[tuple(nearest)][::-1])
         stats["unlinked"] = int((~sampler.last_observed & ~linked).sum())

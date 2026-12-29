@@ -1,0 +1,70 @@
+{
+  "easyenemy__Spider": {
+    "result": {
+      "id": "easyenemy__Spider",
+      "stage": "review",
+      "technical": true,
+      "seconds": 185.0,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "fa270aff9541cb003c31e4cfa666b701e8325cb86389384016a5d173738450fe",
+      "godot": true,
+      "motion": false,
+      "elapsed": 192.9
+    },
+    "review": {
+      "model_sha256": "fa270aff9541cb003c31e4cfa666b701e8325cb86389384016a5d173738450fe",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Os olhos vermelhos e as pontas das patas permanecem reconhecíveis na frente. Faixas marrons atravessam as pernas e o abdômen. Algumas patas se unem nas diagonais dianteiras e no perfil direito."
+    }
+  }
+}
