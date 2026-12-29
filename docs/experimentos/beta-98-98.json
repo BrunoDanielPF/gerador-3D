@@ -1,0 +1,70 @@
+{
+  "animatedtanks__Tank3": {
+    "result": {
+      "id": "animatedtanks__Tank3",
+      "stage": "review",
+      "technical": true,
+      "seconds": 178.3,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "2a5b41df535861fb716a053212d0f621ec07e755ad938858c549c8e1da9c3d13",
+      "godot": true,
+      "motion": false,
+      "elapsed": 186.4
+    },
+    "review": {
+      "model_sha256": "2a5b41df535861fb716a053212d0f621ec07e755ad938858c549c8e1da9c3d13",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "A primeira vista mostra o perfil do tanque e o GLB segue a prancha. Manchas marrons atravessam torre, canhão e esteiras. Sulcos se interrompem e a torre excede a proporção de referência nas vistas axiais."
+    }
+  }
+}

@@ -1,5 +1,22 @@
 # Validação independente · conjunto v1
 
+## Resultado final da primeira rodada
+
+**0 de 100 aprovações completas.** A meta de 85 permanece pendente. Os 99 GLBs avaliados abriram no Godot e foram revisados em oito vistas cada. Uma interrupção na categoria de animais conta como falha técnica. O conjunto passa a ser controle de desenvolvimento. A confirmação dos ajustes exige uma nova amostra inédita e critérios fixados antes da execução.
+
+| Categoria | Avaliados | Falhas de pintura | Perda de detalhes | Falhas de forma | Movimento reprovado entre os solicitados |
+|---|---:|---:|---:|---:|---:|
+| Humanos | 20 | 20 | 20 | 5 | 20 de 20 |
+| Animais | 19 | 19 | 18 | 9 | — |
+| Veículos | 20 | 20 | 20 | 9 | 6 de 8 |
+| Objetos | 20 | 20 | 19 | 10 | — |
+| Criaturas | 20 | 20 | 20 | 11 | — |
+| Total | 99 | 99 | 97 | 44 | 26 de 28 |
+
+Os motivos podem se sobrepor. Dois veículos também falharam no critério de orientação e escala. Dos 28 pedidos de movimento, 24 ficaram sem clipe e dois falharam na inspeção do movimento. As últimas revisões cobrem [tanque](experimentos/beta-98-98.json), [escudo](experimentos/beta-99-99.json) e [robô](experimentos/beta-100-100.json). O comando `python scripts/beta_breakdown.py --verify-local` confere assinaturas de entrada, pedidos, modelos, cópias enviadas ao Godot, existência dos comparativos e correspondência das decisões locais com as publicadas. A [contagem por critério](experimentos/review-counts.json) pode ser recalculada sem os arquivos privados omitindo a opção.
+
+## Protocolo
+
 O [manifesto](beta-v1.json) fixa os arquivos de origem, as assinaturas das pranchas, a versão do código Python de geração e as opções por caso. O registro inicial antecede a primeira inferência e está no commit `10f965b`. A meta é aprovar pelo menos 85 casos no conjunto completo de 100. A coleção abaixo apresenta as **entradas** em vista oblíqua.
 
 ![Referências agrupadas em duas linhas por categoria](images/amostra-beta.png)
@@ -953,3 +970,19 @@ Com brilho equivalente, a difusão reduziu o erro de cor em 80 vistas e a diverg
 | Criatura verde | Frente, diagonal traseira direita e diagonal frontal direita |
 
 A revisão do [personagem com besta](experimentos/beta-96-96.json) registrou falhas nos olhos e ausência do movimento pedido. A [aranha](experimentos/beta-97-97.json) apresentou união de patas e áreas marrons. O lote original soma 96 revisões visuais reprovadas, uma interrupção e três pendências. Os ensaios de preenchimento não alteram as notas.
+
+### Ajuste das proporções antes da pintura
+
+O [registro local de bordas](experimentos/boundary-fit.json) busca correspondência entre as normais das silhuetas em uma faixa de 18 pixels. Nos dez modelos, recuperou cinco vistas e introduziu duas perdas de contorno em relação ao original. O [seletor com recortes da entrada](experimentos/boundary-choice.json) rejeitou os dez candidatos. Os recortes são centralizados e redimensionados separadamente. Na baleia a largura frontal renderizada excedia a da referência em 37% e o comprimento de perfil era 10% menor. Ajustar a pintura ao limite da malha não corrige essa diferença de proporções.
+
+O teste seguinte estima as escalas relativas de largura e altura com a profundidade fixa, minimizando o erro logarítmico entre razões de largura e altura das oito vistas. O modelo mantém a maior dimensão e a altura da base. A primeira variante corrige as normais e mantém a textura byte a byte no nível dos pixels, índices e coordenadas UV. A segunda refaz a projeção nas novas proporções. O Godot renderiza as cópias estáticas com o mesmo enquadramento. A interseção sobre união mede a silhueta completa. Cor e contornos usam a região interior comum aos dois modelos e à referência com brilho da prancha, o que muda a área de medição em relação ao ensaio anterior.
+
+| Método | Sobreposição | Erro RGB | Divergência de contornos |
+|---|---:|---:|---:|
+| Difusão nas proporções anteriores | 82,28% | 13,55 | 45,50% |
+| [Escala com textura preservada](experimentos/aspect-fit.json) | 88,87% | 14,02 | 41,91% |
+| [Escala seguida de repintura](experimentos/aspect-repaint.json) | 88,87% | 10,79 | 30,66% |
+
+O último método melhorou a silhueta em 69 das 80 vistas, a cor em 68 e os contornos em 75. As médias dos três indicadores melhoraram nos dez modelos. A comparação visual seleciona para cada objeto o ângulo de menor sobreposição inicial. Ainda existem letras cortadas, deformações de olhos e pneus. A escala da largura atingiu o limite de busca na baleia e no tubarão. O ensaio se restringe ao nível principal estático. A integração exige avaliar as perdas por vista, preservar articulações e círculos das rodas e conferir os níveis reduzidos.
+
+Reprodução com `python scripts/beta_eight_projection.py --transfer`, `python scripts/beta_boundary_fit.py`, `python scripts/beta_boundary_choice.py`, `python scripts/beta_aspect_fit.py` e `python scripts/beta_aspect_fit.py --repaint`. A comparação de bordas exige a mesma versão das renderizações de controle.

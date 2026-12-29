@@ -1,0 +1,70 @@
+{
+  "animatedmech__Stan": {
+    "result": {
+      "id": "animatedmech__Stan",
+      "stage": "review",
+      "technical": true,
+      "seconds": 172.0,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "e94698315337ee27981aa33b790d4d274db6e20304e363a2247c28def72f5f12",
+      "godot": true,
+      "motion": false,
+      "elapsed": 179.1
+    },
+    "review": {
+      "model_sha256": "e94698315337ee27981aa33b790d4d274db6e20304e363a2247c28def72f5f12",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Os braços e as pernas mantêm a pose geral. A cabeça e a lente se fragmentam na frente. Regiões marrons ocupam o topo, as mãos e as pontas das pernas. O quadril perde a forma nos perfis."
+    }
+  }
+}

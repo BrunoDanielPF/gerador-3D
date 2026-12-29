@@ -44,6 +44,47 @@ def summarize(cases, reviews):
     return stats
 
 
+def verify_local(cases, records, failed):
+    from scripts.beta_manifest import HOME, sha
+    from scripts.beta_review import read
+
+    if (
+        len(cases) != 100
+        or set(records) != set(cases) - failed
+        or any(n != 20 for n in Counter(r["category"] for r in cases.values()).values())
+    ):
+        raise ValueError("Incomplete first-attempt evidence")
+    for key, case in cases.items():
+        job = HOME / "jobs" / key
+        if (
+            sha(job / "source.png") != case["sheet_sha256"]
+            or read(job / "request.json") != case["request"]
+        ):
+            raise ValueError(f"Source changed for {key}")
+        if key in failed:
+            continue
+        record = records[key]
+        result = record["result"]
+        if (
+            not result.get("godot")
+            or result != read(job / "result.json")
+            or record["review"] != read(job / "review.json")
+            or sha(job / "model.glb") != result["model_sha256"]
+            or sha(HOME / "review" / "source" / (key + ".glb"))
+            != result["model_sha256"]
+            or not (job / "comparison.png").is_file()
+        ):
+            raise ValueError(f"Inconsistent local evidence for {key}")
+    print(
+        len(cases),
+        "inputs,",
+        len(records),
+        "Godot models,",
+        len(failed),
+        "interruptions",
+    )
+
+
 def main():
     folder = ROOT / "docs/experimentos"
     records = {}
@@ -58,6 +99,8 @@ def main():
     }
     history = interruptions()
     failed = {key for key, case in cases.items() if first_attempt(case, None, history)}
+    if "--verify-local" in sys.argv:
+        verify_local(cases, records, failed)
     stats = summarize(
         cases, {key: record for key, record in records.items() if key not in failed}
     )

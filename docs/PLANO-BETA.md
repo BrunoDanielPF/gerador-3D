@@ -16,6 +16,7 @@ A meta cobre as fases 1 a 3. O serviço continua local. A abertura para usuário
 - [x] [Reavaliar a orientação antes da pintura do mestre e da criação dos eixos](VALIDACAO-BETA.md#orientação-do-mestre-e-eixos). Conferir o movimento após nova segmentação. O ensaio da ambulância reprovou em silhueta frontal e pintura traseira.
 - [ ] Recuperar os detalhes frontais e traseiros após corrigir a orientação, com controle por câmera. Separar a roda inteira do para-lama e verificar o colisor em contato com o piso.
 - [x] [Testar a articulação de uma mecha traseira junto à cabeça](VALIDACAO-BETA.md#cabelo-e-movimento-da-cabeça). Medir o contato com o tronco e a fidelidade em repouso nos três níveis.
+- [ ] Validar o [ajuste de proporções antes da repintura](VALIDACAO-BETA.md#ajuste-das-proporções-antes-da-pintura) nos níveis reduzidos e nas peças móveis, com proteção de olhos, letras e rodas por vista.
 - [ ] Validar em mais personagens com cabelo longo e acessórios antes de incorporar o recorte ao fluxo principal. Evitar transferência de cor entre roupa, pele e cabelo.
 - [x] [Avaliar excedentes de volume por silhuetas opostas e diagonais](VALIDACAO-BETA.md#correção-experimental-de-volumes-e-projeção-ortográfica) e conferir a projeção ortográfica no Godot.
 - [x] [Testar o preenchimento de aberturas entre peças finas](VALIDACAO-BETA.md#pintura-entre-peças-finas) e disponibilizar comparação opcional no estúdio privado com controle de cor por nível.
@@ -63,7 +64,7 @@ O controle mede o aumento do erro absoluto de cor, da fração de contornos desa
 
 - [x] [Conjunto v1](VALIDACAO-BETA.md). Fixar antes da execução um conjunto de 100 pranchas inéditas autorizadas. Reservar 20 para cada categoria de humanos, animais, veículos, objetos e criaturas. Registrar origem, licença, identificador e assinatura de cada arquivo. Excluir variações do mesmo desenho e materiais usados no desenvolvimento.
 - [x] Congelar versão e parâmetros. Registrar falhas de geração no denominador e separar resultados por categoria. Impedir a escolha manual da melhor tentativa.
-- [ ] Avaliar cada saída nas oito vistas, registrando aprovação ou reprovação para cada critério abaixo. Conservar as evidências e verificar a abertura do GLB no Godot.
+- [x] [Rodada v1 concluída](VALIDACAO-BETA.md#resultado-final-da-primeira-rodada). Avaliar cada saída nas oito vistas, registrando aprovação ou reprovação para cada critério abaixo. Conservar as evidências e verificar a abertura do GLB no Godot.
 - [ ] Alcançar pelo menos 85 aprovações em 100. Após ajustes orientados pelos resultados, classificar o conjunto como controle de desenvolvimento e usar outra amostra inédita para confirmar generalização.
 
 ### Critérios prévios de aceitação
