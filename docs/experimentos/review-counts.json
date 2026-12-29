@@ -1,14 +1,14 @@
 {
   "all": {
-    "details": 80,
-    "failed": 82,
+    "details": 81,
+    "failed": 83,
     "missing_motion": 21,
     "motion": 23,
     "motion_requested": 25,
     "only_paint": 1,
-    "orientation_scale": 1,
-    "paint": 82,
-    "reviewed": 82,
+    "orientation_scale": 2,
+    "paint": 83,
+    "reviewed": 83,
     "shape": 39
   },
   "animais": {
@@ -50,14 +50,14 @@
     "shape": 9
   },
   "veiculos": {
-    "details": 16,
-    "failed": 16,
+    "details": 17,
+    "failed": 17,
     "missing_motion": 4,
     "motion": 6,
     "motion_requested": 8,
-    "orientation_scale": 1,
-    "paint": 16,
-    "reviewed": 16,
+    "orientation_scale": 2,
+    "paint": 17,
+    "reviewed": 17,
     "shape": 8
   }
 }

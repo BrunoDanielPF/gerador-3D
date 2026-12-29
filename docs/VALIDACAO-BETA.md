@@ -784,3 +784,22 @@ Reprodução com os controles de `paint-packs` e os scripts `scripts/beta_paint_
 Na rodada original, a [criatura verde e o bárbaro](experimentos/beta-80-81.json) apresentaram contornos oculares fragmentados e manchas na cabeça. O bárbaro ficou sem animação. Foram avaliadas 81 referências, com 81 reprovações em pintura.
 
 A [baleia](experimentos/beta-82-82.json) preservou a cauda e a barbatana dorsal. Faixas marrons no dorso e nas nadadeiras e alterações de forma nas diagonais traseiras impediram a aprovação. Na geração original, 82 de 100 referências avaliadas, com 82 falhas de pintura, 80 de detalhes e 39 de forma. Os critérios podem falhar simultaneamente.
+
+### Transporte de cor pela superfície
+
+O ensaio compara o GLB principal original, a difusão com amostras confirmadas e o transporte sem média de cores. O transporte escolhe uma face observada pelo caminho mais curto na malha, com custo maior em dobras. Na face escolhida usa o ponto observado mais próximo. A busca respeita os identificadores de peça existentes e evita componentes desconectados. A ausência de identificadores ainda permite atravessar uma fronteira de material na mesma peça.
+
+Médias das oito câmeras do Godot. Cada célula apresenta o erro absoluto RGB e o percentual de desacordo dos contornos. Valores menores indicam maior aproximação da referência.
+
+| Modelo | Original | Difusão | Transporte |
+|---|---|---|---|
+| Baleia | 28,05 / 58,45% | 26,97 / 61,77% | 27,16 / 62,09% |
+| Tubarão | 31,01 / 56,15% | 29,39 / 56,32% | 29,36 / 56,28% |
+| Nave 2 | 42,83 / 42,42% | 37,85 / 41,08% | 36,83 / 41,83% |
+| Rádio | 19,97 / 67,76% | 19,01 / 69,97% | 19,06 / 70,50% |
+| Criatura verde | 36,86 / 78,20% | 35,64 / 79,05% | 35,77 / 79,91% |
+| Bárbaro | 31,24 / 36,04% | 30,64 / 34,43% | 30,46 / 34,26% |
+
+Os dois métodos preencheram todas as lacunas de marrom exato identificadas na superfície desses seis controles. Persistem falhas em contornos, rostos e áreas já projetadas. O transporte segue experimental, desligado no estúdio. A medição cobre apenas o nível principal. Reprodução com python scripts/beta_surface_owner.py e [medições por vista](experimentos/surface-owner.json). Painel local em data/experiments/surface-owner/phone.png.
+
+Na rodada original, a [nave 3](experimentos/beta-83-83.json) apresentou orientação invertida e grandes áreas marrons. O extremo estreito da fuselagem ocupa 0,14 de largura próximo de −Z e aparece à direita no perfil esquerdo. A câmera frontal está em +Z. Até a avaliação 83, todos os modelos reprovaram em pintura, 81 em detalhes, 39 em forma e dois em orientação ou escala.

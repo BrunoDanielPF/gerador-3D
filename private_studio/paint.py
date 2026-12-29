@@ -190,6 +190,7 @@ def proposals(
     palette=False,
     patterns=False,
     residual=False,
+    transport=False,
 ):
     mesh = load_paint_mesh(folder / (stem + ".glb"))
     tex = np.asarray(mesh.visual.material.baseColorTexture.convert("RGB"))[::-1].copy()
@@ -246,6 +247,14 @@ def proposals(
         votes=texture(repair, accepted),
         anchored=texture(anchored, more | accepted),
     )
+    if transport:
+        from .surface_owner import transport as carry
+
+        extra = soft_gaps(tex, missing, protected)
+        candidate, linked = carry(
+            mesh, ids, pos[surface, :3], rgb, observed, target | extra[surface]
+        )
+        variants["transport"] = texture(candidate, linked, extra)
     if residual:
         from .residual import repair as recover_residual
 

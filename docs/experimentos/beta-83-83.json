@@ -1,0 +1,70 @@
+{
+  "spaceships__Spaceship3": {
+    "result": {
+      "id": "spaceships__Spaceship3",
+      "stage": "review",
+      "technical": true,
+      "seconds": 198.7,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "f058700061b686b74e95ddda32920beb0ce717e8e8069aafbaa70325981f1182",
+      "godot": true,
+      "motion": false,
+      "elapsed": 208.1
+    },
+    "review": {
+      "model_sha256": "f058700061b686b74e95ddda32920beb0ce717e8e8069aafbaa70325981f1182",
+      "views": {
+        "front": {
+          "orientation_scale": false,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": false,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": false,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": false,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": false,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": false,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": false,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": false,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "A ponta estreita ficou voltada para -Z, oposta à câmera frontal +Z. O nariz aponta para a direita no perfil esquerdo. A cabine e as asas perdem detalhes sob grandes áreas marrons."
+    }
+  }
+}
