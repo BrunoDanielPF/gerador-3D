@@ -341,6 +341,8 @@ def build(home=HOME, *, run_queue=True):
             )
             if (folder / "paint" / "godot-asset.zip").is_file():
                 job["paint_available"] = True
+                if (folder / "openings" / "godot-asset.zip").is_file():
+                    job["openings_available"] = True
             try:
                 heading = json.loads(
                     (folder / "heading-check.json").read_text(encoding="utf8")

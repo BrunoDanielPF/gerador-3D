@@ -6,6 +6,19 @@ import vm from 'node:vm';
 const source=readFileSync(new URL('../web/model.js',import.meta.url),'utf8').replace(/^import .*;\r?$/gm,'');
 const state=new Map();
 
+test('experimental openings are opt-in and restricted to the selected project', async()=>{
+  const run=(p,active=true)=>vm.runInContext(`paintResult({id:'A',url:'/models/A',paint_available:true,openings_available:${active},metadata:{}})`,p.context);
+  const first=await page('http://localhost:8766/?model=A');
+  assert.equal((await run(first)).url,'/models/A');
+  const trial=await page(first.el('openings-link').href);
+  assert.equal((await run(trial)).url,'/models/A/openings');
+  assert.match(trial.el('paint-label').textContent,/experimental/);
+  assert.equal(trial.el('paint-link').href,'http://localhost:8766/?model=A');
+  assert.equal((await run(await page(trial.el('openings-link').href))).url,'/models/A/paint');
+  assert.equal((await run(trial,false)).url,'/models/A');
+  assert.equal((await run(await page('http://localhost:8766/?model=B&paint=openings'))).url,'/models/A');
+});
+
 test('alternate paint requires an explicit choice confined to one project',async()=>{
   state.clear();
   const run=p=>vm.runInContext("paintResult({id:'A',url:'/models/A',paint_available:true,metadata:{}})",p.context);

@@ -305,3 +305,35 @@ python scripts/beta_axles.py
 python scripts/beta_trailing.py
 python scripts/beta_motion_phone.py
 ```
+
+## Inspeção dos casos 35 a 37
+
+O [ciclope, a personagem de regata e o apatossauro](experimentos/beta-35-37.json) reprovaram em pintura. O olho central do ciclope ficou dividido. A personagem teve o braço projetado no perfil e ficou sem o clipe solicitado. O dinossauro apresentou marrom na parte inferior do pescoço, nas pernas e na cauda. As primeiras 37 saídas originais avaliadas não alcançaram aprovação visual.
+
+## Pintura entre peças finas
+
+A comparação usa dez casos já avaliados, dois por categoria, com oito câmeras no Godot. Cada versão mantém a transparência do original. As medidas usam o nível principal. A fração de cor divergente considera somente o interior comum às silhuetas onde a variação na referência é inferior a 35 por canal numa janela de 7 × 7 pixels. Conta diferenças acima de 55 em algum canal. Esse indicador também responde a sombras e desalinhamento geométrico.
+
+| Estratégia | Erro médio RGB | Contornos desalinhados | Cor divergente em regiões uniformes |
+|---|---:|---:|---:|
+| Original | 39,00 | 51,97% | 17,66% |
+| Preenchimento anterior | 34,62 | 49,08% | 12,21% |
+| Correspondência de contornos | 34,29 | 48,35% | 11,74% |
+
+A correspondência ajusta a posição dentro de faixas finas da silhueta e procura cores compatíveis em pelo menos duas vistas. Reduziu o erro de cor em 58 das 80 vistas e piorou em 22. Melhorou os contornos em 61 e piorou em 19. Nenhum dos dez casos passou nos critérios automáticos de promoção. O método continua restrito ao ensaio. [Dados por imagem](experimentos/material-strips.json).
+
+### Separação do fundo na bicicleta
+
+A comparação isolou duas causas. O primeiro preenchimento ignorava pontos que diferiam ligeiramente do marrom padrão. A projeção também usava branco entre os tubos como se fosse uma cor do objeto. A ampliação da máscara recuperou 85.336 pontos adicionais da superfície principal. A exclusão de 68.694 pixels de referência em seis vistas reduziu a transferência de branco. As máscaras das imagens de entrada permaneceram intactas.
+
+| Bicicleta no Godot | Erro médio RGB | Contornos desalinhados |
+|---|---:|---:|
+| Preenchimento anterior | 42,89 | 27,19% |
+| Máscara ampliada | 39,43 | 31,86% |
+| Máscara ampliada e exclusão de fundo | 32,37 | 35,42% |
+
+O ganho de cor veio acompanhado de piora dos contornos. As áreas brancas da zebra e da vaca também acionaram a hipótese de abertura, com efeito inferior a 0,001 no erro médio de cor de cada animal em relação à alternativa anterior. A quantidade de pontos recuperados nesses dois controles ficou abaixo do mínimo para disponibilizar a versão. Dados da [máscara](experimentos/palette.json) e da [exclusão de fundo](experimentos/openings.json). Cada par contém a alternativa anterior e o ensaio, na ordem erro de cor, fração de contornos desalinhados, contagem de cores divergentes e tamanho da região uniforme.
+
+O estúdio oferece a versão de aberturas apenas para comparação explícita em projetos elegíveis. Na bicicleta, a avaliação interna do gerador, com câmeras diferentes das do Godot, mediu redução do erro de cor de 45,24 para 31,97 no nível principal, de 44,80 para 41,02 no intermediário e de 45,48 para 42,36 no menor. O [pacote](experimentos/openings-package.json) passou na leitura dos três níveis no Godot e na comparação dos GLBs com o ZIP. A pintura não passou na aprovação automática.
+
+Para reproduzir com os modelos locais da rodada, executar `python scripts/beta_material_strips.py` e depois `python scripts/beta_palette.py`. As pranchas ficam em `data/experiments/material-strips/comparison.png` e `data/experiments/openings-v1/publictransport__Bicycle/comparison.png`.

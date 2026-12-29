@@ -152,6 +152,10 @@ def generate():
 
         if build_variant(folder, notify):
             atomic_job_json(marker, dict(state="ready"))
+            try:
+                build_variant(folder, notify, openings=True)
+            except Exception:
+                read_verified_export(folder / "paint")
         else:
             atomic_job_json(marker, dict(state="unchanged"))
     except Exception:

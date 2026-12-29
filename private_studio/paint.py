@@ -16,6 +16,25 @@ from app.texturing import rasterize_uv, SurfaceRenderer
 FALLBACK = np.array([165, 107, 56])
 
 
+def unsupported_prior(refs):
+    """Reject broadening the gap mask if a source could contain the prior."""
+    if set(refs) != set(ANGLES):
+        return False
+    for ref in refs.values():
+        visible = ref[:, :, 3] > 200
+        if (
+            not visible.any()
+            or (np.abs(ref[visible, :3].astype(np.int16) - FALLBACK).max(1) <= 24).any()
+        ):
+            return False
+    return True
+
+
+def soft_gaps(tex, missing, protected):
+    delta = np.abs(tex.astype(np.int16) - FALLBACK).max(2)
+    return missing & ~protected & (delta > 0) & (delta <= 8)
+
+
 def sharp_edges(texture, faces, seen, gaps):
     """Count strong transitions within a triangle. Ignore unknowns and atlas cuts."""
     design = seams = 0
@@ -162,7 +181,7 @@ def diffuse(mesh, ids, rgb, observed):
     return result, fill
 
 
-def proposals(folder, stem, *, visibility=False):
+def proposals(folder, stem, *, visibility=False, materials=False, palette=False):
     mesh = load_paint_mesh(folder / (stem + ".glb"))
     tex = np.asarray(mesh.visual.material.baseColorTexture.convert("RGB"))[::-1].copy()
     with Image.open(folder / "diagnostics" / (stem + "-conflicts.png")) as im:
@@ -186,19 +205,20 @@ def proposals(folder, stem, *, visibility=False):
         return None, None
     dist, nearest = distance_transform_edt(~surface, return_indices=True)
 
-    def texture(colors, changed):
+    def texture(colors, changed, extra=None):
         image = tex.copy()
+        allowed = target if extra is None else target | extra[surface]
         change = np.zeros_like(surface)
-        change[surface] = changed & target
-        image[change] = np.rint(colors[changed & target]).clip(0, 255).astype("uint8")
+        change[surface] = changed & allowed
+        image[change] = np.rint(colors[changed & allowed]).clip(0, 255).astype("uint8")
         gutter = (
             (~surface)
             & (dist <= 8)
             & change[tuple(nearest)]
-            & np.all(image == FALLBACK, axis=2)
+            & (np.all(image == FALLBACK, axis=2) | (False if extra is None else extra))
         )
         image[gutter] = image[nearest[0, gutter], nearest[1, gutter]]
-        if not np.array_equal(image[surface][~target], rgb[~target]):
+        if not np.array_equal(image[surface][~allowed], rgb[~allowed]):
             raise ValueError("Changed confirmed paint")
         return Image.fromarray(image[::-1])
 
@@ -230,6 +250,38 @@ def proposals(folder, stem, *, visibility=False):
         variants["visible"] = texture(evidence, matched)
         guided, rest = diffuse(mesh, ids, evidence, observed | matched)
         variants["guided"] = texture(guided, matched | rest)
+    if materials:
+        from .material_fill import recover
+
+        values, use = recover(
+            mesh, folder, pos[surface, :3][target], norm[surface, :3][target]
+        )
+        voted = repair.copy()
+        mask = np.zeros_like(target)
+        mask[target] = use
+        voted[mask] = values[use]
+        guided, filled = diffuse(mesh, ids, voted, observed | accepted | mask)
+        variants["materials"] = texture(guided, filled | accepted | mask)
+    if palette:
+        extra = soft_gaps(tex, missing, protected)
+        if not unsupported_prior(refs):
+            extra[:] = False
+        variants["palette"] = texture(anchored, more | accepted, extra)
+        from .material_fill import openings
+
+        clean, removed = openings(mesh, folder, refs)
+        variants["openings"] = variants["palette"]
+        if sum(removed.values()):
+            corrected, valid = supported(
+                mesh,
+                clean,
+                pos[surface, :3],
+                norm[surface, :3],
+                target | extra[surface],
+                base,
+            )
+            spread, joined = diffuse(mesh, ids, corrected, observed | valid)
+            variants["openings"] = texture(spread, joined | valid, extra)
     scores = assess(mesh, refs, variants, {}, {})
     selected = select_repair(scores)
     face_map = np.full(surface.shape, -1, dtype=np.int32)
@@ -239,6 +291,7 @@ def proposals(folder, stem, *, visibility=False):
     stats = dict(
         strong_transitions=sharp_edges(tex, face_map, seen & ~protected, holes),
         selected=selected,
+        near_prior=int(soft_gaps(tex, missing, protected)[surface].sum()),
         gaps=int(target.sum()),
         observed=int(observed.sum()),
         protected=int(protected.sum()),
@@ -252,4 +305,8 @@ def proposals(folder, stem, *, visibility=False):
         },
         scores={name: a.tolist() for name, a in scores.items()},
     )
+    if palette:
+        stats["openings"] = removed
+        stats["extra_surface"] = int(extra[surface].sum())
+        stats["extra_filled"] = int((extra[surface] & (more | accepted)).sum())
     return stats, variants

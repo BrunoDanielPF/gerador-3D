@@ -158,10 +158,12 @@ async function paintResult(job){
   if(choice)choice.hidden=true;
   if(choice && job.paint_available){
     const link=new URL(location.href);
-    const alternate=link.searchParams.get('model')===job.id && link.searchParams.get('paint')==='filled';
+    const requested=link.searchParams.get('model')===job.id ? link.searchParams.get('paint') : null;
+    const openings=job.openings_available && requested==='openings';
+    const alternate=requested==='filled' || openings;
     link.searchParams.set('model',job.id);
     if(alternate){
-      const url=job.url+'/paint';
+      const url=job.url+(openings?'/openings':'/paint');
       const metadata=await api(url+'/metadata.json');
       job={...job,url,metadata};
       link.searchParams.delete('paint');
@@ -173,6 +175,19 @@ async function paintResult(job){
       : 'Há uma segunda pintura para comparar. A malha e os movimentos são os mesmos.';
     $('paint-link').href=link.href;
     $('paint-link').textContent=alternate?'Voltar à original':'Ver pintura alternativa';
+    const trial=$('openings-link');
+    trial.hidden=!job.openings_available;
+    if(job.openings_available){
+      link.searchParams.set('paint',openings?'filled':'openings');
+      trial.href=link.href;
+      trial.textContent=openings?'Ver pintura alternativa':'Testar pintura dos vãos';
+      if(openings){
+        $('paint-label').textContent='Pintura dos vãos · experimental';
+        $('paint-note').textContent='O preenchimento ignora áreas brancas em possíveis aberturas. Confira as bordas de peças finas antes de baixar.';
+      }else if(!alternate){
+        $('paint-note').textContent='Compare duas pinturas com a mesma malha e os mesmos movimentos. O teste dos vãos pode perder detalhes das bordas.';
+      }
+    }
     choice.hidden=false;
   }
   return job;

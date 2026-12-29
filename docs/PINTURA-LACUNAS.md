@@ -6,6 +6,14 @@ Aplicável à geração multivista para jogos com três níveis e diagnósticos 
 
 ![Referências e renderizações dos modelos principal e alternativo](images/beta-difusao.png)
 
+## Pintura dos vãos
+
+O estúdio privado oferece **Testar pintura dos vãos** como terceira versão experimental. O método compara a silhueta da malha com manchas brancas nas referências. Áreas com pelo menos 64 pixels e 70% de fundo estimado podem indicar aberturas. Somente a porção fora da silhueta expandida deixa de fornecer cor. A análise preserva os recortes originais.
+
+A máscara pode incluir pontos sem observação cuja cor difere em até oito unidades por canal do marrom de preenchimento. A ampliação fica bloqueada se houver uma cor próxima ao marrom em qualquer referência opaca. Esses limites evitam parte das trocas indevidas em objetos naturalmente marrons.
+
+A opção exige nos três níveis indícios de abertura em duas ou mais vistas, pelo menos mil pontos adicionais preenchidos e ao menos 1% da contagem de lacunas exatas. O erro médio de cor deve cair mais de uma unidade em relação à alternativa anterior e ficar abaixo do original. A disponibilidade desse teste não garante aprovação de contornos ou contraste. Confira as peças finas em vários ângulos antes de exportar. [Comparação na bicicleta](VALIDACAO-BETA.md#pintura-entre-peças-finas).
+
 ## Verificação de desenvolvimento
 
 Nove exportações selecionadas após a geração inicial, com oito vistas por modelo. As referências são renderizações de objetos 3D. Os resultados das variantes ficam fora da pontuação da validação independente. A tabela apresenta o erro médio de cor do nível principal. Valores menores indicam maior proximidade com as referências nas regiões avaliadas.

@@ -44,11 +44,35 @@ def update(source, stage, name, old, new):
         raise ValueError("Invalid variant")
 
 
-def build_variant(folder, notify=None):
+def opening_trial(stats, baseline):
+    if stats["extra_filled"] < max(1000, stats["gaps"] * 0.01):
+        return False
+    if sum(v > 0 for v in stats["openings"].values()) < 2:
+        return False
+    scores = stats["scores"]
+    check = np.asarray(scores["openings"])
+    control = np.asarray(scores[baseline])
+    if (
+        check.shape != (8, 3)
+        or control.shape != check.shape
+        or not np.isfinite([check, control]).all()
+    ):
+        return False
+    return bool(
+        check[:, 0].mean() + 1 < control[:, 0].mean()
+        and check[:, 0].mean() < np.mean(scores["original"], axis=0)[0]
+    )
+
+
+def build_variant(folder, notify=None, *, openings=False):
     folder = Path(folder)
-    destination = folder / "paint"
+    destination = folder / ("openings" if openings else "paint")
     if destination.exists():
         return False
+    if openings:
+        previous = read_verified_export(folder / "paint")["paint_variant"]["levels"]
+        if len(previous) != 3 or previous[0].get("near_prior", 0) < 1000:
+            return False
     meta = read_verified_export(folder)
     settings = meta.get("settings", {})
     if (
@@ -73,6 +97,8 @@ def build_variant(folder, notify=None):
             folder,
             stage,
             ignore=shutil.ignore_patterns(
+                "paint",
+                "openings",
                 "*.log",
                 "godot.ok",
                 "comparison.png",
@@ -88,7 +114,11 @@ def build_variant(folder, notify=None):
         for index, (level, stem) in enumerate(zip(levels, labels, strict=True)):
             if notify:
                 notify(index)
-            stats, variants = proposals(folder, stem)
+            stats, variants = (
+                proposals(folder, stem, palette=True)
+                if openings
+                else proposals(folder, stem)
+            )
             if not stats:
                 return False
             chosen = "anchored"
@@ -97,6 +127,10 @@ def build_variant(folder, notify=None):
                 >= np.mean(stats["scores"]["original"], axis=0)[0]
             ):
                 chosen = stats["selected"]
+            if openings:
+                if not opening_trial(stats, previous[index]["exported"]):
+                    return False
+                chosen = "openings"
             stats["exported"] = chosen
             stats["approved"] = stats["selected"] == chosen and chosen != "original"
             review.append(stats)
@@ -118,6 +152,7 @@ def build_variant(folder, notify=None):
         if review[0]["exported"] == "original":
             return False
         report = dict(
+            method="openings" if openings else "fill",
             approved=all(r["approved"] for r in review),
             levels=review,
             base_metrics="Before fill. Geometry, projections and motion diagnostics describe the original export.",

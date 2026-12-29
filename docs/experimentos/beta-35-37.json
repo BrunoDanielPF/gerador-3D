@@ -1,0 +1,214 @@
+{
+  "cutemonsters__Cyclops": {
+    "result": {
+      "id": "cutemonsters__Cyclops",
+      "stage": "review",
+      "technical": true,
+      "seconds": 249.2,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "e4b0a7c92330c6c068304c158f311377a2a06ae1c2fdc14a24bf58b01c189e1d",
+      "godot": true,
+      "motion": false,
+      "elapsed": 260.5
+    },
+    "review": {
+      "model_sha256": "e4b0a7c92330c6c068304c158f311377a2a06ae1c2fdc14a24bf58b01c189e1d",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Olho central dividido e boca fragmentada. Marrom nos chifres, na testa e na base."
+    }
+  },
+  "animatedwomen__Female_TankTop": {
+    "result": {
+      "id": "animatedwomen__Female_TankTop",
+      "stage": "missing-motion",
+      "technical": false,
+      "seconds": 194.6,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "75d5f0aa1565484ab699c6ae7074e9b02ca6ec808c3df6995b3e79c7d0d641df",
+      "godot": true,
+      "motion": false,
+      "elapsed": 203.7
+    },
+    "review": {
+      "model_sha256": "75d5f0aa1565484ab699c6ae7074e9b02ca6ec808c3df6995b3e79c7d0d641df",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true,
+          "motion": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        }
+      },
+      "notes": "Braços projetados no perfil, marrom nos cabelos e nas pernas. Falta o movimento solicitado."
+    }
+  },
+  "animateddinosaurs__Apatosaurus": {
+    "result": {
+      "id": "animateddinosaurs__Apatosaurus",
+      "stage": "review",
+      "technical": true,
+      "seconds": 183.8,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "7455f8a2e65271c182a409aead10c65a5de5d42ef4683b30aa30e90554a58643",
+      "godot": true,
+      "motion": false,
+      "elapsed": 191.6
+    },
+    "review": {
+      "model_sha256": "7455f8a2e65271c182a409aead10c65a5de5d42ef4683b30aa30e90554a58643",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Marrom na parte inferior do pescoço, pernas e cauda. Volume do tronco alargado na frente e atrás."
+    }
+  }
+}

@@ -20,6 +20,8 @@ Em novas gerações com oito vistas, o estúdio privado compara as silhuetas da 
 
 ## Perfis e inspeção de cor
 
+Em novas gerações multivista para jogos, o estúdio privado pode oferecer **Testar pintura dos vãos**. Essa opção experimental procura aberturas entre peças finas para evitar que o fundo branco contamine a textura. A prévia e o pacote para Godot acompanham a versão selecionada. A original permanece disponível. [Critérios e limitações da comparação](docs/PINTURA-LACUNAS.md#pintura-dos-vãos).
+
 No motor **Prancha 4 × 2**, os perfis **Personagem ou objeto** e **Veículo com personagem** preparam a próxima geração com 12 mil triângulos no nível principal, textura de 1024 px nos três níveis, escala de 2 m e solicitação de animações. O perfil de veículo ativa também a pintura lateral das rodas. A validação das peças determina se o pacote terá animação.
 
 A análise usa oito referências. A reconstrução inicial e a projeção principal utilizam frente, traseira e perfis. O botão **Cor original** exibe a textura sem as luzes de estúdio. As opções do formulário só alteram novas gerações. [Auditoria de fidelidade e limites](docs/AUDITORIA-PINTURA.md).
