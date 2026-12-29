@@ -661,3 +661,21 @@ O preenchimento ancorado preservou melhor os contornos nos três casos. A median
 ## Revisão das referências 67 e 68
 
 O [golfinho e o barco viking](experimentos/beta-67-68.json) apresentaram falhas nas nadadeiras e na vela, respectivamente. O barco também apresentou remos sobrepostos e perda de detalhes esculpidos. O lote original acumula 68 reprovações e 32 casos pendentes. Os resultados de repintura posteriores ficam fora dessa contagem.
+
+## Giro gradual do pescoço
+
+A regra original de reconhecimento de cabeça exige chapéu em três vistas e altura superior a 1,5 vez a maior dimensão horizontal. Os 14 humanos avaliados têm braços abertos e nenhum recebeu animação na rodada original. O detector privado de pose em T encontra sete deles. O [ensaio de giro contínuo](experimentos/soft-neck.json) encontrou mais três entre as primeiras 69 saídas. A seleção exige cabeça em seis vistas, braços aproximadamente nivelados, perfil de ombros e seção central compatível. A influência da cabeça cresce gradualmente acima dos ombros, sem corte na malha. O arquivo animado preserva o bloco binário original.
+
+| Personagem | Giro para cada lado | Maior variação de comprimento de aresta nos extremos |
+|---|---:|---:|
+| Monge | 6° | 8,45% |
+| Arqueira | 6° | 10,61% |
+| Mago | 4° | 9,01% |
+
+O limite experimental de 12% reduziu o giro do mago. O Godot verificou 33 poses em cada um dos nove clipes, incluindo o retorno ao repouso. No nível principal, a troca da textura original pela paleta experimental preservou o canal alfa em 576 comparações (3 personagens × 8 vistas × 24 instantes). Persistem transições visíveis no cabelo e no colar. A validação de movimento não mede fidelidade da pintura nem exclui colisões internas. O método permanece em ensaio local.
+
+A reprodução usa os arquivos originais e as variantes de `scripts/beta_palette_line.py`. Executar `python scripts/beta_soft_neck.py` e `python scripts/beta_soft_preview.py` em sequência. O GIF fica em `data/experiments/soft-neck/phone.gif`.
+
+## Revisão de 70 referências
+
+A [frigideira e o Yeti](experimentos/beta-69-70.json) apresentam manchas marrons na base. Os olhos do Yeti perdem continuidade nos perfis. Das 70 saídas originais, 70 reprovaram em pintura, 69 em detalhes e 33 em forma. As falhas se sobrepõem. Cada categoria soma 14 avaliações. Restam 30 referências. O resultado máximo possível desta rodada é 30%, abaixo da meta de 85%. Uma nova medição independente exigirá referências inéditas após o refinamento.
