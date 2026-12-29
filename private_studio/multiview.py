@@ -163,6 +163,20 @@ def generate():
         read_verified_export(folder)
         atomic_job_json(marker, dict(state="unavailable"))
 
+    if (folder / "detail-request.json").is_file():
+        try:
+
+            def detail_progress(level):
+                atomic_job_json(marker, dict(state="detail", level=level))
+
+            available = build_variant(folder, detail_progress, detail=True)
+            atomic_job_json(
+                marker, dict(state="detail_ready" if available else "detail_skipped")
+            )
+        except Exception:
+            read_verified_export(folder)
+            atomic_job_json(marker, dict(state="detail_unavailable"))
+
     try:
         heading = heading_check(folder)
     except Exception:

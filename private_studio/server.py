@@ -214,7 +214,7 @@ def build(home=HOME, *, run_queue=True):
 
     @app.get("/api/models/engine")
     def engine(owner=Depends(current)):
-        return models3d.engine()
+        return {**models3d.engine(), "detail_trial_available": True}
 
     @app.post("/api/assets")
     def upload(file: UploadFile = File(...), owner=Depends(current)):
@@ -262,7 +262,21 @@ def build(home=HOME, *, run_queue=True):
         return FileResponse(store.home / "assets" / (key + ".png"))
 
     @app.post("/api/models", status_code=202)
-    def create(request: models3d.Reconstruction, owner=Depends(current)):
+    def create(
+        request: models3d.Reconstruction, owner=Depends(current), detail: bool = False
+    ):
+        if detail and not (
+            request.engine == "hunyuan-mv"
+            and request.export_mode == "game"
+            and request.animated_parts
+            and request.wheel_atlas
+            and not request.head_quality_cycle
+            and not request.normal_maps
+        ):
+            raise HTTPException(
+                422,
+                "A pintura de detalhes exige o perfil de veículo com rodas animadas.",
+            )
         if request.engine == "hunyuan-mv" and (
             not request.remove_bg or request.appearance != "texture"
         ):
@@ -278,6 +292,8 @@ def build(home=HOME, *, run_queue=True):
             (folder / "request.json").write_text(
                 request.model_dump_json(), encoding="utf8"
             )
+            if detail:
+                (folder / "detail-request.json").write_text("true", encoding="utf8")
 
         try:
             key = store.reserve(owner, request.asset_id, request.name, prepare)
@@ -320,7 +336,14 @@ def build(home=HOME, *, run_queue=True):
         marker = folder / "paint-progress.json"
         if state == "running" and marker.exists():
             try:
-                level = json.loads(marker.read_text(encoding="utf8")).get("level")
+                paint_status = json.loads(marker.read_text(encoding="utf8"))
+                level = paint_status.get("level")
+                if paint_status.get("state") == "detail" and level in (0, 1, 2):
+                    job.update(
+                        progress=99,
+                        message=f"Protegendo traços e conferindo a pintura do nível {level + 1} de 3…",
+                    )
+                    level = None
                 if level in (0, 1, 2):
                     job.update(
                         progress=99,
@@ -343,6 +366,11 @@ def build(home=HOME, *, run_queue=True):
                 job["paint_available"] = True
                 if (folder / "openings" / "godot-asset.zip").is_file():
                     job["openings_available"] = True
+            if (folder / "detail-request.json").exists():
+                job["detail_requested"] = True
+                job["detail_available"] = (
+                    folder / "detail" / "godot-asset.zip"
+                ).is_file()
             try:
                 heading = json.loads(
                     (folder / "heading-check.json").read_text(encoding="utf8")

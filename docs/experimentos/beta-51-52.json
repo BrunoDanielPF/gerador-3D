@@ -1,0 +1,146 @@
+{
+  "rpgcharacters__Ranger": {
+    "result": {
+      "id": "rpgcharacters__Ranger",
+      "stage": "missing-motion",
+      "technical": false,
+      "seconds": 206.5,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "5fbc4598056e7ccd289fa6cc9029737cc72adc93429d926895145598a297a18e",
+      "godot": true,
+      "motion": false,
+      "elapsed": 214.6
+    },
+    "review": {
+      "model_sha256": "5fbc4598056e7ccd289fa6cc9029737cc72adc93429d926895145598a297a18e",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        }
+      },
+      "notes": "Marrom no capuz, nos braços, no arco e nas pernas. O arco perde definição, e o clipe não foi gerado."
+    }
+  },
+  "animateddinosaurs__Trex": {
+    "result": {
+      "id": "animateddinosaurs__Trex",
+      "stage": "review",
+      "technical": true,
+      "seconds": 196.4,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "4421773529676bb7043f376ab326bfb5ee8596d1c02042a34ec43e866a2f5057",
+      "godot": true,
+      "motion": false,
+      "elapsed": 205.3
+    },
+    "review": {
+      "model_sha256": "4421773529676bb7043f376ab326bfb5ee8596d1c02042a34ec43e866a2f5057",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Marrom no dorso, na cabeça e nas pernas. O pescoço fica alongado de perfil e as patas perdem os dedos."
+    }
+  }
+}

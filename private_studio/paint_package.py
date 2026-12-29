@@ -64,9 +64,11 @@ def opening_trial(stats, baseline):
     )
 
 
-def build_variant(folder, notify=None, *, openings=False):
+def build_variant(folder, notify=None, *, openings=False, detail=False):
     folder = Path(folder)
-    destination = folder / ("openings" if openings else "paint")
+    if openings and detail:
+        raise ValueError("Choose a single comparison")
+    destination = folder / ("detail" if detail else "openings" if openings else "paint")
     if destination.exists():
         return False
     if openings:
@@ -74,6 +76,12 @@ def build_variant(folder, notify=None, *, openings=False):
         if len(previous) != 3 or previous[0].get("near_prior", 0) < 1000:
             return False
     meta = read_verified_export(folder)
+    if detail:
+        from .detail_guard import DetailTrial, eligible, trial
+
+        if not eligible(meta):
+            return False
+        evaluator = DetailTrial()
     settings = meta.get("settings", {})
     if (
         settings.get("engine") != "hunyuan-mv"
@@ -99,6 +107,7 @@ def build_variant(folder, notify=None, *, openings=False):
             ignore=shutil.ignore_patterns(
                 "paint",
                 "openings",
+                "detail",
                 "*.log",
                 "godot.ok",
                 "comparison.png",
@@ -115,14 +124,21 @@ def build_variant(folder, notify=None, *, openings=False):
             if notify:
                 notify(index)
             stats, variants = (
-                proposals(folder, stem, palette=True)
-                if openings
-                else proposals(folder, stem)
+                evaluator.level(folder, stem)
+                if detail
+                else (
+                    proposals(folder, stem, palette=True)
+                    if openings
+                    else proposals(folder, stem)
+                )
             )
             if not stats:
                 return False
-            chosen = "anchored"
-            if (
+            chosen = "detail" if detail else "anchored"
+            if detail:
+                if not trial(stats["orthographic"]):
+                    return False
+            elif (
                 np.mean(stats["scores"][chosen], axis=0)[0]
                 >= np.mean(stats["scores"]["original"], axis=0)[0]
             ):
@@ -132,7 +148,9 @@ def build_variant(folder, notify=None, *, openings=False):
                     return False
                 chosen = "openings"
             stats["exported"] = chosen
-            stats["approved"] = stats["selected"] == chosen and chosen != "original"
+            stats["approved"] = (
+                not detail and stats["selected"] == chosen and chosen != "original"
+            )
             review.append(stats)
             if chosen == "original":
                 continue
@@ -152,7 +170,7 @@ def build_variant(folder, notify=None, *, openings=False):
         if review[0]["exported"] == "original":
             return False
         report = dict(
-            method="openings" if openings else "fill",
+            method="detail" if detail else "openings" if openings else "fill",
             approved=all(r["approved"] for r in review),
             levels=review,
             base_metrics="Before fill. Geometry, projections and motion diagnostics describe the original export.",

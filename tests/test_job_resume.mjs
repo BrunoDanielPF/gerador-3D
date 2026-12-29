@@ -341,3 +341,25 @@ test('saved animation and topology wait for engine capabilities',async()=>{
   assert.equal(p.el('animated-parts').checked,true);
   assert.equal(p.el('preserve-topology').checked,true);
 });
+
+test('protected detail trial is opt-in and isolated by model',async()=>{
+  const run=p=>vm.runInContext("paintResult({id:'A',url:'/models/A',detail_available:true,metadata:{}})",p.context);
+  const p=await page('http://localhost:8766/?model=A');
+  assert.equal((await run(p)).url,'/models/A');
+  const trial=await page(p.el('detail-link').href);
+  assert.equal((await run(trial)).url,'/models/A/detail');
+  assert.match(trial.el('paint-label').textContent,/experimental/);
+  assert.equal(trial.el('paint-link').href,'http://localhost:8766/?model=A');
+  assert.equal((await run(await page('http://localhost:8766/?model=B&paint=detail'))).url,'/models/A');
+});
+test('vehicle profile alone never requests extra projection',async()=>{
+  state.clear();
+  const p=await page('http://localhost:8765/',{capabilities:{detail_trial_available:true,topology_available:true,part_refinement_available:true}});
+  p.el('audit-vehicle').onclick();
+  assert.equal(p.el('detail-controls').hidden,false);
+  assert.equal(p.el('detail-trial').checked,false);
+  p.el('detail-trial').checked=true;
+  p.el('audit-character').onclick();
+  assert.equal(p.el('detail-controls').hidden,true);
+  assert.equal(p.el('detail-trial').checked,false);
+});

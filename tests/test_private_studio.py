@@ -221,3 +221,44 @@ def test_cancel_real_worker_before_gpu(tmp_path, monkeypatch):
             time.sleep(0.1)
         assert children[0].poll() is not None
         assert c.get("/api/models/" + key).json()["status"] == "cancelled"
+
+
+def test_detail_trial_private_and_optional(studio):
+    c, s = studio
+    enter(c, s, "owner")
+    assert c.get("/api/models/engine").json()["detail_trial_available"]
+    image = upload(c)
+    url = "/api/models?detail=true"
+    assert c.post(url, json={"asset_id": image}).status_code == 422
+    result = c.post(
+        url,
+        json=dict(
+            asset_id=image,
+            name="car",
+            engine="hunyuan-mv",
+            animated_parts=True,
+            wheel_atlas=True,
+            export_mode="game",
+            appearance="texture",
+            flat=False,
+        ),
+    )
+    assert result.status_code == 202, result.text
+    key = result.json()["id"]
+    assert s.next() == key
+    folder = s.home / "models" / key
+    assert (folder / "detail-request.json").exists()
+    (folder / "metadata.json").write_text("{}")
+    (folder / "detail").mkdir()
+    (folder / "detail/godot-asset.zip").write_bytes(b"car")
+    (folder / "paint-progress.json").write_text('{"state":"detail","level":1}')
+    endpoint = "/api/models/" + key
+    assert "2 de 3" in c.get(endpoint).json()["message"]
+    assert "detail_available" not in c.get(endpoint).json()
+    s.finish(key, "completed")
+    assert c.get(endpoint).json()["detail_available"]
+    download = f"/models/{key}/detail/godot-asset.zip"
+    assert c.get(download).content == b"car"
+    enter(c, s, "other")
+    assert c.get(download).status_code == 404
+    assert c.get(endpoint).status_code == 404

@@ -477,3 +477,26 @@ Os [dados de níveis](experimentos/support-lod.json) incluem comparações com a
 ## Revisão das referências 49 e 50
 
 O [vaso e o cogumelo](experimentos/beta-49-50.json) apresentam manchas marrons nas extremidades. O vaso tem uma superfície sobre a abertura e emendas verticais no corpo. As pintas do cogumelo se partem nas emendas e os olhos perdem definição. A revisão do lote original acumula 50 reprovações e 50 avaliações pendentes, com dez avaliações feitas por categoria.
+
+## Proteção de traços em veículos animados
+
+A projeção preserva traços de alto contraste detectados nos pontos observados da textura de entrada. O detector procura alternâncias claras e escuras em três escalas e mantém uma margem nas vizinhanças com traços repetidos. Os pontos sem observação que ainda apresentam a cor de preenchimento recebem a nova projeção. O método não reconhece letras nem reconstrói texto ausente.
+
+A opção experimental do estúdio privado é desativada por padrão e exige animação de rodas aceita nos três níveis. O controle ortográfico exige melhora média de cor acima de um ponto e nenhuma perda de cor ou contornos nas oito vistas em cada nível. A avaliação padrão também é registrada. O táxi principal apresentou aumento médio de 3,07 no erro de cor pelas câmeras padrão e redução de 11,76 na avaliação ortográfica. O pacote permanece explicitamente experimental, independentemente do resultado dessas medições.
+
+| Veículo | Original | Repintura completa | Só lacunas | Traços protegidos |
+|---|---:|---:|---:|---:|
+| Táxi | 43,19 | 32,81 | 42,54 | 36,19 |
+| Viatura | 38,44 | 27,30 | 37,01 | 30,72 |
+| SUV | 48,53 | 34,29 | 47,38 | 36,85 |
+| Ambulância | 45,93 | 31,46 | 32,43 | 31,47 |
+
+As células mostram o erro médio de cor no Godot em oito câmeras e três níveis por veículo. A repintura completa apresenta a menor média nos quatro casos. A versão protegida conserva a inscrição do táxi em todos os níveis. A diferença média por canal em relação ao letreiro legível do GLB original caiu de 75,04 para 0,51 no nível principal, de 74,53 para 0,28 no intermediário e de 76,59 para 0,12 no leve. Esse recorte fixo de 38 × 20 pixels na diagonal traseira direita mede preservação do original. A verificação visual ainda mostra fragmentos escuros acima do letreiro, fora do recorte.
+
+Os quatro pacotes foram preparados em cópias dos projetos. Os seis GLBs de cada pacote coincidiram com os arquivos de exportação correspondentes. O Godot confirmou as mesmas 33 poses dos originais em cada um dos 12 clipes. A comparação animada do táxi usa 24 quadros, com silhuetas idênticas entre as repinturas nas oito vistas do nível principal.
+
+Reprodução após a geração dos controles de movimento com `python scripts/beta_detail_guard.py`, `python scripts/beta_detail_package.py` e `python scripts/beta_detail_preview.py`. As [medições do Godot](experimentos/detail-guard.json) registram erro de cor e desalinhamento na ordem das colunas da tabela. O [recorte](experimentos/detail-label.json) segue a mesma ordem. Os [relatórios dos pacotes](experimentos/detail-packages.json) incluem as duas configurações de câmera. As imagens ficam em `data/experiments/detail-guard/sign.png` e `data/experiments/detail-guard/comparison.gif`.
+
+## Revisão das referências 51 e 52
+
+A [arqueira e o tiranossauro](experimentos/beta-51-52.json) apresentaram manchas marrons nos membros. O arco perdeu definição e o clipe solicitado ficou ausente. O dinossauro apresentou um pescoço alongado e perda dos dedos nas patas. O lote original acumula 52 reprovações e 48 avaliações pendentes.

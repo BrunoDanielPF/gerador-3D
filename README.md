@@ -10,6 +10,8 @@ Em **Projetos**, cada pessoa pode excluir os próprios projetos e encerrar a con
 
 Nas exportações de oito vistas para jogos, o estúdio pode oferecer uma segunda pintura para preencher áreas sem referência visível. O original continua selecionado por padrão. Cada versão tem prévia e pacote próprios. [Comparação de nove modelos e limites de uso](docs/PINTURA-LACUNAS.md).
 
+No perfil de veículo do estúdio privado, **Comparar pintura com proteção de traços** solicita uma versão experimental que preserva padrões de alto contraste durante a reprojeção de cor. Requer o atlas de rodas e a animação por componentes. Se a geração confirmar os movimentos das rodas e os três níveis passarem na conferência ortográfica, o resultado oferece um pacote adicional. Letras pequenas podem manter resíduos nas bordas. [Resultados em quatro veículos](docs/VALIDACAO-BETA.md#proteção-de-traços-em-veículos-animados).
+
 O [modo privado 3D](docs/ESTUDIO-PRIVADO.md) reúne contas por chave de acesso, projetos com histórico, fila persistente e métricas por conta. O comando `./estudio-privado.ps1 -Diagnostico` verifica os requisitos locais. A biblioteca deste modo fica separada da instalação individual.
 
 Quando a animação solicitada falha em um humano de braços abertos, o estúdio privado procura o pescoço nas vistas e na malha. Uma segunda tentativa pode adicionar um giro de cabeça nos três níveis de detalhe. [Exemplos de movimento e condições de uso](docs/ESTUDIO-PRIVADO.md#movimento-de-cabeça-em-pose-t).

@@ -200,7 +200,7 @@ def bake(mesh, folder, resolution=1024, *, front_priority=False, registered=None
     if not seen.any():
         raise ValueError("No visible evidence")
     tree = cKDTree(xyz[seen])
-    rgb[~seen] = rgb[seen][tree.query(xyz[~seen])[1]]
+    rgb[~seen] = rgb[seen][tree.query(xyz[~seen], workers=3)[1]]
     image = np.zeros((resolution, resolution, 3), dtype=np.uint8)
     image[surface] = rgb
     margin = distance_transform_edt(
