@@ -38,8 +38,16 @@ def parallel_cameras(mesh, job):
     return result
 
 
-def project(mesh, cameras, conflicts, *, spread=False, compare_transport=False):
-    if compare_transport and not spread:
+def project(
+    mesh,
+    cameras,
+    conflicts,
+    *,
+    spread=False,
+    compare_transport=False,
+    retain_mask=False,
+):
+    if (compare_transport or retain_mask) and not spread:
         raise ValueError("Comparison requires diffusion")
     names = list(cameras)
     if (
@@ -129,7 +137,13 @@ def project(mesh, cameras, conflicts, *, spread=False, compare_transport=False):
                 raise ValueError("Inconsistent surface controls")
         tex[surface] = colors
         variants["spread"] = Image.fromarray(tex[tuple(nearest)][::-1])
-        stats["unlinked"] = int((~sampler.last_observed & ~linked).sum())
+        isolated = ~sampler.last_observed & ~linked
+        stats["unlinked"] = int(isolated.sum())
+        if retain_mask:
+            # Preserve the same UV owner in the padding used by texture filtering.
+            mask = np.zeros_like(surface)
+            mask[surface] = isolated
+            variants["isolated"] = Image.fromarray(mask[tuple(nearest)][::-1])
     stats.update(
         surface=int(surface.sum()),
         changed=int(permitted.sum()),

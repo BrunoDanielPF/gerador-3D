@@ -153,7 +153,7 @@ def dark_features(ref):
     return result
 
 
-def frontal(mesh, cameras, *, wide=False):
+def frontal(mesh, cameras, *, wide=False, restrict=False, plan=None):
     from .mark_owner import sample
     from app.texturing import rasterize_uv
     from scipy.ndimage import distance_transform_edt
@@ -175,7 +175,8 @@ def frontal(mesh, cameras, *, wide=False):
     x, y = np.rint(xy).astype(int).clip(0, 511).T
     renderer = SurfaceRenderer(mesh)
     try:
-        depth = renderer.render(matrix, 512, positions=True)[y, x]
+        visible = renderer.render(matrix, 512, positions=True)
+        depth = visible[y, x]
     finally:
         renderer.close()
     gap = np.linalg.norm(depth[:, :3] - points, axis=1) / mesh.extents.max()
@@ -185,6 +186,13 @@ def frontal(mesh, cameras, *, wide=False):
         * eligible
         * np.clip((0.035 - gap) / 0.016, 0, 1)
     )
+    if restrict:
+        from .head_envelope import envelope
+
+        weight = envelope(points, xy, ref, matrix, visible, plan)
+        if weight is None:
+            return {}, {}
+        alpha *= weight
     chosen = alpha > 0
     if not chosen.any():
         return {}, {}

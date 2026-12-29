@@ -1082,3 +1082,31 @@ O [teste conjunto](experimentos/mark-residual-combined.json) recomeça nos quatr
 | Média ou total | 14,62 → 6,63 | 13,00 → 10,92 → 9,72 | 64/96 |
 
 A divergência média de contorno passou de 0,5958 para 0,5449. Houve aumento dessa divergência em 30 vistas e do erro RGB em 15. Somente a malha intermediária do morcego manteve ambas as medidas nas oito vistas sem piora. A região dos olhos da caveira mantém uma duplicação oblíqua. O bárbaro ganhou definição facial, mas o preenchimento isolado preservou melhor a cor geral. A combinação segue fora da geração padrão. Os painéis locais ficam em `data/experiments/residual-combined/comparison-0.png` e `comparison-1.png`. O recorte para exibição ajusta cada imagem à célula, sem interferir nas medições.
+
+### Limite geométrico da pintura facial
+
+O ensaio mede a expansão da silhueta na linha dos ombros, estima a altura do pescoço em 3D com a profundidade frontal e reduz o peso da pintura perto da fronteira. A hipótese depende de uma cabeça central acima de ombros ou braços bem visíveis. A região pode incluir chapéus. O método não reconhece peças de roupa ou armas individualmente.
+
+A [detecção independente](experimentos/bounded-face.json) produziu 11 ajustes em 33 malhas de 11 controles. A detecção falhou no nível intermediário do cavaleiro. A [transferência a partir do nível principal](experimentos/shared-face.json) ajustou as 12 malhas de quatro personagens. A transferência exige mudança de escala de até 10%, sobreposição de silhueta de pelo menos 97% e nova verificação de profundidade. Três personagens sem marcas suficientes e quatro criaturas sem ombros reconhecíveis ficaram sem ajuste.
+
+Os 96 pares no Godot comparam projeção ampla e limitada contra a mesma pintura com lacunas preenchidas. Na faixa inferior de 40% de cada renderização, 274.228 pixels variaram mais de três unidades em algum canal com projeção ampla e 28 com o limite. A contagem cobre vistas repetidas e inclui a filtragem da textura. O erro RGB geral passou de 25,91 para 26,04. Uma região menor também conserva falhas do preenchimento anterior. A proporção de pixels alterados mede alcance, sem indicar se cada mudança era desejável.
+
+Reprodução com `python scripts/beta_bounded_face.py` e depois `python scripts/beta_bounded_face.py --shared`. A rotina usa as referências e malhas locais da avaliação inicial e reaproveita texturas do teste conjunto quando disponíveis. Os casos com e sem ajuste constam nos relatórios.
+
+### Projeção do corpo e recuperação do rosto
+
+Os 12 GLBs com correção facial limitada servem de controle para duas alternativas com a mesma geometria. A primeira projeta as oito vistas e preenche lacunas pela superfície. A segunda acrescenta a correção frontal limitada pela altura do pescoço. O [ensaio direto](experimentos/body-face.json) completou o bárbaro e o mago. O cavaleiro e a arqueira tinham 16.526 amostras de superfície sem conexão com regiões observadas. O [ensaio com preservação](experimentos/body-retained.json) conserva a pintura do controle de preenchimento nesses pontos e na margem da textura associada. O total com margem é de 94.503 pixels. A preservação não garante que a cor anterior esteja correta.
+
+| Erro médio RGB no Godot | Rosto sobre preenchimento | Oito vistas | Corpo e rosto |
+|---|---:|---:|---:|
+| Bárbaro | 21,79 | 17,70 | 18,19 |
+| Mago | 39,61 | 38,77 | 38,56 |
+| Cavaleiro | 22,61 | 17,63 | 17,95 |
+| Arqueira | 20,13 | 13,16 | 13,93 |
+| Média das 96 vistas | 26,04 | 21,82 | 22,16 |
+
+Com o enquadramento original, a divergência média de contornos foi de 0,4140, 0,3531 e 0,3563 na ordem da tabela. A pintura conjunta teve perda em cor ou contorno em 27 das 96 comparações com o primeiro controle e em 72 com o segundo. A inspeção frontal e oblíqua ainda mostra traços duplicados na projeção de oito vistas. A intervenção facial recupera os olhos em alguns ângulos e conserva falhas nas têmporas e nos acessórios.
+
+Uma segunda medida alinha o centro e a maior dimensão da silhueta da referência antes de comparar as cores. A transformação é idêntica para as três texturas e atua somente durante a avaliação. O erro médio RGB alinhado foi de 22,26, 12,84 e 13,70. Na faixa inferior de 40%, as médias foram 24,39, 14,19 e 14,19. A diferença entre as medidas indica sensibilidade ao enquadramento. A análise alinhada é complementar e não substitui a pontuação original.
+
+Reprodução após o ensaio compartilhado com `python scripts/beta_body_face.py` seguido de `python scripts/beta_body_face.py --retain`. Os painéis em `data/experiments/body-face` e `data/experiments/body-retained` mostram as malhas principais nas vistas frontal, oblíquas, lateral e traseira. A apresentação recorta cada modelo para leitura. As medidas utilizam os arquivos de renderização. As alternativas permanecem fora da geração padrão e não alteram o resultado independente da fase 2.
