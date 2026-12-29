@@ -679,3 +679,25 @@ A reprodução usa os arquivos originais e as variantes de `scripts/beta_palette
 ## Revisão de 70 referências
 
 A [frigideira e o Yeti](experimentos/beta-69-70.json) apresentam manchas marrons na base. Os olhos do Yeti perdem continuidade nos perfis. Das 70 saídas originais, 70 reprovaram em pintura, 69 em detalhes e 33 em forma. As falhas se sobrepõem. Cada categoria soma 14 avaliações. Restam 30 referências. O resultado máximo possível desta rodada é 30%, abaixo da meta de 85%. Uma nova medição independente exigirá referências inéditas após o refinamento.
+
+## Resíduos de pintura nas regiões ocultas
+
+O amostrador multivista atribui RGB (165, 107, 56) aos pontos sem observação. Na frigideira, a difusão com apoio das referências deixou 10.968 desses pontos na superfície do nível principal. A proposta local reduziu esse número para 5.241. A contagem exclui margens da textura e não representa área visível. No Yeti a difusão já havia eliminado o valor exato na superfície. Os olhos fragmentados e a emenda lateral continuam visíveis.
+
+O ensaio usa os 12 vizinhos espaciais mais próximos da mesma peça identificada. Exige concordância de cor, proximidade e orientação compatível. Quando a malha não contém identificadores de peça, toda a superfície compartilha o mesmo grupo. O segundo filtro veta alterações se alguma das oito vistas contiver cor próxima da original ou da pintura do estúdio. A nova cor precisa aparecer em duas vistas. Esta confirmação de paleta não comprova correspondência espacial.
+
+Variação média do erro absoluto de cor em relação ao preenchimento do estúdio, em unidades RGB de 0 a 255. Valores negativos indicam melhora. Cada modelo tem três níveis e oito vistas. A versão protegida do táxi manteve o arquivo de controle sem nova renderização.
+
+| Modelo | Vizinhança local | Com proteção de paleta |
+|---|---:|---:|
+| Frigideira | +0,001507 | −0,000781 |
+| Yeti | −0,000375 | −0,000375 |
+| Monge | −0,250422 | −0,250422 |
+| Golfinho | 0 | 0 |
+| Táxi | −0,104273 | 0 |
+
+No táxi o ganho médio ocultava piora de 0,12596 em uma vista, acima do limite de 0,05. A proteção vetou a troca nos três níveis. No monge o desalinhamento de contorno cresceu 0,006498 em uma vista, acima de 0,006. A proposta segue experimental. As imagens inferiores servem para inspecionar regiões ocultas, sem referência direta para aferir a fidelidade das cores. O maior ganho visual nas imagens vem do preenchimento anterior do estúdio.
+
+Reprodução em sequência com `python scripts/beta_residual.py` e `python scripts/beta_residual_guard.py`. Os painéis locais ficam em `data/experiments/residual/poles/phone.png` e `data/experiments/residual/guard/phone.png`. [Medições locais](experimentos/residual.json) e [controle de paleta](experimentos/residual-guard.json).
+
+O [cavaleiro](experimentos/beta-71-71.json) apresentou falhas na cabeça e nas pernas e não recebeu o clipe solicitado. A [arraia](experimentos/beta-72-72.json) apresentou manchas na cauda e na parte inferior. A rodada original acumula 72 reprovações em 72 avaliações, com 28 pendentes.

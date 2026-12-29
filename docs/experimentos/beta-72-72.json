@@ -1,0 +1,70 @@
+{
+  "animatedfish__Manta-ray": {
+    "result": {
+      "id": "animatedfish__Manta-ray",
+      "stage": "review",
+      "technical": true,
+      "seconds": 180.9,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "0552a810512ea5ff107cdefcfee22596e54566039a1631f76d301267cf1269be",
+      "godot": true,
+      "motion": false,
+      "elapsed": 191.2
+    },
+    "review": {
+      "model_sha256": "0552a810512ea5ff107cdefcfee22596e54566039a1631f76d301267cf1269be",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Manchas de cor na face inferior e cauda. A nadadeira dorsal perdeu altura e as bordas das nadadeiras estão irregulares."
+    }
+  }
+}

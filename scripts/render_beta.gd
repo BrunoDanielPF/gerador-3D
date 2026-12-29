@@ -94,7 +94,7 @@ func render_set():
             for i in range(8):
                 var angle=deg_to_rad(i*45.0+item.get("yaw",0))
                 light.rotation_degrees=Vector3(-48,rad_to_deg(angle)-32,0)
-                camera.position=target_point+Vector3(sin(angle),0.14,cos(angle))*5
+                camera.position=target_point+Vector3(sin(angle),item.get("slope",0.14),cos(angle))*5
                 camera.look_at(target_point)
                 await RenderingServer.frame_post_draw
                 var im=port.get_texture().get_image()

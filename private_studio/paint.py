@@ -182,7 +182,14 @@ def diffuse(mesh, ids, rgb, observed):
 
 
 def proposals(
-    folder, stem, *, visibility=False, materials=False, palette=False, patterns=False
+    folder,
+    stem,
+    *,
+    visibility=False,
+    materials=False,
+    palette=False,
+    patterns=False,
+    residual=False,
 ):
     mesh = load_paint_mesh(folder / (stem + ".glb"))
     tex = np.asarray(mesh.visual.material.baseColorTexture.convert("RGB"))[::-1].copy()
@@ -239,6 +246,28 @@ def proposals(
         votes=texture(repair, accepted),
         anchored=texture(anchored, more | accepted),
     )
+    if residual:
+        from .residual import repair as recover_residual
+
+        # Never change a projected pixel or a protected head/wheel sample.
+        current = np.asarray(variants["anchored"])[::-1].copy()
+        safe = missing & ~seen & ~protected
+        fixed, changed = recover_residual(
+            mesh,
+            ids,
+            pos[surface, :3],
+            norm[surface, :3],
+            current[surface],
+            safe[surface],
+            observed,
+            FALLBACK,
+        )
+        mask = np.zeros_like(surface)
+        mask[surface] = changed
+        current[mask] = np.rint(fixed[changed]).astype("uint8")
+        pad = (~surface) & safe & (dist <= 8) & mask[tuple(nearest)]
+        current[pad] = current[nearest[0, pad], nearest[1, pad]]
+        variants["residual"] = Image.fromarray(current[::-1])
     if patterns:
         from .patterns import patterns as sample_patterns
 

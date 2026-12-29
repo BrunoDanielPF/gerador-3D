@@ -1,0 +1,78 @@
+{
+  "knightcharacter__KnightCharacter": {
+    "result": {
+      "id": "knightcharacter__KnightCharacter",
+      "stage": "missing-motion",
+      "technical": false,
+      "seconds": 193.6,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "3bc3eb1d0c0710cd9a66ddfb045efb482165c8ca1cffa54f609d3b1aa2a70896",
+      "godot": true,
+      "motion": false,
+      "elapsed": 201.6
+    },
+    "review": {
+      "model_sha256": "3bc3eb1d0c0710cd9a66ddfb045efb482165c8ca1cffa54f609d3b1aa2a70896",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false,
+          "motion": false
+        }
+      },
+      "notes": "Topo da cabeça e parte interna das pernas com faixas marrons. Mãos e botas perderam contorno. Sem o clipe solicitado."
+    }
+  }
+}
