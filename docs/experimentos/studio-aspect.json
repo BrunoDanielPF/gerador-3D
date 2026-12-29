@@ -1,0 +1,87 @@
+{
+  "cars__SUV": {
+    "available": true,
+    "matched": 3,
+    "poses": 99,
+    "original": {
+      "iou": 0.89234,
+      "rgb": 38.12167,
+      "gradient": 8.7934
+    },
+    "adjusted": {
+      "iou": 0.93167,
+      "rgb": 12.47998,
+      "gradient": 4.26509
+    },
+    "review": [
+      "back_left",
+      "back_right",
+      "front_left",
+      "front_right"
+    ]
+  },
+  "animatedfish__Whale": {
+    "available": true,
+    "matched": 3,
+    "original": {
+      "iou": 0.62548,
+      "rgb": 14.53759,
+      "gradient": 2.57188
+    },
+    "adjusted": {
+      "iou": 0.86917,
+      "rgb": 8.18875,
+      "gradient": 1.31454
+    },
+    "review": []
+  },
+  "rpg__Book": {
+    "available": true,
+    "matched": 3,
+    "original": {
+      "iou": 0.92471,
+      "rgb": 13.84946,
+      "gradient": 1.63854
+    },
+    "adjusted": {
+      "iou": 0.9586,
+      "rgb": 8.46683,
+      "gradient": 0.85769
+    },
+    "review": []
+  },
+  "cars__Taxi": {
+    "reason": "interior",
+    "level": 0
+  },
+  "publictransport__Ambulance": {
+    "reason": "shape",
+    "level": 0
+  },
+  "kaykit__Barbarian": {
+    "reason": "shape",
+    "level": 0
+  },
+  "animatedmech__Mike": {
+    "available": true,
+    "matched": 3,
+    "original": {
+      "iou": 0.71997,
+      "rgb": 25.49054,
+      "gradient": 5.38945
+    },
+    "adjusted": {
+      "iou": 0.7778,
+      "rgb": 11.11408,
+      "gradient": 3.46917
+    },
+    "review": [
+      "front",
+      "front_left"
+    ]
+  },
+  "cars__Cop": {
+    "reason": "shape",
+    "level": 0
+  }
+}

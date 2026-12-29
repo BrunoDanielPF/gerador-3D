@@ -219,6 +219,28 @@ def generate():
             read_verified_export(folder)
             atomic_job_json(marker, dict(state="detail_unavailable"))
 
+    if (folder / "aspect-request.json").is_file():
+        try:
+            from .aspect_package import build
+
+            review = build(
+                folder,
+                lambda level: atomic_job_json(
+                    marker, dict(state="aspect", level=level)
+                ),
+            )
+            atomic_job_json(folder / "aspect-review.json", review)
+            atomic_job_json(
+                marker,
+                dict(
+                    state="aspect_ready"
+                    if review.get("available")
+                    else "aspect_skipped"
+                ),
+            )
+        except Exception:
+            read_verified_export(folder)
+            atomic_job_json(marker, dict(state="aspect_unavailable"))
     try:
         heading = heading_check(folder)
     except Exception:

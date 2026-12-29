@@ -402,3 +402,15 @@ test('interior warning takes priority over generic paint approval',async()=>{
   assert.doesNotMatch(warning,/passaram/);
   assert.match(await text(['stable','stable','stable']),/oito vistas/);
 });
+
+test('aspect comparison requires an available export for this project',async()=>{
+  const run=(p,available=true)=>vm.runInContext(`paintResult({id:'A',url:'/models/A',aspect_available:${available},metadata:{}})`,p.context);
+  const first=await page('http://localhost:8766/?model=A');
+  assert.equal((await run(first)).url,'/models/A');
+  const selected=await page(first.el('aspect-link').href);
+  assert.equal((await run(selected)).url,'/models/A/aspect');
+  assert.match(selected.el('paint-label').textContent,/experimental/);
+  assert.equal(selected.el('paint-link').href,'http://localhost:8766/?model=A');
+  assert.equal((await run(selected,false)).url,'/models/A');
+  assert.equal((await run(await page('http://localhost:8766/?model=B&paint=aspect'))).url,'/models/A');
+});

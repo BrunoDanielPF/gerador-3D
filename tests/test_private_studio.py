@@ -1,3 +1,4 @@
+import json
 from fastapi.testclient import TestClient
 from PIL import Image
 import io
@@ -269,12 +270,13 @@ def test_detail_trial_private_and_optional(studio):
     assert c.get(endpoint).status_code == 404
 
 
-def test_parallel_comparison_is_private_and_optional(studio):
+@pytest.mark.parametrize("variant", ["parallel", "aspect"])
+def test_projection_comparison_is_private_and_optional(studio, variant):
     c, s = studio
     enter(c, s, "owner")
     image = upload(c)
-    url = "/api/models?parallel=true"
-    assert c.get("/api/models/engine").json()["parallel_trial_available"]
+    url = f"/api/models?{variant}=true"
+    assert c.get("/api/models/engine").json()[f"{variant}_trial_available"]
     assert c.post(url, json={"asset_id": image}).status_code == 422
     result = c.post(
         url,
@@ -291,28 +293,31 @@ def test_parallel_comparison_is_private_and_optional(studio):
     key = result.json()["id"]
     assert s.next() == key
     folder = s.home / "models" / key
-    assert (folder / "parallel-request.json").is_file()
+    assert (folder / f"{variant}-request.json").is_file()
     (folder / "metadata.json").write_text("{}")
-    (folder / "parallel").mkdir()
-    (folder / "parallel/godot-asset.zip").write_bytes(b"zip")
-    (folder / "paint-progress.json").write_text('{"state":"parallel","level":1}')
+    (folder / variant).mkdir()
+    (folder / f"{variant}/godot-asset.zip").write_bytes(b"zip")
+    (folder / "paint-progress.json").write_text(
+        json.dumps(dict(state=variant, level=1))
+    )
     endpoint = "/api/models/" + key
     assert "2 de 3" in c.get(endpoint).json()["message"]
-    assert "parallel_available" not in c.get(endpoint).json()
+    assert f"{variant}_available" not in c.get(endpoint).json()
     s.finish(key, "completed")
-    assert c.get(endpoint).json()["parallel_available"]
-    download = f"/models/{key}/parallel/godot-asset.zip"
+    assert c.get(endpoint).json()[f"{variant}_available"]
+    download = f"/models/{key}/{variant}/godot-asset.zip"
     assert c.get(download).content == b"zip"
     enter(c, s, "other")
     assert c.get(download).status_code == 404
 
 
-def test_parallel_review_reports_only_known_reasons(studio):
+@pytest.mark.parametrize("variant", ["parallel", "aspect"])
+def test_projection_review_reports_only_known_reasons(studio, variant):
     c, s = studio
     enter(c, s, "owner")
     image = upload(c)
-    url = "/api/models?parallel=true"
-    assert c.get("/api/models/engine").json()["parallel_trial_available"]
+    url = f"/api/models?{variant}=true"
+    assert c.get("/api/models/engine").json()[f"{variant}_trial_available"]
     assert c.post(url, json={"asset_id": image}).status_code == 422
     result = c.post(
         url,
@@ -329,15 +334,17 @@ def test_parallel_review_reports_only_known_reasons(studio):
     key = result.json()["id"]
     assert s.next() == key
     folder = s.home / "models" / key
-    assert (folder / "parallel-request.json").is_file()
+    assert (folder / f"{variant}-request.json").is_file()
     (folder / "metadata.json").write_text("{}")
-    report = folder / "parallel-review.json"
+    report = folder / f"{variant}-review.json"
     endpoint = "/api/models/" + key
     s.finish(key, "completed")
-    report.write_text('{"reason":"marks","level":1}')
+    report.write_text(
+        json.dumps(dict(reason="marks" if variant == "parallel" else "shape", level=1))
+    )
     job = c.get(endpoint).json()
-    assert not job["parallel_available"]
-    assert "2 de 3" in job["parallel_note"]
+    assert not job[f"{variant}_available"]
+    assert "2 de 3" in job[f"{variant}_note"]
     for invalid in (
         '{"reason":"private","level":0}',
         '{"reason":"views","level":true}',
@@ -346,4 +353,4 @@ def test_parallel_review_reports_only_known_reasons(studio):
         "broken",
     ):
         report.write_text(invalid)
-        assert "parallel_note" not in c.get(endpoint).json()
+        assert f"{variant}_note" not in c.get(endpoint).json()

@@ -1039,3 +1039,20 @@ Os dois modelos conservaram as 33 poses em cada um dos três níveis para ambos 
 Em novas alternativas de pintura de modelos com rodas articuladas, o estúdio verifica se as faces internas da carroceria e das quatro rodas usam a coordenada de fechamento calculada no atlas original. Os vértices devem ser exclusivos dessas faces. Uma diferença superior a 50 unidades em qualquer canal RGB na amostra gera um aviso de mudança. O limite é um critério experimental para triagem. O aviso também identifica níveis sem confirmação da amostra. O relatório guarda a avaliação em `paint_variant.levels[].wheel_interior`. Um alerta impede a indicação de aprovação automática da alternativa. O acesso ao pacote e ao original é preservado.
 
 O [controle de pacotes](experimentos/interior-audit.json) refaz as alternativas de pintura paralela da ambulância e da viatura e confere os resultados no relatório de qualidade e nos metadados com as texturas dos clipes. A ambulância gerou alerta nos três níveis. A viatura ficou abaixo do limite nos três. Esse teste de cor não mede colisões, iluminação, filtragem a distância ou qualidade geral da pintura. Reprodução com `python scripts/beta_interior_audit.py`.
+
+### Comparação de proporções no estúdio
+
+O [ensaio de integração](experimentos/studio-aspect.json) utiliza oito originais já conhecidos. A correção estima as proporções no nível principal e aplica a mesma transformação aos outros dois. Em veículos, preserva o círculo de giro, altera a largura e ajusta a parte acima das rodas. A colisão é recalculada. A visualização usa câmeras em perspectiva de longa distância. A medição usa projeção paralela de 512 pixels e compara a superfície com os recortes da entrada.
+
+| Modelo | Sobreposição de silhueta | Erro RGB | Erro de contorno |
+|---|---:|---:|---:|
+| SUV | 89,2% → 93,2% | 38,12 → 12,48 | 8,79 → 4,27 |
+| Baleia | 62,5% → 86,9% | 14,54 → 8,19 | 2,57 → 1,31 |
+| Livro | 92,5% → 95,9% | 13,85 → 8,47 | 1,64 → 0,86 |
+| Robô Mike | 72,0% → 77,8% | 25,49 → 11,11 | 5,39 → 3,47 |
+
+Cada linha reúne 24 medições. Em cada nível, a sobreposição média precisa aumentar pelo menos 0,5 ponto percentual e o erro médio RGB deve cair pelo menos uma unidade. Nenhuma vista pode perder sobreposição ou aumentar os erros de cor e gradiente na região comum interna. O táxi ficou sem alternativa pela mudança na amostra interna das rodas. A ambulância, o bárbaro e a viatura ficaram abaixo do critério de silhueta no primeiro nível. Em todos os casos, o estúdio conserva o original.
+
+Os 12 GLBs estáticos disponibilizados coincidiram byte a byte com os arquivos do ensaio de proporções. O Godot reproduziu 33 poses do SUV por nível. A inspeção encontrou marcas com sobreposição inferior a 65% nas quatro diagonais do SUV e nas vistas frontal e frontal esquerda do robô. O aviso é indicativo e depende da detecção das marcas. As médias não asseguram fidelidade de olhos, letras ou áreas ocultas. As alternativas permanecem experimentais e não alteram a avaliação independente da fase 2.
+
+Reprodução com `python scripts/beta_studio_aspect.py` após o ensaio de proporções nos três níveis. A rotina reaproveita pacotes de comparação existentes em `data/experiments/studio-aspect-v2`. Para avaliar uma mudança do gerador, use um diretório de saída novo.

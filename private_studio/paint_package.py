@@ -140,6 +140,7 @@ def build_variant(
             ignore=shutil.ignore_patterns(
                 "paint",
                 "parallel",
+                "aspect",
                 "selective",
                 "openings",
                 "detail",

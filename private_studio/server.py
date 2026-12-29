@@ -218,6 +218,7 @@ def build(home=HOME, *, run_queue=True):
             **models3d.engine(),
             "detail_trial_available": True,
             "parallel_trial_available": True,
+            "aspect_trial_available": True,
         }
 
     @app.post("/api/assets")
@@ -271,8 +272,9 @@ def build(home=HOME, *, run_queue=True):
         owner=Depends(current),
         detail: bool = False,
         parallel: bool = False,
+        aspect: bool = False,
     ):
-        if parallel and not (
+        if (parallel or aspect) and not (
             request.engine == "hunyuan-mv"
             and request.export_mode == "game"
             and not request.normal_maps
@@ -280,7 +282,7 @@ def build(home=HOME, *, run_queue=True):
         ):
             raise HTTPException(
                 422,
-                "A pintura paralela exige prancha no perfil de jogos sem mapas normais ou ciclo facial.",
+                "A comparação exige prancha no perfil de jogos sem mapas normais ou ciclo facial.",
             )
         if detail and not (
             request.engine == "hunyuan-mv"
@@ -309,6 +311,8 @@ def build(home=HOME, *, run_queue=True):
             (folder / "request.json").write_text(
                 request.model_dump_json(), encoding="utf8"
             )
+            if aspect:
+                (folder / "aspect-request.json").write_text("true", encoding="utf8")
             if parallel:
                 (folder / "parallel-request.json").write_text("true", encoding="utf8")
             if detail:
@@ -357,6 +361,12 @@ def build(home=HOME, *, run_queue=True):
             try:
                 paint_status = json.loads(marker.read_text(encoding="utf8"))
                 level = paint_status.get("level")
+                if paint_status.get("state") == "aspect" and level in (0, 1, 2):
+                    job.update(
+                        progress=99,
+                        message=f"Conferindo forma e pintura no nível {level + 1} de 3…",
+                    )
+                    level = None
                 if paint_status.get("state") == "parallel" and level in (0, 1, 2):
                     job.update(
                         progress=99,
@@ -399,6 +409,35 @@ def build(home=HOME, *, run_queue=True):
                     job["selective_available"] = True
                 if (folder / "openings" / "godot-asset.zip").is_file():
                     job["openings_available"] = True
+            if (folder / "aspect-request.json").exists():
+                job["aspect_requested"] = True
+                job["aspect_available"] = (
+                    folder / "aspect" / "godot-asset.zip"
+                ).is_file()
+                if not job["aspect_available"]:
+                    try:
+                        info = json.loads(
+                            (folder / "aspect-review.json").read_text(encoding="utf8")
+                        )
+                        reasons = {
+                            "coverage": "Cobertura insuficiente",
+                            "shape": "A silhueta não passou na comparação",
+                            "paint": "A pintura perdeu precisão",
+                            "interior": "A cor interna das rodas mudou",
+                            "rig": "O ajuste ainda não atende a esta articulação",
+                            "profile": "Perfil incompatível com a comparação",
+                        }
+                        msg = reasons[info["reason"]]
+                        level = info.get("level")
+                        if type(level) is int and level in (0, 1, 2):
+                            msg += f" no nível {level + 1} de 3"
+                        elif (
+                            info["reason"] not in {"profile", "rig"} or "level" in info
+                        ):
+                            raise ValueError("Invalid comparison level")
+                        job["aspect_note"] = msg + "."
+                    except (OSError, ValueError, TypeError, KeyError):
+                        pass
             if (folder / "parallel-request.json").exists():
                 job["parallel_requested"] = True
                 job["parallel_available"] = (
