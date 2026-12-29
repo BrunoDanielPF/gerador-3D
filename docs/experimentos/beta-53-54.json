@@ -1,0 +1,138 @@
+{
+  "ships__CruiseShip": {
+    "result": {
+      "id": "ships__CruiseShip",
+      "stage": "review",
+      "technical": true,
+      "seconds": 197.1,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "84b21e2a4fad4b541d4fa0aa9dee670158c15a19bad95d9cce69571e6a9d015a",
+      "godot": true,
+      "motion": false,
+      "elapsed": 205.5
+    },
+    "review": {
+      "model_sha256": "84b21e2a4fad4b541d4fa0aa9dee670158c15a19bad95d9cce69571e6a9d015a",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Popa coberta de marrom. Perda dos detalhes no convés e no mastro. Casco mais largo nas extremidades."
+    }
+  },
+  "survival__Backpack": {
+    "result": {
+      "id": "survival__Backpack",
+      "stage": "review",
+      "technical": true,
+      "seconds": 214.1,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "0fffe8026d5eeb1857e32b33b592d097b14e2bb53dd0b2e105676a2122f34c27",
+      "godot": true,
+      "motion": false,
+      "elapsed": 222.8
+    },
+    "review": {
+      "model_sha256": "0fffe8026d5eeb1857e32b33b592d097b14e2bb53dd0b2e105676a2122f34c27",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": false,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        }
+      },
+      "notes": "Abertura sob o rolo nas laterais. Manchas marrons na base, nos bolsos e nas extremidades do rolo. Fechos frontais reconhecíveis."
+    }
+  }
+}

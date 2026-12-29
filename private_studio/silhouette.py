@@ -145,7 +145,16 @@ def propose(mesh, region, offset):
     return cut
 
 
-def bake(mesh, folder, resolution=1024, *, front_priority=False, registered=None):
+def bake(
+    mesh,
+    folder,
+    resolution=1024,
+    *,
+    front_priority=False,
+    registered=None,
+    completion=None,
+    evidence=None,
+):
     from app.texturing import rasterize_uv
     from scipy.ndimage import distance_transform_edt
     import xatlas
@@ -168,6 +177,7 @@ def bake(mesh, folder, resolution=1024, *, front_priority=False, registered=None
     normals = norm[surface, :3]
     normals /= np.maximum(np.linalg.norm(normals, axis=1, keepdims=True), 1e-8)
     weight = np.zeros(len(xyz))
+    uniform = np.zeros(len(xyz), bool) if completion is not None else None
     rgb = np.zeros_like(xyz, dtype=np.uint8)
     renderer = SurfaceRenderer(mesh, clay=True)
     try:
@@ -192,6 +202,10 @@ def bake(mesh, folder, resolution=1024, *, front_priority=False, registered=None
             if front_priority and role == "front":
                 confidence += np.where(facing > 0.32, 1.0, 0.0)
             take = valid & (confidence > weight)
+            if uniform is not None:
+                kernel = np.ones((7, 7), np.uint8)
+                stable = (cv2.dilate(ref, kernel) - cv2.erode(ref, kernel)).max(2) < 38
+                uniform[take] = stable[y[take], x[take]]
             rgb[take] = ref[y[take], x[take], :3]
             weight[take] = confidence[take]
     finally:
@@ -199,13 +213,18 @@ def bake(mesh, folder, resolution=1024, *, front_priority=False, registered=None
     seen = weight > 0
     if not seen.any():
         raise ValueError("No visible evidence")
-    tree = cKDTree(xyz[seen])
-    rgb[~seen] = rgb[seen][tree.query(xyz[~seen], workers=3)[1]]
+    if completion is None:
+        tree = cKDTree(xyz[seen])
+        rgb[~seen] = rgb[seen][tree.query(xyz[~seen], workers=3)[1]]
+    else:
+        rgb = completion(xyz, normals, rgb, weight, uniform, mesh.extents.max())
     image = np.zeros((resolution, resolution, 3), dtype=np.uint8)
     image[surface] = rgb
     margin = distance_transform_edt(
         ~surface, return_distances=False, return_indices=True
     )
+    if evidence is not None:
+        evidence.update(surface=surface, margin=tuple(margin))
     image = image[tuple(margin)]
     mat = trimesh.visual.material.PBRMaterial(
         baseColorTexture=Image.fromarray(image[::-1]),

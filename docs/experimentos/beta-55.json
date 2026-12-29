@@ -1,0 +1,70 @@
+{
+  "cutemonsters__Skull": {
+    "result": {
+      "id": "cutemonsters__Skull",
+      "stage": "review",
+      "technical": true,
+      "seconds": 230.1,
+      "vram_mb": 2514,
+      "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "model_sha256": "b333e426ad608d19bf895d27e238509947724e14a988564347a8410438e26c70",
+      "godot": true,
+      "motion": false,
+      "elapsed": 240.2
+    },
+    "review": {
+      "model_sha256": "b333e426ad608d19bf895d27e238509947724e14a988564347a8410438e26c70",
+      "views": {
+        "front": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "back_left": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "back_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": true
+        },
+        "right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        },
+        "front_right": {
+          "orientation_scale": true,
+          "shape": true,
+          "paint": false,
+          "details": false
+        }
+      },
+      "notes": "Órbitas duplicadas nas laterais e diagonais frontais. Mancha marrom na nuca e perda de definição nos dentes."
+    }
+  }
+}

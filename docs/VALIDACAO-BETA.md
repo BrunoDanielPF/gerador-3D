@@ -500,3 +500,30 @@ Reprodução após a geração dos controles de movimento com `python scripts/be
 ## Revisão das referências 51 e 52
 
 A [arqueira e o tiranossauro](experimentos/beta-51-52.json) apresentaram manchas marrons nos membros. O arco perdeu definição e o clipe solicitado ficou ausente. O dinossauro apresentou um pescoço alongado e perda dos dedos nas patas. O lote original acumula 52 reprovações e 48 avaliações pendentes.
+
+## Revisão das referências 53 e 54
+
+O [navio e a mochila](experimentos/beta-53-54.json) apresentaram falhas de pintura na popa e na base da bolsa. A mochila perdeu a continuidade entre o rolo e o corpo nas duas vistas laterais. O navio perdeu detalhes do convés. Os dois casos foram reprovados.
+
+## Pintura de superfícies vistas de raspão
+
+O controle utiliza a reprojeção por vizinho mais próximo nos oito personagens e animais e a versão com proteção de traços nos quatro veículos. As comparações abrangem o GLB principal e oito vistas no Godot por modelo. As silhuetas permaneceram idênticas às dos GLBs de controle. Os resultados são ensaios de desenvolvimento fora da pontuação do lote congelado.
+
+A [seleção de amostras por direção da superfície](experimentos/hidden-color.json) preservou os pontos observados e mudou apenas o preenchimento das lacunas. O erro médio de cor aumentou em 0,170 na vaca e 0,131 na zebra. O [consenso local](experimentos/angular.json) também inclui observações oblíquas com variação forte de cor nas superfícies superiores. Exige ao menos 24 amostras próximas com cores semelhantes e acordo de 65%. O erro médio caiu em quatro modelos e aumentou em oito.
+
+A [variante restrita](experimentos/stroke-vote.json) usa o consenso apenas na vizinhança de traços repetidos dos veículos e exclui lacunas e regiões protegidas. Valores negativos indicam redução do erro absoluto médio por canal em relação ao controle.
+
+| Veículo | Consenso local | Restrito aos traços | Maior variação por vista na versão restrita |
+|---|---:|---:|---:|
+| Táxi | +0,079 | −0,295 | +0,017 |
+| Viatura | +0,219 | −0,015 | +0,025 |
+| SUV | −0,019 | −0,065 | −0,007 |
+| Ambulância | +0,072 | 0 | 0 |
+
+Na diagonal traseira direita do táxi, o recorte manual acima das letras mede a proporção de pixels com média RGB inferior a 90. O controle apresentou 41,7%, o consenso 14,7% e a versão restrita 41,7%. A diferença média nas letras em relação ao GLB original foi 0,51, 0,67 e 0,51, respectivamente. A leitura regional evita interpretar uma melhora global como correção do letreiro. A posição do recorte é específica do diagnóstico e fica fora do algoritmo. As variantes permanecem experimentais.
+
+Após os controles de proteção de traços, executar `python scripts/beta_hidden_color.py` e `python scripts/beta_stroke_vote.py`. Os relatórios usam `original` para o controle de repintura e `anchored` para a variante. Cada vetor contém erro RGB, desalinhamento de contorno, total de pixels de borda, bordas excedentes e ausentes. Os vetores `roof` e `label` seguem a ordem GLB original, controle, consenso e versão restrita. A comparação para celular fica em `data/experiments/hidden-color/stroke/phone.png`.
+
+## Revisão da referência 55
+
+A [caveira](experimentos/beta-55.json) manteve a silhueta. As órbitas aparecem duplicadas nas laterais e diagonais frontais. A nuca apresenta uma faixa marrom. O lote congelado acumula 11 reprovações por categoria e 45 avaliações pendentes. Mesmo com aprovação de todos os casos restantes, o máximo possível é 45 de 100.
