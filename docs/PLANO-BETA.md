@@ -29,7 +29,8 @@ A meta cobre as fases 1 a 3. O serviço continua local. A abertura para usuário
 - [x] [Medir a recuperação facial e o preenchimento conjunto](VALIDACAO-BETA.md#preenchimento-e-projeção-frontal) nos três níveis e destacar vistas com marcas desalinhadas no comparador de proporções.
 - [x] [Medir o limite geométrico da pintura facial](VALIDACAO-BETA.md#limite-geométrico-da-pintura-facial) em 11 personagens, compartilhar a hipótese entre os três níveis e medir mudanças abaixo dos ombros.
 - [x] [Comparar a projeção do corpo e a recuperação do rosto](VALIDACAO-BETA.md#projeção-do-corpo-e-recuperação-do-rosto) nas oito vistas de quatro personagens, com preservação de superfícies desconectadas.
-- [ ] Separar falhas de posição e cor nas têmporas e medir os traços faciais por ângulo. Verificar resíduos nas armas e roupas à altura dos ombros. Manter a versão anterior se o ganho local prejudicar os demais ângulos.
+- [x] [Separar falhas de posição e cor na região dos olhos](VALIDACAO-BETA.md#faixa-ocular-e-profundidade-dos-perfis) e medir as marcas por ângulo, mantendo a versão anterior quando houver regressões.
+- [ ] Distinguir têmporas, sobrancelhas e acessórios antes de ajustar a profundidade. Ampliar a detecção para pranchas sem ombros visíveis e olhos desenhados como arcos. Verificar resíduos nas armas e roupas à altura dos ombros.
 - [ ] Preservar contornos e olhos durante a remoção das marcas. Conferir a convexidade de perfil, a consistência visual entre níveis de detalhe e focinhos sem par frontal confirmado.
 - [x] [Alertar sobre possível lateral na posição frontal](VALIDACAO-BETA.md#orientação-dos-recortes-de-veículos) antes da reconstrução e da escolha de eixos. O lote original permanece como controle.
 - [x] [Testar a pintura independente da banda de rodagem](VALIDACAO-BETA.md#banda-de-rodagem-e-malha-fixa) com proteção do cubo e das estampas, inclusive nos pneus dianteiros do táxi com oscilação elevada.

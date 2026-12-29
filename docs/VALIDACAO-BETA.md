@@ -1110,3 +1110,31 @@ Com o enquadramento original, a divergência média de contornos foi de 0,4140, 
 Uma segunda medida alinha o centro e a maior dimensão da silhueta da referência antes de comparar as cores. A transformação é idêntica para as três texturas e atua somente durante a avaliação. O erro médio RGB alinhado foi de 22,26, 12,84 e 13,70. Na faixa inferior de 40%, as médias foram 24,39, 14,19 e 14,19. A diferença entre as medidas indica sensibilidade ao enquadramento. A análise alinhada é complementar e não substitui a pontuação original.
 
 Reprodução após o ensaio compartilhado com `python scripts/beta_body_face.py` seguido de `python scripts/beta_body_face.py --retain`. Os painéis em `data/experiments/body-face` e `data/experiments/body-retained` mostram as malhas principais nas vistas frontal, oblíquas, lateral e traseira. A apresentação recorta cada modelo para leitura. As medidas utilizam os arquivos de renderização. As alternativas permanecem fora da geração padrão e não alteram o resultado independente da fase 2.
+
+### Faixa ocular e profundidade dos perfis
+
+A [triagem de 100 modelos de desenvolvimento](experimentos/profile-coverage.json) encontrou 89 sem a região de cabeça exigida pelo método, sete sem um par frontal compatível e quatro com confirmação nas diagonais e nos dois perfis. O conjunto inclui o modelo recuperado após a interrupção da primeira rodada. A triagem mede aplicabilidade do detector e não altera as aprovações da fase 2. Os quatro candidatos pertencem à mesma família de personagens. A generalização para outros estilos permanece aberta.
+
+O controle usa a pintura das oito vistas. A [correção localizada](experimentos/eye-band.json) interpola essa textura com a versão frontal limitada, apenas em duas elipses ou em uma faixa contínua entre os olhos. A seleção prefere o par inferior confirmado para evitar confusão com marcas de acessórios. As malhas, coordenadas de textura e regiões idênticas entre as duas entradas são preservadas.
+
+A [avaliação por ângulo](experimentos/eye-angles.json) usa caixas anotadas nas renderizações de referência de 768 pixels. Essas anotações entram apenas na avaliação. Após alinhar o centro e a maior dimensão das silhuetas com escala uniforme, a métrica calcula a interseção dividida pela união das marcas escuras no recorte. As imagens podem conter sobrancelha, cabelo ou capacete. A medida não distingue semanticamente esses componentes e não equivale à taxa de aprovação. As médias reúnem quatro personagens, três níveis de detalhe e cinco ângulos, totalizando 60 observações por variante.
+
+| Pintura | Frente | Diagonais dianteiras | Perfis |
+|---|---:|---:|---:|
+| Oito vistas | 38,9% | 44,4% | 11,5% |
+| Rosto inteiro | 65,2% | 26,4% | 9,3% |
+| Elipses | 65,0% | 30,9% | 9,8% |
+| Faixa ocular | 65,2% | 30,7% | 9,8% |
+
+A faixa ocular reduz a duplicação frontal no bárbaro e no cavaleiro, mas alguns olhos ficam comprimidos de perfil. O [ensaio geométrico](experimentos/profile-eyes.json) mantém essa pintura e move os vértices ao longo do raio frontal. O deslocamento usa a posição das marcas nos dois perfis. A curvatura fixa acrescenta inclinação lateral. A variante adaptativa considera a largura já projetada por olho e reduz o deslocamento quando a diagonal discorda. Os três níveis recebem os parâmetros do principal. A exportação verifica posição dos vértices, índices, orientação das faces, UVs e textura após reabrir os GLBs. A validação abrange modelos estáticos.
+
+| Geometria com a mesma faixa ocular | Frente | Diagonais dianteiras | Perfis | Cinco ângulos |
+|---|---:|---:|---:|---:|
+| Original | 65,2% | 30,7% | 9,8% | 29,3% |
+| Deslocamento | 65,2% | 25,8% | 23,2% | 32,6% |
+| Curvatura fixa | 65,1% | 28,5% | 31,8% | 37,2% |
+| Curvatura adaptativa | 65,2% | 34,1% | 19,0% | 34,3% |
+
+A curvatura fixa perdeu sobreposição de marcas em 10 das 60 observações e reduziu a sobreposição da silhueta em 35 das 96 vistas completas. A adaptativa perdeu sobreposição de marcas em 20 observações e de silhueta em 41 vistas. Mesmo com ganho médio, as variantes ficam fora da geração padrão. Os perfis ainda exibem assimetria e interferência da aba do chapéu do mago.
+
+Após os testes do corpo e da cabeça, executar com Python, em ordem, `scripts/beta_profile_coverage.py`, `scripts/beta_eye_band.py`, `scripts/beta_eye_angles.py` e `scripts/beta_profile_eyes.py`. Os painéis locais ficam em `data/experiments/eye-band/eyes-*.png` e `data/experiments/eye-depth/comparison-*.png`. As vistas 0, 1, 7, 2 e 6 correspondem à frente, diagonais esquerda e direita e perfis esquerdo e direito.
