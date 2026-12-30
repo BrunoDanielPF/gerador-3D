@@ -1,6 +1,7 @@
 """Compare original and private copies of a wheel animation in Godot."""
 
 import json
+import os
 import sys
 import shutil
 import subprocess
@@ -14,12 +15,19 @@ from scripts.beta_manifest import ROOT, HOME
 from app.model_job_state import read_verified_export
 
 
-def godot(base, script, args, headless=True):
+def godot(base, script, args, headless=True, *, force_draw=False):
     mode = (
         ["--headless"]
         if headless
         else ["--resolution", "48x48", "--position", "-1000,-1000"]
     )
+    env = os.environ.copy()
+    env.pop("FORMA_FORCE_DRAW", None)
+    if force_draw:
+        if headless or script != "render_beta.gd":
+            raise ValueError("Expected a rendering viewport")
+        mode.insert(0, "--disable-render-loop")
+        env["FORMA_FORCE_DRAW"] = "1"
     subprocess.run(
         [
             shutil.which("godot_console"),
@@ -35,6 +43,7 @@ def godot(base, script, args, headless=True):
             *args,
         ],
         check=True,
+        env=env,
         creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
     )
 

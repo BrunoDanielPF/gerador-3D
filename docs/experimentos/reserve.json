@@ -1,0 +1,1362 @@
+{
+  "cars__Cop": {
+    "near": 21528,
+    "local": 21520,
+    "exact": 237194,
+    "disconnected": 0,
+    "observed": 350,
+    "margins": 3706,
+    "views": {
+      "front": {
+        "anchored": {
+          "rgb": 27.987226486206055,
+          "edges": 7.189189434051514,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 26.754898071289062,
+          "edges": 6.610480785369873,
+          "changed": 3095,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 26.755945205688477,
+          "edges": 6.610817909240723,
+          "changed": 3089,
+          "cleared": 0
+        }
+      },
+      "front_left": {
+        "anchored": {
+          "rgb": 33.20513916015625,
+          "edges": 7.522174835205078,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 32.29383850097656,
+          "edges": 7.1812896728515625,
+          "changed": 3539,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 32.292850494384766,
+          "edges": 7.1813883781433105,
+          "changed": 3533,
+          "cleared": 0
+        }
+      },
+      "left": {
+        "anchored": {
+          "rgb": 26.533273696899414,
+          "edges": 7.188936710357666,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 25.837562561035156,
+          "edges": 6.778104305267334,
+          "changed": 3476,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 25.836977005004883,
+          "edges": 6.778329372406006,
+          "changed": 3473,
+          "cleared": 0
+        }
+      },
+      "back_left": {
+        "anchored": {
+          "rgb": 30.38347816467285,
+          "edges": 7.582170009613037,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 29.234363555908203,
+          "edges": 6.881307125091553,
+          "changed": 3813,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 29.234363555908203,
+          "edges": 6.881307125091553,
+          "changed": 3813,
+          "cleared": 0
+        }
+      },
+      "back": {
+        "anchored": {
+          "rgb": 25.234256744384766,
+          "edges": 8.734709739685059,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 23.161104202270508,
+          "edges": 7.578342914581299,
+          "changed": 4140,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 23.161104202270508,
+          "edges": 7.578342914581299,
+          "changed": 4140,
+          "cleared": 0
+        }
+      },
+      "back_right": {
+        "anchored": {
+          "rgb": 34.23788070678711,
+          "edges": 7.780700206756592,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 32.80278778076172,
+          "edges": 7.137975215911865,
+          "changed": 4006,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 32.80278778076172,
+          "edges": 7.137975215911865,
+          "changed": 4006,
+          "cleared": 0
+        }
+      },
+      "right": {
+        "anchored": {
+          "rgb": 31.027685165405273,
+          "edges": 7.388122081756592,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 30.416149139404297,
+          "edges": 6.966305732727051,
+          "changed": 3152,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 30.416149139404297,
+          "edges": 6.966305732727051,
+          "changed": 3152,
+          "cleared": 0
+        }
+      },
+      "front_right": {
+        "anchored": {
+          "rgb": 33.285675048828125,
+          "edges": 7.163814544677734,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 32.57401657104492,
+          "edges": 6.8686628341674805,
+          "changed": 2962,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 32.573429107666016,
+          "edges": 6.868893146514893,
+          "changed": 2961,
+          "cleared": 0
+        }
+      }
+    }
+  },
+  "cars__SUV": {
+    "near": 17467,
+    "local": 17467,
+    "exact": 213218,
+    "disconnected": 0,
+    "observed": 14,
+    "margins": 7899,
+    "views": {
+      "front": {
+        "anchored": {
+          "rgb": 37.0604362487793,
+          "edges": 5.885178565979004,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 36.777122497558594,
+          "edges": 5.858684539794922,
+          "changed": 1222,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 36.777122497558594,
+          "edges": 5.858684539794922,
+          "changed": 1222,
+          "cleared": 0
+        }
+      },
+      "front_left": {
+        "anchored": {
+          "rgb": 37.796871185302734,
+          "edges": 7.24183464050293,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 37.737056732177734,
+          "edges": 7.209232807159424,
+          "changed": 1398,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 37.737056732177734,
+          "edges": 7.209232807159424,
+          "changed": 1398,
+          "cleared": 0
+        }
+      },
+      "left": {
+        "anchored": {
+          "rgb": 36.625614166259766,
+          "edges": 8.760821342468262,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 36.63249588012695,
+          "edges": 8.756584167480469,
+          "changed": 1305,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 36.63249588012695,
+          "edges": 8.756584167480469,
+          "changed": 1305,
+          "cleared": 0
+        }
+      },
+      "back_left": {
+        "anchored": {
+          "rgb": 33.63837432861328,
+          "edges": 7.441781997680664,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 33.36276626586914,
+          "edges": 7.197168827056885,
+          "changed": 2830,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 33.36276626586914,
+          "edges": 7.197168827056885,
+          "changed": 2830,
+          "cleared": 0
+        }
+      },
+      "back": {
+        "anchored": {
+          "rgb": 36.25904083251953,
+          "edges": 6.9122314453125,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 35.12203598022461,
+          "edges": 6.686224460601807,
+          "changed": 2606,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 35.12203598022461,
+          "edges": 6.686224460601807,
+          "changed": 2606,
+          "cleared": 0
+        }
+      },
+      "back_right": {
+        "anchored": {
+          "rgb": 39.240474700927734,
+          "edges": 7.391716480255127,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 39.03074264526367,
+          "edges": 7.210077285766602,
+          "changed": 2908,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 39.03074264526367,
+          "edges": 7.210077285766602,
+          "changed": 2908,
+          "cleared": 0
+        }
+      },
+      "right": {
+        "anchored": {
+          "rgb": 40.125709533691406,
+          "edges": 8.579728126525879,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 40.10464096069336,
+          "edges": 8.559333801269531,
+          "changed": 1541,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 40.10464096069336,
+          "edges": 8.559333801269531,
+          "changed": 1541,
+          "cleared": 0
+        }
+      },
+      "front_right": {
+        "anchored": {
+          "rgb": 38.7651252746582,
+          "edges": 7.1951680183410645,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 38.66914367675781,
+          "edges": 7.140692234039307,
+          "changed": 1671,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 38.66914367675781,
+          "edges": 7.140692234039307,
+          "changed": 1671,
+          "cleared": 0
+        }
+      }
+    }
+  },
+  "publictransport__Ambulance": {
+    "near": 3552,
+    "local": 3552,
+    "exact": 237699,
+    "disconnected": 0,
+    "observed": 0,
+    "margins": 1908,
+    "views": {
+      "front": {
+        "anchored": {
+          "rgb": 11.596030235290527,
+          "edges": 1.851938247680664,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 11.585860252380371,
+          "edges": 1.8421239852905273,
+          "changed": 135,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 11.585860252380371,
+          "edges": 1.8421239852905273,
+          "changed": 135,
+          "cleared": 0
+        }
+      },
+      "front_left": {
+        "anchored": {
+          "rgb": 22.209096908569336,
+          "edges": 1.7371995449066162,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 22.20237159729004,
+          "edges": 1.7315254211425781,
+          "changed": 194,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 22.20237159729004,
+          "edges": 1.7315254211425781,
+          "changed": 194,
+          "cleared": 0
+        }
+      },
+      "left": {
+        "anchored": {
+          "rgb": 3.7602241039276123,
+          "edges": 0.859306275844574,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 3.758167266845703,
+          "edges": 0.8578388094902039,
+          "changed": 238,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 3.758167266845703,
+          "edges": 0.8578388094902039,
+          "changed": 238,
+          "cleared": 0
+        }
+      },
+      "back_left": {
+        "anchored": {
+          "rgb": 14.820859909057617,
+          "edges": 1.5496801137924194,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 14.81934642791748,
+          "edges": 1.5476363897323608,
+          "changed": 760,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 14.81934642791748,
+          "edges": 1.5476363897323608,
+          "changed": 760,
+          "cleared": 0
+        }
+      },
+      "back": {
+        "anchored": {
+          "rgb": 5.935276985168457,
+          "edges": 1.434160590171814,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 5.920329570770264,
+          "edges": 1.431357979774475,
+          "changed": 650,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 5.920329570770264,
+          "edges": 1.431357979774475,
+          "changed": 650,
+          "cleared": 0
+        }
+      },
+      "back_right": {
+        "anchored": {
+          "rgb": 25.062084197998047,
+          "edges": 1.4979432821273804,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 25.063438415527344,
+          "edges": 1.4950190782546997,
+          "changed": 740,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 25.063438415527344,
+          "edges": 1.4950190782546997,
+          "changed": 740,
+          "cleared": 0
+        }
+      },
+      "right": {
+        "anchored": {
+          "rgb": 3.7180850505828857,
+          "edges": 0.8256310820579529,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 3.714017391204834,
+          "edges": 0.823310911655426,
+          "changed": 232,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 3.714017391204834,
+          "edges": 0.823310911655426,
+          "changed": 232,
+          "cleared": 0
+        }
+      },
+      "front_right": {
+        "anchored": {
+          "rgb": 15.56224536895752,
+          "edges": 1.9359521865844727,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 15.552458763122559,
+          "edges": 1.9304018020629883,
+          "changed": 221,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 15.552458763122559,
+          "edges": 1.9304018020629883,
+          "changed": 221,
+          "cleared": 0
+        }
+      }
+    }
+  },
+  "rpgcharacters__Monk": {
+    "near": 14580,
+    "local": 14580,
+    "exact": 101826,
+    "disconnected": 0,
+    "observed": 0,
+    "margins": 4,
+    "views": {
+      "front": {
+        "anchored": {
+          "rgb": 12.150243759155273,
+          "edges": 3.8468122482299805,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 11.944358825683594,
+          "edges": 3.823911428451538,
+          "changed": 1828,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 11.944358825683594,
+          "edges": 3.823911428451538,
+          "changed": 1828,
+          "cleared": 0
+        }
+      },
+      "front_left": {
+        "anchored": {
+          "rgb": 19.1059627532959,
+          "edges": 4.170016288757324,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 18.608224868774414,
+          "edges": 4.115706920623779,
+          "changed": 2706,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 18.608224868774414,
+          "edges": 4.115706920623779,
+          "changed": 2706,
+          "cleared": 0
+        }
+      },
+      "left": {
+        "anchored": {
+          "rgb": 13.753141403198242,
+          "edges": 4.293654918670654,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 12.636431694030762,
+          "edges": 4.171081066131592,
+          "changed": 1757,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 12.636431694030762,
+          "edges": 4.171081066131592,
+          "changed": 1757,
+          "cleared": 0
+        }
+      },
+      "back_left": {
+        "anchored": {
+          "rgb": 18.966506958007812,
+          "edges": 3.845222234725952,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 18.45570182800293,
+          "edges": 3.7310428619384766,
+          "changed": 2034,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 18.45570182800293,
+          "edges": 3.7310428619384766,
+          "changed": 2034,
+          "cleared": 0
+        }
+      },
+      "back": {
+        "anchored": {
+          "rgb": 9.181523323059082,
+          "edges": 3.0056893825531006,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 9.166481018066406,
+          "edges": 2.999462366104126,
+          "changed": 1248,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 9.166481018066406,
+          "edges": 2.999462366104126,
+          "changed": 1248,
+          "cleared": 0
+        }
+      },
+      "back_right": {
+        "anchored": {
+          "rgb": 16.05113410949707,
+          "edges": 3.607391595840454,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 15.764050483703613,
+          "edges": 3.499798536300659,
+          "changed": 1883,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 15.764050483703613,
+          "edges": 3.499798536300659,
+          "changed": 1883,
+          "cleared": 0
+        }
+      },
+      "right": {
+        "anchored": {
+          "rgb": 11.811375617980957,
+          "edges": 4.324460029602051,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 11.10665225982666,
+          "edges": 4.187023639678955,
+          "changed": 1221,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 11.10665225982666,
+          "edges": 4.187023639678955,
+          "changed": 1221,
+          "cleared": 0
+        }
+      },
+      "front_right": {
+        "anchored": {
+          "rgb": 18.85672950744629,
+          "edges": 4.113185405731201,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 18.459455490112305,
+          "edges": 4.036800861358643,
+          "changed": 2376,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 18.459455490112305,
+          "edges": 4.036800861358643,
+          "changed": 2376,
+          "cleared": 0
+        }
+      }
+    }
+  },
+  "cutemonsters__Bee": {
+    "near": 15149,
+    "local": 15149,
+    "exact": 116069,
+    "disconnected": 0,
+    "observed": 0,
+    "margins": 4,
+    "views": {
+      "front": {
+        "anchored": {
+          "rgb": 18.45209503173828,
+          "edges": 4.3443922996521,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 18.300363540649414,
+          "edges": 4.223534107208252,
+          "changed": 1678,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 18.300363540649414,
+          "edges": 4.223534107208252,
+          "changed": 1678,
+          "cleared": 0
+        }
+      },
+      "front_left": {
+        "anchored": {
+          "rgb": 16.9946346282959,
+          "edges": 4.195021152496338,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 15.468330383300781,
+          "edges": 3.8852317333221436,
+          "changed": 2807,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 15.468330383300781,
+          "edges": 3.8852317333221436,
+          "changed": 2807,
+          "cleared": 0
+        }
+      },
+      "left": {
+        "anchored": {
+          "rgb": 14.376788139343262,
+          "edges": 3.748277425765991,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 12.275835990905762,
+          "edges": 3.3097012042999268,
+          "changed": 2548,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 12.275835990905762,
+          "edges": 3.3097012042999268,
+          "changed": 2548,
+          "cleared": 0
+        }
+      },
+      "back_left": {
+        "anchored": {
+          "rgb": 21.573829650878906,
+          "edges": 3.8065850734710693,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 19.038877487182617,
+          "edges": 3.29598069190979,
+          "changed": 3348,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 19.038877487182617,
+          "edges": 3.29598069190979,
+          "changed": 3348,
+          "cleared": 0
+        }
+      },
+      "back": {
+        "anchored": {
+          "rgb": 22.340904235839844,
+          "edges": 3.5825250148773193,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 21.53752899169922,
+          "edges": 3.2748286724090576,
+          "changed": 1904,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 21.53752899169922,
+          "edges": 3.2748286724090576,
+          "changed": 1904,
+          "cleared": 0
+        }
+      },
+      "back_right": {
+        "anchored": {
+          "rgb": 21.174306869506836,
+          "edges": 3.5329158306121826,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 18.508207321166992,
+          "edges": 3.145348310470581,
+          "changed": 3869,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 18.508207321166992,
+          "edges": 3.145348310470581,
+          "changed": 3869,
+          "cleared": 0
+        }
+      },
+      "right": {
+        "anchored": {
+          "rgb": 15.435198783874512,
+          "edges": 3.736193895339966,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 12.704504013061523,
+          "edges": 3.311079502105713,
+          "changed": 3533,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 12.704504013061523,
+          "edges": 3.311079502105713,
+          "changed": 3533,
+          "cleared": 0
+        }
+      },
+      "front_right": {
+        "anchored": {
+          "rgb": 16.788869857788086,
+          "edges": 3.9083874225616455,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 15.55361270904541,
+          "edges": 3.677109479904175,
+          "changed": 2653,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 15.55361270904541,
+          "edges": 3.677109479904175,
+          "changed": 2653,
+          "cleared": 0
+        }
+      }
+    }
+  },
+  "farmanimal__Cow": {
+    "near": 34,
+    "local": 18,
+    "exact": 159449,
+    "disconnected": 0,
+    "observed": 0,
+    "margins": 32,
+    "views": {
+      "front": {
+        "anchored": {
+          "rgb": 43.78080749511719,
+          "edges": 11.403203010559082,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 43.78068161010742,
+          "edges": 11.403202056884766,
+          "changed": 1,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 43.78068161010742,
+          "edges": 11.403202056884766,
+          "changed": 1,
+          "cleared": 0
+        }
+      },
+      "front_left": {
+        "anchored": {
+          "rgb": 33.10038757324219,
+          "edges": 5.383279323577881,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 33.100379943847656,
+          "edges": 5.383273124694824,
+          "changed": 7,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 33.10038757324219,
+          "edges": 5.383279323577881,
+          "changed": 0,
+          "cleared": 0
+        }
+      },
+      "left": {
+        "anchored": {
+          "rgb": 12.758874893188477,
+          "edges": 4.314818859100342,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 12.758874893188477,
+          "edges": 4.314818859100342,
+          "changed": 9,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 12.758874893188477,
+          "edges": 4.314818859100342,
+          "changed": 5,
+          "cleared": 0
+        }
+      },
+      "back_left": {
+        "anchored": {
+          "rgb": 30.70271873474121,
+          "edges": 5.643694877624512,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 30.70271873474121,
+          "edges": 5.643694877624512,
+          "changed": 2,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 30.70271873474121,
+          "edges": 5.643694877624512,
+          "changed": 0,
+          "cleared": 0
+        }
+      },
+      "back": {
+        "anchored": {
+          "rgb": 41.66869354248047,
+          "edges": 5.5994744300842285,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 41.66869354248047,
+          "edges": 5.5994744300842285,
+          "changed": 7,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 41.66869354248047,
+          "edges": 5.5994744300842285,
+          "changed": 7,
+          "cleared": 0
+        }
+      },
+      "back_right": {
+        "anchored": {
+          "rgb": 41.22139358520508,
+          "edges": 5.8444671630859375,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 41.22025680541992,
+          "edges": 5.845271110534668,
+          "changed": 15,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 41.22025680541992,
+          "edges": 5.845204830169678,
+          "changed": 14,
+          "cleared": 0
+        }
+      },
+      "right": {
+        "anchored": {
+          "rgb": 31.39151382446289,
+          "edges": 4.9270453453063965,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 31.389665603637695,
+          "edges": 4.925677299499512,
+          "changed": 12,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 31.389598846435547,
+          "edges": 4.925681114196777,
+          "changed": 10,
+          "cleared": 0
+        }
+      },
+      "front_right": {
+        "anchored": {
+          "rgb": 43.75794219970703,
+          "edges": 6.245128154754639,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 43.75852966308594,
+          "edges": 6.244568824768066,
+          "changed": 6,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 43.75849533081055,
+          "edges": 6.244560718536377,
+          "changed": 5,
+          "cleared": 0
+        }
+      }
+    }
+  },
+  "furniture__Bed": {
+    "near": 2,
+    "local": 2,
+    "exact": 311841,
+    "disconnected": 0,
+    "observed": 0,
+    "margins": 2,
+    "views": {
+      "front": {
+        "anchored": {
+          "rgb": 6.084391117095947,
+          "edges": 1.753705620765686,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 6.084391117095947,
+          "edges": 1.753705620765686,
+          "changed": 0,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 6.084391117095947,
+          "edges": 1.753705620765686,
+          "changed": 0,
+          "cleared": 0
+        }
+      },
+      "front_left": {
+        "anchored": {
+          "rgb": 17.444067001342773,
+          "edges": 1.7992035150527954,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 17.444067001342773,
+          "edges": 1.7992035150527954,
+          "changed": 0,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 17.444067001342773,
+          "edges": 1.7992035150527954,
+          "changed": 0,
+          "cleared": 0
+        }
+      },
+      "left": {
+        "anchored": {
+          "rgb": 8.401987075805664,
+          "edges": 1.3114244937896729,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 8.401987075805664,
+          "edges": 1.3114244937896729,
+          "changed": 0,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 8.401987075805664,
+          "edges": 1.3114244937896729,
+          "changed": 0,
+          "cleared": 0
+        }
+      },
+      "back_left": {
+        "anchored": {
+          "rgb": 24.08907127380371,
+          "edges": 1.8999749422073364,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 24.08907127380371,
+          "edges": 1.8999749422073364,
+          "changed": 0,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 24.08907127380371,
+          "edges": 1.8999749422073364,
+          "changed": 0,
+          "cleared": 0
+        }
+      },
+      "back": {
+        "anchored": {
+          "rgb": 3.3945956230163574,
+          "edges": 1.1630511283874512,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 3.3945956230163574,
+          "edges": 1.1630511283874512,
+          "changed": 0,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 3.3945956230163574,
+          "edges": 1.1630511283874512,
+          "changed": 0,
+          "cleared": 0
+        }
+      },
+      "back_right": {
+        "anchored": {
+          "rgb": 20.841819763183594,
+          "edges": 1.754906415939331,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 20.841819763183594,
+          "edges": 1.753553867340088,
+          "changed": 5,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 20.841819763183594,
+          "edges": 1.753553867340088,
+          "changed": 5,
+          "cleared": 0
+        }
+      },
+      "right": {
+        "anchored": {
+          "rgb": 9.164692878723145,
+          "edges": 1.369621753692627,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 9.164383888244629,
+          "edges": 1.3692870140075684,
+          "changed": 2,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 9.164383888244629,
+          "edges": 1.3692870140075684,
+          "changed": 2,
+          "cleared": 0
+        }
+      },
+      "front_right": {
+        "anchored": {
+          "rgb": 22.792295455932617,
+          "edges": 1.982731819152832,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 22.792295455932617,
+          "edges": 1.982731819152832,
+          "changed": 0,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 22.792295455932617,
+          "edges": 1.982731819152832,
+          "changed": 0,
+          "cleared": 0
+        }
+      }
+    }
+  },
+  "kaykit__Mage": {
+    "near": 42877,
+    "local": 40577,
+    "exact": 121080,
+    "disconnected": 0,
+    "observed": 7781,
+    "margins": 58,
+    "views": {
+      "front": {
+        "anchored": {
+          "rgb": 25.74296760559082,
+          "edges": 6.389716625213623,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 25.059940338134766,
+          "edges": 6.297767162322998,
+          "changed": 5016,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 25.117555618286133,
+          "edges": 6.297060012817383,
+          "changed": 4365,
+          "cleared": 0
+        }
+      },
+      "front_left": {
+        "anchored": {
+          "rgb": 30.90879249572754,
+          "edges": 6.493243217468262,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 30.625368118286133,
+          "edges": 6.424271106719971,
+          "changed": 4091,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 30.62717056274414,
+          "edges": 6.424747467041016,
+          "changed": 3966,
+          "cleared": 0
+        }
+      },
+      "left": {
+        "anchored": {
+          "rgb": 25.50567054748535,
+          "edges": 5.065303802490234,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 25.013370513916016,
+          "edges": 4.930704116821289,
+          "changed": 5102,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 25.00506591796875,
+          "edges": 4.9337239265441895,
+          "changed": 4927,
+          "cleared": 0
+        }
+      },
+      "back_left": {
+        "anchored": {
+          "rgb": 24.438894271850586,
+          "edges": 3.5396950244903564,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 22.479013442993164,
+          "edges": 3.347508192062378,
+          "changed": 11756,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 22.467554092407227,
+          "edges": 3.3477025032043457,
+          "changed": 11572,
+          "cleared": 0
+        }
+      },
+      "back": {
+        "anchored": {
+          "rgb": 25.84284210205078,
+          "edges": 3.315847873687744,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 23.29307746887207,
+          "edges": 3.1866049766540527,
+          "changed": 13615,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 23.293153762817383,
+          "edges": 3.186946153640747,
+          "changed": 13531,
+          "cleared": 0
+        }
+      },
+      "back_right": {
+        "anchored": {
+          "rgb": 24.914409637451172,
+          "edges": 3.603766441345215,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 23.09881591796875,
+          "edges": 3.5006322860717773,
+          "changed": 10980,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 23.106279373168945,
+          "edges": 3.501862049102783,
+          "changed": 10696,
+          "cleared": 0
+        }
+      },
+      "right": {
+        "anchored": {
+          "rgb": 21.45255470275879,
+          "edges": 4.303966522216797,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 20.44292640686035,
+          "edges": 4.24700403213501,
+          "changed": 5848,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 20.632034301757812,
+          "edges": 4.246128082275391,
+          "changed": 5097,
+          "cleared": 0
+        }
+      },
+      "front_right": {
+        "anchored": {
+          "rgb": 24.68590545654297,
+          "edges": 5.23298978805542,
+          "changed": 0,
+          "cleared": 0
+        },
+        "wide": {
+          "rgb": 22.576539993286133,
+          "edges": 5.075095176696777,
+          "changed": 8903,
+          "cleared": 0
+        },
+        "local": {
+          "rgb": 22.86568260192871,
+          "edges": 5.084212303161621,
+          "changed": 7714,
+          "cleared": 0
+        }
+      }
+    }
+  }
+}

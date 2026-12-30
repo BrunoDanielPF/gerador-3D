@@ -191,6 +191,7 @@ def proposals(
     patterns=False,
     residual=False,
     transport=False,
+    reserve=False,
 ):
     mesh = load_paint_mesh(folder / (stem + ".glb"))
     tex = np.asarray(mesh.visual.material.baseColorTexture.convert("RGB"))[::-1].copy()
@@ -247,6 +248,33 @@ def proposals(
         votes=texture(repair, accepted),
         anchored=texture(anchored, more | accepted),
     )
+    origin = folder / "diagnostics" / (stem + "-paint-origin.png")
+    if origin.is_file() and not any(
+        (visibility, materials, palette, patterns, residual, transport, reserve)
+    ):
+        from .reserve import recorded
+
+        extra = recorded(origin, tex, seen, missing, protected)
+        if extra.any():
+            variants["tracked"] = texture(anchored, more | accepted, extra)
+    if reserve:
+        from .reserve import candidates
+
+        extra, local = candidates(tex, seen, missing, protected, surface)
+        variants["wide"] = texture(anchored, more | accepted, extra)
+        variants["local"] = texture(anchored, more | accepted, local)
+        reserve_info = dict(
+            near=int(extra[surface].sum()),
+            local=int(local[surface].sum()),
+            exact=int(target.sum()),
+            disconnected=int((extra[surface] & ~(more | accepted)).sum()),
+            observed=int(
+                (
+                    seen & surface & (np.abs(tex.astype(int) - FALLBACK).max(2) <= 18)
+                ).sum()
+            ),
+            margins=int((extra & ~surface).sum()),
+        )
     if transport:
         from .surface_owner import transport as carry
 
@@ -338,7 +366,14 @@ def proposals(
             spread, joined = diffuse(mesh, ids, corrected, observed | valid)
             variants["openings"] = texture(spread, joined | valid, extra)
     scores = assess(mesh, refs, variants, {}, {})
-    selected = select_repair(scores)
+    from .reserve import improved
+
+    allowed = (
+        scores
+        if improved(scores)
+        else {k: v for k, v in scores.items() if k != "tracked"}
+    )
+    selected = select_repair(allowed)
     face_map = np.full(surface.shape, -1, dtype=np.int32)
     face_map[surface] = ids
     holes = np.zeros_like(surface)
@@ -360,6 +395,8 @@ def proposals(
         },
         scores={name: a.tolist() for name, a in scores.items()},
     )
+    if reserve:
+        stats["reserve"] = reserve_info
     if patterns:
         stats["confirmed_patterns"] = int(pattern.sum())
     if palette:

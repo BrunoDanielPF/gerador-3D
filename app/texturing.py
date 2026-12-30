@@ -358,6 +358,8 @@ class TextureBaker:
         wheels=getattr(self,'wheel_atlas',None)
         if wheels is not None:
             colors=wheels(points[:,[0,2,1]]*[1,1,-1],colors)
+        from .paint_origin import capture
+        self.paint_origin=capture(self.color_sampler,colors,weights,occupied)
         pixels=np.zeros((resolution,resolution,3),dtype=np.float32);pixels[occupied]=colors
         # Fill a small gutter around UV islands to avoid dark seams under filtering.
         distance,nearest=distance_transform_edt(~occupied,return_indices=True)

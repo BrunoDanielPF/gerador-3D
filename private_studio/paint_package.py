@@ -181,6 +181,8 @@ def build_variant(
                 if detail
                 else "anchored"
             )
+            if chosen == "anchored" and stats["selected"] == "tracked":
+                chosen = "tracked"
             if detail:
                 if not trial(stats["orthographic"]):
                     return False

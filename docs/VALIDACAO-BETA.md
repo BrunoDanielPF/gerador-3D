@@ -1387,3 +1387,38 @@ O preenchimento existente com propagação pela superfície e apoio das referên
 Nenhum ajuste adicional preservou simultaneamente as duas medidas nas oito vistas de um mesmo modelo preenchido. A comparação visual mostra a recuperação das pernas da vaca e das superfícies da cama pelo preenchimento. A viatura mantém falhas na dianteira e a criatura ainda apresenta marcas no rosto. Os ajustes por fluxo permanecem em avaliação, sem alteração da pintura padrão.
 
 Para reproduzir a partir das pastas locais v1, executar com o Python do projeto, em ordem, `scripts/beta_flow.py`, `scripts/beta_flow_godot.py`, `scripts/beta_flow_godot.py --gaps` e `scripts/beta_flow_report.py`. Os painéis `comparison.png` e `mobile.png` ficam em `data/experiments/flow/godot` e `data/experiments/flow/gaps`.
+
+## Origem da cor de reserva
+
+O preenchimento identificava lacunas pela cor exata RGB (165, 107, 56). A correção regional pode deslocar cada canal em até 18 unidades. A área continua sem observação direta, mas deixa de corresponder à cor inicial.
+
+### Diagnóstico em modelos anteriores
+
+O estudo compara três texturas na mesma geometria no Godot, sem iluminação, em oito vistas de oito controles das cinco categorias. A primeira usa o preenchimento habitual. A segunda amplia a busca até 18 unidades nos pontos sem cobertura e sem proteção. A terceira também preserva pontos cujo vizinho observado mais próximo na textura está a até 36 unidades da cor de reserva. Essa proximidade não garante que ambos pertençam à mesma peça.
+
+Variações médias da terceira versão em relação à primeira. Valores negativos indicam menor erro. A última coluna conta vistas com aumento em pelo menos um erro, inclusive variações pequenas.
+
+| Modelo | Candidatos na superfície | Margem externa | Δ erro RGB | Δ erro de gradiente | Vistas com perda |
+|---|---:|---:|---:|---:|---:|
+| Viatura | 21.528 | 3.706 | −1,1026 | −0,5683 | 0 |
+| SUV | 17.467 | 7.899 | −0,2595 | −0,0988 | 1 |
+| Ambulância | 3.552 | 1.908 | −0,0060 | −0,0041 | 1 |
+| Monge | 14.580 | 4 | −0,4669 | −0,0802 | 0 |
+| Abelha | 15.149 | 4 | −1,7187 | −0,3414 | 0 |
+| Vaca | 34 | 32 | −0,0003 | −0,0001 | 2 |
+| Cama | 2 | 2 | ≈0 | −0,0002 | 0 |
+| Mago | 42.877 | 58 | −1,2972 | −0,1153 | 0 |
+
+Os candidatos e as margens são pontos da textura antes da proteção local. Todos os candidatos de superfície eram alcançáveis pelo preenchimento. A desconexão de peças não explicou esses resíduos. No mago, outros 7.781 pontos já observados tinham cor próxima e foram mantidos fora da busca. A comparação registra 60 de 64 vistas sem aumento dos dois erros, incluindo empates. A heurística de proximidade permanece restrita ao estudo. Os arquivos antigos não registram a origem dessas cores.
+
+[Dados por vista](experimentos/reserve.json) · [Procedimento no Godot](../scripts/beta_reserve.py)
+
+### Reexportação com rastreamento
+
+O mapa por nível registra apenas áreas sem observação, sem proteção e de peso zero que conservam a cor de reserva até a projeção. O código 255 indica cor intacta, 128 indica deslocamento de até 18 por canal e 0 exclui o ponto. Alterações posteriores também excluem o ponto. A variante adicional exige melhora média de cor sobre o original e o preenchimento habitual, sem piora de cor ou distância de contornos em nenhuma vista. Permanecem os limites de contraste do seletor.
+
+Duas malhas existentes receberam novas texturas de 512 × 512 com câmeras alinhadas, sem repetir a inferência. Na viatura, 369 dos 44.458 pontos rastreados mudaram na projeção. A recuperação alterou os 369, mas aumentou o erro de contorno nas quatro diagonais e foi rejeitada. O seletor manteve o preenchimento ancorado. No monge, todos os 6.796 pontos ficaram intactos e o seletor escolheu a votação entre vistas. A escala e o enquadramento diferem do estudo anterior. As contagens não são diretamente comparáveis.
+
+[Resultados da reexportação](experimentos/origin-replay.json) · [Procedimento](../scripts/beta_origin_replay.py)
+
+Esses controles avaliam a pintura em geometria fixa. Não representam novas aprovações da fase 2 nem medem a qualidade das animações.

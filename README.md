@@ -8,7 +8,7 @@ O Forma Local transforma uma imagem ou uma prancha de oito vistas em um modelo 3
 
 Em **Projetos**, cada pessoa pode excluir os próprios projetos e encerrar a conta com a chave de acesso. A exclusão da conta encerra todas as sessões. [Retenção de dados e limites da exclusão](docs/ESTUDIO-PRIVADO.md#dados-e-retenção).
 
-Nas exportações de oito vistas para jogos, o estúdio pode oferecer uma segunda pintura para preencher áreas sem referência visível. O original continua selecionado por padrão. Cada versão tem prévia e pacote próprios. [Comparação de nove modelos e limites de uso](docs/PINTURA-LACUNAS.md).
+Nas exportações de oito vistas para jogos, o estúdio pode oferecer uma segunda pintura para preencher áreas sem referência visível. O original continua selecionado por padrão. Cada versão tem prévia e pacote próprios. Nas novas exportações com diagnóstico de pintura, um [mapa de origem por nível de detalhe](docs/VALIDACAO-BETA.md#origem-da-cor-de-reserva) identifica áreas sem cobertura que mudaram de cor durante a projeção. A recuperação adicional exige melhora média de cor e preservação de cor e contornos nas oito vistas. [Comparação de nove modelos e limites de uso](docs/PINTURA-LACUNAS.md).
 
 No perfil de veículo do estúdio privado, **Comparar pintura com proteção de traços** solicita uma versão experimental que preserva padrões de alto contraste durante a reprojeção de cor. Requer o atlas de rodas e a animação por componentes. Se a geração confirmar os movimentos das rodas e os três níveis passarem na conferência ortográfica, o resultado oferece um pacote adicional. Letras pequenas podem manter resíduos nas bordas. [Resultados em quatro veículos](docs/VALIDACAO-BETA.md#proteção-de-traços-em-veículos-animados).
 

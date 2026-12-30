@@ -137,12 +137,18 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
             appearance.last_stats['head_details']=details
             if any(details.get(k,{}).get('applied') for k in ('seams','materials','surface')):
                 mesh.visual.material.baseColorTexture.save(folder/name.replace('.glb','-texture.png'))
+        origin=getattr(appearance,'paint_origin',None)
+        if origin is not None:
+            from .paint_origin import before_projection,record as record_origin
+            origin=before_projection(origin,mesh.visual.material.baseColorTexture)
         if getattr(appearance,'projection_inputs',None):
             from .regional_projection import select_projection
             report=select_projection(mesh,*appearance.projection_inputs)
             appearance.last_stats['regional_projection']=report
             if report['applied']:
                 mesh.visual.material.baseColorTexture.save(folder/name.replace('.glb','-texture.png'))
+        if origin is not None:
+            projected=np.array(mesh.visual.material.baseColorTexture)
         if (settings or {}).get('part_geometry') and appearance is not None:
             from .paint_guard import guarded_fit
             appearance.last_stats['part_geometry']=guarded_fit(mesh,getattr(appearance,'head_zones',None),getattr(appearance,'projection_inputs',None))
@@ -162,6 +168,9 @@ def export_asset(source, folder: Path, budget: int, size_m: float, flat: bool, s
             appearance.last_stats['diagonal_paint']=result
             if result['applied']:
                 mesh.visual.material.baseColorTexture.save(folder/name.replace('.glb','-texture.png'))
+        if origin is not None:
+            appearance.last_stats['paint_origin']=record_origin(folder,name[:-4],origin,projected,mesh.visual.material.baseColorTexture)
+            del projected
         if '_TANGENT' in mesh.vertex_attributes:
             tangent=mesh.vertex_attributes['_TANGENT'].copy()
             tangent[:,:3]=trimesh.util.unitize(tangent[:,:3]@transform[:3,:3].T)

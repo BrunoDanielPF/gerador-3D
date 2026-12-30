@@ -5,6 +5,7 @@ func _initialize():
 
 func render_set():
     var args = OS.get_cmdline_user_args()
+    var offline = OS.get_environment("FORMA_FORCE_DRAW") == "1"
     var base = args[0]
     var target = base.path_join("renders")
     DirAccess.make_dir_recursive_absolute(target)
@@ -44,7 +45,10 @@ func render_set():
         port.add_child(pivot)
         pivot.add_child(scene)
         await process_frame
-        await RenderingServer.frame_post_draw
+        if offline:
+            RenderingServer.force_draw(false)
+        else:
+            await RenderingServer.frame_post_draw
         var bounds
         var objects=scene.find_children("*","MeshInstance3D",true,false)
         if scene is MeshInstance3D:
@@ -86,6 +90,8 @@ func render_set():
             player = scene.find_children("*","AnimationPlayer",true,false)[0]
             player.play("Motion")
             player.pause()
+        if offline:
+            await process_frame
         for frame in range(24 if motion else 1):
             if motion:
                 player.seek(frame*player.current_animation_length/24.0,true)
@@ -96,7 +102,17 @@ func render_set():
                 light.rotation_degrees=Vector3(-48,rad_to_deg(angle)-32,0)
                 camera.position=target_point+Vector3(sin(angle),item.get("slope",0.14),cos(angle))*5
                 camera.look_at(target_point)
-                await RenderingServer.frame_post_draw
+                if offline:
+                    pivot.force_update_transform()
+                    for obj in objects:
+                        obj.force_update_transform()
+                    light.force_update_transform()
+                    camera.force_update_transform()
+                    RenderingServer.force_sync()
+                    RenderingServer.force_draw(false)
+                    RenderingServer.force_sync()
+                else:
+                    await RenderingServer.frame_post_draw
                 var im=port.get_texture().get_image()
                 im.convert(Image.FORMAT_RGBA8)
                 atlas.blit_rect(im,Rect2i(0,0,width,width),Vector2i(i%4,i/4)*width)
