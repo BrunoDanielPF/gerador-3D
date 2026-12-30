@@ -1335,3 +1335,55 @@ Na capivara, a janela já permanecia idêntica nos três níveis. O pescador e o
 Na avaliação independente da pintura paralela original dos quatro controles, as 12 propostas foram bloqueadas. Três falharam em cobertura, cinco nos olhos, uma nas marcas pequenas e três na avaliação das vistas. A conferência das 100 pranchas v1 não encontrou correspondências do detector de olhos desenhados. O resultado tem alcance restrito aos controles ilustrados e não acrescenta aprovações à fase 2.
 
 Após o estudo de continuidade, executar `python scripts/beta_facial_ink.py`. [Medições por nível e direção](experimentos/facial-ink.json). A imagem local fica em `data/experiments/facial-ink/comparison.png`.
+
+## Registro local entre projeção e referência
+
+### Protocolo de desenvolvimento
+
+O ensaio usa as malhas principais disponíveis localmente para os 100 identificadores do conjunto v1. A presença atual de um arquivo não altera a falha técnica registrada na rodada congelada. Cada modelo já foi reconstruído com oito vistas. Somente a etapa adicional de transferência usa quatro imagens, frente, traseira e os dois perfis. As diagonais servem de controle para essa etapa. A amostra já orientou o desenvolvimento e não comprova generalização em novas ilustrações.
+
+O registro calcula o fluxo óptico de Farnebäck da pintura renderizada até a referência e na direção inversa. A filtragem rejeita deslocamentos de 24 pixels ou mais, erro de retorno de pelo menos 1,5 pixel, regiões transparentes, bordas externas e mudanças de área local fora do intervalo de 0,55 a 1,70. A resolução de cálculo é de 512 × 512 por vista. Os resíduos de cor chegam à textura pelas coordenadas UV visíveis. A geometria permanece fixa.
+
+- **Direta** usa a mesma posição na referência e a mesma máscara de confiança do fluxo. Isola o efeito de deslocar a amostra.
+- **Alinhada** usa a posição correspondente calculada pelo fluxo.
+- **Tons** suaviza o campo de correção alinhado na textura antes da aplicação.
+
+A métrica de cor é a diferença absoluta média dos canais RGB na região opaca comum. A de borda é a diferença absoluta média da intensidade do gradiente. Ambas favorecem erros menores. A seleção experimental rejeita qualquer aumento de uma das medidas nas quatro vistas de origem e ordena o restante pela variação relativa média. As diagonais podem vetar essa escolha. Não há segunda tentativa após o veto. Esses critérios não medem por si só preservação de expressão, peças ou estampas.
+
+### Resultado nas 100 malhas de controle
+
+Foram avaliadas 400 diagonais de controle. A projeção direta apresentou a maior queda de erro médio, com piora em pelo menos uma das duas medidas em 145 diagonais. O fluxo reduziu menos o erro médio e teve piora em 150 diagonais. As variações abaixo comparam cada método ao original antes de qualquer veto.
+
+| Método | Variação média RGB | Variação média de borda | Modelos com ambas as médias melhores | Sem piora em nenhuma diagonal e com ganho nas duas médias |
+|---|---:|---:|---:|---:|
+| Direta | −1,35185 | −0,09197 | 68 | 42 |
+| Alinhada | −0,85717 | −0,03668 | 60 | 35 |
+| Tons | −0,83832 | −0,03203 | 66 | 38 |
+
+A escolha experimental pelas quatro vistas principais propôs 86 mudanças e preservou 14 originais. Antes da verificação, houve piora de cor ou borda em 102 diagonais. A verificação vetou 46 mudanças. Entre as 40 restantes, 39 eram diretas e uma de tons. A seleção não recupera todos os casos favoráveis da projeção direta porque a escolha ocorre antes da consulta às diagonais. A ausência de piora após o veto decorre da própria regra. A avaliação é exploratória e não substitui revisão visual ou validação em outro conjunto.
+
+| Categoria | Propostas | Mantidas após as diagonais | Originais preservados |
+|---|---:|---:|---:|
+| Humanos | 20 | 10 | 10 |
+| Animais | 15 | 3 | 17 |
+| Veículos | 16 | 9 | 11 |
+| Objetos | 15 | 3 | 17 |
+| Criaturas | 20 | 15 | 5 |
+
+[Resultados por modelo e vista](experimentos/flow.json) e [agregação por categoria e comparação no Godot](experimentos/flow-summary.json).
+
+### Verificação no Godot
+
+O ensaio de reimportação usa o primeiro identificador de cada categoria na ordem do manifesto, com câmera ortográfica e material sem iluminação. As cinco malhas foram reabertas a 768 × 768 por vista, em quatro versões no [teste de registro](experimentos/flow-godot.json) e cinco no [teste de preenchimento](experimentos/flow-gaps.json). A conferência verifica silhueta idêntica em cada comparação e preservação dos dados de geometria nos GLBs derivados.
+
+O preenchimento existente com propagação pela superfície e apoio das referências reduziu o erro de cor nas 40 vistas contra o original, com queda média de 4,2952. O erro de borda diminuiu em 28. A correção adicional ficou restrita a lacunas preenchidas, com verificação de que a textura observada e as regiões protegidas ficaram intactas. A tabela compara cada ajuste extra com a versão já preenchida.
+
+| Ajuste após preencher | Variação de cor | Variação de borda | Vistas com ganho de cor | Vistas com ganho de borda |
+|---|---:|---:|---:|---:|
+| Direta | −0,0990 | +0,0104 | 32/40 | 14/40 |
+| Alinhada | −0,0643 | +0,0115 | 31/40 | 15/40 |
+| Tons | −0,0588 | +0,0086 | 31/40 | 16/40 |
+
+Nenhum ajuste adicional preservou simultaneamente as duas medidas nas oito vistas de um mesmo modelo preenchido. A comparação visual mostra a recuperação das pernas da vaca e das superfícies da cama pelo preenchimento. A viatura mantém falhas na dianteira e a criatura ainda apresenta marcas no rosto. Os ajustes por fluxo permanecem em avaliação, sem alteração da pintura padrão.
+
+Para reproduzir a partir das pastas locais v1, executar com o Python do projeto, em ordem, `scripts/beta_flow.py`, `scripts/beta_flow_godot.py`, `scripts/beta_flow_godot.py --gaps` e `scripts/beta_flow_report.py`. Os painéis `comparison.png` e `mobile.png` ficam em `data/experiments/flow/godot` e `data/experiments/flow/gaps`.

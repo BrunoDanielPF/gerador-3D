@@ -1,0 +1,392 @@
+{
+  "animais": {
+    "count": 20,
+    "proposed": {
+      "original": 5,
+      "direct": 14,
+      "flow": 1
+    },
+    "retained": {
+      "original": 17,
+      "direct": 3
+    },
+    "direct_scores": {
+      "mean_change": [
+        -1.145278,
+        -0.002699
+      ],
+      "improved_means": 7,
+      "all_four": 3,
+      "worse_views": 53
+    },
+    "flow_scores": {
+      "mean_change": [
+        -0.725939,
+        0.002534
+      ],
+      "improved_means": 7,
+      "all_four": 2,
+      "worse_views": 43
+    },
+    "tone_scores": {
+      "mean_change": [
+        -0.718931,
+        -0.0197
+      ],
+      "improved_means": 14,
+      "all_four": 3,
+      "worse_views": 39
+    },
+    "proposed_scores": {
+      "mean_change": [
+        -0.801205,
+        -0.038482
+      ],
+      "improved_means": 7,
+      "all_four": 3,
+      "worse_views": 34
+    },
+    "retained_scores": {
+      "mean_change": [
+        -0.279215,
+        -0.046129
+      ],
+      "improved_means": 3,
+      "all_four": 3,
+      "worse_views": 0
+    }
+  },
+  "criaturas": {
+    "count": 20,
+    "proposed": {
+      "direct": 19,
+      "flow": 1
+    },
+    "retained": {
+      "direct": 15,
+      "original": 5
+    },
+    "direct_scores": {
+      "mean_change": [
+        -1.932351,
+        -0.145901
+      ],
+      "improved_means": 18,
+      "all_four": 15,
+      "worse_views": 11
+    },
+    "flow_scores": {
+      "mean_change": [
+        -1.376563,
+        -0.085446
+      ],
+      "improved_means": 17,
+      "all_four": 13,
+      "worse_views": 12
+    },
+    "tone_scores": {
+      "mean_change": [
+        -1.317597,
+        -0.062569
+      ],
+      "improved_means": 17,
+      "all_four": 15,
+      "worse_views": 11
+    },
+    "proposed_scores": {
+      "mean_change": [
+        -1.928695,
+        -0.146549
+      ],
+      "improved_means": 18,
+      "all_four": 15,
+      "worse_views": 10
+    },
+    "retained_scores": {
+      "mean_change": [
+        -1.579713,
+        -0.138221
+      ],
+      "improved_means": 15,
+      "all_four": 15,
+      "worse_views": 0
+    }
+  },
+  "humanos": {
+    "count": 20,
+    "proposed": {
+      "direct": 20
+    },
+    "retained": {
+      "original": 10,
+      "direct": 10
+    },
+    "direct_scores": {
+      "mean_change": [
+        -1.007157,
+        -0.167985
+      ],
+      "improved_means": 19,
+      "all_four": 10,
+      "worse_views": 13
+    },
+    "flow_scores": {
+      "mean_change": [
+        -0.611601,
+        -0.077764
+      ],
+      "improved_means": 17,
+      "all_four": 13,
+      "worse_views": 15
+    },
+    "tone_scores": {
+      "mean_change": [
+        -0.590029,
+        -0.059775
+      ],
+      "improved_means": 18,
+      "all_four": 13,
+      "worse_views": 10
+    },
+    "proposed_scores": {
+      "mean_change": [
+        -1.007157,
+        -0.167985
+      ],
+      "improved_means": 19,
+      "all_four": 10,
+      "worse_views": 13
+    },
+    "retained_scores": {
+      "mean_change": [
+        -0.644809,
+        -0.101022
+      ],
+      "improved_means": 10,
+      "all_four": 10,
+      "worse_views": 0
+    }
+  },
+  "objetos": {
+    "count": 20,
+    "proposed": {
+      "direct": 13,
+      "original": 5,
+      "flow": 2
+    },
+    "retained": {
+      "original": 17,
+      "direct": 3
+    },
+    "direct_scores": {
+      "mean_change": [
+        -0.968787,
+        0.008496
+      ],
+      "improved_means": 10,
+      "all_four": 4,
+      "worse_views": 40
+    },
+    "flow_scores": {
+      "mean_change": [
+        -0.834527,
+        0.010731
+      ],
+      "improved_means": 8,
+      "all_four": 3,
+      "worse_views": 45
+    },
+    "tone_scores": {
+      "mean_change": [
+        -0.801308,
+        0.022094
+      ],
+      "improved_means": 4,
+      "all_four": 1,
+      "worse_views": 56
+    },
+    "proposed_scores": {
+      "mean_change": [
+        -0.613682,
+        -0.001704
+      ],
+      "improved_means": 8,
+      "all_four": 3,
+      "worse_views": 26
+    },
+    "retained_scores": {
+      "mean_change": [
+        -0.127153,
+        -0.010589
+      ],
+      "improved_means": 3,
+      "all_four": 3,
+      "worse_views": 0
+    }
+  },
+  "veiculos": {
+    "count": 20,
+    "proposed": {
+      "direct": 13,
+      "original": 4,
+      "flow": 1,
+      "tone": 2
+    },
+    "retained": {
+      "direct": 8,
+      "original": 11,
+      "tone": 1
+    },
+    "direct_scores": {
+      "mean_change": [
+        -1.705672,
+        -0.151755
+      ],
+      "improved_means": 14,
+      "all_four": 10,
+      "worse_views": 28
+    },
+    "flow_scores": {
+      "mean_change": [
+        -0.737239,
+        -0.033452
+      ],
+      "improved_means": 11,
+      "all_four": 4,
+      "worse_views": 35
+    },
+    "tone_scores": {
+      "mean_change": [
+        -0.763756,
+        -0.040208
+      ],
+      "improved_means": 13,
+      "all_four": 6,
+      "worse_views": 33
+    },
+    "proposed_scores": {
+      "mean_change": [
+        -1.374656,
+        -0.143534
+      ],
+      "improved_means": 12,
+      "all_four": 9,
+      "worse_views": 19
+    },
+    "retained_scores": {
+      "mean_change": [
+        -0.956412,
+        -0.136565
+      ],
+      "improved_means": 9,
+      "all_four": 9,
+      "worse_views": 0
+    }
+  },
+  "total": {
+    "count": 100,
+    "proposed": {
+      "direct": 79,
+      "original": 14,
+      "flow": 5,
+      "tone": 2
+    },
+    "retained": {
+      "original": 60,
+      "direct": 39,
+      "tone": 1
+    },
+    "direct_scores": {
+      "mean_change": [
+        -1.351849,
+        -0.091969
+      ],
+      "improved_means": 68,
+      "all_four": 42,
+      "worse_views": 145
+    },
+    "flow_scores": {
+      "mean_change": [
+        -0.857174,
+        -0.03668
+      ],
+      "improved_means": 60,
+      "all_four": 35,
+      "worse_views": 150
+    },
+    "tone_scores": {
+      "mean_change": [
+        -0.838324,
+        -0.032032
+      ],
+      "improved_means": 66,
+      "all_four": 38,
+      "worse_views": 149
+    },
+    "proposed_scores": {
+      "mean_change": [
+        -1.145079,
+        -0.099651
+      ],
+      "improved_means": 64,
+      "all_four": 40,
+      "worse_views": 102
+    },
+    "retained_scores": {
+      "mean_change": [
+        -0.717461,
+        -0.086505
+      ],
+      "improved_means": 40,
+      "all_four": 40,
+      "worse_views": 0
+    }
+  },
+  "godot": {
+    "animatedmen__Male_Casual": {
+      "planned": "direct",
+      "accepted": "original",
+      "worse_diagonals": 1,
+      "delta": [
+        -0.22742795944213867,
+        -0.09530562162399292
+      ]
+    },
+    "farmanimal__Cow": {
+      "planned": "original",
+      "accepted": "original",
+      "worse_diagonals": 0,
+      "delta": [
+        0.0,
+        0.0
+      ]
+    },
+    "cars__Cop": {
+      "planned": "direct",
+      "accepted": "direct",
+      "worse_diagonals": 0,
+      "delta": [
+        -2.863800048828125,
+        -0.21313822269439697
+      ]
+    },
+    "furniture__Bed": {
+      "planned": "direct",
+      "accepted": "original",
+      "worse_diagonals": 4,
+      "delta": [
+        -1.3850398063659668,
+        0.07597982883453369
+      ]
+    },
+    "cutemonsters__Alien": {
+      "planned": "direct",
+      "accepted": "direct",
+      "worse_diagonals": 0,
+      "delta": [
+        -1.89906907081604,
+        -0.0671301782131195
+      ]
+    }
+  }
+}

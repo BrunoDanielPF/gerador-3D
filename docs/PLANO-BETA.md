@@ -41,7 +41,8 @@ A meta cobre as fases 1 a 3. O serviço continua local. A abertura para usuário
 - [x] [Avaliar a repintura após ajuste de volume e oferecer uma alternativa localizada para a testa](VALIDACAO-BETA.md#continuidade-da-pintura-na-testa) com proteção dos olhos e verificação das estampas.
 - [x] [Proteger a boca, o focinho e os traços escuros das bochechas](VALIDACAO-BETA.md#proteção-do-focinho-e-das-bochechas) em personagens com olhos em arco e correspondência frontal.
 - [ ] Reconstruir bigodes ausentes e distinguir cópias em profundidades diferentes. Conferir o contorno junto à fruta e as faixas de cor acima do focinho.
-- [ ] Medir registro local bidirecional entre vistas renderizadas e referências nas cinco categorias. Reservar diagonais para avaliação independente da transferência de cor e comparar com a mesma projeção sem registro.
+- [x] [Comparar transferência direta e registro bidirecional](VALIDACAO-BETA.md#registro-local-entre-projeção-e-referência) nas cinco categorias, reservando as diagonais para conferir a correção adicional.
+- [ ] Medir a origem da cor de reserva ainda visível na viatura e nos membros dos personagens após preenchimento. Separar falhas de máscara, margens das ilhas UV, peças desconectadas e projeções confirmadas incorretamente antes de aplicar nova transferência.
 - [ ] Medir o deslocamento dos olhos em relação às bochechas, focinho e orelhas em cada perfil. Verificar quando o olho aparece na referência traseira oblíqua antes de penalizar a exposição. Manter a pintura original como padrão.
 - [ ] Distinguir têmporas, sobrancelhas e acessórios antes de ajustar a profundidade. Confirmar um ponto de superfície por olho nas vistas em que ele é visível antes de eliminar marcas. Verificar resíduos nas armas e roupas à altura dos ombros.
 - [ ] Preservar contornos e olhos durante a remoção das marcas. Conferir a convexidade de perfil, a consistência visual entre níveis de detalhe e focinhos sem par frontal confirmado.

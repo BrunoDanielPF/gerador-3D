@@ -2,7 +2,7 @@
 
 O Forma Local transforma uma imagem ou uma prancha de oito vistas em um modelo 3D texturizado. A geração utiliza a GPU local. O navegador permite acompanhar o processamento, inspecionar o volume em 360° e exportar arquivos para o Godot.
 
-**Validação da versão de referência** — [100 pranchas em cinco categorias](docs/VALIDACAO-BETA.md#resultado-final-da-primeira-rodada). 99 modelos abriram no Godot, uma geração foi interrompida e nenhum caso passou em todos os critérios. A qualidade de pintura e a preservação dos detalhes ainda limitam o uso em jogos.
+**Validação da versão de referência** — [100 pranchas em cinco categorias](docs/VALIDACAO-BETA.md#resultado-final-da-primeira-rodada). 99 modelos abriram no Godot, uma geração foi interrompida e nenhum caso passou em todos os critérios. A qualidade de pintura e a preservação dos detalhes ainda limitam o uso em jogos. A [avaliação de cor e bordas](docs/VALIDACAO-BETA.md#registro-local-entre-projeção-e-referência) compara as quatro vistas principais com as diagonais e registra os resultados por categoria.
 
 ## Estúdio privado local
 
