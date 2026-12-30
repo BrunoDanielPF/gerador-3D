@@ -1,0 +1,1040 @@
+{
+  "capy-0": {
+    "info": {
+      "kind": "pair",
+      "whiskers": false,
+      "muzzle": 0,
+      "cheeks": 0
+    },
+    "front": {
+      "base": {
+        "rgb": 53.7898063659668,
+        "edges": 13.631735801696777,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 53.74925231933594,
+        "edges": 13.630138397216797,
+        "changed": 1380,
+        "cleared": 0,
+        "muzzle_changed": 0
+      },
+      "fixed": {
+        "rgb": 53.74925231933594,
+        "edges": 13.630138397216797,
+        "changed": 1380,
+        "cleared": 0,
+        "muzzle_changed": 0
+      }
+    },
+    "front_left": {
+      "base": {
+        "rgb": 58.7967414855957,
+        "edges": 13.393028259277344,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 58.70050048828125,
+        "edges": 13.390704154968262,
+        "changed": 2804,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 58.70050048828125,
+        "edges": 13.390704154968262,
+        "changed": 2804,
+        "cleared": 0
+      }
+    },
+    "left": {
+      "base": {
+        "rgb": 47.473350524902344,
+        "edges": 12.136761665344238,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 47.50326919555664,
+        "edges": 12.142230033874512,
+        "changed": 3098,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 47.50326919555664,
+        "edges": 12.142230033874512,
+        "changed": 3098,
+        "cleared": 0
+      }
+    },
+    "back_left": {
+      "base": {
+        "rgb": 58.30302429199219,
+        "edges": 13.570978164672852,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 58.33705520629883,
+        "edges": 13.572808265686035,
+        "changed": 1748,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 58.33705520629883,
+        "edges": 13.572808265686035,
+        "changed": 1748,
+        "cleared": 0
+      }
+    },
+    "back": {
+      "base": {
+        "rgb": 48.37860870361328,
+        "edges": 12.622964859008789,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 48.37860870361328,
+        "edges": 12.622966766357422,
+        "changed": 137,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 48.37860870361328,
+        "edges": 12.622966766357422,
+        "changed": 137,
+        "cleared": 0
+      }
+    },
+    "back_right": {
+      "base": {
+        "rgb": 58.797035217285156,
+        "edges": 13.254287719726562,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 58.724327087402344,
+        "edges": 13.253584861755371,
+        "changed": 1528,
+        "cleared": 6
+      },
+      "fixed": {
+        "rgb": 58.724327087402344,
+        "edges": 13.253584861755371,
+        "changed": 1528,
+        "cleared": 6
+      }
+    },
+    "right": {
+      "base": {
+        "rgb": 47.13111877441406,
+        "edges": 12.542459487915039,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 47.16574478149414,
+        "edges": 12.54426097869873,
+        "changed": 2374,
+        "cleared": 8
+      },
+      "fixed": {
+        "rgb": 47.16574478149414,
+        "edges": 12.54426097869873,
+        "changed": 2374,
+        "cleared": 8
+      }
+    },
+    "front_right": {
+      "base": {
+        "rgb": 59.674827575683594,
+        "edges": 13.808716773986816,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 59.59782791137695,
+        "edges": 13.805838584899902,
+        "changed": 2007,
+        "cleared": 5
+      },
+      "fixed": {
+        "rgb": 59.59782791137695,
+        "edges": 13.805838584899902,
+        "changed": 2007,
+        "cleared": 5
+      }
+    }
+  },
+  "capy-1": {
+    "info": {
+      "kind": "pair",
+      "whiskers": false,
+      "muzzle": 0,
+      "cheeks": 0
+    },
+    "front": {
+      "base": {
+        "rgb": 53.75163269042969,
+        "edges": 13.234890937805176,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 53.709747314453125,
+        "edges": 13.232645034790039,
+        "changed": 1534,
+        "cleared": 0,
+        "muzzle_changed": 0
+      },
+      "fixed": {
+        "rgb": 53.709747314453125,
+        "edges": 13.232645034790039,
+        "changed": 1534,
+        "cleared": 0,
+        "muzzle_changed": 0
+      }
+    },
+    "front_left": {
+      "base": {
+        "rgb": 58.46492004394531,
+        "edges": 12.93183422088623,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 58.369346618652344,
+        "edges": 12.92989444732666,
+        "changed": 2965,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 58.369346618652344,
+        "edges": 12.92989444732666,
+        "changed": 2965,
+        "cleared": 0
+      }
+    },
+    "left": {
+      "base": {
+        "rgb": 46.39732360839844,
+        "edges": 11.59460163116455,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 46.43167495727539,
+        "edges": 11.598701477050781,
+        "changed": 3222,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 46.43167495727539,
+        "edges": 11.598701477050781,
+        "changed": 3222,
+        "cleared": 0
+      }
+    },
+    "back_left": {
+      "base": {
+        "rgb": 58.00520324707031,
+        "edges": 13.062283515930176,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 58.03845977783203,
+        "edges": 13.063844680786133,
+        "changed": 1802,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 58.03845977783203,
+        "edges": 13.063844680786133,
+        "changed": 1802,
+        "cleared": 0
+      }
+    },
+    "back": {
+      "base": {
+        "rgb": 47.81572341918945,
+        "edges": 12.057010650634766,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 47.81572341918945,
+        "edges": 12.057010650634766,
+        "changed": 135,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 47.81572341918945,
+        "edges": 12.057010650634766,
+        "changed": 135,
+        "cleared": 0
+      }
+    },
+    "back_right": {
+      "base": {
+        "rgb": 58.46686553955078,
+        "edges": 12.735930442810059,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 58.39625930786133,
+        "edges": 12.735146522521973,
+        "changed": 1535,
+        "cleared": 3
+      },
+      "fixed": {
+        "rgb": 58.39625930786133,
+        "edges": 12.735146522521973,
+        "changed": 1535,
+        "cleared": 3
+      }
+    },
+    "right": {
+      "base": {
+        "rgb": 47.784183502197266,
+        "edges": 12.078409194946289,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 47.81272888183594,
+        "edges": 12.07970142364502,
+        "changed": 2408,
+        "cleared": 6
+      },
+      "fixed": {
+        "rgb": 47.81272888183594,
+        "edges": 12.07970142364502,
+        "changed": 2408,
+        "cleared": 6
+      }
+    },
+    "front_right": {
+      "base": {
+        "rgb": 59.31884002685547,
+        "edges": 13.273421287536621,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 59.24336624145508,
+        "edges": 13.269798278808594,
+        "changed": 2092,
+        "cleared": 3
+      },
+      "fixed": {
+        "rgb": 59.24336624145508,
+        "edges": 13.269798278808594,
+        "changed": 2092,
+        "cleared": 3
+      }
+    }
+  },
+  "capy-2": {
+    "info": {
+      "kind": "pair",
+      "whiskers": false,
+      "muzzle": 0,
+      "cheeks": 0
+    },
+    "front": {
+      "base": {
+        "rgb": 51.83311462402344,
+        "edges": 12.278783798217773,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 51.80931854248047,
+        "edges": 12.277789115905762,
+        "changed": 1476,
+        "cleared": 0,
+        "muzzle_changed": 0
+      },
+      "fixed": {
+        "rgb": 51.80931854248047,
+        "edges": 12.277789115905762,
+        "changed": 1476,
+        "cleared": 0,
+        "muzzle_changed": 0
+      }
+    },
+    "front_left": {
+      "base": {
+        "rgb": 55.0736083984375,
+        "edges": 11.93642807006836,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 55.016754150390625,
+        "edges": 11.937311172485352,
+        "changed": 2964,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 55.016754150390625,
+        "edges": 11.937311172485352,
+        "changed": 2964,
+        "cleared": 0
+      }
+    },
+    "left": {
+      "base": {
+        "rgb": 39.116371154785156,
+        "edges": 10.445775032043457,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 39.148311614990234,
+        "edges": 10.447368621826172,
+        "changed": 3293,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 39.148311614990234,
+        "edges": 10.447368621826172,
+        "changed": 3293,
+        "cleared": 0
+      }
+    },
+    "back_left": {
+      "base": {
+        "rgb": 56.71352005004883,
+        "edges": 12.053675651550293,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 56.73548126220703,
+        "edges": 12.054573059082031,
+        "changed": 1887,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 56.73548126220703,
+        "edges": 12.054573059082031,
+        "changed": 1887,
+        "cleared": 0
+      }
+    },
+    "back": {
+      "base": {
+        "rgb": 47.09195327758789,
+        "edges": 11.083513259887695,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 47.09195327758789,
+        "edges": 11.083513259887695,
+        "changed": 200,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 47.09195327758789,
+        "edges": 11.083513259887695,
+        "changed": 200,
+        "cleared": 0
+      }
+    },
+    "back_right": {
+      "base": {
+        "rgb": 57.26467514038086,
+        "edges": 11.738160133361816,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 57.202796936035156,
+        "edges": 11.736647605895996,
+        "changed": 1573,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 57.202796936035156,
+        "edges": 11.736647605895996,
+        "changed": 1573,
+        "cleared": 0
+      }
+    },
+    "right": {
+      "base": {
+        "rgb": 46.209224700927734,
+        "edges": 11.013323783874512,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 46.238773345947266,
+        "edges": 11.013922691345215,
+        "changed": 2485,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 46.238773345947266,
+        "edges": 11.013922691345215,
+        "changed": 2485,
+        "cleared": 0
+      }
+    },
+    "front_right": {
+      "base": {
+        "rgb": 57.54389953613281,
+        "edges": 12.281912803649902,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 57.48688888549805,
+        "edges": 12.280438423156738,
+        "changed": 2079,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 57.48688888549805,
+        "edges": 12.280438423156738,
+        "changed": 2079,
+        "cleared": 0
+      }
+    }
+  },
+  "cat-0": {
+    "info": {
+      "kind": "center",
+      "whiskers": true,
+      "muzzle": 2020,
+      "cheeks": 185
+    },
+    "front": {
+      "base": {
+        "rgb": 57.289005279541016,
+        "edges": 16.21611976623535,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 57.203826904296875,
+        "edges": 16.197038650512695,
+        "changed": 1099,
+        "cleared": 22,
+        "muzzle_changed": 468
+      },
+      "fixed": {
+        "rgb": 57.26943588256836,
+        "edges": 16.21225357055664,
+        "changed": 538,
+        "cleared": 0,
+        "muzzle_changed": 0
+      }
+    },
+    "front_left": {
+      "base": {
+        "rgb": 55.61076736450195,
+        "edges": 15.17328929901123,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 55.5770149230957,
+        "edges": 15.163707733154297,
+        "changed": 651,
+        "cleared": 16
+      },
+      "fixed": {
+        "rgb": 55.609718322753906,
+        "edges": 15.17380428314209,
+        "changed": 279,
+        "cleared": 0
+      }
+    },
+    "left": {
+      "base": {
+        "rgb": 38.357852935791016,
+        "edges": 12.55829906463623,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 38.35782241821289,
+        "edges": 12.558276176452637,
+        "changed": 76,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 38.35786056518555,
+        "edges": 12.5582914352417,
+        "changed": 16,
+        "cleared": 0
+      }
+    },
+    "back_left": {
+      "base": {
+        "rgb": 59.53720474243164,
+        "edges": 14.541489601135254,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 59.53709411621094,
+        "edges": 14.54149055480957,
+        "changed": 5,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 59.53709411621094,
+        "edges": 14.54149055480957,
+        "changed": 5,
+        "cleared": 0
+      }
+    },
+    "back": {
+      "base": {
+        "rgb": 49.133724212646484,
+        "edges": 13.12231731414795,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 49.133724212646484,
+        "edges": 13.12231731414795,
+        "changed": 1,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 49.133724212646484,
+        "edges": 13.12231731414795,
+        "changed": 1,
+        "cleared": 0
+      }
+    },
+    "back_right": {
+      "base": {
+        "rgb": 62.40754699707031,
+        "edges": 14.83149528503418,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 62.395172119140625,
+        "edges": 14.827617645263672,
+        "changed": 98,
+        "cleared": 4
+      },
+      "fixed": {
+        "rgb": 62.404998779296875,
+        "edges": 14.831138610839844,
+        "changed": 64,
+        "cleared": 0
+      }
+    },
+    "right": {
+      "base": {
+        "rgb": 57.887577056884766,
+        "edges": 14.997333526611328,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 57.86150360107422,
+        "edges": 14.991252899169922,
+        "changed": 421,
+        "cleared": 9
+      },
+      "fixed": {
+        "rgb": 57.880332946777344,
+        "edges": 14.99579906463623,
+        "changed": 273,
+        "cleared": 0
+      }
+    },
+    "front_right": {
+      "base": {
+        "rgb": 62.358795166015625,
+        "edges": 16.098562240600586,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 62.2995491027832,
+        "edges": 16.080045700073242,
+        "changed": 1021,
+        "cleared": 19
+      },
+      "fixed": {
+        "rgb": 62.34705352783203,
+        "edges": 16.095556259155273,
+        "changed": 558,
+        "cleared": 0
+      }
+    }
+  },
+  "cat-1": {
+    "info": {
+      "kind": "center",
+      "whiskers": true,
+      "muzzle": 497,
+      "cheeks": 51
+    },
+    "front": {
+      "base": {
+        "rgb": 57.368412017822266,
+        "edges": 15.784919738769531,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 57.28669738769531,
+        "edges": 15.770298957824707,
+        "changed": 1154,
+        "cleared": 20,
+        "muzzle_changed": 529
+      },
+      "fixed": {
+        "rgb": 57.35427474975586,
+        "edges": 15.783031463623047,
+        "changed": 522,
+        "cleared": 0,
+        "muzzle_changed": 0
+      }
+    },
+    "front_left": {
+      "base": {
+        "rgb": 55.18667984008789,
+        "edges": 14.748760223388672,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 55.1478271484375,
+        "edges": 14.74125862121582,
+        "changed": 686,
+        "cleared": 12
+      },
+      "fixed": {
+        "rgb": 55.18509292602539,
+        "edges": 14.74908447265625,
+        "changed": 258,
+        "cleared": 0
+      }
+    },
+    "left": {
+      "base": {
+        "rgb": 35.63674545288086,
+        "edges": 11.90312671661377,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 35.636714935302734,
+        "edges": 11.903081893920898,
+        "changed": 92,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 35.636756896972656,
+        "edges": 11.903094291687012,
+        "changed": 21,
+        "cleared": 0
+      }
+    },
+    "back_left": {
+      "base": {
+        "rgb": 58.911956787109375,
+        "edges": 14.09264850616455,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 58.911895751953125,
+        "edges": 14.09264850616455,
+        "changed": 4,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 58.911895751953125,
+        "edges": 14.09264850616455,
+        "changed": 4,
+        "cleared": 0
+      }
+    },
+    "back": {
+      "base": {
+        "rgb": 49.08769989013672,
+        "edges": 12.68541431427002,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 49.08748245239258,
+        "edges": 12.685216903686523,
+        "changed": 20,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 49.08748245239258,
+        "edges": 12.685216903686523,
+        "changed": 20,
+        "cleared": 0
+      }
+    },
+    "back_right": {
+      "base": {
+        "rgb": 61.83586883544922,
+        "edges": 14.41213321685791,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 61.81911087036133,
+        "edges": 14.405815124511719,
+        "changed": 176,
+        "cleared": 7
+      },
+      "fixed": {
+        "rgb": 61.83234786987305,
+        "edges": 14.411357879638672,
+        "changed": 138,
+        "cleared": 0
+      }
+    },
+    "right": {
+      "base": {
+        "rgb": 56.554283142089844,
+        "edges": 14.5260591506958,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 56.52347946166992,
+        "edges": 14.517559051513672,
+        "changed": 531,
+        "cleared": 9
+      },
+      "fixed": {
+        "rgb": 56.54682540893555,
+        "edges": 14.525383949279785,
+        "changed": 363,
+        "cleared": 0
+      }
+    },
+    "front_right": {
+      "base": {
+        "rgb": 61.61548614501953,
+        "edges": 15.76476001739502,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 61.552734375,
+        "edges": 15.745346069335938,
+        "changed": 1121,
+        "cleared": 20
+      },
+      "fixed": {
+        "rgb": 61.606658935546875,
+        "edges": 15.761733055114746,
+        "changed": 603,
+        "cleared": 0
+      }
+    }
+  },
+  "cat-2": {
+    "info": {
+      "kind": "center",
+      "whiskers": true,
+      "muzzle": 117,
+      "cheeks": 11
+    },
+    "front": {
+      "base": {
+        "rgb": 56.04090118408203,
+        "edges": 14.797442436218262,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 55.95879364013672,
+        "edges": 14.780357360839844,
+        "changed": 1251,
+        "cleared": 10,
+        "muzzle_changed": 637
+      },
+      "fixed": {
+        "rgb": 56.030487060546875,
+        "edges": 14.797257423400879,
+        "changed": 542,
+        "cleared": 0,
+        "muzzle_changed": 0
+      }
+    },
+    "front_left": {
+      "base": {
+        "rgb": 53.47361755371094,
+        "edges": 13.837267875671387,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 53.434627532958984,
+        "edges": 13.825530052185059,
+        "changed": 769,
+        "cleared": 9
+      },
+      "fixed": {
+        "rgb": 53.473228454589844,
+        "edges": 13.837583541870117,
+        "changed": 305,
+        "cleared": 0
+      }
+    },
+    "left": {
+      "base": {
+        "rgb": 35.857975006103516,
+        "edges": 11.49256420135498,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 35.857975006103516,
+        "edges": 11.49256420135498,
+        "changed": 69,
+        "cleared": 1
+      },
+      "fixed": {
+        "rgb": 35.857975006103516,
+        "edges": 11.49256420135498,
+        "changed": 15,
+        "cleared": 0
+      }
+    },
+    "back_left": {
+      "base": {
+        "rgb": 58.29024124145508,
+        "edges": 13.309873580932617,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 58.29024124145508,
+        "edges": 13.309873580932617,
+        "changed": 0,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 58.29024124145508,
+        "edges": 13.309873580932617,
+        "changed": 0,
+        "cleared": 0
+      }
+    },
+    "back": {
+      "base": {
+        "rgb": 47.749454498291016,
+        "edges": 11.851716041564941,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 47.749454498291016,
+        "edges": 11.851704597473145,
+        "changed": 35,
+        "cleared": 0
+      },
+      "fixed": {
+        "rgb": 47.749454498291016,
+        "edges": 11.851704597473145,
+        "changed": 33,
+        "cleared": 0
+      }
+    },
+    "back_right": {
+      "base": {
+        "rgb": 60.85323715209961,
+        "edges": 13.493741989135742,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 60.837650299072266,
+        "edges": 13.488707542419434,
+        "changed": 254,
+        "cleared": 5
+      },
+      "fixed": {
+        "rgb": 60.84865188598633,
+        "edges": 13.493083953857422,
+        "changed": 212,
+        "cleared": 0
+      }
+    },
+    "right": {
+      "base": {
+        "rgb": 56.112831115722656,
+        "edges": 13.509415626525879,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 56.09089279174805,
+        "edges": 13.502275466918945,
+        "changed": 534,
+        "cleared": 5
+      },
+      "fixed": {
+        "rgb": 56.107818603515625,
+        "edges": 13.50900650024414,
+        "changed": 376,
+        "cleared": 0
+      }
+    },
+    "front_right": {
+      "base": {
+        "rgb": 60.26753234863281,
+        "edges": 14.68980598449707,
+        "changed": 0,
+        "cleared": 0
+      },
+      "repair": {
+        "rgb": 60.20962142944336,
+        "edges": 14.672713279724121,
+        "changed": 1196,
+        "cleared": 8
+      },
+      "fixed": {
+        "rgb": 60.261688232421875,
+        "edges": 14.688483238220215,
+        "changed": 619,
+        "cleared": 0
+      }
+    }
+  },
+  "fisher-0": {
+    "info": null
+  },
+  "fisher-1": {
+    "info": null
+  },
+  "fisher-2": {
+    "info": null
+  },
+  "chest-0": {
+    "info": null
+  },
+  "chest-1": {
+    "info": null
+  },
+  "chest-2": {
+    "info": null
+  }
+}

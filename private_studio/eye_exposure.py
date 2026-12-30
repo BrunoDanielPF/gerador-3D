@@ -6,11 +6,13 @@ from .eye_rays import project, tracks
 from .eye_placement import stencil
 
 
-def muzzle(frame, eyes):
+def muzzle(frame, eyes, *, threshold=74):
     """Use a centered mouth or a matched nostril pair. Reject ambiguous evidence."""
     span = np.linalg.norm(eyes[1] - eyes[0])
     center = eyes.mean(0)
-    valid = (frame[:, :, 3] > 220) & (cv2.cvtColor(frame, cv2.COLOR_RGBA2GRAY) < 74)
+    valid = (frame[:, :, 3] > 220) & (
+        cv2.cvtColor(frame, cv2.COLOR_RGBA2GRAY) < threshold
+    )
     _, _, boxes, centers = cv2.connectedComponentsWithStats(valid.astype("uint8"))
     choices = []
     for box, c in zip(boxes[1:], centers[1:]):

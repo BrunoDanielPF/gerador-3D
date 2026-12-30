@@ -1315,3 +1315,23 @@ O painel gera a opção Testa ajustada sobre a malha principal sem a deformaçã
 Na reimportação dos arquivos do painel no Godot, o risco escuro central desapareceu nas três direções frontais da capivara. O erro de borda caiu 0,03478 de frente, 0,00108 na diagonal esquerda e 0,01592 na direita. O erro de cor aumentou respectivamente 0,07651, 0,00827 e 0,04068. Permanecem pequenas manchas acima do focinho e uma descontinuidade junto à fruta. A correção fica separada do pacote principal. A amostra confirma o comportamento do painel nesses controles e não conta para as aprovações da fase 2.
 
 Após o ensaio de volume facial, executar com o Python do projeto, em ordem, `scripts/beta_surface_consensus.py`, `scripts/beta_forehead.py`, `scripts/beta_surface_review.py` e `scripts/beta_forehead_panel.py`. [Resultados dos quatro controles](experimentos/surface-consensus.json) e [arquivos do painel](experimentos/forehead-panel.json). A comparação dos downloads fica em `data/experiments/surface-consensus/panel/capy.png`.
+
+## Proteção do focinho e das bochechas
+
+A avaliação de pintura paralela protege os traços antes de calcular as diferenças nas oito vistas. A referência frontal deve apresentar olhos em arco e uma boca central ou narinas pareadas compatíveis com a pintura original. Se o contraste da versão reduzida for insuficiente, três limiares de luminância devem localizar a mesma marca em uma faixa de 6% da distância entre os olhos. A profundidade no centro da marca delimita a região a preservar. A confirmação de dois traços horizontais em cada perfil ativa a proteção adicional da tinta escura nas bochechas. A área protegida se estende às margens das ilhas de textura.
+
+### Reprodução da perda de tinta
+
+O teste usa a remoção experimental que fragmentou a boca do gato no estudo de continuidade. Os GLBs foram reimportados no Godot. A janela frontal de medição tem largura de 60% e altura de 38% da distância entre olhos. Seu centro é medido na imagem de controle do modelo principal e transferido aos níveis reduzidos. Cada número de pixels compara com a imagem renderizada antes da remoção, no mesmo nível.
+
+| Gato | Pixels alterados na janela sem proteção | Com proteção | Amostras da textura recuperadas no focinho | Nas bochechas |
+|---|---:|---:|---:|---:|
+| Principal | 468 | 0 | 2.020 | 185 |
+| LOD 1 | 529 | 0 | 497 | 51 |
+| LOD 2 | 637 | 0 | 117 | 11 |
+
+Na capivara, a janela já permanecia idêntica nos três níveis. O pescador e o baú não acionaram o detector. A restauração mantém eventuais problemas do original, inclusive bigodes fragmentados. O número de amostras recuperadas nas bochechas não comprova a fidelidade do desenho. A rotina de remoção continua fora da geração automática.
+
+Na avaliação independente da pintura paralela original dos quatro controles, as 12 propostas foram bloqueadas. Três falharam em cobertura, cinco nos olhos, uma nas marcas pequenas e três na avaliação das vistas. A conferência das 100 pranchas v1 não encontrou correspondências do detector de olhos desenhados. O resultado tem alcance restrito aos controles ilustrados e não acrescenta aprovações à fase 2.
+
+Após o estudo de continuidade, executar `python scripts/beta_facial_ink.py`. [Medições por nível e direção](experimentos/facial-ink.json). A imagem local fica em `data/experiments/facial-ink/comparison.png`.

@@ -97,7 +97,11 @@ def level(folder, stem, rejection=None):
         )
     if stats["unlinked"]:
         return reject("coverage")
-    new = variants["spread"]
+    from .facial_ink import preserve
+
+    new, ink = preserve(mesh, folder, variants["spread"], fixed=(fitted, transforms))
+    if ink is not None:
+        stats["facial_ink"] = ink
     refs = {r: np.asarray(im) for r, (im, _, _) in cameras.items()}
     scores = assess(
         mesh,

@@ -39,7 +39,9 @@ A meta cobre as fases 1 a 3. O serviço continua local. A abertura para usuário
 - [x] [Medir a exposição de um traço por olho](VALIDACAO-BETA.md#visibilidade-dos-olhos-reposicionados) em oito ângulos e oferecer um GLB separado para inspeção no estúdio privado.
 - [x] [Medir o desvio dos centros dos olhos em cinco ângulos](VALIDACAO-BETA.md#posição-dos-olhos-e-volume-facial) no painel e comparar profundidade isolada e ajuste conjunto no Godot.
 - [x] [Avaliar a repintura após ajuste de volume e oferecer uma alternativa localizada para a testa](VALIDACAO-BETA.md#continuidade-da-pintura-na-testa) com proteção dos olhos e verificação das estampas.
-- [ ] Separar boca e bigodes da pelagem antes de reparar as bochechas. Conferir o contorno junto à fruta e as faixas de cor acima do focinho.
+- [x] [Proteger a boca, o focinho e os traços escuros das bochechas](VALIDACAO-BETA.md#proteção-do-focinho-e-das-bochechas) em personagens com olhos em arco e correspondência frontal.
+- [ ] Reconstruir bigodes ausentes e distinguir cópias em profundidades diferentes. Conferir o contorno junto à fruta e as faixas de cor acima do focinho.
+- [ ] Medir registro local bidirecional entre vistas renderizadas e referências nas cinco categorias. Reservar diagonais para avaliação independente da transferência de cor e comparar com a mesma projeção sem registro.
 - [ ] Medir o deslocamento dos olhos em relação às bochechas, focinho e orelhas em cada perfil. Verificar quando o olho aparece na referência traseira oblíqua antes de penalizar a exposição. Manter a pintura original como padrão.
 - [ ] Distinguir têmporas, sobrancelhas e acessórios antes de ajustar a profundidade. Confirmar um ponto de superfície por olho nas vistas em que ele é visível antes de eliminar marcas. Verificar resíduos nas armas e roupas à altura dos ombros.
 - [ ] Preservar contornos e olhos durante a remoção das marcas. Conferir a convexidade de perfil, a consistência visual entre níveis de detalhe e focinhos sem par frontal confirmado.
