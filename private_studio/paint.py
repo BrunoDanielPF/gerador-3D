@@ -192,6 +192,7 @@ def proposals(
     residual=False,
     transport=False,
     reserve=False,
+    boundary=False,
 ):
     mesh = load_paint_mesh(folder / (stem + ".glb"))
     tex = np.asarray(mesh.visual.material.baseColorTexture.convert("RGB"))[::-1].copy()
@@ -274,6 +275,32 @@ def proposals(
                 ).sum()
             ),
             margins=int((extra & ~surface).sum()),
+        )
+    if boundary:
+        from .reserve import recorded, candidates
+
+        extra, _ = candidates(tex, seen, missing, protected, surface)
+        if origin.is_file():
+            extra[surface] = recorded(origin, tex, seen, missing, protected)[surface]
+        variants["surface"] = texture(anchored, more | accepted, extra & surface)
+        variants["padding"] = texture(anchored, more | accepted, extra)
+        if extra[surface].any():
+            revised, votes = supported(
+                mesh,
+                refs,
+                pos[surface, :3],
+                norm[surface, :3],
+                extra[surface],
+                anchored,
+            )
+            revised[~votes] = anchored[~votes]
+            variants["confirmed"] = texture(revised, more | accepted | votes, extra)
+        else:
+            variants["confirmed"] = variants["padding"]
+        from .footprint import agreement
+
+        variants["aligned"], variants["soft"] = agreement(
+            mesh, refs, variants["anchored"], variants["padding"]
         )
     if transport:
         from .surface_owner import transport as carry
@@ -368,12 +395,28 @@ def proposals(
     scores = assess(mesh, refs, variants, {}, {})
     from .reserve import improved
 
+    if "tracked" in variants and not boundary:
+        from .footprint import recover
+
+        recover(mesh, refs, variants, scores)
     allowed = (
         scores
         if improved(scores)
         else {k: v for k, v in scores.items() if k != "tracked"}
     )
     selected = select_repair(allowed)
+    parallel_check = None
+    if selected in ("filtered", "tracked"):
+        from .footprint import orthographic, accepted as passed
+
+        parallel_check = orthographic(
+            mesh, folder, dict(variants, filtered=variants[selected])
+        )
+        if not passed(parallel_check):
+            selected = select_repair(
+                {k: v for k, v in allowed.items() if k != selected}
+            )
+
     face_map = np.full(surface.shape, -1, dtype=np.int32)
     face_map[surface] = ids
     holes = np.zeros_like(surface)
@@ -395,6 +438,10 @@ def proposals(
         },
         scores={name: a.tolist() for name, a in scores.items()},
     )
+    if parallel_check is not None:
+        stats["filtered_orthographic"] = {
+            k: v.tolist() for k, v in parallel_check.items()
+        }
     if reserve:
         stats["reserve"] = reserve_info
     if patterns:

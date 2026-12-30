@@ -1422,3 +1422,31 @@ Duas malhas existentes receberam novas texturas de 512 × 512 com câmeras alinh
 [Resultados da reexportação](experimentos/origin-replay.json) · [Procedimento](../scripts/beta_origin_replay.py)
 
 Esses controles avaliam a pintura em geometria fixa. Não representam novas aprovações da fase 2 nem medem a qualidade das animações.
+
+## Concordância entre câmeras
+
+O estúdio privado confere a recuperação da cor de reserva em perspectiva e em projeção ortográfica. Se a primeira recuperação rastreada falhar em perspectiva, o filtro mede a contribuição de cada ponto alterado nos quatro vizinhos da interpolação da textura. A projeção do erro de cor na direção da correção determina a intensidade entre zero e um. Vistas em desacordo e regiões com forte contraste podem vetar a mudança. Uma segunda tentativa local restringe os ajustes às câmeras com perda e bloqueia pontos compartilhados com as demais. A comparação final inclui o original e o preenchimento ancorado. A recuperação permanece opcional.
+
+### Controle histórico no Godot
+
+Oito malhas anteriores, oito ângulos por malha, sem iluminação. As versões experimentais partem do mesmo preenchimento ancorado e da faixa ampliada de cor. As médias de erro representam diferenças em relação ao preenchimento ancorado. Valores negativos indicam redução. A contagem de perdas considera qualquer aumento em cor ou gradiente, mesmo pequeno. Empates são vistas com os dois valores iguais.
+
+| Intervenção | Δ RGB | Δ gradiente | Vistas com perda | Empates |
+|---|---:|---:|---:|---:|
+| Superfície | −0,61376 | −0,15090 | 4 | 9 |
+| Superfície e margens | −0,61459 | −0,15127 | 4 | 9 |
+| Votação em áreas uniformes | −0,66053 | −0,14767 | 4 | 9 |
+| Filtro por câmera | −0,48421 | −0,08221 | 8 | 14 |
+| Filtro com 25% da intensidade | −0,14045 | −0,03328 | 2 | 14 |
+
+A versão a 25% perdeu em duas vistas da ambulância. O ganho médio foi menor que o da votação. Os casos históricos não têm mapa de origem e permanecem restritos à comparação. Os dois casos adicionais identificados por `replay__` foram medidos separadamente.
+
+### Reexportação com origem conhecida
+
+Oito malhas de desenvolvimento foram repintadas em resolução 512 × 512. Na viatura, o primeiro filtro manteve 88 de 369 pontos alterados. A revisão localizada na frente esquerda passou em perspectiva. Na projeção ortográfica, o erro de cor aumentou em até 0,00232 em relação ao preenchimento ancorado. A renderização independente no Godot confirmou perdas em três vistas, com aumento máximo de 0,00258 em cor e 0,00303 em gradiente. A plataforma manteve o preenchimento anterior. Nas outras sete malhas, a projeção preservou a cor de reserva. Aplicar o filtro ao preenchimento inteiro também não superou simultaneamente os controles em nenhum dos oito modelos.
+
+O teste indica que a aprovação por uma única família de câmeras pode ocultar regressões. Nenhuma dessas variantes gerou nova aprovação da fase 2. As próximas medições devem separar erros de material já observados de lacunas de cobertura.
+
+[Comparação no Godot](experimentos/footprint.json) · [Seleção com duas projeções](experimentos/filtered.json) · [Filtro sobre todo o preenchimento](experimentos/full-footprint.json)
+
+Os procedimentos locais usam `scripts/beta_origin_replay.py` para as duas malhas iniciais, `scripts/beta_footprint.py` para os controles históricos, `scripts/beta_filtered.py` para as oito reexportações e `scripts/beta_full_footprint.py` para o controle de preenchimento integral. Requerem os modelos originais do estudo.
