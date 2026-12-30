@@ -1450,3 +1450,48 @@ O teste indica que a aprovação por uma única família de câmeras pode oculta
 [Comparação no Godot](experimentos/footprint.json) · [Seleção com duas projeções](experimentos/filtered.json) · [Filtro sobre todo o preenchimento](experimentos/full-footprint.json)
 
 Os procedimentos locais usam `scripts/beta_origin_replay.py` para as duas malhas iniciais, `scripts/beta_footprint.py` para os controles históricos, `scripts/beta_filtered.py` para as oito reexportações e `scripts/beta_full_footprint.py` para o controle de preenchimento integral. Requerem os modelos originais do estudo.
+
+## Cores por região e origem da pintura
+
+### Cobertura das cores nas 100 malhas de controle
+
+A primeira medição usa as diferenças entre canais RGB encontradas em pixels opacos das oito referências. A projeção transfere valores entre pares de canais preservando a soma RGB. Esse procedimento não garante luminância perceptual constante. O teste contabiliza pontos na textura, incluindo margens, antes do preenchimento alternativo.
+
+| Categoria | Pontos observados alterados | Pontos em lacunas alterados |
+|---|---:|---:|
+| Humanos | 323 | 2.670.402 |
+| Animais | 196 | 3.855.915 |
+| Veículos | 375 | 3.754.702 |
+| Objetos | 20 | 5.245.060 |
+| Criaturas | 293 | 2.698.219 |
+| Total | 1.207 | 18.224.298 |
+
+O limite global quase não identifica cores observadas em posições incorretas. A variação média do erro RGB das áreas observadas foi −0,000013 na avaliação das 800 vistas. A alteração das lacunas reduziu o erro RGB médio em 0,466, com pelo menos uma perda de cor ou gradiente em 79 modelos. A amostra contém malhas de desenvolvimento, incluindo a recuperação posterior da geração interrompida na primeira rodada. A taxa de aprovação da fase 2 permanece inalterada.
+
+### Localização e continuidade na superfície
+
+O segundo controle usa as oito malhas do estudo de origem da cor de reserva. Cada ponto da textura requer projeção em pelo menos duas câmeras distintas para fornecer uma correção. Uma janela de 17 × 17 pixels por vista delimita a faixa de cor local. A máscara protege traços de alto contraste. A propagação na superfície usa triângulos adjacentes com cor e orientação próximas, separados por identificador de peça quando disponível. Os triângulos sem duas observações podem receber correções dos vizinhos. As regiões protegidas conservam a textura anterior.
+
+O Godot renderizou seis versões, incluindo o preenchimento ancorado usado como controle, sem iluminação e com geometria fixa. A tabela apresenta diferenças médias em 64 vistas. Valores negativos indicam menor erro. Uma perda corresponde a aumento em qualquer uma das duas medidas.
+
+| Correção | Δ RGB | Δ gradiente | Vistas com perda |
+|---|---:|---:|---:|
+| Limites globais em lacunas | −0,04084 | +0,00091 | 31 |
+| Local em pontos observados | −0,98601 | +0,05451 | 36 |
+| Local em lacunas | −0,22828 | −0,02065 | 24 |
+| Local nas duas regiões | −1,21490 | +0,03175 | 30 |
+| Propagação pela superfície | −1,10940 | +0,00511 | 23 |
+
+A propagação reduziu o erro médio de cor nos oito modelos. Monge e mago preservaram as duas medidas nos oito ângulos. O SUV apresentou perdas nos oito ângulos, com aumento médio de 0,11155 no erro de gradiente. As mudanças de cor permanecem experimentais.
+
+### Decisão no estúdio privado
+
+A auditoria local encontrou pontos com a cor de reserva marcados simultaneamente como lacunas e como parte da cabeça nos 44 mapas de cabeça disponíveis. A sobreposição somou 1.828.977 pontos de textura. Nenhum dos cinco mapas de rodas apresentou a mesma sobreposição. Os mapas podem pertencer a versões de uma mesma ilustração e as contagens incluem margens.
+
+Na preparação da alternativa de pintura, a plataforma verifica por nível os pontos efetivamente modificados pelo preenchimento ancorado dentro dessas máscaras. A restauração só pode substituir esse preenchimento se passar pelos controles de cor, contornos e contraste nas oito vistas em perspectiva e ortográficas. O campo `source_guard` do relatório registra a sobreposição e a elegibilidade.
+
+Na exportação histórica avaliada, 45.219 dos 720.741 pontos modificados coincidiam com a proteção. A restauração reduziu o desvio médio de contornos de 0,20853 para 0,20840, mas elevou o erro RGB de 46,89010 para 46,91305. A etapa em perspectiva rejeitou a alteração antes da avaliação ortográfica.
+
+[Limites globais](experimentos/chroma.json) · [Renderizações medidas no Godot](experimentos/material.json) · [Inventário de máscaras](experimentos/source-masks.json) · [Decisão de restauração](experimentos/guard.json)
+
+Os procedimentos locais correspondentes são `scripts/beta_chroma.py`, `scripts/beta_material.py`, `scripts/beta_source_masks.py` e `scripts/beta_guard.py <pasta-da-exportação>`. As referências e exportações permanecem locais.

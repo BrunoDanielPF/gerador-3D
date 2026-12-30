@@ -1,0 +1,16 @@
+{
+  "head": {
+    "atlases": 44,
+    "with_overlap": 44,
+    "overlap": 1828977,
+    "observed": 18167708,
+    "missing": 2451478
+  },
+  "wheel-paint": {
+    "atlases": 5,
+    "with_overlap": 0,
+    "overlap": 0,
+    "observed": 1259132,
+    "missing": 1602261
+  }
+}

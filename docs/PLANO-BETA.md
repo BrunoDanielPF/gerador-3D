@@ -44,7 +44,8 @@ A meta cobre as fases 1 a 3. O serviço continua local. A abertura para usuário
 - [x] [Comparar transferência direta e registro bidirecional](VALIDACAO-BETA.md#registro-local-entre-projeção-e-referência) nas cinco categorias, reservando as diagonais para conferir a correção adicional.
 - [x] [Medir resíduos da cor de reserva](VALIDACAO-BETA.md#origem-da-cor-de-reserva) na superfície e nas margens de oito modelos. Registrar a origem antes da projeção nas novas exportações.
 - [x] [Conferir a recuperação de lacunas em perspectiva e em projeção ortográfica](VALIDACAO-BETA.md#concordância-entre-câmeras), protegendo pontos compartilhados na revisão local.
-- [ ] Distinguir cores observadas incorretamente de detalhes legítimos por correspondência entre vistas. Testar a recuperação dentro de cada material, com atenção às diagonais da viatura e aos membros dos personagens.
+- [x] [Comparar limites globais, correspondências entre câmeras e propagação por superfície](VALIDACAO-BETA.md#cores-por-região-e-origem-da-pintura). Conferir separadamente os mapas da cabeça e das rodas.
+- [ ] Distinguir materiais de estampas no interior de uma mesma peça. Verificar as transições entre vidro, teto e capô, preservar faixas e faróis e testar o preenchimento de regiões ocultas da cabeça sem recuperar a cor de reserva.
 - [ ] Medir o deslocamento dos olhos em relação às bochechas, focinho e orelhas em cada perfil. Verificar quando o olho aparece na referência traseira oblíqua antes de penalizar a exposição. Manter a pintura original como padrão.
 - [ ] Distinguir têmporas, sobrancelhas e acessórios antes de ajustar a profundidade. Confirmar um ponto de superfície por olho nas vistas em que ele é visível antes de eliminar marcas. Verificar resíduos nas armas e roupas à altura dos ombros.
 - [ ] Preservar contornos e olhos durante a remoção das marcas. Conferir a convexidade de perfil, a consistência visual entre níveis de detalhe e focinhos sem par frontal confirmado.

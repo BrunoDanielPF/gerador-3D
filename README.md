@@ -6,6 +6,8 @@ O Forma Local transforma uma imagem ou uma prancha de oito vistas em um modelo 3
 
 ## Estúdio privado local
 
+Na pintura alternativa, os mapas de origem da cabeça e das rodas permitem [detectar sobreposições com o preenchimento](docs/VALIDACAO-BETA.md#cores-por-região-e-origem-da-pintura). Quando disponíveis, o estúdio avalia a restauração dessas áreas e registra a decisão por nível de detalhe. A restauração precisa manter a qualidade em perspectiva e em projeção ortográfica.
+
 Em **Projetos**, cada pessoa pode excluir os próprios projetos e encerrar a conta com a chave de acesso. A exclusão da conta encerra todas as sessões. [Retenção de dados e limites da exclusão](docs/ESTUDIO-PRIVADO.md#dados-e-retenção).
 
 Nas exportações de oito vistas para jogos, o estúdio pode oferecer uma segunda pintura para preencher áreas sem referência visível. O original continua selecionado por padrão. Cada versão tem prévia e pacote próprios. Nas novas exportações com diagnóstico de pintura, um [mapa de origem por nível de detalhe](docs/VALIDACAO-BETA.md#origem-da-cor-de-reserva) identifica áreas sem cobertura que mudaram de cor durante a projeção. A recuperação adicional exige melhora média de cor e preservação de cor e contornos nas oito vistas, com [verificação em perspectiva e em projeção ortográfica](docs/VALIDACAO-BETA.md#concordância-entre-câmeras). [Comparação de nove modelos e limites de uso](docs/PINTURA-LACUNAS.md).

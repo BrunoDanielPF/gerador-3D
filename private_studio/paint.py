@@ -417,6 +417,25 @@ def proposals(
                 {k: v for k, v in allowed.items() if k != selected}
             )
 
+    source_report = None
+    if not any(
+        (
+            visibility,
+            materials,
+            palette,
+            patterns,
+            residual,
+            transport,
+            reserve,
+            boundary,
+        )
+    ):
+        from .chroma import compare_sources
+
+        source_report = compare_sources(folder, stem, mesh, refs, variants, scores)
+        if source_report and source_report["eligible"] and selected == "anchored":
+            selected = "source_guard"
+
     face_map = np.full(surface.shape, -1, dtype=np.int32)
     face_map[surface] = ids
     holes = np.zeros_like(surface)
@@ -438,6 +457,8 @@ def proposals(
         },
         scores={name: a.tolist() for name, a in scores.items()},
     )
+    if source_report is not None:
+        stats["source_guard"] = source_report
     if parallel_check is not None:
         stats["filtered_orthographic"] = {
             k: v.tolist() for k, v in parallel_check.items()
